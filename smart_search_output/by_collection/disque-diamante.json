@@ -1,0 +1,967 @@
+{
+  "collection": {
+    "key": "disque-diamante",
+    "count": 5,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "disque-diamante",
+      "name": "disque diamanté",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 15,
+      "parentId": "64528b8ae94d9e808325803b",
+      "created_at": 1683131364520,
+      "updated_at": 1747527061976,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be411171505cf2006d4",
+      "parent": {
+        "name": "produits et consommables labo",
+        "key": "produits-et-consommables-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:01",
+      "formatted_created_at": "2023-05-03 16:29:24"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=disque-diamante&tags_filters="
+  },
+  "products_count": 5,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Disque Diamanté Flex - NTI",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 40,
+      "description": "<p><strong>Disque Diamanté</strong></p><p>- Application : Couronnes et bridges</p><p>- Grain: fin / standard</p><p>- Matériau abrasif : Grain de diamant liant métallique électrodéposé&nbsp;</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e5a369578468c75f6ba376"
+      ],
+      "collectionsKeys": [
+        "disque-diamante"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e5a2ca578468c75f6ba372",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 40,
+        "maxPrice": 42
+      },
+      "sideAdditionalAttributes": {
+        "mark": "nti"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743102666780,
+      "updated_at": 1765240947327,
+      "id": "67e5a2ca578468c75f6ba373",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "disque-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743102825117__46064__disque__jpg",
+          "size": 30859,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743102825212__16750__PREVIEW__disque-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743102825252,
+          "updated_at": 1743102825252,
+          "id": "67e5a369578468c75f6ba376"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Disque Diamanté Flex - NTI",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 40,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e5a369578468c75f6ba376",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743102666777,
+        "updated_at": 1765240947324,
+        "id": "67e5a2ca578468c75f6ba372",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "disque-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743102825117__46064__disque__jpg",
+          "size": 30859,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743102825212__16750__PREVIEW__disque-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743102825252,
+          "updated_at": 1743102825252,
+          "id": "67e5a369578468c75f6ba376"
+        },
+        "formattedPrice": "40DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "disque-diamante",
+          "name": "disque diamanté",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 15,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131364520,
+          "updated_at": 1747527061976,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be411171505cf2006d4",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:01",
+          "formatted_created_at": "2023-05-03 16:29:24"
+        }
+      ],
+      "price": "40DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e5a2ca578468c75f6ba373-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:27",
+      "formatted_created_at": "2025-03-27 19:11:06"
+    },
+    {
+      "version": "1.0.0",
+      "title": "DISQUE DIAMANTÉE DEUX FACES SÉPARATION ET CONTOURAGE CÉRAMIQUE - D+Z",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 47.72,
+      "description": "<p>D+Z 911HF104180</p><p>POUR SÉPARATION INITIALE ET CONTOURAGE DE CÉRAMIQUE</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663420d828927fea4e69780e"
+      ],
+      "collectionsKeys": [
+        "disque-diamante"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6634208d28927fea4e69780c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 47.72,
+        "maxPrice": 47.72
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dz"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714692237616,
+      "updated_at": 1765240317613,
+      "id": "6634208d28927fea4e69780d",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "DZ911HF104180.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714692311976__48779__dz911hf104180_png",
+          "size": 17042,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714692312086__51310__PREVIEW__DZ911HF104180.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714692312119,
+          "updated_at": 1714692312119,
+          "id": "663420d828927fea4e69780e",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "DISQUE DIAMANTÉE DEUX FACES SÉPARATION ET CONTOURAGE CÉRAMIQUE - D+Z",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 47.72,
+        "shipping": {},
+        "key": "",
+        "imageId": "663420d828927fea4e69780e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714692237614,
+        "updated_at": 1765240317610,
+        "id": "6634208d28927fea4e69780c",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "DZ911HF104180.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714692311976__48779__dz911hf104180_png",
+          "size": 17042,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714692312086__51310__PREVIEW__DZ911HF104180.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714692312119,
+          "updated_at": 1714692312119,
+          "id": "663420d828927fea4e69780e",
+          "hidden": false
+        },
+        "formattedPrice": "48DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "disque-diamante",
+          "name": "disque diamanté",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 15,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131364520,
+          "updated_at": 1747527061976,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be411171505cf2006d4",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:01",
+          "formatted_created_at": "2023-05-03 16:29:24"
+        }
+      ],
+      "price": "48DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6634208d28927fea4e69780d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:31:57",
+      "formatted_created_at": "2024-05-02 23:23:57"
+    },
+    {
+      "version": "1.0.0",
+      "title": "DISQUE DIAMANTÉ SÉPARATION ET CONTOURAGE CÉRAMIQUE/RÉSINE- D+Z",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 56.7,
+      "description": "<p>D+Z 911HPC104220</p><p>POUR SÉPARATION INITIALE ET CONTOURAGE DE CÉRAMIQUE ET RÉSINE</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66341f4128927fea4e697808"
+      ],
+      "collectionsKeys": [
+        "disque-diamante"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66341ed728927fea4e697806",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 56.7,
+        "maxPrice": 56.7
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dz"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714691799854,
+      "updated_at": 1765240316733,
+      "id": "66341ed728927fea4e697807",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "DZ911HPC104220-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714691905011__10077__dz911hpc104220_1_png",
+          "size": 13183,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714691905124__86951__PREVIEW__DZ911HPC104220-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714691905167,
+          "updated_at": 1714691905167,
+          "id": "66341f4128927fea4e697808",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "DISQUE DIAMANTÉ SÉPARATION ET CONTOURAGE CÉRAMIQUE/RÉSINE- D+Z",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 56.7,
+        "shipping": {},
+        "key": "",
+        "imageId": "66341f4128927fea4e697808",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714691799851,
+        "updated_at": 1765240316730,
+        "id": "66341ed728927fea4e697806",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "DZ911HPC104220-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714691905011__10077__dz911hpc104220_1_png",
+          "size": 13183,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714691905124__86951__PREVIEW__DZ911HPC104220-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714691905167,
+          "updated_at": 1714691905167,
+          "id": "66341f4128927fea4e697808",
+          "hidden": false
+        },
+        "formattedPrice": "57DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "disque-diamante",
+          "name": "disque diamanté",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 15,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131364520,
+          "updated_at": 1747527061976,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be411171505cf2006d4",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:01",
+          "formatted_created_at": "2023-05-03 16:29:24"
+        }
+      ],
+      "price": "57DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66341ed728927fea4e697807-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:31:56",
+      "formatted_created_at": "2024-05-02 23:16:39"
+    },
+    {
+      "version": "1.0.0",
+      "title": "DISQUE DIAMANTÉ DEUX FACES SÉPARATION ET CONTOURAGE GROSSIER CÉRAMIQUE- D+Z",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 70.95,
+      "description": "<p>D+Z 918BF104220</p><p>POUR SÉPARATION ET CONTOURAGE GROSSIER DE CÉRAMIQUE</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66341fcd28927fea4e69780b"
+      ],
+      "collectionsKeys": [
+        "disque-diamante"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66341f8128927fea4e697809",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 70.95,
+        "maxPrice": 70.95
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dz"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714691969905,
+      "updated_at": 1765240317171,
+      "id": "66341f8128927fea4e69780a",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "DZ918BF104-2.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714692045348__44403__dz918bf104_2_png",
+          "size": 11232,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714692045467__91374__PREVIEW__DZ918BF104-2.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714692045505,
+          "updated_at": 1714692045505,
+          "id": "66341fcd28927fea4e69780b",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "DISQUE DIAMANTÉ DEUX FACES SÉPARATION ET CONTOURAGE GROSSIER CÉRAMIQUE- D+Z",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 70.95,
+        "shipping": {},
+        "key": "",
+        "imageId": "66341fcd28927fea4e69780b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714691969904,
+        "updated_at": 1765240317168,
+        "id": "66341f8128927fea4e697809",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "DZ918BF104-2.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714692045348__44403__dz918bf104_2_png",
+          "size": 11232,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714692045467__91374__PREVIEW__DZ918BF104-2.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714692045505,
+          "updated_at": 1714692045505,
+          "id": "66341fcd28927fea4e69780b",
+          "hidden": false
+        },
+        "formattedPrice": "71DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "disque-diamante",
+          "name": "disque diamanté",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 15,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131364520,
+          "updated_at": 1747527061976,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be411171505cf2006d4",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:01",
+          "formatted_created_at": "2023-05-03 16:29:24"
+        }
+      ],
+      "price": "71DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66341f8128927fea4e69780a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:31:57",
+      "formatted_created_at": "2024-05-02 23:19:29"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Disque Superflex Diamanté - NTI",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 80,
+      "description": "<p><strong>Disque Superflex</strong></p><p>Application: Couronnes et bridges<br>Matériau abrasif : Grain de diamant liant métallique électrodéposé</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e5a440578468c75f6ba37b"
+      ],
+      "collectionsKeys": [
+        "disque-diamante"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e5a3b4578468c75f6ba377",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 80,
+        "maxPrice": 80
+      },
+      "sideAdditionalAttributes": {
+        "mark": "nti"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743102900551,
+      "updated_at": 1765240947759,
+      "id": "67e5a3b4578468c75f6ba378",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "disque-superflex.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743103040525__36321__disque_superflex_jpg",
+          "size": 31993,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743103040690__67439__PREVIEW__disque-superflex.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743103040751,
+          "updated_at": 1743103040751,
+          "id": "67e5a440578468c75f6ba37b"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Disque Superflex Diamanté - NTI",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 80,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e5a440578468c75f6ba37b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743102900549,
+        "updated_at": 1765240947756,
+        "id": "67e5a3b4578468c75f6ba377",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "disque-superflex.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743103040525__36321__disque_superflex_jpg",
+          "size": 31993,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743103040690__67439__PREVIEW__disque-superflex.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743103040751,
+          "updated_at": 1743103040751,
+          "id": "67e5a440578468c75f6ba37b"
+        },
+        "formattedPrice": "80DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "disque-diamante",
+          "name": "disque diamanté",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 15,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131364520,
+          "updated_at": 1747527061976,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be411171505cf2006d4",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:01",
+          "formatted_created_at": "2023-05-03 16:29:24"
+        }
+      ],
+      "price": "80DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e5a3b4578468c75f6ba378-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:27",
+      "formatted_created_at": "2025-03-27 19:15:00"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:45:09.443913"
+}

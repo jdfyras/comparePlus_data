@@ -1,0 +1,471 @@
+{
+  "collection": {
+    "key": "fraise-coupe-zircone",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "fraise-coupe-zircone",
+      "name": "fraise coupe zircone",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 6,
+      "parentId": "64528b88e94d9e8083258035",
+      "created_at": 1683131308809,
+      "updated_at": 1747526823800,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bac11171505cf200655",
+      "parent": {
+        "name": "Fraises",
+        "key": "fraises"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:07:03",
+      "formatted_created_at": "2023-05-03 16:28:28"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=fraise-coupe-zircone&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Coupe-couronne diamantée bague verte diamètre 12/14/16/18  FG110                  ",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 9.8,
+      "description": "<p><strong>Coupe-couronne diamantée pour l'extraction d'anciens plombage, coupe tous les matériaux.</strong></p><p><strong>Produit made in Germany #Horico / existe en diamètre 12/14 /16 /18</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "653d88f817348847d01839a3"
+      ],
+      "collectionsKeys": [
+        "fraises-diamantees",
+        "fraise-coupe-zircone",
+        "fraise-depose-amalgame"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "653d89a517348847d01839a4",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 9.8,
+        "maxPrice": 9.8
+      },
+      "sideAdditionalAttributes": {
+        "mark": "horico"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1698531455489,
+      "updated_at": 1765239437652,
+      "id": "653d887f17348847d01839a2",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "a58d4ddf-e212-4ac4-aac1-54ef03e07db5.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1698531575891__22714__a58d4ddf_e212_4ac4_aac1_54ef03e07db5_jpg",
+          "size": 61172,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1698531576051__6201__PREVIEW__a58d4ddf-e212-4ac4-aac1-54ef03e07db5.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1698531576115,
+          "updated_at": 1698531576115,
+          "id": "653d88f817348847d01839a3",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Coupe-couronne diamantée bague verte diamètre 12/14/16/18  FG110                  ",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 9.8,
+        "shipping": {},
+        "key": "",
+        "imageId": "653d88f817348847d01839a3",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1698531749580,
+        "updated_at": 1765239437649,
+        "id": "653d89a517348847d01839a4",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "a58d4ddf-e212-4ac4-aac1-54ef03e07db5.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1698531575891__22714__a58d4ddf_e212_4ac4_aac1_54ef03e07db5_jpg",
+          "size": 61172,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1698531576051__6201__PREVIEW__a58d4ddf-e212-4ac4-aac1-54ef03e07db5.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1698531576115,
+          "updated_at": 1698531576115,
+          "id": "653d88f817348847d01839a3",
+          "hidden": false
+        },
+        "formattedPrice": "10DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "fraises-diamantees",
+          "name": "fraises diamantées",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 14,
+          "parentId": "64528b88e94d9e8083258035",
+          "created_at": 1683131310265,
+          "updated_at": 1747526825924,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bae11171505cf200659",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "fraises",
+            "name": "Fraises",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 10,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272326,
+            "updated_at": 1747526822878,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258035",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:05",
+          "formatted_created_at": "2023-05-03 16:28:30"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "fraise-coupe-zircone",
+          "name": "fraise coupe zircone",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b88e94d9e8083258035",
+          "created_at": 1683131308809,
+          "updated_at": 1747526823800,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bac11171505cf200655",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "fraises",
+            "name": "Fraises",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 10,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272326,
+            "updated_at": 1747526822878,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258035",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:03",
+          "formatted_created_at": "2023-05-03 16:28:28"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "fraise-depose-amalgame",
+          "name": "fraise dépose amalgame",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 8,
+          "parentId": "64528b88e94d9e8083258035",
+          "created_at": 1683131309148,
+          "updated_at": 1747526824187,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bad11171505cf200656",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "fraises",
+            "name": "Fraises",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 10,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272326,
+            "updated_at": 1747526822878,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258035",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:04",
+          "formatted_created_at": "2023-05-03 16:28:29"
+        }
+      ],
+      "price": "10DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/653d887f17348847d01839a2-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:17:17",
+      "formatted_created_at": "2023-10-28 22:17:35"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:36:34.670254"
+}

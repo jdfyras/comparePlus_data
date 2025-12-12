@@ -1,0 +1,360 @@
+{
+  "collection": {
+    "key": "seringue-a-insuline",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "seringue-a-insuline",
+      "name": "Seringue à insuline",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 1,
+      "parentId": "64528b8911171505cf200604",
+      "created_at": 1707349822647,
+      "updated_at": 1747527116364,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "65c4173ed76811aad7e7cb06",
+      "parent": {
+        "name": "Médical et Paramédical",
+        "key": "medical-et-paramedical"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:56",
+      "formatted_created_at": "2024-02-07 23:50:22"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=seringue-a-insuline&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "30 Seringues à Insuline PIC",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 18,
+      "description": " 30 Seringues à Insuline PIC",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65c4157dd76811aad7e7cb05"
+      ],
+      "collectionsKeys": [
+        "seringue-a-insuline"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65c41564d76811aad7e7cb03",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 18,
+        "maxPrice": 18
+      },
+      "sideAdditionalAttributes": {
+        "mark": "pic"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1707349348688,
+      "updated_at": 1765239810795,
+      "id": "65c41564d76811aad7e7cb04",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Seringue-PIC-1-ml-boite-300x300.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707349373424__69333__seringue_pic_1_ml_boite_300x300_jpg",
+          "size": 17984,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707349373542__99537__PREVIEW__Seringue-PIC-1-ml-boite-300x300.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1707349373577,
+          "updated_at": 1707349373577,
+          "id": "65c4157dd76811aad7e7cb05",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "30 Seringues à Insuline PIC",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 18,
+        "shipping": {},
+        "key": "",
+        "imageId": "65c4157dd76811aad7e7cb05",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1707349348687,
+        "updated_at": 1765239810792,
+        "id": "65c41564d76811aad7e7cb03",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Seringue-PIC-1-ml-boite-300x300.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707349373424__69333__seringue_pic_1_ml_boite_300x300_jpg",
+          "size": 17984,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707349373542__99537__PREVIEW__Seringue-PIC-1-ml-boite-300x300.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1707349373577,
+          "updated_at": 1707349373577,
+          "id": "65c4157dd76811aad7e7cb05",
+          "hidden": false
+        },
+        "formattedPrice": "18DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "seringue-a-insuline",
+          "name": "Seringue à insuline",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8911171505cf200604",
+          "created_at": 1707349822647,
+          "updated_at": 1747527116364,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "65c4173ed76811aad7e7cb06",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "medical-et-paramedical",
+            "name": "Médical et Paramédical",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": null,
+            "created_at": 1683131273949,
+            "updated_at": 1747527116022,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8911171505cf200604",
+            "parent": null,
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:56",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:56",
+          "formatted_created_at": "2024-02-07 23:50:22"
+        }
+      ],
+      "price": "18DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65c41564d76811aad7e7cb04-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:23:30",
+      "formatted_created_at": "2024-02-07 23:42:28"
+    },
+    {
+      "version": "1.0.0",
+      "title": "100 Seringues à Insuline 1ml - Total Safety",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 45,
+      "description": "<p><strong>Marque: </strong>Total Safety</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "665faf43a174b1f51e7824a6"
+      ],
+      "collectionsKeys": [
+        "seringue-a-insuline"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "665faed2a174b1f51e7824a4",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 45,
+        "maxPrice": 45
+      },
+      "sideAdditionalAttributes": {
+        "mark": "totalsafety"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1717546706278,
+      "updated_at": 1765240672859,
+      "id": "665faed2a174b1f51e7824a5",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "seringue-irrigation-1ml-100pieces.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717546819236__43003__seringue_irrigation_1ml_100pieces_jpg",
+          "size": 25552,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717546819348__3174__PREVIEW__seringue-irrigation-1ml-100pieces.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717546819385,
+          "updated_at": 1717546819385,
+          "id": "665faf43a174b1f51e7824a6"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "100 Seringues à Insuline 1ml - Total Safety",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 45,
+        "shipping": {},
+        "key": "",
+        "imageId": "665faf43a174b1f51e7824a6",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1717546706274,
+        "updated_at": 1765240672856,
+        "id": "665faed2a174b1f51e7824a4",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "seringue-irrigation-1ml-100pieces.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717546819236__43003__seringue_irrigation_1ml_100pieces_jpg",
+          "size": 25552,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717546819348__3174__PREVIEW__seringue-irrigation-1ml-100pieces.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717546819385,
+          "updated_at": 1717546819385,
+          "id": "665faf43a174b1f51e7824a6"
+        },
+        "formattedPrice": "45DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "seringue-a-insuline",
+          "name": "Seringue à insuline",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8911171505cf200604",
+          "created_at": 1707349822647,
+          "updated_at": 1747527116364,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "65c4173ed76811aad7e7cb06",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "medical-et-paramedical",
+            "name": "Médical et Paramédical",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": null,
+            "created_at": 1683131273949,
+            "updated_at": 1747527116022,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8911171505cf200604",
+            "parent": null,
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:56",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:56",
+          "formatted_created_at": "2024-02-07 23:50:22"
+        }
+      ],
+      "price": "45DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/665faed2a174b1f51e7824a5-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:37:52",
+      "formatted_created_at": "2024-06-05 00:18:26"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:41:15.634539"
+}

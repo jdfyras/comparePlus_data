@@ -1,0 +1,520 @@
+{
+  "collection": {
+    "key": "strass-dentaire",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "strass-dentaire",
+      "name": "strass dentaire",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 3,
+      "parentId": "64528b9ae94d9e8083258066",
+      "created_at": 1683131440056,
+      "updated_at": 1747526764355,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c3011171505cf200730",
+      "parent": {
+        "name": "Esthétique",
+        "key": "esthetique"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:06:04",
+      "formatted_created_at": "2023-05-03 16:30:40"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=strass-dentaire&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Strass Dentaire - DW",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 13,
+      "description": "<p><strong>Bijou dentaire en cristal, muni d’une base retenue mécaniquement</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67bbb0f3a949092942e3e059"
+      ],
+      "collectionsKeys": [
+        "strass-dentaire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67bbb09da949092942e3e056",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 13,
+        "maxPrice": 13
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dental-world-dw"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1740353693453,
+      "updated_at": 1765240835436,
+      "id": "67bbb09da949092942e3e057",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "20230404120741.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1740353779315__7260__20230404120741_jpg",
+          "size": 23815,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1740353779595__28424__PREVIEW__20230404120741.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1740353779671,
+          "updated_at": 1740353779671,
+          "id": "67bbb0f3a949092942e3e059"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Strass Dentaire - DW",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 13,
+        "shipping": {},
+        "key": "",
+        "imageId": "67bbb0f3a949092942e3e059",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1740353693449,
+        "updated_at": 1765240835432,
+        "id": "67bbb09da949092942e3e056",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "20230404120741.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1740353779315__7260__20230404120741_jpg",
+          "size": 23815,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1740353779595__28424__PREVIEW__20230404120741.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1740353779671,
+          "updated_at": 1740353779671,
+          "id": "67bbb0f3a949092942e3e059"
+        },
+        "formattedPrice": "13DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "strass-dentaire",
+          "name": "strass dentaire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b9ae94d9e8083258066",
+          "created_at": 1683131440056,
+          "updated_at": 1747526764355,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3011171505cf200730",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "esthetique",
+            "name": "Esthétique",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 5,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290668,
+            "updated_at": 1747526762741,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258066",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:02",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:04",
+          "formatted_created_at": "2023-05-03 16:30:40"
+        }
+      ],
+      "price": "13DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67bbb09da949092942e3e057-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:40:35",
+      "formatted_created_at": "2025-02-23 23:34:53"
+    },
+    {
+      "version": "1.0.0",
+      "title": "STRASS DENTAIRE (5 pièces/boîte)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 35,
+      "description": "<p><span><strong>Caractéristiques:</strong></span></p><table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Diamètre</p></td><td colspan=\"1\" rowspan=\"1\"><p>1.8mm, 2.0mm, 2.4mm, 2.6mm</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Couleurs</p></td><td colspan=\"1\" rowspan=\"1\"><p>Blanc, clair, bleu, vert, rose, rouge</p></td></tr></tbody></table><p><span>L'ornement de diamant de dents, la surface en cristal est demande Standard stricte de l'environnement Oral.</span></p><p><span>La Surface ont des travaux de processus spéciaux.</span></p><p><span>La Surface est lisse, Pas de mal pour Oral Muqueuse</span></p><p><span>Moins d'oxydation.</span></p><p><span>Longue durée d'utilisation.</span></p><p><span>(Les clients ont utilisé plus de 3 ans pour 1 pc en oral)</span></p><p><span>Matières premières importées directement d'Autriche.</span></p><p><span>(La plupart des matériaux des autres fournisseurs proviennent de vêtements, de chaussures en cristal normal)</span></p><p><span>Diamètre: 1.8mm, 2.0mm, 2.4mm, 2.6mm</span></p><p><span>2.0mm est la plupart d'utilisation</span></p><p><span>Paquet: <strong>5 pièces/boîte</strong></span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "680560529a290f812f0fc4b8"
+      ],
+      "collectionsKeys": [
+        "strass-dentaire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68055dda9a290f812f0fc4b1",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 35,
+        "maxPrice": 35
+      },
+      "sideAdditionalAttributes": {
+        "mark": "chine"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745182170432,
+      "updated_at": 1765241088888,
+      "id": "68055dda9a290f812f0fc4b2",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "HTB1AuQgaELrK1Rjy0Fjq6zYXFXaF.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745182801995__12187__htb1auqgaelrk1rjy0fjq6zyxfxaf_webp",
+          "size": 25548,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745182802162__69853__PREVIEW__HTB1AuQgaELrK1Rjy0Fjq6zYXFXaF.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745182802221,
+          "updated_at": 1745182802221,
+          "id": "680560529a290f812f0fc4b8"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "STRASS DENTAIRE (5 pièces/boîte)",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 35,
+        "shipping": {},
+        "key": "",
+        "imageId": "680560529a290f812f0fc4b8",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745182170425,
+        "updated_at": 1765241088885,
+        "id": "68055dda9a290f812f0fc4b1",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "HTB1AuQgaELrK1Rjy0Fjq6zYXFXaF.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745182801995__12187__htb1auqgaelrk1rjy0fjq6zyxfxaf_webp",
+          "size": 25548,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745182802162__69853__PREVIEW__HTB1AuQgaELrK1Rjy0Fjq6zYXFXaF.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745182802221,
+          "updated_at": 1745182802221,
+          "id": "680560529a290f812f0fc4b8"
+        },
+        "formattedPrice": "35DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "strass-dentaire",
+          "name": "strass dentaire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b9ae94d9e8083258066",
+          "created_at": 1683131440056,
+          "updated_at": 1747526764355,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3011171505cf200730",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "esthetique",
+            "name": "Esthétique",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 5,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290668,
+            "updated_at": 1747526762741,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258066",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:02",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:04",
+          "formatted_created_at": "2023-05-03 16:30:40"
+        }
+      ],
+      "price": "35DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68055dda9a290f812f0fc4b2-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:44:48",
+      "formatted_created_at": "2025-04-20 20:49:30"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:47:16.086449"
+}

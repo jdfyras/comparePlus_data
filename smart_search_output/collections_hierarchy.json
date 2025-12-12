@@ -1,0 +1,5010 @@
+{
+  "orthodontie": {
+    "info": {
+      "key": "orthodontie",
+      "name": "Orthodontie"
+    },
+    "children": {
+      "fils-darc-orthodontique": {
+        "info": {
+          "key": "fils-darc-orthodontique",
+          "name": "fils d'arc orthodontique",
+          "count": 45
+        },
+        "children": {}
+      },
+      "tube": {
+        "info": {
+          "key": "tube",
+          "name": "tube",
+          "count": 14
+        },
+        "children": {}
+      },
+      "ciment-de-scellement-ortho": {
+        "info": {
+          "key": "ciment-de-scellement-ortho",
+          "name": "ciment de scellement ortho",
+          "count": 12
+        },
+        "children": {}
+      },
+      "resine-de-collage-ortho": {
+        "info": {
+          "key": "resine-de-collage-ortho",
+          "name": "résine de collage ortho",
+          "count": 3
+        },
+        "children": {}
+      },
+      "brackets": {
+        "info": {
+          "key": "brackets",
+          "name": "brackets",
+          "count": 18
+        },
+        "children": {}
+      },
+      "adhesif-ortho": {
+        "info": {
+          "key": "adhesif-ortho",
+          "name": "adhésif ortho",
+          "count": 3
+        },
+        "children": {}
+      },
+      "bague": {
+        "info": {
+          "key": "bague",
+          "name": "bague",
+          "count": 32
+        },
+        "children": {}
+      },
+      "bouton": {
+        "info": {
+          "key": "bouton",
+          "name": "bouton",
+          "count": 10
+        },
+        "children": {}
+      },
+      "ligatures-lastiques": {
+        "info": {
+          "key": "ligatures-lastiques",
+          "name": "ligatures élastiques",
+          "count": 6
+        },
+        "children": {}
+      },
+      "outil-retrait-gouttiere": {
+        "info": {
+          "key": "outil-retrait-gouttiere",
+          "name": "outil retrait gouttière",
+          "count": 1
+        },
+        "children": {}
+      },
+      "chaine-elastique": {
+        "info": {
+          "key": "chaine-elastique",
+          "name": "chaine élastique",
+          "count": 10
+        },
+        "children": {}
+      },
+      "mandrin-bracket-autoligaturant": {
+        "info": {
+          "key": "mandrin-bracket-autoligaturant",
+          "name": "mandrin bracket autoligaturant",
+          "count": 1
+        },
+        "children": {}
+      },
+      "crochet": {
+        "info": {
+          "key": "crochet",
+          "name": "crochet",
+          "count": 7
+        },
+        "children": {}
+      },
+      "pique-langue": {
+        "info": {
+          "key": "pique-langue",
+          "name": "Pique langue",
+          "count": 1
+        },
+        "children": {}
+      },
+      "chaine-bouton": {
+        "info": {
+          "key": "chaine-bouton",
+          "name": "chaine bouton",
+          "count": 1
+        },
+        "children": {}
+      },
+      "bite-turbo": {
+        "info": {
+          "key": "bite-turbo",
+          "name": "bite turbo",
+          "count": 1
+        },
+        "children": {}
+      },
+      "jauge": {
+        "info": {
+          "key": "jauge",
+          "name": "Jauge",
+          "count": 8
+        },
+        "children": {}
+      },
+      "stripping": {
+        "info": {
+          "key": "stripping",
+          "name": "stripping",
+          "count": 16
+        },
+        "children": {}
+      },
+      "pack-orthodontie": {
+        "info": {
+          "key": "pack-orthodontie",
+          "name": "pack orthodontie",
+          "count": 4
+        },
+        "children": {}
+      },
+      "elastique-de-separation": {
+        "info": {
+          "key": "elastique-de-separation",
+          "name": "élastique de séparation",
+          "count": 3
+        },
+        "children": {}
+      },
+      "dbonding": {
+        "info": {
+          "key": "dbonding",
+          "name": "débonding",
+          "count": 7
+        },
+        "children": {}
+      },
+      "fil-de-ligature": {
+        "info": {
+          "key": "fil-de-ligature",
+          "name": "fil de ligature",
+          "count": 2
+        },
+        "children": {}
+      },
+      "divers-et-accessoires-ortho": {
+        "info": {
+          "key": "divers-et-accessoires-ortho",
+          "name": "divers et accessoires ortho",
+          "count": 9
+        },
+        "children": {}
+      },
+      "mini-vis": {
+        "info": {
+          "key": "mini-vis",
+          "name": "mini vis",
+          "count": 5
+        },
+        "children": {}
+      },
+      "porte-mini-vis": {
+        "info": {
+          "key": "porte-mini-vis",
+          "name": "porte mini vis",
+          "count": 1
+        },
+        "children": {}
+      },
+      "kit-mini-vis": {
+        "info": {
+          "key": "kit-mini-vis",
+          "name": "kit mini vis ortho",
+          "count": 2
+        },
+        "children": {}
+      },
+      "boite-pour-gouttiere": {
+        "info": {
+          "key": "boite-pour-gouttiere",
+          "name": "boite pour gouttière",
+          "count": 4
+        },
+        "children": {}
+      },
+      "porte-tube": {
+        "info": {
+          "key": "porte-tube",
+          "name": "porte tube",
+          "count": 2
+        },
+        "children": {}
+      },
+      "applicateur-de-ligature": {
+        "info": {
+          "key": "applicateur-de-ligature",
+          "name": "applicateur de ligature",
+          "count": 10
+        },
+        "children": {}
+      },
+      "porte-brackets": {
+        "info": {
+          "key": "porte-brackets",
+          "name": "porte brackets",
+          "count": 5
+        },
+        "children": {}
+      },
+      "strip-abrasif-metallique": {
+        "info": {
+          "key": "strip-abrasif-metallique",
+          "name": "strip abrasif métallique",
+          "count": 3
+        },
+        "children": {}
+      },
+      "resine-pour-gouttiere": {
+        "info": {
+          "key": "resine-pour-gouttiere",
+          "name": "résine pour gouttière",
+          "count": 1
+        },
+        "children": {}
+      },
+      "enfonce-bague": {
+        "info": {
+          "key": "enfonce-bague",
+          "name": "enfonce bague",
+          "count": 3
+        },
+        "children": {}
+      },
+      "cire-et-silicone-de-protection": {
+        "info": {
+          "key": "cire-et-silicone-de-protection",
+          "name": "cire et silicone de protection",
+          "count": 3
+        },
+        "children": {}
+      },
+      "boite-darrangement": {
+        "info": {
+          "key": "boite-darrangement",
+          "name": "boite d'arrangement",
+          "count": 1
+        },
+        "children": {}
+      },
+      "correcteur-de-classe-ii": {
+        "info": {
+          "key": "correcteur-de-classe-ii",
+          "name": "correcteur de classe II",
+          "count": 2
+        },
+        "children": {}
+      },
+      "lastiques-orthodontiques": {
+        "info": {
+          "key": "lastiques-orthodontiques",
+          "name": "élastiques intra et extra-oraux",
+          "count": 2
+        },
+        "children": {}
+      },
+      "tournevis-et-lame-orthodontique": {
+        "info": {
+          "key": "tournevis-et-lame-orthodontique",
+          "name": "tournevis et lame orthodontique",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "instrumentation": {
+    "info": {
+      "key": "instrumentation",
+      "name": "Instrumentation"
+    },
+    "children": {
+      "zirfing-chisel": {
+        "info": {
+          "key": "zirfing-chisel",
+          "name": "ZIRFING CHISEL",
+          "count": 2
+        },
+        "children": {}
+      },
+      "daviers": {
+        "info": {
+          "key": "daviers",
+          "name": "daviers",
+          "count": 78
+        },
+        "children": {}
+      },
+      "bistouri-dorban": {
+        "info": {
+          "key": "bistouri-dorban",
+          "name": "bistouri d'orban",
+          "count": 3
+        },
+        "children": {}
+      },
+      "couteau-a-cire": {
+        "info": {
+          "key": "couteau-a-cire",
+          "name": "couteau à cire",
+          "count": 20
+        },
+        "children": {}
+      },
+      "curette-alveolaire": {
+        "info": {
+          "key": "curette-alveolaire",
+          "name": "curette alvéolaire",
+          "count": 29
+        },
+        "children": {}
+      },
+      "curette-paro": {
+        "info": {
+          "key": "curette-paro",
+          "name": "curette paro",
+          "count": 139
+        },
+        "children": {}
+      },
+      "davier-enfant": {
+        "info": {
+          "key": "davier-enfant",
+          "name": "davier enfant",
+          "count": 31
+        },
+        "children": {}
+      },
+      "pack-instruments-avec-cassette": {
+        "info": {
+          "key": "pack-instruments-avec-cassette",
+          "name": "pack instruments avec cassette",
+          "count": 36
+        },
+        "children": {}
+      },
+      "spatule-pour-fil-retracteur": {
+        "info": {
+          "key": "spatule-pour-fil-retracteur",
+          "name": "spatule pour fil rétracteur",
+          "count": 8
+        },
+        "children": {}
+      },
+      "brunissoir": {
+        "info": {
+          "key": "brunissoir",
+          "name": "brunissoir",
+          "count": 18
+        },
+        "children": {}
+      },
+      "porte-empreinte-en-plastique": {
+        "info": {
+          "key": "porte-empreinte-en-plastique",
+          "name": "porte empreinte en plastique",
+          "count": 17
+        },
+        "children": {}
+      },
+      "syndesmotome": {
+        "info": {
+          "key": "syndesmotome",
+          "name": "syndesmotome",
+          "count": 16
+        },
+        "children": {}
+      },
+      "spatule-a-malaxer": {
+        "info": {
+          "key": "spatule-a-malaxer",
+          "name": "spatule à malaxer",
+          "count": 12
+        },
+        "children": {}
+      },
+      "spatule-a-bouche": {
+        "info": {
+          "key": "spatule-a-bouche",
+          "name": "spatule à bouche",
+          "count": 20
+        },
+        "children": {}
+      },
+      "pince-porte-aiguille": {
+        "info": {
+          "key": "pince-porte-aiguille",
+          "name": "pince porte aiguille",
+          "count": 35
+        },
+        "children": {}
+      },
+      "pince-hmostatique": {
+        "info": {
+          "key": "pince-hmostatique",
+          "name": "Pince Hémostatique",
+          "count": 5
+        },
+        "children": {}
+      },
+      "pince-gouge": {
+        "info": {
+          "key": "pince-gouge",
+          "name": "pince gouge",
+          "count": 10
+        },
+        "children": {}
+      },
+      "prcelle-college": {
+        "info": {
+          "key": "prcelle-college",
+          "name": "Précelle college",
+          "count": 2
+        },
+        "children": {}
+      },
+      "pince-a-griffe": {
+        "info": {
+          "key": "pince-a-griffe",
+          "name": "pince à griffe",
+          "count": 9
+        },
+        "children": {}
+      },
+      "manche-bistouri": {
+        "info": {
+          "key": "manche-bistouri",
+          "name": "manche bistouri",
+          "count": 15
+        },
+        "children": {}
+      },
+      "spatule-straight-periotome": {
+        "info": {
+          "key": "spatule-straight-periotome",
+          "name": "Périotome ",
+          "count": 8
+        },
+        "children": {}
+      },
+      "les-kits-instruments": {
+        "info": {
+          "key": "les-kits-instruments",
+          "name": "les kits instruments",
+          "count": 9
+        },
+        "children": {}
+      },
+      "excavateur": {
+        "info": {
+          "key": "excavateur",
+          "name": "excavateur",
+          "count": 29
+        },
+        "children": {}
+      },
+      "fouloir": {
+        "info": {
+          "key": "fouloir",
+          "name": "fouloir",
+          "count": 43
+        },
+        "children": {}
+      },
+      "kit-digue": {
+        "info": {
+          "key": "kit-digue",
+          "name": "kit digue",
+          "count": 5
+        },
+        "children": {}
+      },
+      "arrache-couronne": {
+        "info": {
+          "key": "arrache-couronne",
+          "name": "arrache couronne",
+          "count": 11
+        },
+        "children": {}
+      },
+      "cassette-sterilisation": {
+        "info": {
+          "key": "cassette-sterilisation",
+          "name": "cassette stérilisation",
+          "count": 12
+        },
+        "children": {}
+      },
+      "elevateur": {
+        "info": {
+          "key": "elevateur",
+          "name": "élévateur",
+          "count": 99
+        },
+        "children": {}
+      },
+      "ciseaux": {
+        "info": {
+          "key": "ciseaux",
+          "name": "ciseaux",
+          "count": 14
+        },
+        "children": {}
+      },
+      "lime-et-rape-a-os": {
+        "info": {
+          "key": "lime-et-rape-a-os",
+          "name": "lime et râpe à os",
+          "count": 14
+        },
+        "children": {}
+      },
+      "ecarteur": {
+        "info": {
+          "key": "ecarteur",
+          "name": "écarteur",
+          "count": 21
+        },
+        "children": {}
+      },
+      "decolleur": {
+        "info": {
+          "key": "decolleur",
+          "name": "décolleur",
+          "count": 28
+        },
+        "children": {}
+      },
+      "bistouri-de-kirkland": {
+        "info": {
+          "key": "bistouri-de-kirkland",
+          "name": "bistouri de kirkland",
+          "count": 6
+        },
+        "children": {}
+      },
+      "pince-papier-articule": {
+        "info": {
+          "key": "pince-papier-articule",
+          "name": "pince pour papier à articuler",
+          "count": 1
+        },
+        "children": {}
+      },
+      "porte-empreinte-metallique": {
+        "info": {
+          "key": "porte-empreinte-metallique",
+          "name": "porte empreinte métallique",
+          "count": 11
+        },
+        "children": {}
+      },
+      "regle-de-fox": {
+        "info": {
+          "key": "regle-de-fox",
+          "name": "règle de fox",
+          "count": 1
+        },
+        "children": {}
+      },
+      "ciseaux-ophtalmo": {
+        "info": {
+          "key": "ciseaux-ophtalmo",
+          "name": "ciseaux à gencive",
+          "count": 18
+        },
+        "children": {}
+      },
+      "precelle-a-oeillet": {
+        "info": {
+          "key": "precelle-a-oeillet",
+          "name": "précelle à œillet",
+          "count": 5
+        },
+        "children": {}
+      },
+      "porte-matrice": {
+        "info": {
+          "key": "porte-matrice",
+          "name": "porte matrice",
+          "count": 9
+        },
+        "children": {}
+      },
+      "pince-de-mathieu": {
+        "info": {
+          "key": "pince-de-mathieu",
+          "name": "pince de Mathieu",
+          "count": 10
+        },
+        "children": {}
+      },
+      "pince-castroviejo": {
+        "info": {
+          "key": "pince-castroviejo",
+          "name": "pince Castroviejo",
+          "count": 8
+        },
+        "children": {}
+      },
+      "cupule-en-inox": {
+        "info": {
+          "key": "cupule-en-inox",
+          "name": "cupule en inox",
+          "count": 4
+        },
+        "children": {}
+      },
+      "instrument-a-sculpter": {
+        "info": {
+          "key": "instrument-a-sculpter",
+          "name": "instrument à sculpter",
+          "count": 47
+        },
+        "children": {}
+      },
+      "pince-a-crampon-brewer": {
+        "info": {
+          "key": "pince-a-crampon-brewer",
+          "name": "Pince à crampon ",
+          "count": 4
+        },
+        "children": {}
+      },
+      "porte-amalgame": {
+        "info": {
+          "key": "porte-amalgame",
+          "name": "porte amalgame",
+          "count": 5
+        },
+        "children": {}
+      },
+      "cadre-de-digue": {
+        "info": {
+          "key": "cadre-de-digue",
+          "name": "cadre de digue",
+          "count": 1
+        },
+        "children": {}
+      },
+      "pince-a-perforer-ainsworth": {
+        "info": {
+          "key": "pince-a-perforer-ainsworth",
+          "name": "Pince à digue",
+          "count": 3
+        },
+        "children": {}
+      },
+      "ouvre-bouche": {
+        "info": {
+          "key": "ouvre-bouche",
+          "name": "ouvre bouche",
+          "count": 1
+        },
+        "children": {}
+      },
+      "divers-instruments": {
+        "info": {
+          "key": "divers-instruments",
+          "name": "Divers instruments",
+          "count": 20
+        },
+        "children": {}
+      },
+      "spatule-lecron": {
+        "info": {
+          "key": "spatule-lecron",
+          "name": "Spatule Lecron",
+          "count": 6
+        },
+        "children": {}
+      },
+      "spatule-zahle": {
+        "info": {
+          "key": "spatule-zahle",
+          "name": "spatule zahle",
+          "count": 8
+        },
+        "children": {}
+      },
+      "pied-a-coulisse": {
+        "info": {
+          "key": "pied-a-coulisse",
+          "name": "pied à coulisse",
+          "count": 1
+        },
+        "children": {}
+      },
+      "precelle-droite": {
+        "info": {
+          "key": "precelle-droite",
+          "name": "précelle droite",
+          "count": 4
+        },
+        "children": {}
+      },
+      "precelle-adson": {
+        "info": {
+          "key": "precelle-adson",
+          "name": "précelle adson",
+          "count": 3
+        },
+        "children": {}
+      },
+      "porte-empreinte-pour-totale": {
+        "info": {
+          "key": "porte-empreinte-pour-totale",
+          "name": "porte empreinte pour totale",
+          "count": 2
+        },
+        "children": {}
+      },
+      "pince-porte-serviette": {
+        "info": {
+          "key": "pince-porte-serviette",
+          "name": "pince porte serviette",
+          "count": 5
+        },
+        "children": {}
+      },
+      "clamps": {
+        "info": {
+          "key": "clamps",
+          "name": "clamps",
+          "count": 4
+        },
+        "children": {}
+      },
+      "compas-depaisseur": {
+        "info": {
+          "key": "compas-depaisseur",
+          "name": "compas d'épaisseur",
+          "count": 4
+        },
+        "children": {}
+      },
+      "boite-en-inox": {
+        "info": {
+          "key": "boite-en-inox",
+          "name": "boite en inox",
+          "count": 1
+        },
+        "children": {}
+      },
+      "tambour-de-sterilisation": {
+        "info": {
+          "key": "tambour-de-sterilisation",
+          "name": "tambour de stérilisation",
+          "count": 2
+        },
+        "children": {}
+      },
+      "couteau-a-platre": {
+        "info": {
+          "key": "couteau-a-platre",
+          "name": "couteau à plâtre",
+          "count": 8
+        },
+        "children": {}
+      },
+      "coton-clip": {
+        "info": {
+          "key": "coton-clip",
+          "name": "coton clip",
+          "count": 1
+        },
+        "children": {}
+      },
+      "porte-empreinte-autoclavable": {
+        "info": {
+          "key": "porte-empreinte-autoclavable",
+          "name": "porte empreinte autoclavable",
+          "count": 1
+        },
+        "children": {}
+      },
+      "bistouri-de-buck": {
+        "info": {
+          "key": "bistouri-de-buck",
+          "name": "Bistouri de BUCK",
+          "count": 2
+        },
+        "children": {}
+      },
+      "pince--pansement": {
+        "info": {
+          "key": "pince--pansement",
+          "name": "Pince à pansement",
+          "count": 1
+        },
+        "children": {}
+      },
+      "prcelle-dalbrecht": {
+        "info": {
+          "key": "prcelle-dalbrecht",
+          "name": "Précelle d'Albrecht",
+          "count": 1
+        },
+        "children": {}
+      },
+      "precelle-de-meriam": {
+        "info": {
+          "key": "precelle-de-meriam",
+          "name": "précelle de meriam",
+          "count": 4
+        },
+        "children": {}
+      },
+      "precelle-perry": {
+        "info": {
+          "key": "precelle-perry",
+          "name": "précelle perry",
+          "count": 1
+        },
+        "children": {}
+      },
+      "precelle-crane-kaplan": {
+        "info": {
+          "key": "precelle-crane-kaplan",
+          "name": "précelle crane kaplan",
+          "count": 2
+        },
+        "children": {}
+      },
+      "precelle-semken": {
+        "info": {
+          "key": "precelle-semken",
+          "name": "précelle semken",
+          "count": 4
+        },
+        "children": {}
+      }
+    }
+  },
+  "implantologie": {
+    "info": {
+      "key": "implantologie",
+      "name": "Implantologie"
+    },
+    "children": {
+      "os": {
+        "info": {
+          "key": "os",
+          "name": "Substituts Osseux",
+          "count": 15
+        },
+        "children": {}
+      },
+      "ciment-de-scellement-definitif-implanto": {
+        "info": {
+          "key": "ciment-de-scellement-definitif-implanto",
+          "name": "ciment de scellement définitif implanto",
+          "count": 9
+        },
+        "children": {}
+      },
+      "kit-dirrigation": {
+        "info": {
+          "key": "kit-dirrigation",
+          "name": "kit d'irrigation",
+          "count": 3
+        },
+        "children": {}
+      },
+      "ciment-de-scellement-provisoire-implanto": {
+        "info": {
+          "key": "ciment-de-scellement-provisoire-implanto",
+          "name": "ciment de scellement provisoire implanto",
+          "count": 3
+        },
+        "children": {}
+      },
+      "membrane": {
+        "info": {
+          "key": "membrane",
+          "name": "Membrane",
+          "count": 9
+        },
+        "children": {}
+      },
+      "maillet": {
+        "info": {
+          "key": "maillet",
+          "name": "Maillet",
+          "count": 4
+        },
+        "children": {}
+      },
+      "godet-de-melange-implanto": {
+        "info": {
+          "key": "godet-de-melange-implanto",
+          "name": "godet de mélange implanto",
+          "count": 1
+        },
+        "children": {}
+      },
+      "recipient-et-godet": {
+        "info": {
+          "key": "recipient-et-godet",
+          "name": "récipient et godet",
+          "count": 1
+        },
+        "children": {}
+      },
+      "porte-os": {
+        "info": {
+          "key": "porte-os",
+          "name": "porte os",
+          "count": 4
+        },
+        "children": {}
+      },
+      "osteotome": {
+        "info": {
+          "key": "osteotome",
+          "name": "ostéotome",
+          "count": 13
+        },
+        "children": {}
+      },
+      "prf-box": {
+        "info": {
+          "key": "prf-box",
+          "name": "prf box",
+          "count": 3
+        },
+        "children": {}
+      },
+      "guide-full-arch": {
+        "info": {
+          "key": "guide-full-arch",
+          "name": "Guide full arch",
+          "count": 2
+        },
+        "children": {}
+      },
+      "kit-sinus-lift": {
+        "info": {
+          "key": "kit-sinus-lift",
+          "name": "kit sinus lift",
+          "count": 10
+        },
+        "children": {}
+      },
+      "kit-mini-vis-membrane": {
+        "info": {
+          "key": "kit-mini-vis-membrane",
+          "name": "kit mini vis os et membrane",
+          "count": 16
+        },
+        "children": {}
+      },
+      "foret-de-trepanation": {
+        "info": {
+          "key": "foret-de-trepanation",
+          "name": "foret de trépanation",
+          "count": 7
+        },
+        "children": {}
+      },
+      "broyeur-dos": {
+        "info": {
+          "key": "broyeur-dos",
+          "name": "BROYEUR D’OS",
+          "count": 6
+        },
+        "children": {}
+      },
+      "divers-articles-implanto": {
+        "info": {
+          "key": "divers-articles-implanto",
+          "name": "Divers articles implanto",
+          "count": 28
+        },
+        "children": {}
+      },
+      "expanseur": {
+        "info": {
+          "key": "expanseur",
+          "name": "expanseur",
+          "count": 3
+        },
+        "children": {}
+      },
+      "mucotome": {
+        "info": {
+          "key": "mucotome",
+          "name": "Mucotome",
+          "count": 2
+        },
+        "children": {}
+      },
+      "kit-chirurgical": {
+        "info": {
+          "key": "kit-chirurgical",
+          "name": "kit chirurgical",
+          "count": 12
+        },
+        "children": {}
+      },
+      "implant": {
+        "info": {
+          "key": "implant",
+          "name": "implant",
+          "count": 47
+        },
+        "children": {}
+      },
+      "pilier": {
+        "info": {
+          "key": "pilier",
+          "name": "pilier",
+          "count": 49
+        },
+        "children": {}
+      },
+      "devissage": {
+        "info": {
+          "key": "devissage",
+          "name": "dévissage",
+          "count": 1
+        },
+        "children": {}
+      },
+      "vis-de-cicatrisation": {
+        "info": {
+          "key": "vis-de-cicatrisation",
+          "name": "vis de cicatrisation",
+          "count": 16
+        },
+        "children": {}
+      },
+      "transfert": {
+        "info": {
+          "key": "transfert",
+          "name": "Transfert",
+          "count": 11
+        },
+        "children": {}
+      },
+      "analogue": {
+        "info": {
+          "key": "analogue",
+          "name": "Analogue",
+          "count": 7
+        },
+        "children": {}
+      },
+      "snap-scan-body": {
+        "info": {
+          "key": "snap-scan-body",
+          "name": "Snap Scan Body",
+          "count": 9
+        },
+        "children": {}
+      },
+      "ti-base": {
+        "info": {
+          "key": "ti-base",
+          "name": "Ti-base",
+          "count": 3
+        },
+        "children": {}
+      },
+      "sinus-lift": {
+        "info": {
+          "key": "sinus-lift",
+          "name": "Sinus Lift",
+          "count": 5
+        },
+        "children": {}
+      },
+      "ciseaux--os": {
+        "info": {
+          "key": "ciseaux--os",
+          "name": "Ciseaux à Os",
+          "count": 2
+        },
+        "children": {}
+      },
+      "foret": {
+        "info": {
+          "key": "foret",
+          "name": "foret pilote",
+          "count": 2
+        },
+        "children": {}
+      },
+      "kit-split": {
+        "info": {
+          "key": "kit-split",
+          "name": "kit split",
+          "count": 1
+        },
+        "children": {}
+      },
+      "pilier-locator": {
+        "info": {
+          "key": "pilier-locator",
+          "name": "PILIER LOCATOR",
+          "count": 1
+        },
+        "children": {}
+      },
+      "kit-versah": {
+        "info": {
+          "key": "kit-versah",
+          "name": "Ostéodensification",
+          "count": 3
+        },
+        "children": {}
+      },
+      "pilote-dimplant": {
+        "info": {
+          "key": "pilote-dimplant",
+          "name": "Pilote d'implant",
+          "count": 1
+        },
+        "children": {}
+      },
+      "mini-vis-membrane": {
+        "info": {
+          "key": "mini-vis-membrane",
+          "name": "mini vis membrane",
+          "count": 3
+        },
+        "children": {}
+      }
+    }
+  },
+  "equipement": {
+    "info": {
+      "key": "equipement",
+      "name": "Equipement"
+    },
+    "children": {
+      "detartreur-ultrason": {
+        "info": {
+          "key": "detartreur-ultrason",
+          "name": "Détartreur ultrason - à air",
+          "count": 35
+        },
+        "children": {}
+      },
+      "scanner-radio": {
+        "info": {
+          "key": "scanner-radio",
+          "name": "Scanner radio",
+          "count": 6
+        },
+        "children": {}
+      },
+      "contre-angle": {
+        "info": {
+          "key": "contre-angle",
+          "name": "Contre Angle",
+          "count": 38
+        },
+        "children": {}
+      },
+      "scanner-intrabuccal": {
+        "info": {
+          "key": "scanner-intrabuccal",
+          "name": "Scanner intra-oral",
+          "count": 22
+        },
+        "children": {}
+      },
+      "rvg": {
+        "info": {
+          "key": "rvg",
+          "name": "RVG",
+          "count": 11
+        },
+        "children": {}
+      },
+      "turbine": {
+        "info": {
+          "key": "turbine",
+          "name": "Turbine",
+          "count": 46
+        },
+        "children": {}
+      },
+      "activateur-ultrasonic": {
+        "info": {
+          "key": "activateur-ultrasonic",
+          "name": "Activateur ultrasonic",
+          "count": 11
+        },
+        "children": {}
+      },
+      "thermo-soudeuse": {
+        "info": {
+          "key": "thermo-soudeuse",
+          "name": "Thermosoudeuse",
+          "count": 7
+        },
+        "children": {}
+      },
+      "lampe-composite": {
+        "info": {
+          "key": "lampe-composite",
+          "name": "Lampe à photopolymériser",
+          "count": 31
+        },
+        "children": {}
+      },
+      "moteur-endo": {
+        "info": {
+          "key": "moteur-endo",
+          "name": "Moteur Endo",
+          "count": 31
+        },
+        "children": {}
+      },
+      "moteur-dimplant": {
+        "info": {
+          "key": "moteur-dimplant",
+          "name": "Moteur d'implant",
+          "count": 15
+        },
+        "children": {}
+      },
+      "loupe-binoculaire": {
+        "info": {
+          "key": "loupe-binoculaire",
+          "name": "Loupe binoculaire et Casque",
+          "count": 17
+        },
+        "children": {}
+      },
+      "localisateur-dapex": {
+        "info": {
+          "key": "localisateur-dapex",
+          "name": "Localisateur d'apex",
+          "count": 17
+        },
+        "children": {}
+      },
+      "lampe-blanchiment": {
+        "info": {
+          "key": "lampe-blanchiment",
+          "name": "Lampe blanchiment",
+          "count": 8
+        },
+        "children": {}
+      },
+      "moteur-piezo": {
+        "info": {
+          "key": "moteur-piezo",
+          "name": "Moteur Piézo",
+          "count": 11
+        },
+        "children": {}
+      },
+      "aeropolisseur": {
+        "info": {
+          "key": "aeropolisseur",
+          "name": "Aéropolisseur",
+          "count": 11
+        },
+        "children": {}
+      },
+      "bac-a-ultrason": {
+        "info": {
+          "key": "bac-a-ultrason",
+          "name": "Bac à ultrason",
+          "count": 2
+        },
+        "children": {}
+      },
+      "articulateur": {
+        "info": {
+          "key": "articulateur",
+          "name": "Articulateur",
+          "count": 4
+        },
+        "children": {}
+      },
+      "appareil-radio": {
+        "info": {
+          "key": "appareil-radio",
+          "name": "Appareil Radio 2D/3D",
+          "count": 11
+        },
+        "children": {}
+      },
+      "amalgamateur": {
+        "info": {
+          "key": "amalgamateur",
+          "name": "Amalgamateur",
+          "count": 3
+        },
+        "children": {}
+      },
+      "gutta-cuts": {
+        "info": {
+          "key": "gutta-cuts",
+          "name": "Gutta Cutter",
+          "count": 9
+        },
+        "children": {}
+      },
+      "obturateur-endo": {
+        "info": {
+          "key": "obturateur-endo",
+          "name": "Obturateur Endo",
+          "count": 17
+        },
+        "children": {}
+      },
+      "piece-a-main": {
+        "info": {
+          "key": "piece-a-main",
+          "name": "Pièce à main",
+          "count": 10
+        },
+        "children": {}
+      },
+      "moniteur-de-stabilite-implantaire": {
+        "info": {
+          "key": "moniteur-de-stabilite-implantaire",
+          "name": "Moniteur de stabilité implantaire",
+          "count": 1
+        },
+        "children": {}
+      },
+      "negatoscope": {
+        "info": {
+          "key": "negatoscope",
+          "name": "Négatoscope",
+          "count": 5
+        },
+        "children": {}
+      },
+      "divers-equipements": {
+        "info": {
+          "key": "divers-equipements",
+          "name": "Divers équipements",
+          "count": 4
+        },
+        "children": {}
+      },
+      "pack-instruments-rotatifs": {
+        "info": {
+          "key": "pack-instruments-rotatifs",
+          "name": "Pack instruments rotatifs",
+          "count": 12
+        },
+        "children": {}
+      },
+      "autoclave": {
+        "info": {
+          "key": "autoclave",
+          "name": "Autoclave",
+          "count": 11
+        },
+        "children": {}
+      },
+      "extracteur-de-racine": {
+        "info": {
+          "key": "extracteur-de-racine",
+          "name": "extracteur de racine",
+          "count": 3
+        },
+        "children": {}
+      },
+      "aspirateur-chirurgical": {
+        "info": {
+          "key": "aspirateur-chirurgical",
+          "name": "Aspirateur chirurgical",
+          "count": 14
+        },
+        "children": {}
+      },
+      "camera-intrabuccale": {
+        "info": {
+          "key": "camera-intrabuccale",
+          "name": "Caméra intrabuccale",
+          "count": 5
+        },
+        "children": {}
+      },
+      "tabouret-roulant": {
+        "info": {
+          "key": "tabouret-roulant",
+          "name": "Tabouret Roulant",
+          "count": 6
+        },
+        "children": {}
+      },
+      "kit-etudiant": {
+        "info": {
+          "key": "kit-etudiant",
+          "name": "Kit Etudiant",
+          "count": 3
+        },
+        "children": {}
+      },
+      "distillateur-deau": {
+        "info": {
+          "key": "distillateur-deau",
+          "name": "Distillateur d'eau",
+          "count": 6
+        },
+        "children": {}
+      },
+      "microscope-optique": {
+        "info": {
+          "key": "microscope-optique",
+          "name": "Microscope optique",
+          "count": 6
+        },
+        "children": {}
+      },
+      "ultrasonic-air-purifier": {
+        "info": {
+          "key": "ultrasonic-air-purifier",
+          "name": "Purificateur d'air",
+          "count": 4
+        },
+        "children": {}
+      },
+      "extracteur-de-lime": {
+        "info": {
+          "key": "extracteur-de-lime",
+          "name": "extracteur de lime",
+          "count": 6
+        },
+        "children": {}
+      },
+      "compresseur": {
+        "info": {
+          "key": "compresseur",
+          "name": "Compresseur",
+          "count": 10
+        },
+        "children": {}
+      },
+      "dveloppeuse-film-radio": {
+        "info": {
+          "key": "dveloppeuse-film-radio",
+          "name": "Développeuse Film Radio",
+          "count": 1
+        },
+        "children": {}
+      },
+      "micromoteur": {
+        "info": {
+          "key": "micromoteur",
+          "name": "Micromoteur",
+          "count": 21
+        },
+        "children": {}
+      },
+      "scialytique": {
+        "info": {
+          "key": "scialytique",
+          "name": "Scialytique",
+          "count": 6
+        },
+        "children": {}
+      },
+      "aspirateur-dentaire-extra-oral": {
+        "info": {
+          "key": "aspirateur-dentaire-extra-oral",
+          "name": "Aspirateur dentaire extra-oral",
+          "count": 1
+        },
+        "children": {}
+      },
+      "irrigation-endo": {
+        "info": {
+          "key": "irrigation-endo",
+          "name": "Irrigation Endo",
+          "count": 1
+        },
+        "children": {}
+      },
+      "hydropulseur-jet-dentaire": {
+        "info": {
+          "key": "hydropulseur-jet-dentaire",
+          "name": "Hydropulseur Jet Dentaire",
+          "count": 3
+        },
+        "children": {}
+      },
+      "lampe-frontale": {
+        "info": {
+          "key": "lampe-frontale",
+          "name": "Lampe frontale",
+          "count": 2
+        },
+        "children": {}
+      },
+      "bistouri-electrique": {
+        "info": {
+          "key": "bistouri-electrique",
+          "name": "Bistouri électrique",
+          "count": 2
+        },
+        "children": {}
+      },
+      "scanner-facial": {
+        "info": {
+          "key": "scanner-facial",
+          "name": "Scanner facial",
+          "count": 2
+        },
+        "children": {}
+      },
+      "plafonnier": {
+        "info": {
+          "key": "plafonnier",
+          "name": "Plafonnier",
+          "count": 1
+        },
+        "children": {}
+      },
+      "thermo-desinfecteur": {
+        "info": {
+          "key": "thermo-desinfecteur",
+          "name": "Thermo-désinfecteur",
+          "count": 1
+        },
+        "children": {}
+      },
+      "pulp-test": {
+        "info": {
+          "key": "pulp-test",
+          "name": "Pulp test",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "resines-composites": {
+    "info": {
+      "key": "resines-composites",
+      "name": "Résines composites"
+    },
+    "children": {
+      "resine-composite-posterieure": {
+        "info": {
+          "key": "resine-composite-posterieure",
+          "name": "Résine composite postérieure",
+          "count": 34
+        },
+        "children": {}
+      },
+      "resine-composite-bulk-fill": {
+        "info": {
+          "key": "resine-composite-bulk-fill",
+          "name": "Résine composite bulk fill",
+          "count": 5
+        },
+        "children": {}
+      },
+      "resine-composite-fluide": {
+        "info": {
+          "key": "resine-composite-fluide",
+          "name": "Résine composite fluide",
+          "count": 24
+        },
+        "children": {}
+      },
+      "resine-composite-anterieure": {
+        "info": {
+          "key": "resine-composite-anterieure",
+          "name": "Résine composite antérieure",
+          "count": 35
+        },
+        "children": {}
+      },
+      "resine-composite-universelle": {
+        "info": {
+          "key": "resine-composite-universelle",
+          "name": "Résine composite universelle",
+          "count": 45
+        },
+        "children": {}
+      },
+      "resine-composite-capsule": {
+        "info": {
+          "key": "resine-composite-capsule",
+          "name": "Résine composite capsule",
+          "count": 2
+        },
+        "children": {}
+      },
+      "resine-composite-autopolymerisable": {
+        "info": {
+          "key": "resine-composite-autopolymerisable",
+          "name": "Résine composite Autopolymérisable",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "divers-articles-labo-prothese": {
+    "info": {
+      "key": "divers-articles-labo-prothese",
+      "name": "divers articles labo prothèse"
+    },
+    "children": {
+      "teintier": {
+        "info": {
+          "key": "teintier",
+          "name": "teintier",
+          "count": 4
+        },
+        "children": {}
+      },
+      "finition-et-polissage": {
+        "info": {
+          "key": "finition-et-polissage",
+          "name": "finition et polissage",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "restauration": {
+    "info": {
+      "key": "restauration",
+      "name": "Restauration"
+    },
+    "children": {
+      "matrice": {
+        "info": {
+          "key": "matrice",
+          "name": "Matrice",
+          "count": 15
+        },
+        "children": {}
+      },
+      "verre-ionomere": {
+        "info": {
+          "key": "verre-ionomere",
+          "name": "verre ionomère",
+          "count": 27
+        },
+        "children": {}
+      },
+      "fond-de-cavite": {
+        "info": {
+          "key": "fond-de-cavite",
+          "name": "fond de cavité",
+          "count": 13
+        },
+        "children": {}
+      },
+      "godets-restauration": {
+        "info": {
+          "key": "godets-restauration",
+          "name": "godets restauration",
+          "count": 4
+        },
+        "children": {}
+      },
+      "coffret-oxyde-de-zinc-eugenol": {
+        "info": {
+          "key": "coffret-oxyde-de-zinc-eugenol",
+          "name": "coffret oxyde de zinc eugénol",
+          "count": 2
+        },
+        "children": {}
+      },
+      "oxyde-de-zinc": {
+        "info": {
+          "key": "oxyde-de-zinc",
+          "name": "oxyde de zinc",
+          "count": 5
+        },
+        "children": {}
+      },
+      "screw-post": {
+        "info": {
+          "key": "screw-post",
+          "name": "screw post",
+          "count": 7
+        },
+        "children": {}
+      },
+      "resine-dual": {
+        "info": {
+          "key": "resine-dual",
+          "name": "résine dual",
+          "count": 18
+        },
+        "children": {}
+      },
+      "tenon": {
+        "info": {
+          "key": "tenon",
+          "name": "tenon",
+          "count": 18
+        },
+        "children": {}
+      },
+      "coffret-matrice": {
+        "info": {
+          "key": "coffret-matrice",
+          "name": "coffret matrice",
+          "count": 4
+        },
+        "children": {}
+      },
+      "foret-de-largo": {
+        "info": {
+          "key": "foret-de-largo",
+          "name": "foret de largo",
+          "count": 13
+        },
+        "children": {}
+      },
+      "foret-de-gates": {
+        "info": {
+          "key": "foret-de-gates",
+          "name": "foret de gates",
+          "count": 15
+        },
+        "children": {}
+      },
+      "adhesif-et-bonding": {
+        "info": {
+          "key": "adhesif-et-bonding",
+          "name": "adhésif et bonding",
+          "count": 20
+        },
+        "children": {}
+      },
+      "acide-mordancage-et-conditionnement": {
+        "info": {
+          "key": "acide-mordancage-et-conditionnement",
+          "name": "acide mordançage et conditionnement",
+          "count": 27
+        },
+        "children": {}
+      },
+      "cavit-auto": {
+        "info": {
+          "key": "cavit-auto",
+          "name": "cavit auto",
+          "count": 9
+        },
+        "children": {}
+      },
+      "eugenol": {
+        "info": {
+          "key": "eugenol",
+          "name": "eugénol",
+          "count": 4
+        },
+        "children": {}
+      },
+      "coins-interdentaires": {
+        "info": {
+          "key": "coins-interdentaires",
+          "name": "coins interdentaires",
+          "count": 3
+        },
+        "children": {}
+      },
+      "packs-restauration": {
+        "info": {
+          "key": "packs-restauration",
+          "name": "packs restauration",
+          "count": 1
+        },
+        "children": {}
+      },
+      "foret-pour-tenon": {
+        "info": {
+          "key": "foret-pour-tenon",
+          "name": "foret pour tenon",
+          "count": 1
+        },
+        "children": {}
+      },
+      "bioceramique": {
+        "info": {
+          "key": "bioceramique",
+          "name": "Biocéramique",
+          "count": 3
+        },
+        "children": {}
+      },
+      "pistolet-composite": {
+        "info": {
+          "key": "pistolet-composite",
+          "name": "pistolet composite",
+          "count": 2
+        },
+        "children": {}
+      },
+      "pistolet-ciment-verre-ionomere": {
+        "info": {
+          "key": "pistolet-ciment-verre-ionomere",
+          "name": "pistolet ciment verre ionomère",
+          "count": 4
+        },
+        "children": {}
+      },
+      "vernis-et-conditioners": {
+        "info": {
+          "key": "vernis-et-conditioners",
+          "name": "vernis et conditioners",
+          "count": 3
+        },
+        "children": {}
+      },
+      "pinceau-resine": {
+        "info": {
+          "key": "pinceau-resine",
+          "name": "pinceau résine",
+          "count": 1
+        },
+        "children": {}
+      },
+      "indicateur-de-caries": {
+        "info": {
+          "key": "indicateur-de-caries",
+          "name": "Indicateur de caries",
+          "count": 4
+        },
+        "children": {}
+      },
+      "cavit-photo": {
+        "info": {
+          "key": "cavit-photo",
+          "name": "cavit photo",
+          "count": 2
+        },
+        "children": {}
+      }
+    }
+  },
+  "usage-unique": {
+    "info": {
+      "key": "usage-unique",
+      "name": "Usage unique"
+    },
+    "children": {
+      "coton-salivaire": {
+        "info": {
+          "key": "coton-salivaire",
+          "name": "Coton salivaire",
+          "count": 2
+        },
+        "children": {}
+      },
+      "kit-dimplantologie": {
+        "info": {
+          "key": "kit-dimplantologie",
+          "name": "Kit d'implantologie",
+          "count": 8
+        },
+        "children": {}
+      },
+      "micro-applicateur-adhsif": {
+        "info": {
+          "key": "micro-applicateur-adhsif",
+          "name": "Micro applicateur adhésif",
+          "count": 1
+        },
+        "children": {}
+      },
+      "gaine-sterile-pour-moteur-implant": {
+        "info": {
+          "key": "gaine-sterile-pour-moteur-implant",
+          "name": "Gaine stérile pour moteur implant",
+          "count": 2
+        },
+        "children": {}
+      },
+      "gaine-de-protection-cordon": {
+        "info": {
+          "key": "gaine-de-protection-cordon",
+          "name": "Gaine de protection cordon",
+          "count": 1
+        },
+        "children": {}
+      },
+      "micro-applicateur": {
+        "info": {
+          "key": "micro-applicateur",
+          "name": "Micro applicateur",
+          "count": 12
+        },
+        "children": {}
+      },
+      "digues": {
+        "info": {
+          "key": "digues",
+          "name": "Digues",
+          "count": 8
+        },
+        "children": {}
+      },
+      "charlotte-jetable": {
+        "info": {
+          "key": "charlotte-jetable",
+          "name": "Charlotte jetable",
+          "count": 3
+        },
+        "children": {}
+      },
+      "canules-salivaires": {
+        "info": {
+          "key": "canules-salivaires",
+          "name": "Canules salivaires",
+          "count": 3
+        },
+        "children": {}
+      },
+      "compresses": {
+        "info": {
+          "key": "compresses",
+          "name": "Compresses",
+          "count": 7
+        },
+        "children": {}
+      },
+      "couvres-chaussures": {
+        "info": {
+          "key": "couvres-chaussures",
+          "name": "Couvres chaussures",
+          "count": 3
+        },
+        "children": {}
+      },
+      "film-adhesif-de-protection": {
+        "info": {
+          "key": "film-adhesif-de-protection",
+          "name": "Film adhésif de protection",
+          "count": 2
+        },
+        "children": {}
+      },
+      "canule-daspiration-chirurgicale": {
+        "info": {
+          "key": "canule-daspiration-chirurgicale",
+          "name": "Canule d'aspiration chirurgicale",
+          "count": 4
+        },
+        "children": {}
+      },
+      "calot-jetable": {
+        "info": {
+          "key": "calot-jetable",
+          "name": "calot jetable",
+          "count": 2
+        },
+        "children": {}
+      },
+      "gobelets": {
+        "info": {
+          "key": "gobelets",
+          "name": "Gobelets",
+          "count": 3
+        },
+        "children": {}
+      },
+      "embouts-jetables": {
+        "info": {
+          "key": "embouts-jetables",
+          "name": "embouts jetables",
+          "count": 7
+        },
+        "children": {}
+      },
+      "papier-en-z": {
+        "info": {
+          "key": "papier-en-z",
+          "name": "papier en Z",
+          "count": 1
+        },
+        "children": {}
+      },
+      "rouleau-papier-jumbo": {
+        "info": {
+          "key": "rouleau-papier-jumbo",
+          "name": "rouleau papier jumbo",
+          "count": 1
+        },
+        "children": {}
+      },
+      "bobine-papier": {
+        "info": {
+          "key": "bobine-papier",
+          "name": "bobine papier",
+          "count": 1
+        },
+        "children": {}
+      },
+      "combinaison": {
+        "info": {
+          "key": "combinaison",
+          "name": "Combinaison",
+          "count": 2
+        },
+        "children": {}
+      },
+      "seringue-jetable": {
+        "info": {
+          "key": "seringue-jetable",
+          "name": "Seringue Jetable",
+          "count": 3
+        },
+        "children": {}
+      },
+      "lingette-corps-et-visage": {
+        "info": {
+          "key": "lingette-corps-et-visage",
+          "name": "lingette corps et visage",
+          "count": 2
+        },
+        "children": {}
+      },
+      "plateau-jetable": {
+        "info": {
+          "key": "plateau-jetable",
+          "name": "Plateau jetable",
+          "count": 2
+        },
+        "children": {}
+      }
+    }
+  },
+  "protheses": {
+    "info": {
+      "key": "protheses",
+      "name": "Prothèses"
+    },
+    "children": {
+      "ciment-de-scellement-definitif": {
+        "info": {
+          "key": "ciment-de-scellement-definitif",
+          "name": "ciment de scellement définitif",
+          "count": 16
+        },
+        "children": {}
+      },
+      "godet-prothese": {
+        "info": {
+          "key": "godet-prothese",
+          "name": "godet prothèse",
+          "count": 4
+        },
+        "children": {}
+      },
+      "batonnets-thermoplastiques": {
+        "info": {
+          "key": "batonnets-thermoplastiques",
+          "name": "Bâtonnets thermoplastiques",
+          "count": 3
+        },
+        "children": {}
+      },
+      "papier-a-articuler": {
+        "info": {
+          "key": "papier-a-articuler",
+          "name": "papier à articuler",
+          "count": 10
+        },
+        "children": {}
+      },
+      "boite-porte-prothese": {
+        "info": {
+          "key": "boite-porte-prothese",
+          "name": "boite porte prothèse",
+          "count": 11
+        },
+        "children": {}
+      },
+      "pistolet-melangeur": {
+        "info": {
+          "key": "pistolet-melangeur",
+          "name": "pistolet mélangeur",
+          "count": 3
+        },
+        "children": {}
+      },
+      "ciment-de-scellement-provisoire": {
+        "info": {
+          "key": "ciment-de-scellement-provisoire",
+          "name": "ciment de scellement provisoire",
+          "count": 6
+        },
+        "children": {}
+      },
+      "lampe-a-alcool": {
+        "info": {
+          "key": "lampe-a-alcool",
+          "name": "lampe à alcool",
+          "count": 5
+        },
+        "children": {}
+      },
+      "alginate": {
+        "info": {
+          "key": "alginate",
+          "name": "alginate",
+          "count": 16
+        },
+        "children": {}
+      },
+      "cire-rose": {
+        "info": {
+          "key": "cire-rose",
+          "name": "cire rose",
+          "count": 8
+        },
+        "children": {}
+      },
+      "bol-a-platre": {
+        "info": {
+          "key": "bol-a-platre",
+          "name": "bol à plâtre",
+          "count": 2
+        },
+        "children": {}
+      },
+      "bol-a-alginate": {
+        "info": {
+          "key": "bol-a-alginate",
+          "name": "bol à alginate",
+          "count": 6
+        },
+        "children": {}
+      },
+      "spatule-a-platre": {
+        "info": {
+          "key": "spatule-a-platre",
+          "name": "spatule à plâtre",
+          "count": 5
+        },
+        "children": {}
+      },
+      "embout-melangeur": {
+        "info": {
+          "key": "embout-melangeur",
+          "name": "embout mélangeur",
+          "count": 9
+        },
+        "children": {}
+      },
+      "empreinte-a-loxyde-de-zinc-eugenole": {
+        "info": {
+          "key": "empreinte-a-loxyde-de-zinc-eugenole",
+          "name": "empreinte à l'oxyde de zinc eugénole",
+          "count": 1
+        },
+        "children": {}
+      },
+      "spatule-a-alginate": {
+        "info": {
+          "key": "spatule-a-alginate",
+          "name": "spatule à alginate",
+          "count": 8
+        },
+        "children": {}
+      },
+      "divers-articles-de-prothese": {
+        "info": {
+          "key": "divers-articles-de-prothese",
+          "name": "Divers articles de prothèse",
+          "count": 5
+        },
+        "children": {}
+      },
+      "acide-fluorhydrique": {
+        "info": {
+          "key": "acide-fluorhydrique",
+          "name": "acide fluorhydrique",
+          "count": 2
+        },
+        "children": {}
+      },
+      "conditionneur-de-tissu": {
+        "info": {
+          "key": "conditionneur-de-tissu",
+          "name": "conditionneur de tissu",
+          "count": 2
+        },
+        "children": {}
+      },
+      "silicone-denregistrement-docclusion": {
+        "info": {
+          "key": "silicone-denregistrement-docclusion",
+          "name": "silicone d'enregistrement d'occlusion",
+          "count": 5
+        },
+        "children": {}
+      },
+      "retraction-gingivale": {
+        "info": {
+          "key": "retraction-gingivale",
+          "name": "rétraction gingivale",
+          "count": 5
+        },
+        "children": {}
+      },
+      "silicone-de-prise-dempreinte-fonctionnelle": {
+        "info": {
+          "key": "silicone-de-prise-dempreinte-fonctionnelle",
+          "name": "Silicone de Prise d'Empreinte Fonctionnelle",
+          "count": 1
+        },
+        "children": {}
+      },
+      "empreinte-zinc": {
+        "info": {
+          "key": "empreinte-zinc",
+          "name": "empreinte zinc",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "prophylaxie-polissage": {
+    "info": {
+      "key": "prophylaxie-polissage",
+      "name": "Prophylaxie Polissage"
+    },
+    "children": {
+      "pate-de-detartrage-et-polissage": {
+        "info": {
+          "key": "pate-de-detartrage-et-polissage",
+          "name": "pâte de détartrage et polissage",
+          "count": 15
+        },
+        "children": {}
+      },
+      "bain-de-bouche": {
+        "info": {
+          "key": "bain-de-bouche",
+          "name": "Bain de bouche",
+          "count": 6
+        },
+        "children": {}
+      },
+      "coffret-de-finition-et-polissage": {
+        "info": {
+          "key": "coffret-de-finition-et-polissage",
+          "name": "coffret de finition et polissage",
+          "count": 27
+        },
+        "children": {}
+      },
+      "cupule-en-silicone": {
+        "info": {
+          "key": "cupule-en-silicone",
+          "name": "cupule en silicone / caoutchouc",
+          "count": 4
+        },
+        "children": {}
+      },
+      "brosse-et-brossette": {
+        "info": {
+          "key": "brosse-et-brossette",
+          "name": "Brosse et Brossette",
+          "count": 15
+        },
+        "children": {}
+      },
+      "poudre-aeropolisseur": {
+        "info": {
+          "key": "poudre-aeropolisseur",
+          "name": "Poudre aéropolisseur",
+          "count": 4
+        },
+        "children": {}
+      },
+      "bande-et-strip-abrasive": {
+        "info": {
+          "key": "bande-et-strip-abrasive",
+          "name": "bande et strip abrasive",
+          "count": 8
+        },
+        "children": {}
+      },
+      "divers-articles-de-prophylaxie-polissage": {
+        "info": {
+          "key": "divers-articles-de-prophylaxie-polissage",
+          "name": "Divers articles de prophylaxie polissage",
+          "count": 5
+        },
+        "children": {}
+      },
+      "pate-abrasive": {
+        "info": {
+          "key": "pate-abrasive",
+          "name": "pâte abrasive",
+          "count": 1
+        },
+        "children": {}
+      },
+      "desensibilisant": {
+        "info": {
+          "key": "desensibilisant",
+          "name": "Désensibilisant",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "cone-gutta-percha": {
+    "info": {
+      "key": "cone-gutta-percha",
+      "name": "cône gutta percha"
+    },
+    "children": {
+      "mecanisee": {
+        "info": {
+          "key": "mecanisee",
+          "name": "mécanisée",
+          "count": 15
+        },
+        "children": {}
+      },
+      "manuelle": {
+        "info": {
+          "key": "manuelle",
+          "name": "manuelle",
+          "count": 10
+        },
+        "children": {}
+      }
+    }
+  },
+  "fraises": {
+    "info": {
+      "key": "fraises",
+      "name": "Fraises"
+    },
+    "children": {
+      "kit-fraises": {
+        "info": {
+          "key": "kit-fraises",
+          "name": "kit fraises",
+          "count": 11
+        },
+        "children": {}
+      },
+      "fraise-zekrya": {
+        "info": {
+          "key": "fraise-zekrya",
+          "name": "fraise zekrya",
+          "count": 8
+        },
+        "children": {}
+      },
+      "porte-fraises": {
+        "info": {
+          "key": "porte-fraises",
+          "name": "porte fraises",
+          "count": 10
+        },
+        "children": {}
+      },
+      "fraise-transe-metalceramique": {
+        "info": {
+          "key": "fraise-transe-metalceramique",
+          "name": "fraise transmétal/céramique",
+          "count": 8
+        },
+        "children": {}
+      },
+      "fraises-diamantees": {
+        "info": {
+          "key": "fraises-diamantees",
+          "name": "fraises diamantées",
+          "count": 150
+        },
+        "children": {}
+      },
+      "fraises-carbures": {
+        "info": {
+          "key": "fraises-carbures",
+          "name": "fraises carbures",
+          "count": 55
+        },
+        "children": {}
+      },
+      "fraise-boule-long-col": {
+        "info": {
+          "key": "fraise-boule-long-col",
+          "name": "fraise boule long col",
+          "count": 12
+        },
+        "children": {}
+      },
+      "fraises-contre-angle": {
+        "info": {
+          "key": "fraises-contre-angle",
+          "name": "fraises contre angle",
+          "count": 18
+        },
+        "children": {}
+      },
+      "fraise-coupe-zircone": {
+        "info": {
+          "key": "fraise-coupe-zircone",
+          "name": "fraise coupe zircone",
+          "count": 1
+        },
+        "children": {}
+      },
+      "fraise-depose-amalgame": {
+        "info": {
+          "key": "fraise-depose-amalgame",
+          "name": "fraise dépose amalgame",
+          "count": 3
+        },
+        "children": {}
+      },
+      "fraise-endo-z": {
+        "info": {
+          "key": "fraise-endo-z",
+          "name": "fraise endo Z",
+          "count": 8
+        },
+        "children": {}
+      },
+      "mandrin-convertisseur": {
+        "info": {
+          "key": "mandrin-convertisseur",
+          "name": "mandrin convertisseur",
+          "count": 1
+        },
+        "children": {}
+      },
+      "brosse-metallique": {
+        "info": {
+          "key": "brosse-metallique",
+          "name": "brosse métallique",
+          "count": 1
+        },
+        "children": {}
+      },
+      "fraises-diverses": {
+        "info": {
+          "key": "fraises-diverses",
+          "name": "fraises diverses",
+          "count": 6
+        },
+        "children": {}
+      },
+      "fraise-de-dbonding": {
+        "info": {
+          "key": "fraise-de-dbonding",
+          "name": "fraise de débonding",
+          "count": 8
+        },
+        "children": {}
+      },
+      "mandrin-a-disque": {
+        "info": {
+          "key": "mandrin-a-disque",
+          "name": "mandrin à disque",
+          "count": 2
+        },
+        "children": {}
+      },
+      "fraise-a-os": {
+        "info": {
+          "key": "fraise-a-os",
+          "name": "fraise à os",
+          "count": 4
+        },
+        "children": {}
+      },
+      "mandrin-papier-abrasif": {
+        "info": {
+          "key": "mandrin-papier-abrasif",
+          "name": "mandrin papier abrasif",
+          "count": 1
+        },
+        "children": {}
+      },
+      "fraise-en-ceramique": {
+        "info": {
+          "key": "fraise-en-ceramique",
+          "name": "fraise en céramique",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "sur-blouse": {
+    "info": {
+      "key": "sur-blouse",
+      "name": "Sur blouse"
+    },
+    "children": {
+      "sur-blouse-jetable": {
+        "info": {
+          "key": "sur-blouse-jetable",
+          "name": "Sur blouse jetable",
+          "count": 4
+        },
+        "children": {}
+      }
+    }
+  },
+  "endodontie": {
+    "info": {
+      "key": "endodontie",
+      "name": "Endodontie"
+    },
+    "children": {
+      "reglette-endo": {
+        "info": {
+          "key": "reglette-endo",
+          "name": "réglette endo",
+          "count": 9
+        },
+        "children": {}
+      },
+      "endobox-et-porte-lime": {
+        "info": {
+          "key": "endobox-et-porte-lime",
+          "name": "endobox et porte lime",
+          "count": 12
+        },
+        "children": {}
+      },
+      "medication-provisoire": {
+        "info": {
+          "key": "medication-provisoire",
+          "name": "médication provisoire",
+          "count": 7
+        },
+        "children": {}
+      },
+      "spreader": {
+        "info": {
+          "key": "spreader",
+          "name": "spreader",
+          "count": 8
+        },
+        "children": {}
+      },
+      "racleur": {
+        "info": {
+          "key": "racleur",
+          "name": "racleur",
+          "count": 10
+        },
+        "children": {}
+      },
+      "broche": {
+        "info": {
+          "key": "broche",
+          "name": "broche",
+          "count": 8
+        },
+        "children": {}
+      },
+      "lentulo": {
+        "info": {
+          "key": "lentulo",
+          "name": "Bourre-Pâte et Lentulo",
+          "count": 3
+        },
+        "children": {}
+      },
+      "mta": {
+        "info": {
+          "key": "mta",
+          "name": "Mta",
+          "count": 13
+        },
+        "children": {}
+      },
+      "packs-endo": {
+        "info": {
+          "key": "packs-endo",
+          "name": "packs endo",
+          "count": 1
+        },
+        "children": {}
+      },
+      "points-papier-absorbant": {
+        "info": {
+          "key": "points-papier-absorbant",
+          "name": "pointes de papier absorbant",
+          "count": 23
+        },
+        "children": {}
+      },
+      "tire-nerfs": {
+        "info": {
+          "key": "tire-nerfs",
+          "name": "tire nerfs",
+          "count": 4
+        },
+        "children": {}
+      },
+      "accessoires-endo": {
+        "info": {
+          "key": "accessoires-endo",
+          "name": "accessoires endo",
+          "count": 12
+        },
+        "children": {}
+      },
+      "aiguille-dirrigation": {
+        "info": {
+          "key": "aiguille-dirrigation",
+          "name": "aiguille d'irrigation",
+          "count": 7
+        },
+        "children": {}
+      },
+      "solvant-canalaire": {
+        "info": {
+          "key": "solvant-canalaire",
+          "name": "solvant canalaire",
+          "count": 3
+        },
+        "children": {}
+      },
+      "plugger": {
+        "info": {
+          "key": "plugger",
+          "name": "plugger",
+          "count": 12
+        },
+        "children": {}
+      },
+      "divers-produits-endo": {
+        "info": {
+          "key": "divers-produits-endo",
+          "name": "divers produits endo",
+          "count": 2
+        },
+        "children": {}
+      },
+      "irrigation-canalaire": {
+        "info": {
+          "key": "irrigation-canalaire",
+          "name": "irrigation canalaire",
+          "count": 6
+        },
+        "children": {}
+      }
+    }
+  },
+  "inserts": {
+    "info": {
+      "key": "inserts",
+      "name": "Inserts"
+    },
+    "children": {
+      "insert-de-prophylaxie": {
+        "info": {
+          "key": "insert-de-prophylaxie",
+          "name": "insert de prophylaxie",
+          "count": 25
+        },
+        "children": {}
+      },
+      "insert-parodontologie": {
+        "info": {
+          "key": "insert-parodontologie",
+          "name": "insert parodontologie",
+          "count": 26
+        },
+        "children": {}
+      },
+      "insert-endodontique": {
+        "info": {
+          "key": "insert-endodontique",
+          "name": "insert endodontique",
+          "count": 42
+        },
+        "children": {}
+      },
+      "insert-de-prothese": {
+        "info": {
+          "key": "insert-de-prothese",
+          "name": "insert de prothèse",
+          "count": 13
+        },
+        "children": {}
+      },
+      "cles": {
+        "info": {
+          "key": "cles",
+          "name": "clés",
+          "count": 1
+        },
+        "children": {}
+      },
+      "insert-pour-implantologie": {
+        "info": {
+          "key": "insert-pour-implantologie",
+          "name": "insert pour implantologie",
+          "count": 17
+        },
+        "children": {}
+      },
+      "insert-piezochirurgie": {
+        "info": {
+          "key": "insert-piezochirurgie",
+          "name": "Insert Piezochirurgie",
+          "count": 26
+        },
+        "children": {}
+      },
+      "insert-orthodontique": {
+        "info": {
+          "key": "insert-orthodontique",
+          "name": "insert orthodontique",
+          "count": 1
+        },
+        "children": {}
+      },
+      "porte-inserts": {
+        "info": {
+          "key": "porte-inserts",
+          "name": "porte inserts",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "obturation-canalaire": {
+    "info": {
+      "key": "obturation-canalaire",
+      "name": "obturation canalaire"
+    },
+    "children": {
+      "a-base-de-resine": {
+        "info": {
+          "key": "a-base-de-resine",
+          "name": "à base de résine",
+          "count": 8
+        },
+        "children": {}
+      },
+      "bioceramique-canalaire": {
+        "info": {
+          "key": "bioceramique-canalaire",
+          "name": "biocéramique canalaire",
+          "count": 9
+        },
+        "children": {}
+      },
+      "gutta-percha-poudre": {
+        "info": {
+          "key": "gutta-percha-poudre",
+          "name": "gutta percha poudre",
+          "count": 2
+        },
+        "children": {}
+      },
+      "gutta-percha-bar": {
+        "info": {
+          "key": "gutta-percha-bar",
+          "name": "gutta percha bar",
+          "count": 2
+        },
+        "children": {}
+      },
+      "divers-produits-dobturation-endo": {
+        "info": {
+          "key": "divers-produits-dobturation-endo",
+          "name": "divers produits d’obturation endo",
+          "count": 2
+        },
+        "children": {}
+      }
+    }
+  },
+  "silicone-type-c-de-condensation": {
+    "info": {
+      "key": "silicone-type-c-de-condensation",
+      "name": "silicone type C de condensation"
+    },
+    "children": {
+      "light-c": {
+        "info": {
+          "key": "light-c",
+          "name": "Light C",
+          "count": 5
+        },
+        "children": {}
+      },
+      "lourd-c": {
+        "info": {
+          "key": "lourd-c",
+          "name": "Lourd C",
+          "count": 5
+        },
+        "children": {}
+      },
+      "pack-silicone-type-c": {
+        "info": {
+          "key": "pack-silicone-type-c",
+          "name": "Pack silicone type C",
+          "count": 5
+        },
+        "children": {}
+      },
+      "catalyseur": {
+        "info": {
+          "key": "catalyseur",
+          "name": "Catalyseur",
+          "count": 5
+        },
+        "children": {}
+      }
+    }
+  },
+  "les-resines": {
+    "info": {
+      "key": "les-resines",
+      "name": "Les résines"
+    },
+    "children": {
+      "resine-pour-provisoire": {
+        "info": {
+          "key": "resine-pour-provisoire",
+          "name": "résine pour provisoire",
+          "count": 13
+        },
+        "children": {}
+      },
+      "resine-de-collage": {
+        "info": {
+          "key": "resine-de-collage",
+          "name": "résine de collage",
+          "count": 5
+        },
+        "children": {}
+      },
+      "resine-calcinable": {
+        "info": {
+          "key": "resine-calcinable",
+          "name": "résine calcinable",
+          "count": 8
+        },
+        "children": {}
+      },
+      "resine-de-rebasage": {
+        "info": {
+          "key": "resine-de-rebasage",
+          "name": "résine de rebasage",
+          "count": 7
+        },
+        "children": {}
+      }
+    }
+  },
+  "divers": {
+    "info": {
+      "key": "divers",
+      "name": "Divers"
+    },
+    "children": {
+      "visiere-de-protection": {
+        "info": {
+          "key": "visiere-de-protection",
+          "name": "Visière de protection",
+          "count": 3
+        },
+        "children": {}
+      },
+      "spray-lubrifiant": {
+        "info": {
+          "key": "spray-lubrifiant",
+          "name": "lubrifiant dentaire",
+          "count": 14
+        },
+        "children": {}
+      },
+      "ecarteur-de-joue-et-ouvre-bouche": {
+        "info": {
+          "key": "ecarteur-de-joue-et-ouvre-bouche",
+          "name": "écarteur de joue et ouvre bouche",
+          "count": 18
+        },
+        "children": {}
+      },
+      "cale-bouche": {
+        "info": {
+          "key": "cale-bouche",
+          "name": "cale bouche",
+          "count": 4
+        },
+        "children": {}
+      },
+      "presentoir-dentaire": {
+        "info": {
+          "key": "presentoir-dentaire",
+          "name": "présentoir dentaire",
+          "count": 3
+        },
+        "children": {}
+      },
+      "miroir-a-main": {
+        "info": {
+          "key": "miroir-a-main",
+          "name": "miroir à main",
+          "count": 1
+        },
+        "children": {}
+      },
+      "modele-educatif-et-explicatif": {
+        "info": {
+          "key": "modele-educatif-et-explicatif",
+          "name": "modèle éducatif et explicatif",
+          "count": 1
+        },
+        "children": {}
+      },
+      "acide-citrique-poudre": {
+        "info": {
+          "key": "acide-citrique-poudre",
+          "name": "acide citrique poudre",
+          "count": 1
+        },
+        "children": {}
+      },
+      "lunettes-de-protection": {
+        "info": {
+          "key": "lunettes-de-protection",
+          "name": "Lunettes de protection",
+          "count": 5
+        },
+        "children": {}
+      },
+      "pompe-remplissage-seringue": {
+        "info": {
+          "key": "pompe-remplissage-seringue",
+          "name": "pompe remplissage seringue",
+          "count": 1
+        },
+        "children": {}
+      },
+      "acide-citrique-liquide": {
+        "info": {
+          "key": "acide-citrique-liquide",
+          "name": "acide citrique liquide",
+          "count": 3
+        },
+        "children": {}
+      }
+    }
+  },
+  "examen-et-diagnostic": {
+    "info": {
+      "key": "examen-et-diagnostic",
+      "name": "Examen et Diagnostic"
+    },
+    "children": {
+      "sonde-paro": {
+        "info": {
+          "key": "sonde-paro",
+          "name": "sonde paro",
+          "count": 25
+        },
+        "children": {}
+      },
+      "sonde": {
+        "info": {
+          "key": "sonde",
+          "name": "Sonde",
+          "count": 58
+        },
+        "children": {}
+      },
+      "precelle": {
+        "info": {
+          "key": "precelle",
+          "name": "Precelle",
+          "count": 2
+        },
+        "children": {}
+      },
+      "miroir": {
+        "info": {
+          "key": "miroir",
+          "name": "Miroir",
+          "count": 25
+        },
+        "children": {}
+      },
+      "manche-miroir": {
+        "info": {
+          "key": "manche-miroir",
+          "name": "Manche miroir",
+          "count": 23
+        },
+        "children": {}
+      },
+      "kit-examen-et-diagnostic": {
+        "info": {
+          "key": "kit-examen-et-diagnostic",
+          "name": "Kit examen et diagnostic",
+          "count": 9
+        },
+        "children": {}
+      },
+      "haricot": {
+        "info": {
+          "key": "haricot",
+          "name": "haricot",
+          "count": 3
+        },
+        "children": {}
+      },
+      "plateau": {
+        "info": {
+          "key": "plateau",
+          "name": "Plateau",
+          "count": 7
+        },
+        "children": {}
+      }
+    }
+  },
+  "silicone-type-a-par-addition": {
+    "info": {
+      "key": "silicone-type-a-par-addition",
+      "name": "silicone type A par addition"
+    },
+    "children": {
+      "light-a": {
+        "info": {
+          "key": "light-a",
+          "name": "Light A",
+          "count": 20
+        },
+        "children": {}
+      },
+      "lourd-a": {
+        "info": {
+          "key": "lourd-a",
+          "name": "Lourd A",
+          "count": 8
+        },
+        "children": {}
+      },
+      "pack-silicone-type-a": {
+        "info": {
+          "key": "pack-silicone-type-a",
+          "name": "Pack silicone type A",
+          "count": 3
+        },
+        "children": {}
+      }
+    }
+  },
+  "seringue-danesthesie": {
+    "info": {
+      "key": "seringue-danesthesie",
+      "name": "Seringue d'anesthésie"
+    },
+    "children": {
+      "seringue-danesthesie-sans-aspiration": {
+        "info": {
+          "key": "seringue-danesthesie-sans-aspiration",
+          "name": "Seringue d'anesthésie sans aspiration",
+          "count": 4
+        },
+        "children": {}
+      },
+      "seringue-danesthesie-avec-aspiration": {
+        "info": {
+          "key": "seringue-danesthesie-avec-aspiration",
+          "name": "Seringue d'anesthésie avec aspiration",
+          "count": 6
+        },
+        "children": {}
+      }
+    }
+  },
+  "hydroxyde-de-calcium": {
+    "info": {
+      "key": "hydroxyde-de-calcium",
+      "name": "hydroxyde de calcium"
+    },
+    "children": {
+      "hydroxyde-de-calcium-auto": {
+        "info": {
+          "key": "hydroxyde-de-calcium-auto",
+          "name": "hydroxyde de calcium auto",
+          "count": 13
+        },
+        "children": {}
+      },
+      "hydroxyde-de-calcium-poudre": {
+        "info": {
+          "key": "hydroxyde-de-calcium-poudre",
+          "name": "hydroxyde de calcium poudre",
+          "count": 3
+        },
+        "children": {}
+      },
+      "hydroxyde-de-calcium-photo": {
+        "info": {
+          "key": "hydroxyde-de-calcium-photo",
+          "name": "hydroxyde de calcium photo",
+          "count": 5
+        },
+        "children": {}
+      }
+    }
+  },
+  "edta": {
+    "info": {
+      "key": "edta",
+      "name": "edta"
+    },
+    "children": {
+      "liquide": {
+        "info": {
+          "key": "liquide",
+          "name": "edta liquide",
+          "count": 10
+        },
+        "children": {}
+      },
+      "creme": {
+        "info": {
+          "key": "creme",
+          "name": "edta gel",
+          "count": 12
+        },
+        "children": {}
+      }
+    }
+  },
+  "masque-chirurgical": {
+    "info": {
+      "key": "masque-chirurgical",
+      "name": "Masque chirurgical"
+    },
+    "children": {
+      "type-iir": {
+        "info": {
+          "key": "type-iir",
+          "name": "Type IIR",
+          "count": 9
+        },
+        "children": {}
+      }
+    }
+  },
+  "masque-ffp": {
+    "info": {
+      "key": "masque-ffp",
+      "name": "Masque FFP"
+    },
+    "children": {
+      "ffp2": {
+        "info": {
+          "key": "ffp2",
+          "name": "FFP2",
+          "count": 2
+        },
+        "children": {}
+      }
+    }
+  },
+  "hygiene-et-desinfection": {
+    "info": {
+      "key": "hygiene-et-desinfection",
+      "name": "Hygiène et désinfection"
+    },
+    "children": {
+      "lingette-desinfectante": {
+        "info": {
+          "key": "lingette-desinfectante",
+          "name": "lingette désinfectante",
+          "count": 9
+        },
+        "children": {}
+      },
+      "chlorhexidine": {
+        "info": {
+          "key": "chlorhexidine",
+          "name": "Chlorhexidine",
+          "count": 1
+        },
+        "children": {}
+      },
+      "desodorisant-spray": {
+        "info": {
+          "key": "desodorisant-spray",
+          "name": "désodorisant spray",
+          "count": 34
+        },
+        "children": {}
+      },
+      "solution-desinfectante-et-nettoyante": {
+        "info": {
+          "key": "solution-desinfectante-et-nettoyante",
+          "name": "solution désinfectante et nettoyante",
+          "count": 25
+        },
+        "children": {}
+      },
+      "spray-desinfectant": {
+        "info": {
+          "key": "spray-desinfectant",
+          "name": "spray désinfectant",
+          "count": 18
+        },
+        "children": {}
+      },
+      "collecteur-daiguilles": {
+        "info": {
+          "key": "collecteur-daiguilles",
+          "name": "collecteur d'aiguilles",
+          "count": 6
+        },
+        "children": {}
+      },
+      "box-de-desinfection-fraises-et-limes": {
+        "info": {
+          "key": "box-de-desinfection-fraises-et-limes",
+          "name": "box de désinfection fraises et limes",
+          "count": 1
+        },
+        "children": {}
+      },
+      "tapis-de-decontamination": {
+        "info": {
+          "key": "tapis-de-decontamination",
+          "name": "tapis de décontamination",
+          "count": 1
+        },
+        "children": {}
+      },
+      "gel-hydro-alcoolique": {
+        "info": {
+          "key": "gel-hydro-alcoolique",
+          "name": "gel hydro alcoolique",
+          "count": 2
+        },
+        "children": {}
+      },
+      "divers-articles-dhygiene": {
+        "info": {
+          "key": "divers-articles-dhygiene",
+          "name": "divers articles d’hygiène",
+          "count": 3
+        },
+        "children": {}
+      },
+      "savon-liquide": {
+        "info": {
+          "key": "savon-liquide",
+          "name": "savon liquide",
+          "count": 1
+        },
+        "children": {}
+      },
+      "brosse-de-nettoyage": {
+        "info": {
+          "key": "brosse-de-nettoyage",
+          "name": "brosse de nettoyage",
+          "count": 1
+        },
+        "children": {}
+      },
+      "pack-desinfectant": {
+        "info": {
+          "key": "pack-desinfectant",
+          "name": "pack désinfectant",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "facettes": {
+    "info": {
+      "key": "facettes",
+      "name": "facettes"
+    },
+    "children": {
+      "coffret-de-collage": {
+        "info": {
+          "key": "coffret-de-collage",
+          "name": "coffret de collage",
+          "count": 2
+        },
+        "children": {}
+      },
+      "facettes-resines": {
+        "info": {
+          "key": "facettes-resines",
+          "name": "facettes résines",
+          "count": 1
+        },
+        "children": {}
+      },
+      "kit-facettes": {
+        "info": {
+          "key": "kit-facettes",
+          "name": "kit facettes",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "blanchiment": {
+    "info": {
+      "key": "blanchiment",
+      "name": "Blanchiment"
+    },
+    "children": {
+      "blanchiment-sur-fauteuil": {
+        "info": {
+          "key": "blanchiment-sur-fauteuil",
+          "name": "blanchiment sur fauteuil",
+          "count": 9
+        },
+        "children": {}
+      },
+      "blanchiment-ambulatoire": {
+        "info": {
+          "key": "blanchiment-ambulatoire",
+          "name": "blanchiment ambulatoire",
+          "count": 11
+        },
+        "children": {}
+      },
+      "micro-abrasion": {
+        "info": {
+          "key": "micro-abrasion",
+          "name": "micro abrasion",
+          "count": 3
+        },
+        "children": {}
+      },
+      "crayon-de-blanchiment": {
+        "info": {
+          "key": "crayon-de-blanchiment",
+          "name": "crayon de blanchiment",
+          "count": 1
+        },
+        "children": {}
+      },
+      "blanchiment-interne": {
+        "info": {
+          "key": "blanchiment-interne",
+          "name": "blanchiment interne",
+          "count": 1
+        },
+        "children": {}
+      },
+      "dentifrice-blanchissant": {
+        "info": {
+          "key": "dentifrice-blanchissant",
+          "name": "dentifrice blanchissant",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "gants": {
+    "info": {
+      "key": "gants",
+      "name": "Gants"
+    },
+    "children": {
+      "gants-latex": {
+        "info": {
+          "key": "gants-latex",
+          "name": "Gants Latex",
+          "count": 7
+        },
+        "children": {}
+      },
+      "gants-steriles-chirurgicaux": {
+        "info": {
+          "key": "gants-steriles-chirurgicaux",
+          "name": "Gants stériles chirurgicaux",
+          "count": 3
+        },
+        "children": {}
+      },
+      "gants-nitrile": {
+        "info": {
+          "key": "gants-nitrile",
+          "name": "Gants nitrile",
+          "count": 7
+        },
+        "children": {}
+      }
+    }
+  },
+  "sterilisation": {
+    "info": {
+      "key": "sterilisation",
+      "name": "Stérilisation"
+    },
+    "children": {
+      "gaine-et-rouleau-de-sterilisation": {
+        "info": {
+          "key": "gaine-et-rouleau-de-sterilisation",
+          "name": "gaine et rouleau de stérilisation",
+          "count": 35
+        },
+        "children": {}
+      },
+      "poche-de-sterilisation": {
+        "info": {
+          "key": "poche-de-sterilisation",
+          "name": "poche de stérilisation",
+          "count": 8
+        },
+        "children": {}
+      },
+      "test-de-sterilisation": {
+        "info": {
+          "key": "test-de-sterilisation",
+          "name": "test de stérilisation",
+          "count": 1
+        },
+        "children": {}
+      },
+      "divers-articles-de-sterilisation": {
+        "info": {
+          "key": "divers-articles-de-sterilisation",
+          "name": "divers articles de stérilisation",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "lime": {
+    "info": {
+      "key": "lime",
+      "name": "Lime"
+    },
+    "children": {
+      "lime-mecanisee": {
+        "info": {
+          "key": "lime-mecanisee",
+          "name": "lime mécanisée",
+          "count": 117
+        },
+        "children": {}
+      },
+      "lime-manuelle-k": {
+        "info": {
+          "key": "lime-manuelle-k",
+          "name": "lime manuelle K",
+          "count": 37
+        },
+        "children": {}
+      },
+      "lime-manuelle-h": {
+        "info": {
+          "key": "lime-manuelle-h",
+          "name": "lime manuelle H",
+          "count": 15
+        },
+        "children": {}
+      },
+      "lime-manuelle-diverse": {
+        "info": {
+          "key": "lime-manuelle-diverse",
+          "name": "Lime Manuelle Diverse",
+          "count": 8
+        },
+        "children": {}
+      },
+      "lime-de-retraitement": {
+        "info": {
+          "key": "lime-de-retraitement",
+          "name": "lime de retraitement",
+          "count": 6
+        },
+        "children": {}
+      }
+    }
+  },
+  "amalgame": {
+    "info": {
+      "key": "amalgame",
+      "name": "amalgame"
+    },
+    "children": {
+      "amalgame-double-dose": {
+        "info": {
+          "key": "amalgame-double-dose",
+          "name": "amalgame double dose",
+          "count": 3
+        },
+        "children": {}
+      },
+      "amalgame-simple-dose": {
+        "info": {
+          "key": "amalgame-simple-dose",
+          "name": "amalgame simple dose",
+          "count": 4
+        },
+        "children": {}
+      },
+      "amalgame-triple-dose": {
+        "info": {
+          "key": "amalgame-triple-dose",
+          "name": "amalgame triple dose",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "anesthesie": {
+    "info": {
+      "key": "anesthesie",
+      "name": "Anesthésie"
+    },
+    "children": {
+      "aiguilles-danesthesie": {
+        "info": {
+          "key": "aiguilles-danesthesie",
+          "name": "Aiguilles d'anesthésie",
+          "count": 14
+        },
+        "children": {}
+      },
+      "spray-danesthesie": {
+        "info": {
+          "key": "spray-danesthesie",
+          "name": "Spray d'anesthésie",
+          "count": 2
+        },
+        "children": {}
+      },
+      "appareils-accessoires-anesthesie": {
+        "info": {
+          "key": "appareils-accessoires-anesthesie",
+          "name": "Appareils et Accessoires pour Anesthésie",
+          "count": 2
+        },
+        "children": {}
+      },
+      "pistolet-danesthesie": {
+        "info": {
+          "key": "pistolet-danesthesie",
+          "name": "Pistolet d'anesthésie",
+          "count": 2
+        },
+        "children": {}
+      }
+    }
+  },
+  "articulateur": {
+    "info": {
+      "key": "articulateur",
+      "name": "Articulateur"
+    },
+    "children": {
+      "articulateur-anatomique": {
+        "info": {
+          "key": "articulateur-anatomique",
+          "name": "Articulateur anatomique",
+          "count": 1
+        },
+        "children": {}
+      },
+      "plaque-de-montage": {
+        "info": {
+          "key": "plaque-de-montage",
+          "name": "Plaque de montage",
+          "count": 3
+        },
+        "children": {}
+      },
+      "articulateur-anatomique-semi-adaptable": {
+        "info": {
+          "key": "articulateur-anatomique-semi-adaptable",
+          "name": "Articulateur anatomique semi-adaptable",
+          "count": 1
+        },
+        "children": {}
+      },
+      "arc-facial": {
+        "info": {
+          "key": "arc-facial",
+          "name": "Arc facial",
+          "count": 1
+        },
+        "children": {}
+      },
+      "table-de-montage": {
+        "info": {
+          "key": "table-de-montage",
+          "name": "Table de montage",
+          "count": 1
+        },
+        "children": {}
+      },
+      "support-fourchette": {
+        "info": {
+          "key": "support-fourchette",
+          "name": "Support fourchette",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "meuble": {
+    "info": {
+      "key": "meuble",
+      "name": "Meuble"
+    },
+    "children": {
+      "chariot-mobile": {
+        "info": {
+          "key": "chariot-mobile",
+          "name": "chariot mobile",
+          "count": 9
+        },
+        "children": {}
+      },
+      "mobilier-dentaire": {
+        "info": {
+          "key": "mobilier-dentaire",
+          "name": "mobilier dentaire",
+          "count": 5
+        },
+        "children": {}
+      }
+    }
+  },
+  "champ-jetable": {
+    "info": {
+      "key": "champ-jetable",
+      "name": "Champ jetable"
+    },
+    "children": {
+      "champs-carres": {
+        "info": {
+          "key": "champs-carres",
+          "name": "Champs carrés",
+          "count": 4
+        },
+        "children": {}
+      },
+      "bavoirs": {
+        "info": {
+          "key": "bavoirs",
+          "name": "Bavoirs",
+          "count": 5
+        },
+        "children": {}
+      },
+      "rouleau-de-champs": {
+        "info": {
+          "key": "rouleau-de-champs",
+          "name": "Rouleau de champs",
+          "count": 1
+        },
+        "children": {}
+      },
+      "rouleau-de-champs-impermeables": {
+        "info": {
+          "key": "rouleau-de-champs-impermeables",
+          "name": "Rouleau de champs imperméables",
+          "count": 2
+        },
+        "children": {}
+      },
+      "champ-sterile": {
+        "info": {
+          "key": "champ-sterile",
+          "name": "Champ stérile",
+          "count": 3
+        },
+        "children": {}
+      },
+      "champ-bebe": {
+        "info": {
+          "key": "champ-bebe",
+          "name": "Champ bébé",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "chirurgie": {
+    "info": {
+      "key": "chirurgie",
+      "name": "Chirurgie"
+    },
+    "children": {
+      "eponge-hemostatique": {
+        "info": {
+          "key": "eponge-hemostatique",
+          "name": "éponge hémostatique",
+          "count": 1
+        },
+        "children": {}
+      },
+      "lame-bistouri": {
+        "info": {
+          "key": "lame-bistouri",
+          "name": "lame bistouri",
+          "count": 12
+        },
+        "children": {}
+      }
+    }
+  },
+  "radiologie": {
+    "info": {
+      "key": "radiologie",
+      "name": "Radiologie"
+    },
+    "children": {
+      "films-et-cliches-radio-x": {
+        "info": {
+          "key": "films-et-cliches-radio-x",
+          "name": "films et clichés radio X",
+          "count": 4
+        },
+        "children": {}
+      },
+      "etuis-de-protection": {
+        "info": {
+          "key": "etuis-de-protection",
+          "name": "Étuis de protection",
+          "count": 1
+        },
+        "children": {}
+      },
+      "porte-radio-x": {
+        "info": {
+          "key": "porte-radio-x",
+          "name": "porte radio X",
+          "count": 1
+        },
+        "children": {}
+      },
+      "divers-articles-radio": {
+        "info": {
+          "key": "divers-articles-radio",
+          "name": "Divers articles radio",
+          "count": 2
+        },
+        "children": {}
+      }
+    }
+  },
+  "pedodontie-prevention": {
+    "info": {
+      "key": "pedodontie-prevention",
+      "name": "Pédodontie prévention"
+    },
+    "children": {
+      "sealant": {
+        "info": {
+          "key": "sealant",
+          "name": "sealant",
+          "count": 2
+        },
+        "children": {}
+      },
+      "produit-de-pulpotomie": {
+        "info": {
+          "key": "produit-de-pulpotomie",
+          "name": "produit de pulpotomie",
+          "count": 1
+        },
+        "children": {}
+      },
+      "lime-mecanisee-pedo": {
+        "info": {
+          "key": "lime-mecanisee-pedo",
+          "name": "lime mécanisée pédo",
+          "count": 5
+        },
+        "children": {}
+      },
+      "divers-articles-pedo-prevention": {
+        "info": {
+          "key": "divers-articles-pedo-prevention",
+          "name": "Divers articles pédo-prévention",
+          "count": 1
+        },
+        "children": {}
+      },
+      "gel-fluore": {
+        "info": {
+          "key": "gel-fluore",
+          "name": "gel fluoré",
+          "count": 2
+        },
+        "children": {}
+      }
+    }
+  },
+  "esthetique": {
+    "info": {
+      "key": "esthetique",
+      "name": "Esthétique"
+    },
+    "children": {
+      "digue-photo-polymerisable": {
+        "info": {
+          "key": "digue-photo-polymerisable",
+          "name": "digue photo polymérisable",
+          "count": 5
+        },
+        "children": {}
+      },
+      "divers-articles-esthetiques": {
+        "info": {
+          "key": "divers-articles-esthetiques",
+          "name": "divers articles esthétiques",
+          "count": 4
+        },
+        "children": {}
+      },
+      "boite-porte-gouttiere": {
+        "info": {
+          "key": "boite-porte-gouttiere",
+          "name": "boite porte gouttière",
+          "count": 4
+        },
+        "children": {}
+      },
+      "strass-dentaire": {
+        "info": {
+          "key": "strass-dentaire",
+          "name": "strass dentaire",
+          "count": 2
+        },
+        "children": {}
+      },
+      "infiltration-de-carie": {
+        "info": {
+          "key": "infiltration-de-carie",
+          "name": "infiltration de carie",
+          "count": 3
+        },
+        "children": {}
+      }
+    }
+  },
+  "distributeurs": {
+    "info": {
+      "key": "distributeurs",
+      "name": "Distributeurs"
+    },
+    "children": {
+      "distributeur-de-micro-applicateurs": {
+        "info": {
+          "key": "distributeur-de-micro-applicateurs",
+          "name": "Distributeur de micro applicateurs",
+          "count": 1
+        },
+        "children": {}
+      },
+      "distributeur-et-pot-a-coton": {
+        "info": {
+          "key": "distributeur-et-pot-a-coton",
+          "name": "Distributeur et Pot à coton",
+          "count": 6
+        },
+        "children": {}
+      },
+      "distributeur-de-gobelets": {
+        "info": {
+          "key": "distributeur-de-gobelets",
+          "name": "Distributeur de gobelets",
+          "count": 2
+        },
+        "children": {}
+      },
+      "distributeur-de-gants": {
+        "info": {
+          "key": "distributeur-de-gants",
+          "name": "Distributeur de gants",
+          "count": 1
+        },
+        "children": {}
+      },
+      "distributeur-de-bavoirs-et-champs": {
+        "info": {
+          "key": "distributeur-de-bavoirs-et-champs",
+          "name": "Distributeur de bavoirs et champs",
+          "count": 1
+        },
+        "children": {}
+      },
+      "distributeur-papier-meche": {
+        "info": {
+          "key": "distributeur-papier-meche",
+          "name": "Distributeur papier mèche",
+          "count": 2
+        },
+        "children": {}
+      },
+      "distributeur-de-savon": {
+        "info": {
+          "key": "distributeur-de-savon",
+          "name": "Distributeur de savon",
+          "count": 1
+        },
+        "children": {}
+      },
+      "distributeur-papier-en-rouleau": {
+        "info": {
+          "key": "distributeur-papier-en-rouleau",
+          "name": "Distributeur papier en rouleau",
+          "count": 1
+        },
+        "children": {}
+      },
+      "distributeur-papier-zig-zag": {
+        "info": {
+          "key": "distributeur-papier-zig-zag",
+          "name": "Distributeur papier zig zag",
+          "count": 1
+        },
+        "children": {}
+      },
+      "distributeur-de-rouleaux-de-coton": {
+        "info": {
+          "key": "distributeur-de-rouleaux-de-coton",
+          "name": "Distributeur de rouleaux de coton",
+          "count": 1
+        },
+        "children": {}
+      },
+      "distributeur-gobelets-et-papiers": {
+        "info": {
+          "key": "distributeur-gobelets-et-papiers",
+          "name": "Distributeur gobelets et papiers",
+          "count": 1
+        },
+        "children": {}
+      },
+      "distributeur-de-serviettes": {
+        "info": {
+          "key": "distributeur-de-serviettes",
+          "name": "Distributeur de serviettes",
+          "count": 1
+        },
+        "children": {}
+      },
+      "distributeur-de-compresses": {
+        "info": {
+          "key": "distributeur-de-compresses",
+          "name": "DISTRIBUTEUR DE COMPRESSES",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "ressort": {
+    "info": {
+      "key": "ressort",
+      "name": "ressort"
+    },
+    "children": {
+      "ressort-orthodontique": {
+        "info": {
+          "key": "ressort-orthodontique",
+          "name": "ressort orthodontique",
+          "count": 5
+        },
+        "children": {}
+      },
+      "ressort-helicoidal-ouvert": {
+        "info": {
+          "key": "ressort-helicoidal-ouvert",
+          "name": "ressort hélicoïdal ouvert",
+          "count": 3
+        },
+        "children": {}
+      }
+    }
+  },
+  "vetements-medicaux": {
+    "info": {
+      "key": "vetements-medicaux",
+      "name": "vêtements médicaux"
+    },
+    "children": {
+      "casaque": {
+        "info": {
+          "key": "casaque",
+          "name": "Casaque",
+          "count": 6
+        },
+        "children": {}
+      },
+      "sabot-orthopedique": {
+        "info": {
+          "key": "sabot-orthopedique",
+          "name": "Sabot orthopédique",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "instrumentations-labo": {
+    "info": {
+      "key": "instrumentations-labo",
+      "name": "instrumentations labo"
+    },
+    "children": {
+      "spatule": {
+        "info": {
+          "key": "spatule",
+          "name": "spatule",
+          "count": 10
+        },
+        "children": {}
+      },
+      "instrument-a-cire": {
+        "info": {
+          "key": "instrument-a-cire",
+          "name": "instrument à cire",
+          "count": 5
+        },
+        "children": {}
+      },
+      "pince-de-labo": {
+        "info": {
+          "key": "pince-de-labo",
+          "name": "pince de labo",
+          "count": 8
+        },
+        "children": {}
+      },
+      "compas": {
+        "info": {
+          "key": "compas",
+          "name": "compas",
+          "count": 2
+        },
+        "children": {}
+      },
+      "marteau": {
+        "info": {
+          "key": "marteau",
+          "name": "Marteau",
+          "count": 1
+        },
+        "children": {}
+      },
+      "ciseaux-a-platre": {
+        "info": {
+          "key": "ciseaux-a-platre",
+          "name": "ciseaux à plâtre",
+          "count": 1
+        },
+        "children": {}
+      },
+      "pince-coupante": {
+        "info": {
+          "key": "pince-coupante",
+          "name": "pince coupante",
+          "count": 1
+        },
+        "children": {}
+      },
+      "scie-manuel": {
+        "info": {
+          "key": "scie-manuel",
+          "name": "scie manuel",
+          "count": 1
+        },
+        "children": {}
+      },
+      "pinceaux": {
+        "info": {
+          "key": "pinceaux",
+          "name": "pinceaux",
+          "count": 8
+        },
+        "children": {}
+      }
+    }
+  },
+  "pinces-orthodontiques": {
+    "info": {
+      "key": "pinces-orthodontiques",
+      "name": "pinces orthodontiques"
+    },
+    "children": {
+      "presentoir-pince-ortho": {
+        "info": {
+          "key": "presentoir-pince-ortho",
+          "name": "présentoir pince ortho",
+          "count": 5
+        },
+        "children": {}
+      },
+      "pince-retrait-brackets": {
+        "info": {
+          "key": "pince-retrait-brackets",
+          "name": "pince retrait brackets et bagues",
+          "count": 10
+        },
+        "children": {}
+      },
+      "pince-de-pliage": {
+        "info": {
+          "key": "pince-de-pliage",
+          "name": "pince de pliage",
+          "count": 24
+        },
+        "children": {}
+      },
+      "pince-distale": {
+        "info": {
+          "key": "pince-distale",
+          "name": "Pince coupante ortho",
+          "count": 18
+        },
+        "children": {}
+      },
+      "pince-de-tweed": {
+        "info": {
+          "key": "pince-de-tweed",
+          "name": "pince de tweed",
+          "count": 10
+        },
+        "children": {}
+      },
+      "pince-weingart": {
+        "info": {
+          "key": "pince-weingart",
+          "name": "pince weingart",
+          "count": 4
+        },
+        "children": {}
+      },
+      "pince-tri-bec": {
+        "info": {
+          "key": "pince-tri-bec",
+          "name": "pince tri bec",
+          "count": 4
+        },
+        "children": {}
+      },
+      "pinces-ortho-diverses": {
+        "info": {
+          "key": "pinces-ortho-diverses",
+          "name": "pinces ortho diverses",
+          "count": 5
+        },
+        "children": {}
+      },
+      "pince-de-sparation-lastique": {
+        "info": {
+          "key": "pince-de-sparation-lastique",
+          "name": "Pince de séparation élastique",
+          "count": 2
+        },
+        "children": {}
+      },
+      "pince--aligneurs": {
+        "info": {
+          "key": "pince--aligneurs",
+          "name": "Pince à aligneurs",
+          "count": 6
+        },
+        "children": {}
+      }
+    }
+  },
+  "photographie": {
+    "info": {
+      "key": "photographie",
+      "name": "Photographie"
+    },
+    "children": {
+      "miroir-photographique": {
+        "info": {
+          "key": "miroir-photographique",
+          "name": "miroir photographique",
+          "count": 9
+        },
+        "children": {}
+      },
+      "ecarteur-noir": {
+        "info": {
+          "key": "ecarteur-noir",
+          "name": "écarteur noir",
+          "count": 2
+        },
+        "children": {}
+      },
+      "contrasteur-photo": {
+        "info": {
+          "key": "contrasteur-photo",
+          "name": "contrasteur photo",
+          "count": 9
+        },
+        "children": {}
+      },
+      "divers-articles-de-photographie": {
+        "info": {
+          "key": "divers-articles-de-photographie",
+          "name": "divers articles de photographie",
+          "count": 2
+        },
+        "children": {}
+      },
+      "kit-photographie": {
+        "info": {
+          "key": "kit-photographie",
+          "name": "kit photographie",
+          "count": 3
+        },
+        "children": {}
+      },
+      "trepied": {
+        "info": {
+          "key": "trepied",
+          "name": "trépied",
+          "count": 1
+        },
+        "children": {}
+      },
+      "flash-et-lumiere": {
+        "info": {
+          "key": "flash-et-lumiere",
+          "name": "flash et lumière",
+          "count": 3
+        },
+        "children": {}
+      }
+    }
+  },
+  "contention": {
+    "info": {
+      "key": "contention",
+      "name": "contention"
+    },
+    "children": {
+      "fil-de-contention": {
+        "info": {
+          "key": "fil-de-contention",
+          "name": "fil de contention",
+          "count": 11
+        },
+        "children": {}
+      }
+    }
+  },
+  "housse-de-protection": {
+    "info": {
+      "key": "housse-de-protection",
+      "name": "Housse de protection"
+    },
+    "children": {
+      "housse-fauteuil": {
+        "info": {
+          "key": "housse-fauteuil",
+          "name": "Housse fauteuil",
+          "count": 3
+        },
+        "children": {}
+      },
+      "housse-tetiere": {
+        "info": {
+          "key": "housse-tetiere",
+          "name": "Housse têtière",
+          "count": 1
+        },
+        "children": {}
+      },
+      "housse-siege": {
+        "info": {
+          "key": "housse-siege",
+          "name": "Housse siège",
+          "count": 1
+        },
+        "children": {}
+      },
+      "housse-capteur-rvg": {
+        "info": {
+          "key": "housse-capteur-rvg",
+          "name": "Housse capteur RVG",
+          "count": 2
+        },
+        "children": {}
+      }
+    }
+  },
+  "blouse": {
+    "info": {
+      "key": "blouse",
+      "name": "Blouse"
+    },
+    "children": {
+      "blouse-unisexe": {
+        "info": {
+          "key": "blouse-unisexe",
+          "name": "Blouse unisexe",
+          "count": 2
+        },
+        "children": {}
+      }
+    }
+  },
+  "medical-et-paramedical": {
+    "info": {
+      "key": "medical-et-paramedical",
+      "name": "Médical et Paramédical"
+    },
+    "children": {
+      "seringue-a-insuline": {
+        "info": {
+          "key": "seringue-a-insuline",
+          "name": "Seringue à insuline",
+          "count": 2
+        },
+        "children": {}
+      },
+      "test-rapide-covid": {
+        "info": {
+          "key": "test-rapide-covid",
+          "name": "test rapide covid",
+          "count": 1
+        },
+        "children": {}
+      },
+      "tensiometre": {
+        "info": {
+          "key": "tensiometre",
+          "name": "Tensiomètre",
+          "count": 1
+        },
+        "children": {}
+      },
+      "glucometre": {
+        "info": {
+          "key": "glucometre",
+          "name": "glucomètre",
+          "count": 1
+        },
+        "children": {}
+      },
+      "paravent-medical": {
+        "info": {
+          "key": "paravent-medical",
+          "name": "Paravent médical",
+          "count": 1
+        },
+        "children": {}
+      },
+      "toise": {
+        "info": {
+          "key": "toise",
+          "name": "Toise",
+          "count": 1
+        },
+        "children": {}
+      },
+      "otoscope": {
+        "info": {
+          "key": "otoscope",
+          "name": "Otoscope",
+          "count": 1
+        },
+        "children": {}
+      },
+      "stethoscope": {
+        "info": {
+          "key": "stethoscope",
+          "name": "Stéthoscope",
+          "count": 1
+        },
+        "children": {}
+      },
+      "balance-pse-personnes": {
+        "info": {
+          "key": "balance-pse-personnes",
+          "name": "Balance pèse personnes",
+          "count": 1
+        },
+        "children": {}
+      },
+      "marteau--reflexes": {
+        "info": {
+          "key": "marteau--reflexes",
+          "name": "Marteau à reflexes",
+          "count": 1
+        },
+        "children": {}
+      },
+      "abaisse-langue": {
+        "info": {
+          "key": "abaisse-langue",
+          "name": "Abaisse langue",
+          "count": 1
+        },
+        "children": {}
+      },
+      "oxymetre-de-pouls": {
+        "info": {
+          "key": "oxymetre-de-pouls",
+          "name": "oxymètre de pouls",
+          "count": 1
+        },
+        "children": {}
+      },
+      "thermomtre": {
+        "info": {
+          "key": "thermomtre",
+          "name": "thermomètre",
+          "count": 1
+        },
+        "children": {}
+      },
+      "fibre-optique-laser": {
+        "info": {
+          "key": "fibre-optique-laser",
+          "name": "fibre optique laser",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "cabinet-dentaire": {
+    "info": {
+      "key": "cabinet-dentaire",
+      "name": "Cabinet Dentaire"
+    },
+    "children": {
+      "unite-et-fauteuil-dentaire": {
+        "info": {
+          "key": "unite-et-fauteuil-dentaire",
+          "name": "Unité et Fauteuil Dentaire",
+          "count": 25
+        },
+        "children": {}
+      },
+      "pack-cabinet": {
+        "info": {
+          "key": "pack-cabinet",
+          "name": "Pack Cabinet",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "produits-et-consommables-labo": {
+    "info": {
+      "key": "produits-et-consommables-labo",
+      "name": "produits et consommables labo"
+    },
+    "children": {
+      "silicone": {
+        "info": {
+          "key": "silicone",
+          "name": "silicone",
+          "count": 1
+        },
+        "children": {}
+      },
+      "ceramique-feldspathique": {
+        "info": {
+          "key": "ceramique-feldspathique",
+          "name": "céramique ",
+          "count": 3
+        },
+        "children": {}
+      },
+      "platre": {
+        "info": {
+          "key": "platre",
+          "name": "Plâtre",
+          "count": 4
+        },
+        "children": {}
+      },
+      "plaque-de-melange": {
+        "info": {
+          "key": "plaque-de-melange",
+          "name": "plaque de mélange",
+          "count": 1
+        },
+        "children": {}
+      },
+      "fil-pour-crochet": {
+        "info": {
+          "key": "fil-pour-crochet",
+          "name": "Fil pour crochet",
+          "count": 1
+        },
+        "children": {}
+      },
+      "boite-de-cire": {
+        "info": {
+          "key": "boite-de-cire",
+          "name": "boite de cire",
+          "count": 2
+        },
+        "children": {}
+      },
+      "revetement": {
+        "info": {
+          "key": "revetement",
+          "name": "revêtement",
+          "count": 3
+        },
+        "children": {}
+      },
+      "separateurs": {
+        "info": {
+          "key": "separateurs",
+          "name": "séparateurs",
+          "count": 2
+        },
+        "children": {}
+      },
+      "vernis": {
+        "info": {
+          "key": "vernis",
+          "name": "Vernis",
+          "count": 2
+        },
+        "children": {}
+      },
+      "dents-en-acrylique": {
+        "info": {
+          "key": "dents-en-acrylique",
+          "name": "Dents en acrylique",
+          "count": 3
+        },
+        "children": {}
+      },
+      "disque-diamante": {
+        "info": {
+          "key": "disque-diamante",
+          "name": "disque diamanté",
+          "count": 5
+        },
+        "children": {}
+      },
+      "resine-a-chaud": {
+        "info": {
+          "key": "resine-a-chaud",
+          "name": "résine à chaud",
+          "count": 6
+        },
+        "children": {}
+      },
+      "resine-a-froid": {
+        "info": {
+          "key": "resine-a-froid",
+          "name": "résine à froid",
+          "count": 11
+        },
+        "children": {}
+      },
+      "metal": {
+        "info": {
+          "key": "metal",
+          "name": "métal",
+          "count": 4
+        },
+        "children": {}
+      },
+      "plaque-thermoplastique": {
+        "info": {
+          "key": "plaque-thermoplastique",
+          "name": "PLAQUES DE THERMOFORMAGE",
+          "count": 8
+        },
+        "children": {}
+      },
+      "sable-pour-sableuse": {
+        "info": {
+          "key": "sable-pour-sableuse",
+          "name": "SABLE POUR SABLEUSE",
+          "count": 4
+        },
+        "children": {}
+      },
+      "gouttiere-photo-pour-pei": {
+        "info": {
+          "key": "gouttiere-photo-pour-pei",
+          "name": "gouttière photo pour PEI",
+          "count": 2
+        },
+        "children": {}
+      },
+      "resine-auto": {
+        "info": {
+          "key": "resine-auto",
+          "name": "résine auto",
+          "count": 2
+        },
+        "children": {}
+      },
+      "baguette-de-soudure": {
+        "info": {
+          "key": "baguette-de-soudure",
+          "name": "baguette de soudure",
+          "count": 1
+        },
+        "children": {}
+      },
+      "resines-acryliques": {
+        "info": {
+          "key": "resines-acryliques",
+          "name": "résines acryliques",
+          "count": 3
+        },
+        "children": {}
+      },
+      "spray-occlusal": {
+        "info": {
+          "key": "spray-occlusal",
+          "name": "Spray occlusal",
+          "count": 1
+        },
+        "children": {}
+      },
+      "scan-spray": {
+        "info": {
+          "key": "scan-spray",
+          "name": "scan spray",
+          "count": 1
+        },
+        "children": {}
+      },
+      "resine-dimprimante": {
+        "info": {
+          "key": "resine-dimprimante",
+          "name": "résine d'imprimante",
+          "count": 15
+        },
+        "children": {}
+      },
+      "disque-zircone": {
+        "info": {
+          "key": "disque-zircone",
+          "name": "disque zircone",
+          "count": 6
+        },
+        "children": {}
+      },
+      "disque-standard": {
+        "info": {
+          "key": "disque-standard",
+          "name": "Disque Standard",
+          "count": 2
+        },
+        "children": {}
+      },
+      "cire": {
+        "info": {
+          "key": "cire",
+          "name": "cire",
+          "count": 1
+        },
+        "children": {}
+      },
+      "pate-a-polir": {
+        "info": {
+          "key": "pate-a-polir",
+          "name": "pâte à polir",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "equipement-labo": {
+    "info": {
+      "key": "equipement-labo",
+      "name": "équipement labo"
+    },
+    "children": {
+      "fraiseuse": {
+        "info": {
+          "key": "fraiseuse",
+          "name": "Fraiseuse",
+          "count": 10
+        },
+        "children": {}
+      },
+      "polymerisateurs": {
+        "info": {
+          "key": "polymerisateurs",
+          "name": "Polymérisateurs",
+          "count": 4
+        },
+        "children": {}
+      },
+      "chambre-uv": {
+        "info": {
+          "key": "chambre-uv",
+          "name": "chambre UV",
+          "count": 1
+        },
+        "children": {}
+      },
+      "aspirateur-labo": {
+        "info": {
+          "key": "aspirateur-labo",
+          "name": "ASPIRATEUR LABO",
+          "count": 4
+        },
+        "children": {}
+      },
+      "centrifugeuse": {
+        "info": {
+          "key": "centrifugeuse",
+          "name": "Centrifugeuse",
+          "count": 3
+        },
+        "children": {}
+      },
+      "vibrateur": {
+        "info": {
+          "key": "vibrateur",
+          "name": "vibrateur",
+          "count": 2
+        },
+        "children": {}
+      },
+      "four-de-chauffe": {
+        "info": {
+          "key": "four-de-chauffe",
+          "name": "four de chauffe",
+          "count": 4
+        },
+        "children": {}
+      },
+      "fronde-a-induction": {
+        "info": {
+          "key": "fronde-a-induction",
+          "name": "Fronde à induction",
+          "count": 1
+        },
+        "children": {}
+      },
+      "generateur-de-vapeur": {
+        "info": {
+          "key": "generateur-de-vapeur",
+          "name": "générateur de vapeur",
+          "count": 1
+        },
+        "children": {}
+      },
+      "malaxeur-sous-vide": {
+        "info": {
+          "key": "malaxeur-sous-vide",
+          "name": "malaxeur sous vide",
+          "count": 1
+        },
+        "children": {}
+      },
+      "micromoteur-de-labo": {
+        "info": {
+          "key": "micromoteur-de-labo",
+          "name": "micromoteur de labo",
+          "count": 16
+        },
+        "children": {}
+      },
+      "moufle-et-bride": {
+        "info": {
+          "key": "moufle-et-bride",
+          "name": "moufle et bride",
+          "count": 2
+        },
+        "children": {}
+      },
+      "pindex": {
+        "info": {
+          "key": "pindex",
+          "name": "pindex",
+          "count": 1
+        },
+        "children": {}
+      },
+      "presse": {
+        "info": {
+          "key": "presse",
+          "name": "presse",
+          "count": 3
+        },
+        "children": {}
+      },
+      "sableuse": {
+        "info": {
+          "key": "sableuse",
+          "name": "sableuse",
+          "count": 5
+        },
+        "children": {}
+      },
+      "decanteurs": {
+        "info": {
+          "key": "decanteurs",
+          "name": "Décanteurs",
+          "count": 1
+        },
+        "children": {}
+      },
+      "taille-platre": {
+        "info": {
+          "key": "taille-platre",
+          "name": "taille plâtre",
+          "count": 3
+        },
+        "children": {}
+      },
+      "tour-a-polir": {
+        "info": {
+          "key": "tour-a-polir",
+          "name": "tour à polir",
+          "count": 1
+        },
+        "children": {}
+      },
+      "scanner-labo": {
+        "info": {
+          "key": "scanner-labo",
+          "name": "scanner labo",
+          "count": 3
+        },
+        "children": {}
+      },
+      "four-zircone": {
+        "info": {
+          "key": "four-zircone",
+          "name": "Four zircone",
+          "count": 6
+        },
+        "children": {}
+      },
+      "imprimante-3d": {
+        "info": {
+          "key": "imprimante-3d",
+          "name": "imprimante 3d",
+          "count": 7
+        },
+        "children": {}
+      },
+      "appareil-de-thermoformage": {
+        "info": {
+          "key": "appareil-de-thermoformage",
+          "name": "appareil de thermoformage",
+          "count": 3
+        },
+        "children": {}
+      },
+      "accessoires-imprimante-3d": {
+        "info": {
+          "key": "accessoires-imprimante-3d",
+          "name": "Accessoires Imprimante 3d",
+          "count": 11
+        },
+        "children": {}
+      },
+      "four-ceramique": {
+        "info": {
+          "key": "four-ceramique",
+          "name": "Four céramique",
+          "count": 2
+        },
+        "children": {}
+      }
+    }
+  },
+  "laser-dentaire": {
+    "info": {
+      "key": "laser-dentaire",
+      "name": "Laser dentaire"
+    },
+    "children": {
+      "laser-tissus-mous": {
+        "info": {
+          "key": "laser-tissus-mous",
+          "name": "Laser tissus mous",
+          "count": 9
+        },
+        "children": {}
+      },
+      "laser-polyvalent": {
+        "info": {
+          "key": "laser-polyvalent",
+          "name": "Laser polyvalent",
+          "count": 3
+        },
+        "children": {}
+      }
+    }
+  },
+  "laboratoire-de-prothese": {
+    "info": {
+      "key": "laboratoire-de-prothese",
+      "name": "Laboratoire de Prothèse"
+    },
+    "children": {
+      "fraises-de-labo": {
+        "info": {
+          "key": "fraises-de-labo",
+          "name": "fraises de labo",
+          "count": 85
+        },
+        "children": {}
+      },
+      "divers-articles-labo-prothese": {
+        "info": {
+          "key": "divers-articles-labo-prothese",
+          "name": "divers articles labo prothèse",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  },
+  "produits-et-consommables": {
+    "info": {
+      "key": "produits-et-consommables",
+      "name": "Produits et consommables "
+    },
+    "children": {
+      "prophylaxie-polissage": {
+        "info": {
+          "key": "prophylaxie-polissage",
+          "name": "Prophylaxie Polissage",
+          "count": 1
+        },
+        "children": {}
+      }
+    }
+  }
+}

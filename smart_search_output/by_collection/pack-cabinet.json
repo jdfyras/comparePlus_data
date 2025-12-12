@@ -1,0 +1,283 @@
+{
+  "collection": {
+    "key": "pack-cabinet",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "pack-cabinet",
+      "name": "Pack Cabinet",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 0,
+      "parentId": "65d7a80f0e96d2f28c5dc574",
+      "created_at": 1683131270449,
+      "updated_at": 1747526602390,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528b86e94d9e8083258030",
+      "parent": {
+        "name": "Cabinet Dentaire",
+        "key": "cabinet-dentaire"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:03:22",
+      "formatted_created_at": "2023-05-03 16:27:50"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=pack-cabinet&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "PACK ECO-PLUS - SIGER",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 22470,
+      "description": "<p><strong>Ce pack Contient:</strong></p><p>SIGER V1000</p><p>AUTOCLAVE AMI 23 L</p><p>Radio mobile Siger \" Siray MAX \"</p><p>THERMOSOUDEUSE \"SEALER X330\"</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662aab9628927fea4e6971f4",
+        "662aa6ff28927fea4e6971ee",
+        "662aaba428927fea4e6971f5",
+        "662aa72d28927fea4e6971f1"
+      ],
+      "collectionsKeys": [
+        "pack-cabinet"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "662aaab328927fea4e6971f2",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 22470,
+        "maxPrice": 22470
+      },
+      "sideAdditionalAttributes": {
+        "mark": "siger"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714072243183,
+      "updated_at": 1765240207036,
+      "id": "662aaab328927fea4e6971f3",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "2c5778a8-843f-4857-81c3-6f0e5d2b51fa.png_560xaf.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714072470357__82191__2c5778a8_843f_4857_81c3_6f0e5d2b51fa_png_560xaf_png",
+          "size": 55174,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714072470697__91459__PREVIEW__2c5778a8-843f-4857-81c3-6f0e5d2b51fa.png_560xaf.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714072470757,
+          "updated_at": 1714072470757,
+          "id": "662aab9628927fea4e6971f4",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "40.avif",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714071295116__25595__40_avif",
+          "size": 22123,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714071295563__73405__PREVIEW__40.avif",
+          "type": "image/avif",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714071295596,
+          "updated_at": 1714071295596,
+          "id": "662aa6ff28927fea4e6971ee",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "sige-fotor-20240118113437.avif",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714072484441__31151__sige_fotor_20240118113437_avif",
+          "size": 28345,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714072484671__88644__PREVIEW__sige-fotor-20240118113437.avif",
+          "type": "image/avif",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714072484712,
+          "updated_at": 1714072484712,
+          "id": "662aaba428927fea4e6971f5",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "41.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714071340966__8556__41_webp",
+          "size": 22406,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714071341104__13473__PREVIEW__41.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714071341136,
+          "updated_at": 1714071341136,
+          "id": "662aa72d28927fea4e6971f1",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PACK ECO-PLUS - SIGER",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 22470,
+        "shipping": {},
+        "key": "",
+        "imageId": "662aab9628927fea4e6971f4",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714072243181,
+        "updated_at": 1765240207033,
+        "id": "662aaab328927fea4e6971f2",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "2c5778a8-843f-4857-81c3-6f0e5d2b51fa.png_560xaf.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714072470357__82191__2c5778a8_843f_4857_81c3_6f0e5d2b51fa_png_560xaf_png",
+          "size": 55174,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714072470697__91459__PREVIEW__2c5778a8-843f-4857-81c3-6f0e5d2b51fa.png_560xaf.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714072470757,
+          "updated_at": 1714072470757,
+          "id": "662aab9628927fea4e6971f4",
+          "hidden": false
+        },
+        "formattedPrice": "22 470DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pack-cabinet",
+          "name": "Pack Cabinet",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "65d7a80f0e96d2f28c5dc574",
+          "created_at": 1683131270449,
+          "updated_at": 1747526602390,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b86e94d9e8083258030",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": "",
+            "key": "cabinet-dentaire",
+            "name": "Cabinet Dentaire",
+            "imageId": "68769e800a55019045987752",
+            "coverId": "68769e800a55019045987752",
+            "desc": "",
+            "order": 0,
+            "created_at": 1708632079987,
+            "updated_at": 1752604319243,
+            "parentId": null,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "65d7a80f0e96d2f28c5dc574",
+            "parent": null,
+            "image": {
+              "ownerId": "64a553d60670ff1064abcfe0",
+              "name": "placeholder.png",
+              "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+              "size": 8148,
+              "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+              "type": "image/png",
+              "tag": "picture",
+              "version": "1.0.0",
+              "hidden": false,
+              "remote": false,
+              "used": false,
+              "usedIn": [],
+              "created_at": 1752604288139,
+              "updated_at": 1752604288139,
+              "id": "68769e800a55019045987752"
+            },
+            "cover": {
+              "ownerId": "64a553d60670ff1064abcfe0",
+              "name": "placeholder.png",
+              "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+              "size": 8148,
+              "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+              "type": "image/png",
+              "tag": "picture",
+              "version": "1.0.0",
+              "hidden": false,
+              "remote": false,
+              "used": false,
+              "usedIn": [],
+              "created_at": 1752604288139,
+              "updated_at": 1752604288139,
+              "id": "68769e800a55019045987752"
+            },
+            "formatted_updated_at": "2025-07-15 18:31:59",
+            "formatted_created_at": "2024-02-22 20:01:19"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:50"
+        }
+      ],
+      "price": "22 470DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/662aaab328927fea4e6971f3-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:30:07",
+      "formatted_created_at": "2024-04-25 19:10:43"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:44:34.991107"
+}

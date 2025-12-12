@@ -1,0 +1,894 @@
+{
+  "collection": {
+    "key": "maillet",
+    "count": 4,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "maillet",
+      "name": "Maillet",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 23,
+      "parentId": "64528b88e94d9e8083258036",
+      "created_at": 1683131316092,
+      "updated_at": 1747526833525,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bb411171505cf200668",
+      "parent": {
+        "name": "Implantologie",
+        "key": "implantologie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:07:13",
+      "formatted_created_at": "2023-05-03 16:28:36"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=maillet&tags_filters="
+  },
+  "products_count": 4,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "MAILLET 16CM (AD023) - MEDEA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 85,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                FABRIQUE EN TUNISIE\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64552391524c69f6f124f9ad"
+      ],
+      "collectionsKeys": [
+        "maillet"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64552391524c69f6f124f9ae",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 85,
+        "maxPrice": 94
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medea"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683301265434,
+      "updated_at": 1765239057956,
+      "id": "64552391524c69f6f124f9af",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "023-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301265297__59013__023_min_jpg",
+          "size": 25534,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301265366__73737__PREVIEW__023-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683301265399,
+          "updated_at": 1683301265399,
+          "id": "64552391524c69f6f124f9ad",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "MAILLET 16CM (AD023) - MEDEA",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 85,
+        "shipping": {},
+        "key": "",
+        "imageId": "64552391524c69f6f124f9ad",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683301265433,
+        "updated_at": 1765239057953,
+        "id": "64552391524c69f6f124f9ae",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "023-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301265297__59013__023_min_jpg",
+          "size": 25534,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301265366__73737__PREVIEW__023-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683301265399,
+          "updated_at": 1683301265399,
+          "id": "64552391524c69f6f124f9ad",
+          "hidden": false
+        },
+        "formattedPrice": "85DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "maillet",
+          "name": "Maillet",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 23,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131316092,
+          "updated_at": 1747526833525,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb411171505cf200668",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:13",
+          "formatted_created_at": "2023-05-03 16:28:36"
+        }
+      ],
+      "price": "85DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64552391524c69f6f124f9af-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:10:57",
+      "formatted_created_at": "2023-05-05 15:41:05"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Maillet chirurgical dentaire",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 100,
+      "description": "<p><span style=\"color: rgb(51, 51, 51)\"><strong>Maillet chirurgical dentaire</strong></span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67f303a01d9ec91c4b07ab24"
+      ],
+      "collectionsKeys": [
+        "maillet"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67f303461d9ec91c4b07ab21",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 100,
+        "maxPrice": 100
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743979334349,
+      "updated_at": 1765241008840,
+      "id": "67f303461d9ec91c4b07ab22",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "IMG-20240521-WA0021.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743979423202__24379__img_20240521_wa0021_jpg",
+          "size": 64659,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743979424273__85934__PREVIEW__IMG-20240521-WA0021.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743979424603,
+          "updated_at": 1743979424603,
+          "id": "67f303a01d9ec91c4b07ab24"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Maillet chirurgical dentaire",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 100,
+        "shipping": {},
+        "key": "",
+        "imageId": "67f303a01d9ec91c4b07ab24",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743979334230,
+        "updated_at": 1765241008837,
+        "id": "67f303461d9ec91c4b07ab21",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "IMG-20240521-WA0021.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743979423202__24379__img_20240521_wa0021_jpg",
+          "size": 64659,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743979424273__85934__PREVIEW__IMG-20240521-WA0021.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743979424603,
+          "updated_at": 1743979424603,
+          "id": "67f303a01d9ec91c4b07ab24"
+        },
+        "formattedPrice": "100DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "maillet",
+          "name": "Maillet",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 23,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131316092,
+          "updated_at": 1747526833525,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb411171505cf200668",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:13",
+          "formatted_created_at": "2023-05-03 16:28:36"
+        }
+      ],
+      "price": "100DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67f303461d9ec91c4b07ab22-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:28",
+      "formatted_created_at": "2025-04-06 22:42:14"
+    },
+    {
+      "version": "1.0.0",
+      "title": "MAILLET 20mm MAL-01 - MCT BIO",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 260,
+      "description": "<p><strong>MAL-01</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "664a8877fb36134d99b73e21"
+      ],
+      "collectionsKeys": [
+        "maillet"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "664a881bfb36134d99b73e1f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 260,
+        "maxPrice": 260
+      },
+      "sideAdditionalAttributes": {
+        "mark": "mct"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1716160539679,
+      "updated_at": 1765240590624,
+      "id": "664a881bfb36134d99b73e20",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "mallet-20mm.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716160631371__6643__mallet_20mm_jpg",
+          "size": 50819,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716160631654__16294__PREVIEW__mallet-20mm.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716160631692,
+          "updated_at": 1716160631692,
+          "id": "664a8877fb36134d99b73e21",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "MAILLET 20mm MAL-01 - MCT BIO",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 260,
+        "shipping": {},
+        "key": "",
+        "imageId": "664a8877fb36134d99b73e21",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1716160539674,
+        "updated_at": 1765240590622,
+        "id": "664a881bfb36134d99b73e1f",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "mallet-20mm.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716160631371__6643__mallet_20mm_jpg",
+          "size": 50819,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716160631654__16294__PREVIEW__mallet-20mm.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716160631692,
+          "updated_at": 1716160631692,
+          "id": "664a8877fb36134d99b73e21",
+          "hidden": false
+        },
+        "formattedPrice": "260DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "maillet",
+          "name": "Maillet",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 23,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131316092,
+          "updated_at": 1747526833525,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb411171505cf200668",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:13",
+          "formatted_created_at": "2023-05-03 16:28:36"
+        }
+      ],
+      "price": "260DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/664a881bfb36134d99b73e20-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:36:30",
+      "formatted_created_at": "2024-05-19 23:15:39"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Maillet HI070 - Meisinger",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 425,
+      "description": "<p><strong>Maillet HI070 - Meisinger</strong></p><table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p><strong>Domaines d'application :</strong></p></th><td colspan=\"1\" rowspan=\"1\"><p><span>Gestion osseuse</span></p></td></tr><tr><th colspan=\"1\" rowspan=\"1\"><p><strong>Instructions de nettoyage :</strong></p></th><td colspan=\"1\" rowspan=\"1\"><p><span>Autoclave 135 degrés , désinfection par bain de forage , nettoyage par ultrasons</span></p></td></tr><tr><th colspan=\"1\" rowspan=\"1\"><p><strong>Emballage stérile :</strong></p></th><td colspan=\"1\" rowspan=\"1\"><p><span>Non</span></p></td></tr><tr><th colspan=\"1\" rowspan=\"1\"><p><strong>Usage multiple :</strong></p></th><td colspan=\"1\" rowspan=\"1\"><p><span>Oui</span></p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "680eca4ccc69aed45ed5bc95"
+      ],
+      "collectionsKeys": [
+        "maillet"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "680ec9aecc69aed45ed5bc7b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 425,
+        "maxPrice": 425
+      },
+      "sideAdditionalAttributes": {
+        "mark": "meisinger"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745799598494,
+      "updated_at": 1765241122960,
+      "id": "680ec9aecc69aed45ed5bc7c",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "maillet.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745799755747__97369__maillet_jpg",
+          "size": 15900,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745799755931__59106__PREVIEW__maillet.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745799756000,
+          "updated_at": 1745799756000,
+          "id": "680eca4ccc69aed45ed5bc95"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Maillet HI070 - Meisinger",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 425,
+        "shipping": {},
+        "key": "",
+        "imageId": "680eca4ccc69aed45ed5bc95",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745799598480,
+        "updated_at": 1765241122954,
+        "id": "680ec9aecc69aed45ed5bc7b",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "maillet.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745799755747__97369__maillet_jpg",
+          "size": 15900,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745799755931__59106__PREVIEW__maillet.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745799756000,
+          "updated_at": 1745799756000,
+          "id": "680eca4ccc69aed45ed5bc95"
+        },
+        "formattedPrice": "425DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "maillet",
+          "name": "Maillet",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 23,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131316092,
+          "updated_at": 1747526833525,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb411171505cf200668",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:13",
+          "formatted_created_at": "2023-05-03 16:28:36"
+        }
+      ],
+      "price": "425DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/680ec9aecc69aed45ed5bc7c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:22",
+      "formatted_created_at": "2025-04-28 00:19:58"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:32:59.848869"
+}

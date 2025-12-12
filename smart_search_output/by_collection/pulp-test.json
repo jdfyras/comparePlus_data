@@ -1,0 +1,273 @@
+{
+  "collection": {
+    "key": "pulp-test",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "pulp-test",
+      "name": "Pulp test",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 44,
+      "parentId": "64528b87e94d9e8083258032",
+      "created_at": 1683131283928,
+      "updated_at": 1747526602679,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528b93e94d9e8083258055",
+      "parent": {
+        "name": "Equipement",
+        "key": "equipement"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:03:22",
+      "formatted_created_at": "2023-05-03 16:28:03"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=pulp-test&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Pulp Tester (Testeur de vitalité électrique)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 220,
+      "description": "<p><span><strong>Testeur de vitalité électrique de haute précision avec affichage LED, couleur blanche.</strong></span></p><ul><li><p><span style=\"color: var(--__N4QdCheV6mGo,#0f1111)\">Confort spécialement conçu : si le patient indique une perception, relâchez simplement le bouton.</span></p></li><li><p><span style=\"color: var(--__N4QdCheV6mGo,#0f1111)\">L'appareil s'éteint trois minutes plus tard après l'opération (pas de gaspillage de piles)</span></p></li><li><p><span style=\"color: var(--__N4QdCheV6mGo,#0f1111)\">Mode de vitesse prédéfini (vitesse élevée-moyenne-basse). Un stimulus doux et pulsé commence à augmenter à un rythme.</span></p></li><li><p><span style=\"color: var(--__N4QdCheV6mGo,#0f1111)\">Il est commode d'agir. Stimulus maximal&nbsp;: 80. La fréquence des tests peut être ajustée.</span></p></li><li><p><span style=\"color: var(--__N4QdCheV6mGo,#0f1111)\">Il s'éteindra automatiquement après trois minutes pour économiser de l'énergie.</span></p></li></ul><p><strong>Spécifications :</strong><br>Fonctionnement sur batterie<br>Tension de sortie&nbsp;: 9,0&nbsp;V CC<br>Courant de sortie&nbsp;: 90&nbsp;mA<br>Classe d’appareil&nbsp;: Classe II (Catalogue de classification des appareils médicaux)<br>Protection contre la pénétration de liquides&nbsp;: Aucune<br>Protection contre la pénétration de liquides&nbsp;: Aucune<br>Environnement d’utilisation&nbsp;: L’appareil ne convient pas à une utilisation en présence d’un mélange anesthésique inflammable avec de l’air ou du protoxyde d’azote.<br>Poids net&nbsp;: 0,2&nbsp;kg<br>Poids brut&nbsp;: 0,234&nbsp;kg<br>Dimensions de l’emballage&nbsp;: 222&nbsp;×&nbsp;95&nbsp;×&nbsp;40&nbsp;mm<br>Entretien<br>1. Cet appareil peut être démonté par un professionnel, sinon il sera complètement endommagé.<br>2. Veuillez utiliser le chargeur d’origine. Tout autre chargeur pourrait endommager la batterie et le circuit électrique de commande, et même l’appareil lui-même.<br>3. Après utilisation, les professionnels dentaires doivent recouvrir l’appareil d’une feuille stérile.<br>4. L'appareil doit être nettoyé à l'eau pure ou à l'éthanol et suivre la norme</p><table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p><span><strong>Fabricant</strong></span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span>YOHOSO</span></p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6813f08e473d0da5e0f88065",
+        "6813f185473d0da5e0f8808b"
+      ],
+      "collectionsKeys": [
+        "pulp-test"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6813eed1473d0da5e0f8805e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 220,
+        "maxPrice": 300
+      },
+      "sideAdditionalAttributes": {
+        "mark": "westcode"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1746136785467,
+      "updated_at": 1765241142916,
+      "id": "6813eed1473d0da5e0f8805f",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "pulp-test-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746137230344__22365__pulp_test__jpg",
+          "size": 43685,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746137230635__24528__PREVIEW__pulp-test-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746137230672,
+          "updated_at": 1746137230672,
+          "id": "6813f08e473d0da5e0f88065"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "dba96158-6a62-40f3-be65-79b35e7b4ddc.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746137476717__67747__dba96158_6a62_40f3_be65_79b35e7b4ddc___cr0_0_1464_600_pt0_sx1464_v1____jpg",
+          "size": 45081,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746137477009__56798__PREVIEW__dba96158-6a62-40f3-be65-79b35e7b4ddc.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746137477037,
+          "updated_at": 1746137477037,
+          "id": "6813f185473d0da5e0f8808b"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Pulp Tester (Testeur de vitalité électrique)",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 220,
+        "shipping": {},
+        "key": "",
+        "imageId": "6813f08e473d0da5e0f88065",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1746136785462,
+        "updated_at": 1765241142913,
+        "id": "6813eed1473d0da5e0f8805e",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "pulp-test-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746137230344__22365__pulp_test__jpg",
+          "size": 43685,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746137230635__24528__PREVIEW__pulp-test-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746137230672,
+          "updated_at": 1746137230672,
+          "id": "6813f08e473d0da5e0f88065"
+        },
+        "formattedPrice": "220DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pulp-test",
+          "name": "Pulp test",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 44,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1683131283928,
+          "updated_at": 1747526602679,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b93e94d9e8083258055",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:28:03"
+        }
+      ],
+      "price": "220DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6813eed1473d0da5e0f8805f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:42",
+      "formatted_created_at": "2025-05-01 21:59:45"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:48:35.999134"
+}

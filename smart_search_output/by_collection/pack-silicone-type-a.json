@@ -1,0 +1,837 @@
+{
+  "collection": {
+    "key": "pack-silicone-type-a",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "pack-silicone-type-a",
+      "name": "Pack silicone type A",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 0,
+      "parentId": "64528c2ae94d9e8083258156",
+      "created_at": 1683131461020,
+      "updated_at": 1747526717801,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c4511171505cf200757",
+      "parent": {
+        "name": "silicone type A par addition",
+        "key": "silicone-type-a-par-addition"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:17",
+      "formatted_created_at": "2023-05-03 16:31:01"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=pack-silicone-type-a&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Ghenesyl kit - LASCOD",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 125,
+      "description": "<p><span style=\"color: rgb(102, 102, 102)\">Ces kits pratiques sont idéaux pour ceux qui utilisent le silicone par addition seulement pour des besoins spécifiques et souhaitent avoir un produit toujours frais limitant les déchets inutiles.</span></p><p><strong>le kit contient:</strong></p><p>2 x 150 ml base + catalyseur (putty)</p><p>1 cartouche de 50 ml (body)</p><p>6 embouts de mélange</p><p>6 embouts intra oraux</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "680051e4e3cc1fcb4be0242d"
+      ],
+      "collectionsKeys": [
+        "pack-silicone-type-a"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6800515be3cc1fcb4be0242a",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 125,
+        "maxPrice": 125
+      },
+      "sideAdditionalAttributes": {
+        "mark": "lascod"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1744851291393,
+      "updated_at": 1765241066183,
+      "id": "6800515be3cc1fcb4be0242b",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "ghenesyl-kit- (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744851428143__89602__ghenesyl_kit___1__jpg",
+          "size": 87098,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744851428430__74__PREVIEW__ghenesyl-kit- (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744851428546,
+          "updated_at": 1744851428546,
+          "id": "680051e4e3cc1fcb4be0242d"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Ghenesyl kit - LASCOD",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 125,
+        "shipping": {},
+        "key": "",
+        "imageId": "680051e4e3cc1fcb4be0242d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1744851291388,
+        "updated_at": 1765241066180,
+        "id": "6800515be3cc1fcb4be0242a",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "ghenesyl-kit- (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744851428143__89602__ghenesyl_kit___1__jpg",
+          "size": 87098,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744851428430__74__PREVIEW__ghenesyl-kit- (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744851428546,
+          "updated_at": 1744851428546,
+          "id": "680051e4e3cc1fcb4be0242d"
+        },
+        "formattedPrice": "125DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pack-silicone-type-a",
+          "name": "Pack silicone type A",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c2ae94d9e8083258156",
+          "created_at": 1683131461020,
+          "updated_at": 1747526717801,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4511171505cf200757",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "silicone-type-a-par-addition",
+            "name": "silicone type A par addition",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 8,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131434335,
+            "updated_at": 1747526717741,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2ae94d9e8083258156",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:30:34"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:31:01"
+        }
+      ],
+      "price": "125DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6800515be3cc1fcb4be0242b-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:44:26",
+      "formatted_created_at": "2025-04-17 00:54:51"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Ad Sil Acura Soft Putty & Light Body - Prime Dental ",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 146,
+      "description": "<p>Matériau d'empreinte en silicone avancé pour prothèses de couronnes et de ponts précises, avec stabilité et compatibilité.</p><p><strong>Caractéristiques :</strong><br>Matériau silicone par addition avancé<br>Spécialement conçu pour les couronnes et les bridges<br>Composé de composants Soft Putty et Light Body<br>Soft Putty est d'un jaune vif&nbsp;; Light Body est disponible en cartouches violettes<br>Compatible avec tous les matériaux de moulage, y compris l'époxy<br>Temps de prise contrôlés pour des empreintes précises<br>Application polyvalente pour diverses techniques cliniques<br>Procédures de mélange et d'application faciles<br>Garantit la stabilité et la compatibilité pour des restaurations réussies</p><p><strong>Description :</strong><br>Prime Dental Ad-Sil Soft Putty &amp; Light Body est un matériau d'empreinte en silicone d'addition avancé pour la réalisation de prothèses de couronnes et de bridges précises. Le Soft Putty est facile à manipuler grâce à sa couleur jaune vif et compatible avec tous les matériaux de moulage. Son équivalent, le Light Body en cartouches violettes, assure un écoulement uniforme et une définition précise des marges. Grâce à des temps de prise contrôlés, les praticiens obtiennent rapidement des empreintes précises. Polyvalent, ce système s'adapte à diverses techniques cliniques. Les professionnels dentaires apprécient sa stabilité et sa compatibilité avec l'époxy pour le coulage des modèles. Chaque étape, du mélange à la prise d'empreinte, est optimisée pour une efficacité optimale. Ad-Sil Soft Putty &amp; Light Body répond à des normes de qualité strictes, garantissant des empreintes homogènes et détaillées, essentielles à la réussite des restaurations.</p><p><strong>Spécifications principales :</strong><br>Mastic souple<br><br>Temps de mélange&nbsp;: 30&nbsp;s<br>Chargement dans le porte-empreinte&nbsp;: 1&nbsp;min&nbsp;10&nbsp;s<br>Insertion en bouche&nbsp;: 1&nbsp;min&nbsp;20&nbsp;s<br>Temps de prise&nbsp;: 2&nbsp;min&nbsp;45&nbsp;s<br>Pâte légère<br><br>Temps de mélange&nbsp;: 40&nbsp;s<br>Chargement dans le porte-empreinte&nbsp;: 1&nbsp;min&nbsp;20&nbsp;s<br>Insertion en bouche&nbsp;: 1&nbsp;min&nbsp;30&nbsp;s<br>Temps de prise&nbsp;: 3&nbsp;min</p><p><strong>Conditionnement :</strong><br>Tubes Prime Dental Ad-Sil Soft Putty + Light Body&nbsp;:<br><br>1 base de 400&nbsp;g<br>1 catalyseur de 400&nbsp;g<br>1 tube de base de 25&nbsp;ml (35&nbsp;g)<br>1 tube de catalyseur de 25&nbsp;ml (35&nbsp;g)<br>Prime Dental Ad-Sil Soft Putty&nbsp;:<br><br>1 base de 400&nbsp;g<br>1 catalyseur de 400&nbsp;g<br>2 cuillères<br>Tubes Prime Dental Ad-Sil Light Body&nbsp;: 2&nbsp;x&nbsp;25&nbsp;ml<br><br>1 base de 25&nbsp;ml (35&nbsp;g)<br>1 catalyseur de 25&nbsp;ml (35&nbsp;g)<br>Cartouches Prime Dental Ad-Sil Light Body&nbsp;: 2&nbsp;x&nbsp;50&nbsp;ml<br><br>2 cartouches de 50&nbsp;ml</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67f99c59ac200f2ce10ad092"
+      ],
+      "collectionsKeys": [
+        "pack-silicone-type-a"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67f98d2aac200f2ce10ad089",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 146,
+        "maxPrice": 220
+      },
+      "sideAdditionalAttributes": {
+        "mark": "prime-dental-products-pvt-ltd"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1744407850331,
+      "updated_at": 1765241021091,
+      "id": "67f98d2aac200f2ce10ad08a",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "fbge.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744411737366__11282__fbge_webp",
+          "size": 39068,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744411737588__20620__PREVIEW__fbge.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744411737637,
+          "updated_at": 1744411737637,
+          "id": "67f99c59ac200f2ce10ad092"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Ad Sil Acura Soft Putty & Light Body - Prime Dental ",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 146,
+        "shipping": {},
+        "key": "",
+        "imageId": "67f99c59ac200f2ce10ad092",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1744407850329,
+        "updated_at": 1765241021088,
+        "id": "67f98d2aac200f2ce10ad089",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "fbge.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744411737366__11282__fbge_webp",
+          "size": 39068,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744411737588__20620__PREVIEW__fbge.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744411737637,
+          "updated_at": 1744411737637,
+          "id": "67f99c59ac200f2ce10ad092"
+        },
+        "formattedPrice": "146DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pack-silicone-type-a",
+          "name": "Pack silicone type A",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c2ae94d9e8083258156",
+          "created_at": 1683131461020,
+          "updated_at": 1747526717801,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4511171505cf200757",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "silicone-type-a-par-addition",
+            "name": "silicone type A par addition",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 8,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131434335,
+            "updated_at": 1747526717741,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2ae94d9e8083258156",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:30:34"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:31:01"
+        }
+      ],
+      "price": "146DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67f98d2aac200f2ce10ad08a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:41",
+      "formatted_created_at": "2025-04-11 21:44:10"
+    },
+    {
+      "version": "1.0.0",
+      "title": "KIT SILIC.ONE - SILICONE PAR ADDITION - FGM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 230,
+      "description": "<p><strong>Description:</strong></p><p>Matériau d’empreinte en silicone par addition.</p><p><strong>Avantages:</strong></p><p>– Précision<br>– Stabilité dimensionnelle<br>– Praticité<br>– Excellente hydrophilie<br>– Excellent temps de travail<br>– Résistance élevée à la rupture<br>– Couleurs vives : meilleure visibilité</p><p><strong>Recommandations:</strong></p><p>La gamme de produits SILIC-ONE est indiquée pour les techniques d’empreinte dentaire, notamment pour :</p><p>Silic-one Putty Soft : Empreinte primaire d’implants, de composants prothétiques, de restaurations indirectes, de prothèses dentaires, d’arcades édentées, de prothèses partielles amovibles, de facettes et de couronnes sur dents ;</p><p>Silic-one Heavy Body et Light Body : indiqués pour reproduire des détails plus fins lors du moulage d’implants, de composants prothétiques, de restaurations indirectes, de prothèses dentaires, d’arcades édentées, de prothèses partielles amovibles, de facettes et de couronnes sur les dents. Ils peuvent également être utilisés pour effectuer le rebasage de prothèses complètes ;</p><p>Silic-one Clear Body : Indiqué pour la fabrication de guides en silicone incolore pour la technique de placage avec des composites injectables ;</p><p>Enregistrement de l’occlusion Silic-one : indiqué pour réaliser un enregistrement occlusal avec précision.</p><p><strong>Emballage:</strong></p><p><span style=\"color: #1A237E\"><strong>1 putty soft base 400gr<br>1 putty soft catalyseur 400gr<br>2 x light body 50gr<br>12 embouts de melange<br>12 embouts intra-oraux<br>2 cuilleres de mesure</strong></span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67f95f3aac200f2ce10acf28"
+      ],
+      "collectionsKeys": [
+        "pack-silicone-type-a"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67f95dc3ac200f2ce10acf1a",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 230,
+        "maxPrice": 230
+      },
+      "sideAdditionalAttributes": {
+        "mark": "fgm"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1744395715124,
+      "updated_at": 1765241016319,
+      "id": "67f95dc3ac200f2ce10acf1b",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "kits-silic-one.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744396088886__95789__kits_silic_one_png",
+          "size": 341222,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744396090331__75931__PREVIEW__kits-silic-one.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744396090369,
+          "updated_at": 1744396090369,
+          "id": "67f95f3aac200f2ce10acf28"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "KIT SILIC.ONE - SILICONE PAR ADDITION - FGM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 230,
+        "shipping": {},
+        "key": "",
+        "imageId": "67f95f3aac200f2ce10acf28",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1744395715118,
+        "updated_at": 1765241016317,
+        "id": "67f95dc3ac200f2ce10acf1a",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "kits-silic-one.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744396088886__95789__kits_silic_one_png",
+          "size": 341222,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744396090331__75931__PREVIEW__kits-silic-one.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744396090369,
+          "updated_at": 1744396090369,
+          "id": "67f95f3aac200f2ce10acf28"
+        },
+        "formattedPrice": "230DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pack-silicone-type-a",
+          "name": "Pack silicone type A",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c2ae94d9e8083258156",
+          "created_at": 1683131461020,
+          "updated_at": 1747526717801,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4511171505cf200757",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "silicone-type-a-par-addition",
+            "name": "silicone type A par addition",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 8,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131434335,
+            "updated_at": 1747526717741,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2ae94d9e8083258156",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:30:34"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:31:01"
+        }
+      ],
+      "price": "230DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67f95dc3ac200f2ce10acf1b-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:36",
+      "formatted_created_at": "2025-04-11 18:21:55"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:48:12.561925"
+}

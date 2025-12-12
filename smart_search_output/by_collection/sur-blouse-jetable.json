@@ -1,0 +1,1106 @@
+{
+  "collection": {
+    "key": "sur-blouse-jetable",
+    "count": 4,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "sur-blouse-jetable",
+      "name": "Sur blouse jetable",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 1,
+      "parentId": "64528bd6e94d9e80832580df",
+      "created_at": 1683131447928,
+      "updated_at": 1747527002757,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c3711171505cf200746",
+      "parent": {
+        "name": "Sur blouse",
+        "key": "sur-blouse"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:02",
+      "formatted_created_at": "2023-05-03 16:30:47"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=sur-blouse-jetable&tags_filters="
+  },
+  "products_count": 4,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "blouse visiteur jetable",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 3,
+      "description": "<p>Blouse visiteur PROPRE</p><p>matiere : polypropylene</p><p>grammage : 25g/m2</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655a9cade9f0004075aff4cb"
+      ],
+      "collectionsKeys": [
+        "sur-blouse-jetable"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655a9c92e9f0004075aff4c9",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 3,
+        "maxPrice": 4
+      },
+      "sideAdditionalAttributes": {
+        "mark": "lm-medical"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700437139003,
+      "updated_at": 1765239573850,
+      "id": "655a9c93e9f0004075aff4ca",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "blouse-visiteur-hospitalier-jetable.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700437164954__51553__blouse_visiteur_hospitalier_jetable_jpg",
+          "size": 50839,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700437165176__77982__PREVIEW__blouse-visiteur-hospitalier-jetable.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700437165214,
+          "updated_at": 1700437165214,
+          "id": "655a9cade9f0004075aff4cb",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "blouse visiteur jetable",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 3,
+        "shipping": {},
+        "key": "",
+        "imageId": "655a9cade9f0004075aff4cb",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700437138990,
+        "updated_at": 1765239573848,
+        "id": "655a9c92e9f0004075aff4c9",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "blouse-visiteur-hospitalier-jetable.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700437164954__51553__blouse_visiteur_hospitalier_jetable_jpg",
+          "size": 50839,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700437165176__77982__PREVIEW__blouse-visiteur-hospitalier-jetable.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700437165214,
+          "updated_at": 1700437165214,
+          "id": "655a9cade9f0004075aff4cb",
+          "hidden": false
+        },
+        "formattedPrice": "3DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "sur-blouse-jetable",
+          "name": "Sur blouse jetable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bd6e94d9e80832580df",
+          "created_at": 1683131447928,
+          "updated_at": 1747527002757,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3711171505cf200746",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "sur-blouse",
+            "name": "Sur blouse",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 24,
+            "parentId": "64528b89e94d9e8083258039",
+            "created_at": 1683131350026,
+            "updated_at": 1747527002386,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bd6e94d9e80832580df",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "usage-unique",
+              "name": "Usage unique",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 18,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131273765,
+              "updated_at": 1747526948258,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b89e94d9e8083258039",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:09:08",
+              "formatted_created_at": "2023-05-03 16:27:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:02",
+            "formatted_created_at": "2023-05-03 16:29:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:02",
+          "formatted_created_at": "2023-05-03 16:30:47"
+        }
+      ],
+      "price": "3DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655a9c93e9f0004075aff4ca-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:33",
+      "formatted_created_at": "2023-11-19 23:38:59"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Blouse de protection MEDECIN",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 6.9,
+      "description": "<p>*Matière : Smms </p><p>*Grammage : 28g/m² </p><p>*Usage unique </p><p>*Imperméable aux liquides </p><p>*Hydrophobe </p><p>*Tissu ultra respirant </p><p>*souple et ne gêne pas les mouvements durant les procédures de travail, assurant un confort optimal</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65480ff8d5e0d8bebf19532e"
+      ],
+      "collectionsKeys": [
+        "casaque",
+        "sur-blouse-jetable"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65480d47d5e0d8bebf19532c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 6.9,
+        "maxPrice": 8.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "lm-medical"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1699220807147,
+      "updated_at": 1765239447185,
+      "id": "65480d47d5e0d8bebf19532d",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Gown-X-LG-Sterile-W-Towel-20-Cs__Image2_954511.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699221495608__86520__gown_x_lg_sterile_w_towel_20_cs__image2_954511_jpg",
+          "size": 279236,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699221496170__25157__PREVIEW__Gown-X-LG-Sterile-W-Towel-20-Cs__Image2_954511.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699221496235,
+          "updated_at": 1699221496235,
+          "id": "65480ff8d5e0d8bebf19532e",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Blouse de protection MEDECIN",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 6.9,
+        "shipping": {},
+        "key": "",
+        "imageId": "65480ff8d5e0d8bebf19532e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1699220807145,
+        "updated_at": 1765239447182,
+        "id": "65480d47d5e0d8bebf19532c",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Gown-X-LG-Sterile-W-Towel-20-Cs__Image2_954511.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699221495608__86520__gown_x_lg_sterile_w_towel_20_cs__image2_954511_jpg",
+          "size": 279236,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699221496170__25157__PREVIEW__Gown-X-LG-Sterile-W-Towel-20-Cs__Image2_954511.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699221496235,
+          "updated_at": 1699221496235,
+          "id": "65480ff8d5e0d8bebf19532e",
+          "hidden": false
+        },
+        "formattedPrice": "7DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "casaque",
+          "name": "Casaque",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b8711171505cf2005fd",
+          "created_at": 1683131286554,
+          "updated_at": 1747526660483,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b9611171505cf200627",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "vetements-medicaux",
+            "name": "vêtements médicaux",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 5,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271393,
+            "updated_at": 1747526655214,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8711171505cf2005fd",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:15",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:20",
+          "formatted_created_at": "2023-05-03 16:28:06"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "sur-blouse-jetable",
+          "name": "Sur blouse jetable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bd6e94d9e80832580df",
+          "created_at": 1683131447928,
+          "updated_at": 1747527002757,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3711171505cf200746",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "sur-blouse",
+            "name": "Sur blouse",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 24,
+            "parentId": "64528b89e94d9e8083258039",
+            "created_at": 1683131350026,
+            "updated_at": 1747527002386,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bd6e94d9e80832580df",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "usage-unique",
+              "name": "Usage unique",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 18,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131273765,
+              "updated_at": 1747526948258,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b89e94d9e8083258039",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:09:08",
+              "formatted_created_at": "2023-05-03 16:27:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:02",
+            "formatted_created_at": "2023-05-03 16:29:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:02",
+          "formatted_created_at": "2023-05-03 16:30:47"
+        }
+      ],
+      "price": "7DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65480d47d5e0d8bebf19532d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:17:27",
+      "formatted_created_at": "2023-11-05 21:46:47"
+    },
+    {
+      "version": "1.0.0",
+      "title": "KIT CASAQUE CHIRURGICALE STERILE - LM MEDICAL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 11,
+      "description": "<p>Kit casaque chirurgicale stérile</p><p>contenance :</p><p>1 casaque chirugicale simple sterile</p><p>2 serviettes absorbantes</p><p>1 champ de collecte 50*60cm</p><p></p><p>SP : SPUNBOND ; matière non tissée ou copolymère non tissé P : polypropylène Résumé : la matière utilisée est deux couches d’un copolymère en polypropylène non tissé d’une densité de 56 g / m2 qui est impériale et non absorbant</p><p>CARACTERISTIQUES : SMMS : 2 SPUNNBOND EN POLYPROPYLENE AVEC DEUX COUCHES EN MELTBOWN</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64551af1524c69f6f124f57b"
+      ],
+      "collectionsKeys": [
+        "sur-blouse-jetable"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64551af1524c69f6f124f57c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 11,
+        "maxPrice": 11
+      },
+      "sideAdditionalAttributes": {
+        "mark": "lm-medical"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683299057440,
+      "updated_at": 1765238908995,
+      "id": "64551af1524c69f6f124f57d",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "casaque-surblouse-medical-non-tisse-bleu-min (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299057324__21050__casaque_surblouse_medical_non_tisse_bleu_min__1__jpg",
+          "size": 43503,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299057386__77944__PREVIEW__casaque-surblouse-medical-non-tisse-bleu-min (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683299057416,
+          "updated_at": 1683299057416,
+          "id": "64551af1524c69f6f124f57b",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "KIT CASAQUE CHIRURGICALE STERILE - LM MEDICAL",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 11,
+        "shipping": {},
+        "key": "",
+        "imageId": "64551af1524c69f6f124f57b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683299057440,
+        "updated_at": 1765238908992,
+        "id": "64551af1524c69f6f124f57c",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "casaque-surblouse-medical-non-tisse-bleu-min (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299057324__21050__casaque_surblouse_medical_non_tisse_bleu_min__1__jpg",
+          "size": 43503,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299057386__77944__PREVIEW__casaque-surblouse-medical-non-tisse-bleu-min (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683299057416,
+          "updated_at": 1683299057416,
+          "id": "64551af1524c69f6f124f57b",
+          "hidden": false
+        },
+        "formattedPrice": "11DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "sur-blouse-jetable",
+          "name": "Sur blouse jetable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bd6e94d9e80832580df",
+          "created_at": 1683131447928,
+          "updated_at": 1747527002757,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3711171505cf200746",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "sur-blouse",
+            "name": "Sur blouse",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 24,
+            "parentId": "64528b89e94d9e8083258039",
+            "created_at": 1683131350026,
+            "updated_at": 1747527002386,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bd6e94d9e80832580df",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "usage-unique",
+              "name": "Usage unique",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 18,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131273765,
+              "updated_at": 1747526948258,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b89e94d9e8083258039",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:09:08",
+              "formatted_created_at": "2023-05-03 16:27:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:02",
+            "formatted_created_at": "2023-05-03 16:29:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:02",
+          "formatted_created_at": "2023-05-03 16:30:47"
+        }
+      ],
+      "price": "11DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64551af1524c69f6f124f57d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:08:28",
+      "formatted_created_at": "2023-05-05 15:04:17"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Surblouses Jetables ( 10 pcs )",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 35,
+      "description": "<p>COULEURS DISPONIBLES: BLANC, BLEU</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65d0bb9902f2a9d15aec340a"
+      ],
+      "collectionsKeys": [
+        "sur-blouse-jetable"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65d0bb6002f2a9d15aec3408",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 35,
+        "maxPrice": 35
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708178272861,
+      "updated_at": 1765239921030,
+      "id": "65d0bb6002f2a9d15aec3409",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-a386813b-e2f5-4302-b428-653c95c5179b.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708178329378__31067__pimage_a386813b_e2f5_4302_b428_653c95c5179b_jpg",
+          "size": 26272,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708178329572__44190__PREVIEW__pImage-a386813b-e2f5-4302-b428-653c95c5179b.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708178329608,
+          "updated_at": 1708178329608,
+          "id": "65d0bb9902f2a9d15aec340a",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Surblouses Jetables ( 10 pcs )",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 35,
+        "shipping": {},
+        "key": "",
+        "imageId": "65d0bb9902f2a9d15aec340a",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708178272859,
+        "updated_at": 1765239921027,
+        "id": "65d0bb6002f2a9d15aec3408",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-a386813b-e2f5-4302-b428-653c95c5179b.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708178329378__31067__pimage_a386813b_e2f5_4302_b428_653c95c5179b_jpg",
+          "size": 26272,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708178329572__44190__PREVIEW__pImage-a386813b-e2f5-4302-b428-653c95c5179b.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708178329608,
+          "updated_at": 1708178329608,
+          "id": "65d0bb9902f2a9d15aec340a",
+          "hidden": false
+        },
+        "formattedPrice": "35DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "sur-blouse-jetable",
+          "name": "Sur blouse jetable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bd6e94d9e80832580df",
+          "created_at": 1683131447928,
+          "updated_at": 1747527002757,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3711171505cf200746",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "sur-blouse",
+            "name": "Sur blouse",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 24,
+            "parentId": "64528b89e94d9e8083258039",
+            "created_at": 1683131350026,
+            "updated_at": 1747527002386,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bd6e94d9e80832580df",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "usage-unique",
+              "name": "Usage unique",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 18,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131273765,
+              "updated_at": 1747526948258,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b89e94d9e8083258039",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:09:08",
+              "formatted_created_at": "2023-05-03 16:27:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:02",
+            "formatted_created_at": "2023-05-03 16:29:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:02",
+          "formatted_created_at": "2023-05-03 16:30:47"
+        }
+      ],
+      "price": "35DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65d0bb6002f2a9d15aec3409-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:21",
+      "formatted_created_at": "2024-02-17 13:57:52"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:30:40.530367"
+}

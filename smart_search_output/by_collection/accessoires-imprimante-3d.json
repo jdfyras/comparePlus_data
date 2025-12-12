@@ -1,0 +1,2283 @@
+{
+  "collection": {
+    "key": "accessoires-imprimante-3d",
+    "count": 11,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "accessoires-imprimante-3d",
+      "name": "Accessoires Imprimante 3d",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 1,
+      "parentId": "64528b8a11171505cf200605",
+      "created_at": 1717537603520,
+      "updated_at": 1747527009474,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "665f8b43a174b1f51e782429",
+      "parent": {
+        "name": "équipement labo",
+        "key": "equipement-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:09",
+      "formatted_created_at": "2024-06-04 21:46:43"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=accessoires-imprimante-3d&tags_filters="
+  },
+  "products_count": 11,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Cuve de Résine pour Photon Mono M5s - Anycubic",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 267.5,
+      "description": "<p>Tank For Anycubic Photon Mono M5s</p><table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p><strong>Poids</strong></p><p><span style=\"color: rgb(25, 25, 25)\">1709g</span></p></th><th colspan=\"1\" rowspan=\"1\"><p><strong>Dimensions de l'emballage</strong></p><p><span style=\"color: rgb(25, 25, 25)\">320*220*74mm</span></p></th></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "681d1fc8c33492342207fe0d",
+        "681d1feac33492342207fe10"
+      ],
+      "collectionsKeys": [
+        "accessoires-imprimante-3d"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "681d1f17c33492342207fe08",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 267.5,
+        "maxPrice": 267.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "anycubic"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1746738967749,
+      "updated_at": 1765241181885,
+      "id": "681d1f17c33492342207fe09",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "tank-for-anycubic-photon-mono-m5s.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746739144538__40181__tank_for_anycubic_photon_mono_m5s_jpg",
+          "size": 29604,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746739144646__73903__PREVIEW__tank-for-anycubic-photon-mono-m5s.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746739144676,
+          "updated_at": 1746739144676,
+          "id": "681d1fc8c33492342207fe0d"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "S020148-1.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746739178168__9897__s020148_1_webp",
+          "size": 7462,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746739178307__36553__PREVIEW__S020148-1.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746739178402,
+          "updated_at": 1746739178402,
+          "id": "681d1feac33492342207fe10"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Cuve de Résine pour Photon Mono M5s - Anycubic",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 267.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "681d1fc8c33492342207fe0d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1746738967748,
+        "updated_at": 1765241181882,
+        "id": "681d1f17c33492342207fe08",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "tank-for-anycubic-photon-mono-m5s.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746739144538__40181__tank_for_anycubic_photon_mono_m5s_jpg",
+          "size": 29604,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746739144646__73903__PREVIEW__tank-for-anycubic-photon-mono-m5s.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746739144676,
+          "updated_at": 1746739144676,
+          "id": "681d1fc8c33492342207fe0d"
+        },
+        "formattedPrice": "268DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "accessoires-imprimante-3d",
+          "name": "Accessoires Imprimante 3d",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1717537603520,
+          "updated_at": 1747527009474,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "665f8b43a174b1f51e782429",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:09",
+          "formatted_created_at": "2024-06-04 21:46:43"
+        }
+      ],
+      "price": "268DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/681d1f17c33492342207fe09-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:21",
+      "formatted_created_at": "2025-05-08 21:16:07"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Écran LCD pour la Série Photon Mono 2 - ANYCUBIC",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 280,
+      "description": "<p><strong>Écran LCD pour la Série Photon</strong></p><p><span style=\"color: rgb(25, 25, 25)\">COMPATIBILITÉ: <strong>Photon Mono 2</strong></span></p><table style=\"min-width: 150px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Photon Mono 2</p></td><td colspan=\"1\" rowspan=\"1\"><p>473g</p></td><td colspan=\"1\" rowspan=\"1\"><p>6.6 pouces</p></td><td colspan=\"1\" rowspan=\"1\"><p>280*230*53mm</p></td><td colspan=\"1\" rowspan=\"1\"><p>4K+ (4,096*2,560 px)</p></td><td colspan=\"1\" rowspan=\"1\"><p>Écran LCD (sans film anti-rayures)*1 + Film anti-rayures*1 + Autocollant d'ombrage</p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "681fbcc3c334923422083594"
+      ],
+      "collectionsKeys": [
+        "accessoires-imprimante-3d"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "681fbbabc33492342208358f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 280,
+        "maxPrice": 280
+      },
+      "sideAdditionalAttributes": {
+        "mark": "anycubic"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1746910123079,
+      "updated_at": 1765241188370,
+      "id": "681fbbabc334923422083590",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "S020135_2_f460af98-c11f-4548-ac1b-a353dbd2d6e9.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746910403224__87223__s020135_2_f460af98_c11f_4548_ac1b_a353dbd2d6e9_webp",
+          "size": 16604,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746910403402__50314__PREVIEW__S020135_2_f460af98-c11f-4548-ac1b-a353dbd2d6e9.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746910403471,
+          "updated_at": 1746910403471,
+          "id": "681fbcc3c334923422083594"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Écran LCD pour la Série Photon Mono 2 - ANYCUBIC",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 280,
+        "shipping": {},
+        "key": "",
+        "imageId": "681fbcc3c334923422083594",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1746910123077,
+        "updated_at": 1765241188367,
+        "id": "681fbbabc33492342208358f",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "S020135_2_f460af98-c11f-4548-ac1b-a353dbd2d6e9.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746910403224__87223__s020135_2_f460af98_c11f_4548_ac1b_a353dbd2d6e9_webp",
+          "size": 16604,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746910403402__50314__PREVIEW__S020135_2_f460af98-c11f-4548-ac1b-a353dbd2d6e9.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746910403471,
+          "updated_at": 1746910403471,
+          "id": "681fbcc3c334923422083594"
+        },
+        "formattedPrice": "280DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "accessoires-imprimante-3d",
+          "name": "Accessoires Imprimante 3d",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1717537603520,
+          "updated_at": 1747527009474,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "665f8b43a174b1f51e782429",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:09",
+          "formatted_created_at": "2024-06-04 21:46:43"
+        }
+      ],
+      "price": "280DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/681fbbabc334923422083590-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:28",
+      "formatted_created_at": "2025-05-10 20:48:43"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Film de Sortie pour Photon Mono M5s - ANYCUBIC",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 450,
+      "description": "<p>Film de Sortie pour Photon Mono M5s</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "681d3637c33492342207fe8c",
+        "681d3649c33492342207fe8d",
+        "681d365cc33492342207fe8e"
+      ],
+      "collectionsKeys": [
+        "accessoires-imprimante-3d"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "681d34b5c33492342207fe7f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 450,
+        "maxPrice": 450
+      },
+      "sideAdditionalAttributes": {
+        "mark": "anycubic"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1746744501723,
+      "updated_at": 1765241182315,
+      "id": "681d34b5c33492342207fe80",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "film-for-anycubic-photon-mono-m5s.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746744887246__72407__film_for_anycubic_photon_mono_m5s_jpg",
+          "size": 69376,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746744887499__61600__PREVIEW__film-for-anycubic-photon-mono-m5s.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746744887550,
+          "updated_at": 1746744887550,
+          "id": "681d3637c33492342207fe8c"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "film-for-anycubic-photon-mono-m5s (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746744905082__87694__film_for_anycubic_photon_mono_m5s__1__jpg",
+          "size": 49458,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746744905245__72802__PREVIEW__film-for-anycubic-photon-mono-m5s (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746744905296,
+          "updated_at": 1746744905296,
+          "id": "681d3649c33492342207fe8d"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "film-for-anycubic-photon-mono-m5s (2).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746744923987__76874__film_for_anycubic_photon_mono_m5s__2__jpg",
+          "size": 46352,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746744924187__29578__PREVIEW__film-for-anycubic-photon-mono-m5s (2).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746744924356,
+          "updated_at": 1746744924356,
+          "id": "681d365cc33492342207fe8e"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Film de Sortie pour Photon Mono M5s - ANYCUBIC",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 450,
+        "shipping": {},
+        "key": "",
+        "imageId": "681d3637c33492342207fe8c",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1746744501721,
+        "updated_at": 1765241182312,
+        "id": "681d34b5c33492342207fe7f",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "film-for-anycubic-photon-mono-m5s.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746744887246__72407__film_for_anycubic_photon_mono_m5s_jpg",
+          "size": 69376,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746744887499__61600__PREVIEW__film-for-anycubic-photon-mono-m5s.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746744887550,
+          "updated_at": 1746744887550,
+          "id": "681d3637c33492342207fe8c"
+        },
+        "formattedPrice": "450DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "accessoires-imprimante-3d",
+          "name": "Accessoires Imprimante 3d",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1717537603520,
+          "updated_at": 1747527009474,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "665f8b43a174b1f51e782429",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:09",
+          "formatted_created_at": "2024-06-04 21:46:43"
+        }
+      ],
+      "price": "450DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/681d34b5c33492342207fe80-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:22",
+      "formatted_created_at": "2025-05-08 22:48:21"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Anycubic Wash & Cure 2.0",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 800,
+      "description": "<p>Caractéristiques techniques</p><p>● Propriétés de la machine : Nettoyage et Cure</p><p>● Méthode de contrôle : tube numérique, indicateur LED, bouton de commande</p><p>● Puissance nominale : 25W</p><p>● Tension d'entrée : AC110/220 V 50/60 Hz</p><p>● Lumières UV : 405 nm</p><p>● Sélection du temps : 1-60 min</p><p>● Taille de la machine : 225 mm (L) <em> 235 mm (L) </em> 365 mm (H)</p><p>● Taille de Nettoyage : 120 mm (L) <em> 74 mm (L) </em> 165 mm (H)</p><p>● Taille de Durcissement : 140 mm (D) * 165 mm (H)</p><p>● Poids : 3.7kg</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67c723a4a949092942e496db"
+      ],
+      "collectionsKeys": [
+        "accessoires-imprimante-3d"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67c722c7a949092942e496d8",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 800,
+        "maxPrice": 800
+      },
+      "sideAdditionalAttributes": {
+        "mark": "anycubic"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1741103815678,
+      "updated_at": 1765240838086,
+      "id": "67c722c7a949092942e496d9",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "anycubic-wash-cure-machine-20.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741104035731__30606__anycubic_wash_cure_machine_20_jpg",
+          "size": 34977,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741104036125__34704__PREVIEW__anycubic-wash-cure-machine-20.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741104036350,
+          "updated_at": 1741104036350,
+          "id": "67c723a4a949092942e496db"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Anycubic Wash & Cure 2.0",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 800,
+        "shipping": {},
+        "key": "",
+        "imageId": "67c723a4a949092942e496db",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1741103815665,
+        "updated_at": 1765240838082,
+        "id": "67c722c7a949092942e496d8",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "anycubic-wash-cure-machine-20.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741104035731__30606__anycubic_wash_cure_machine_20_jpg",
+          "size": 34977,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741104036125__34704__PREVIEW__anycubic-wash-cure-machine-20.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741104036350,
+          "updated_at": 1741104036350,
+          "id": "67c723a4a949092942e496db"
+        },
+        "formattedPrice": "800DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "accessoires-imprimante-3d",
+          "name": "Accessoires Imprimante 3d",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1717537603520,
+          "updated_at": 1747527009474,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "665f8b43a174b1f51e782429",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:09",
+          "formatted_created_at": "2024-06-04 21:46:43"
+        }
+      ],
+      "price": "800DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67c722c7a949092942e496d9-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:40:38",
+      "formatted_created_at": "2025-03-04 15:56:55"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Écran LCD pour la Série Photon Mono M5s Pro - ANYCUBIC",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1030,
+      "description": "<p><strong>Écran LCD pour la Série Photon</strong></p><p><span style=\"color: rgb(25, 25, 25)\">COMPATIBILITÉ: <strong>Photon Mono M5s Pro</strong></span></p><table style=\"min-width: 150px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Photon Mono M5s Pro</p></td><td colspan=\"1\" rowspan=\"1\"><p>610g</p></td><td colspan=\"1\" rowspan=\"1\"><p>10,1 pouces</p></td><td colspan=\"1\" rowspan=\"1\"><p>336*247*75mm</p></td><td colspan=\"1\" rowspan=\"1\"><p>14K (13,312*5,120 px)</p></td><td colspan=\"1\" rowspan=\"1\"><p>Écran LCD (sans film anti-rayures)*1 + Ensemble de films anti-rayures*1 + Papier de nivellement*1 + Autocollant d'ombrage + Clé *1 + Ruban adhésif double face</p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67c7296aa949092942e496e1",
+        "67c7297ba949092942e496e2"
+      ],
+      "collectionsKeys": [
+        "accessoires-imprimante-3d"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67c7283da949092942e496de",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1030,
+        "maxPrice": 1030
+      },
+      "sideAdditionalAttributes": {
+        "mark": "anycubic"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1741105213204,
+      "updated_at": 1765240838522,
+      "id": "67c7283da949092942e496df",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "S020219-2.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741105513840__59550__s020219_2_webp",
+          "size": 7790,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741105513962__2553__PREVIEW__S020219-2.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741105514000,
+          "updated_at": 1741105514000,
+          "id": "67c7296aa949092942e496e1"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Anycubic_Photon_Mono_M5s_Pro_d535cbe9-0806-4009-8a92-834c7b09d693.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741105530764__38445__anycubic_photon_mono_m5s_pro_d535cbe9_0806_4009_8a92_834c7b09d693_webp",
+          "size": 40242,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741105530920__93887__PREVIEW__Anycubic_Photon_Mono_M5s_Pro_d535cbe9-0806-4009-8a92-834c7b09d693.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741105531035,
+          "updated_at": 1741105531035,
+          "id": "67c7297ba949092942e496e2"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Écran LCD pour la Série Photon Mono M5s Pro - ANYCUBIC",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1030,
+        "shipping": {},
+        "key": "",
+        "imageId": "67c7296aa949092942e496e1",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1741105213203,
+        "updated_at": 1765240838519,
+        "id": "67c7283da949092942e496de",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "S020219-2.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741105513840__59550__s020219_2_webp",
+          "size": 7790,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741105513962__2553__PREVIEW__S020219-2.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741105514000,
+          "updated_at": 1741105514000,
+          "id": "67c7296aa949092942e496e1"
+        },
+        "formattedPrice": "1 030DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "accessoires-imprimante-3d",
+          "name": "Accessoires Imprimante 3d",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1717537603520,
+          "updated_at": 1747527009474,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "665f8b43a174b1f51e782429",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:09",
+          "formatted_created_at": "2024-06-04 21:46:43"
+        }
+      ],
+      "price": "1 030DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67c7283da949092942e496df-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:40:38",
+      "formatted_created_at": "2025-03-04 16:20:13"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Écran LCD pour la Série Photon Mono M7 Pro - ANYCUBIC",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1100,
+      "description": "<p><strong>Écran LCD pour la Série Photon</strong></p><p><span style=\"color: rgb(25, 25, 25)\">COMPATIBILITÉ: <strong>Photon Mono M7 Pro/ Photon Mono M7</strong></span></p><table style=\"min-width: 150px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Photon Mono M7 Pro</p></td><td colspan=\"1\" rowspan=\"1\"><p>612g</p></td><td colspan=\"1\" rowspan=\"1\"><p>10.1 pouces</p></td><td colspan=\"1\" rowspan=\"1\"><p>332*248*75mm</p></td><td colspan=\"1\" rowspan=\"1\"><p>14K (13,320*5,120 px)</p></td><td colspan=\"1\" rowspan=\"1\"><p>Écran LCD (sans film anti-rayures) <em> 1 + Ensemble de films anti-rayures </em> 1 + Papier de nivellement <em> 1 + Autocollant d'ombrage + Clé </em> 2 + Ruban adhésif double face</p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "681fbef8c334923422083599"
+      ],
+      "collectionsKeys": [
+        "accessoires-imprimante-3d"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "681fbe02c334923422083596",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1100,
+        "maxPrice": 1100
+      },
+      "sideAdditionalAttributes": {
+        "mark": "anycubic"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1746910722754,
+      "updated_at": 1765241188803,
+      "id": "681fbe02c334923422083597",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "S020227-1.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746910968011__83669__s020227_1_webp",
+          "size": 14444,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746910968149__99246__PREVIEW__S020227-1.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746910968189,
+          "updated_at": 1746910968189,
+          "id": "681fbef8c334923422083599"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Écran LCD pour la Série Photon Mono M7 Pro - ANYCUBIC",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1100,
+        "shipping": {},
+        "key": "",
+        "imageId": "681fbef8c334923422083599",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1746910722752,
+        "updated_at": 1765241188799,
+        "id": "681fbe02c334923422083596",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "S020227-1.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746910968011__83669__s020227_1_webp",
+          "size": 14444,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746910968149__99246__PREVIEW__S020227-1.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746910968189,
+          "updated_at": 1746910968189,
+          "id": "681fbef8c334923422083599"
+        },
+        "formattedPrice": "1 100DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "accessoires-imprimante-3d",
+          "name": "Accessoires Imprimante 3d",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1717537603520,
+          "updated_at": 1747527009474,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "665f8b43a174b1f51e782429",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:09",
+          "formatted_created_at": "2024-06-04 21:46:43"
+        }
+      ],
+      "price": "1 100DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/681fbe02c334923422083597-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:28",
+      "formatted_created_at": "2025-05-10 20:58:42"
+    },
+    {
+      "version": "1.0.0",
+      "title": "WASH & CURE - CREALITY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1500,
+      "description": "<ul><li><p>PRODUCT DIMENSIONS : 325*303*436 mm</p></li><li><p>PACKAGE DIMENSIONS : 378*346*507 mm</p></li><li><p>NET WEIGHT DIMENSIONS : 5.4 kg&nbsp;</p></li><li><p>GROSS WEIGHT&nbsp; : 7.5 kg</p></li><li><p>WASH VOLUME : 210*160*200 mm (6.72L)</p></li><li><p>CURE VOLUME : 215*165*300 mm (10.64L)</p></li><li><p>UV WAVELENGTH&nbsp; : 405 mm</p></li><li><p>UV LED : 18 UV LEDs</p></li><li><p>TIME SETTING&nbsp; : 5-30 min</p></li><li><p>SPEED MODES : FAST / NORMAL</p></li><li><p>CONTROL MODE : physical buttons</p></li><li><p>ENCLOSURE : Fully Enclosed&nbsp;</p></li><li><p>CONTAINER MATERIAL : PP</p></li><li><p>BASKET MATERIAL : STAINLESS STEEL</p></li><li><p>INPUT VOLTAGE : 100V-240V</p></li><li><p>OUTPUT VOLTAGE : DC 24 V</p></li><li><p>RATED POWER : 60 W</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e2e7cf578468c75f6b7d60",
+        "67e2e7e1578468c75f6b7d61"
+      ],
+      "collectionsKeys": [
+        "accessoires-imprimante-3d"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e2e703578468c75f6b7d5d",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1500,
+        "maxPrice": 1500
+      },
+      "sideAdditionalAttributes": {
+        "mark": "creality"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742923523205,
+      "updated_at": 1765240930796,
+      "id": "67e2e703578468c75f6b7d5e",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "wash-cure-creality.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742923727074__22895__wash_cure_creality_jpg",
+          "size": 13987,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742923727247__25700__PREVIEW__wash-cure-creality.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742923727348,
+          "updated_at": 1742923727348,
+          "id": "67e2e7cf578468c75f6b7d60"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "wash-cure-creality (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742923745444__28217__wash_cure_creality__1__jpg",
+          "size": 70112,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742923745656__42756__PREVIEW__wash-cure-creality (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742923745696,
+          "updated_at": 1742923745696,
+          "id": "67e2e7e1578468c75f6b7d61"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "WASH & CURE - CREALITY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1500,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e2e7cf578468c75f6b7d60",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742923523203,
+        "updated_at": 1765240930794,
+        "id": "67e2e703578468c75f6b7d5d",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "wash-cure-creality.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742923727074__22895__wash_cure_creality_jpg",
+          "size": 13987,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742923727247__25700__PREVIEW__wash-cure-creality.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742923727348,
+          "updated_at": 1742923727348,
+          "id": "67e2e7cf578468c75f6b7d60"
+        },
+        "formattedPrice": "1 500DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "accessoires-imprimante-3d",
+          "name": "Accessoires Imprimante 3d",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1717537603520,
+          "updated_at": 1747527009474,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "665f8b43a174b1f51e782429",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:09",
+          "formatted_created_at": "2024-06-04 21:46:43"
+        }
+      ],
+      "price": "1 500DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e2e703578468c75f6b7d5e-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:10",
+      "formatted_created_at": "2025-03-25 17:25:23"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Form Wash - formlabs",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 2500,
+      "description": "<p><span style=\"color: rgb(102, 102, 102)\">La Form Wash de Formlabs est une machine qui permet de réaliser le nettoyage de vos pièces après impression. La Form Wash simplifie le processus de nettoyage des impressions réalisées sur la Form 2.</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6802b8e998e58d214b09c3f3"
+      ],
+      "collectionsKeys": [
+        "accessoires-imprimante-3d"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6802b88f98e58d214b09c3f0",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 2500,
+        "maxPrice": 2500
+      },
+      "sideAdditionalAttributes": {
+        "mark": "formlabs"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745008783778,
+      "updated_at": 1765241074853,
+      "id": "6802b88f98e58d214b09c3f1",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "imprimante-form-wash.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745008873099__85830__imprimante_form_wash_jpg",
+          "size": 42985,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745008873857__17711__PREVIEW__imprimante-form-wash.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745008873993,
+          "updated_at": 1745008873993,
+          "id": "6802b8e998e58d214b09c3f3"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Form Wash - formlabs",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 2500,
+        "shipping": {},
+        "key": "",
+        "imageId": "6802b8e998e58d214b09c3f3",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745008783776,
+        "updated_at": 1765241074850,
+        "id": "6802b88f98e58d214b09c3f0",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "imprimante-form-wash.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745008873099__85830__imprimante_form_wash_jpg",
+          "size": 42985,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745008873857__17711__PREVIEW__imprimante-form-wash.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745008873993,
+          "updated_at": 1745008873993,
+          "id": "6802b8e998e58d214b09c3f3"
+        },
+        "formattedPrice": "2 500DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "accessoires-imprimante-3d",
+          "name": "Accessoires Imprimante 3d",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1717537603520,
+          "updated_at": 1747527009474,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "665f8b43a174b1f51e782429",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:09",
+          "formatted_created_at": "2024-06-04 21:46:43"
+        }
+      ],
+      "price": "2 500DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6802b88f98e58d214b09c3f1-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:44:34",
+      "formatted_created_at": "2025-04-18 20:39:43"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Form Cure - formlabs",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 3000,
+      "description": "<p><span style=\"color: rgb(102, 102, 102)\">La Form Cure est une chambre UV de la marque Formlabs. Elle est conçue pour post-traiter les résines Formlabs en polymérisant les impressions afin de les solidifier et maximiser leurs propriétés. La Form Cure permet le post-traitement des résines biocompatibles.</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68019b871db0ff8530e5dbfa",
+        "68019b711db0ff8530e5dbf9"
+      ],
+      "collectionsKeys": [
+        "accessoires-imprimante-3d"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68019abc1db0ff8530e5dbf6",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 3000,
+        "maxPrice": 3000
+      },
+      "sideAdditionalAttributes": {
+        "mark": "formlabs"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1744935612102,
+      "updated_at": 1765241070950,
+      "id": "68019abc1db0ff8530e5dbf7",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "fh-cu-01_sq.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744935815134__26848__fh_cu_01_sq_webp",
+          "size": 105656,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744935815327__63221__PREVIEW__fh-cu-01_sq.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744935815375,
+          "updated_at": 1744935815375,
+          "id": "68019b871db0ff8530e5dbfa"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "imprimante-form-cure.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744935793333__79988__imprimante_form_cure_jpg",
+          "size": 37569,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744935793511__34885__PREVIEW__imprimante-form-cure.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744935793565,
+          "updated_at": 1744935793565,
+          "id": "68019b711db0ff8530e5dbf9"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Form Cure - formlabs",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 3000,
+        "shipping": {},
+        "key": "",
+        "imageId": "68019b871db0ff8530e5dbfa",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1744935612097,
+        "updated_at": 1765241070947,
+        "id": "68019abc1db0ff8530e5dbf6",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "fh-cu-01_sq.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744935815134__26848__fh_cu_01_sq_webp",
+          "size": 105656,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744935815327__63221__PREVIEW__fh-cu-01_sq.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744935815375,
+          "updated_at": 1744935815375,
+          "id": "68019b871db0ff8530e5dbfa"
+        },
+        "formattedPrice": "3 000DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "accessoires-imprimante-3d",
+          "name": "Accessoires Imprimante 3d",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1717537603520,
+          "updated_at": 1747527009474,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "665f8b43a174b1f51e782429",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:09",
+          "formatted_created_at": "2024-06-04 21:46:43"
+        }
+      ],
+      "price": "3 000DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68019abc1db0ff8530e5dbf7-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:44:30",
+      "formatted_created_at": "2025-04-18 00:20:12"
+    },
+    {
+      "version": "1.0.0",
+      "title": " Ackuretta CLEANI - Dual Tanks - Laveuse double cuve pour impression 3D",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 3000,
+      "description": "<p><strong>Description :</strong><br><br>Laveuse double cuve pour impression 3D dentaire<br><br>Optimisez la productivité de votre cabinet dentaire avec CLEANI. Gagnez du temps et économisez 50 % d'alcool tout en éliminant 90 % des résidus de résine grâce à un processus doux en deux étapes. Nettoyez les plateformes et les impressions simultanément, minimisant ainsi les dommages et optimisant l'efficacité du flux de travail.</p><p><strong>Idéal pour les flux de travail biocompatibles :</strong><br><br>Ce procédé de nettoyage polyvalent en deux étapes garantit un lavage sûr et hygiénique de vos applications imprimées en 3D, telles que les couronnes, les bridges, les gouttières, les guides chirurgicaux, les bases de prothèses dentaires, les dents et les modèles, entre autres. Il est idéal pour les flux de travail rigoureux, qu'ils soient biocompatibles ou non.</p><p></p><p><strong>2-en-1&nbsp;: Nettoyez votre plateforme de fabrication et vos applications :</strong><br><br>Gagnez du temps et réduisez votre consommation d'alcool grâce à la conception intelligente de CLEANI. Compatible avec une large gamme de plateformes de fabrication, les impressions 3D restant fixées, pour un lavage simultané.</p><img src=\"https://cdn.shopify.com/s/files/1/0276/4174/1415/files/CLEANI_V4_Clean_BP_and_print.jpg?v=1703650615\"><p>&nbsp;&nbsp;</p><p><strong>Capacité de 4 arcades complètes : </strong></p><p>Améliorez vos performances de lavage tout en réduisant votre consommation d'alcool. CLEANI peut laver jusqu'à 4 arcades complètes imprimées en 3D simultanément.</p><p></p><img src=\"https://cdn.shopify.com/s/files/1/0276/4174/1415/files/CLEANI_V4_Capacity.jpg?v=1703650615\"><p>&nbsp;&nbsp;</p><p><strong>Consommation d'alcool divisée par deux :</strong><br><br>Le laveur double cuve CLEANI permet un lavage propre et sale, réduisant ainsi la consommation d'alcool de 50 % et éliminant les remplissages fréquents lors de l'utilisation de diverses résines.</p><p><br></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "681d487cc33492342207ff31"
+      ],
+      "collectionsKeys": [
+        "accessoires-imprimante-3d"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "681d4365c33492342207fee2",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 3000,
+        "maxPrice": 3000
+      },
+      "sideAdditionalAttributes": {
+        "mark": "ackuretta"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1746748261317,
+      "updated_at": 1765241184470,
+      "id": "681d4365c33492342207fee3",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "CLEANI_V4_Mobile.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746749564733__69758__cleani_v4_mobile_webp",
+          "size": 35970,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746749564915__48980__PREVIEW__CLEANI_V4_Mobile.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746749564973,
+          "updated_at": 1746749564973,
+          "id": "681d487cc33492342207ff31"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": " Ackuretta CLEANI - Dual Tanks - Laveuse double cuve pour impression 3D",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 3000,
+        "shipping": {},
+        "key": "",
+        "imageId": "681d487cc33492342207ff31",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1746748261315,
+        "updated_at": 1765241184467,
+        "id": "681d4365c33492342207fee2",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "CLEANI_V4_Mobile.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746749564733__69758__cleani_v4_mobile_webp",
+          "size": 35970,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746749564915__48980__PREVIEW__CLEANI_V4_Mobile.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746749564973,
+          "updated_at": 1746749564973,
+          "id": "681d487cc33492342207ff31"
+        },
+        "formattedPrice": "3 000DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "accessoires-imprimante-3d",
+          "name": "Accessoires Imprimante 3d",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1717537603520,
+          "updated_at": 1747527009474,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "665f8b43a174b1f51e782429",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:09",
+          "formatted_created_at": "2024-06-04 21:46:43"
+        }
+      ],
+      "price": "3 000DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/681d4365c33492342207fee3-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:24",
+      "formatted_created_at": "2025-05-08 23:51:01"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Ackuretta CURIE - Unité de polymérisation pour l'impression 3D",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 6000,
+      "description": "<p><strong>CURIE - Unité de polymérisation pour l'impression 3D</strong></p><p><span style=\"color: rgb(85, 85, 85)\">CURIE est la station de séchage UV la plus rapide et la plus polyvalente d'Ackuretta pour la post-impression, spécialement développée pour les professionnels du dentaire ! </span></p><p><span style=\"color: rgb(85, 85, 85)\">Avec un design compact et facile à utiliser, une distribution de la lumière UV à 360° et un lecteur de carte SD très pratique, le CURIE est prêt pour le 'Plug &amp; Play' ! De plus, sa biocompatibilité, ses valeurs de polymérisation préchargées et son intégration dans notre flux de travail validé en font un choix idéal pour tous vos besoins de polymérisation, que ce soit en </span><span style=\"color: #B71C1C\"><strong><em>clinique dentaire ou en laboratoire. </em></strong></span><span style=\"color: rgb(85, 85, 85)\"><strong><em> </em></strong></span></p><p><span style=\"color: rgb(85, 85, 85)\">-Compact et efficace Conçu pour offrir un espace suffisant dans la chambre de polymérisation tout en conservant une esthétique minimaliste qui s'adapte à toutes les cliniques et tous les laboratoires dentaires  </span></p><p><span style=\"color: rgb(85, 85, 85)\">- Facile à utiliser Base de données préchargée des durées optimales de polymérisation, disponible en tournant un cadran et en appuyant sur un bouton  </span></p><p><span style=\"color: rgb(85, 85, 85)\">- Le four UV le plus intelligent Système intelligent de gestion de la lumière UV.  </span></p><p><span style=\"color: rgb(85, 85, 85)\">- Espace de chambre parfait Pour les cliniques et laboratoires dentaires avec des flux de travail rigoureux  </span></p><p><span style=\"color: rgb(85, 85, 85)\">- Lecteur de carte SD pratique Gardez vos paramètres de matériaux à jour avec les temps et températures de post-polymérisation  </span></p><p><span style=\"color: rgb(85, 85, 85)\">- Système de gestion de la chaleur Garantit un durcissement parfait et une longue durée de vie du produit  </span></p><p><span style=\"color: rgb(85, 85, 85)\">- Polyvalence améliorée lED à matrice mixte 365/385/405 nm pour une meilleure rigidité et une meilleure adaptation aux biomatériaux de classe II.  </span></p><p><span style=\"color: rgb(85, 85, 85)\">- distribution de la lumière UV à 360 Les LED UV sont positionnées de manière stratégique afin de fournir un durcissement constant pour une meilleure durabilité  </span></p><p><span style=\"color: rgb(85, 85, 85)\">- Convient aux biomatériaux Idéal pour les professionnels dentaires ayant des préoccupations en matière de biocompatibilité, CURIE prend soin de la sécurité de vos applications dentaires afin que vous puissiez vous concentrer sur vos patients.</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "681d508ac334923422080020",
+        "681d5078c33492342208001d"
+      ],
+      "collectionsKeys": [
+        "polymerisateurs",
+        "accessoires-imprimante-3d"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "681d4edec33492342207ffd9",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 6000,
+        "maxPrice": 6000
+      },
+      "sideAdditionalAttributes": {
+        "mark": "ackuretta"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1746751198399,
+      "updated_at": 1765241185332,
+      "id": "681d4edec33492342207ffda",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "124287-17808984.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746751626262__19278__124287_17808984_webp",
+          "size": 17066,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746751626332__37487__PREVIEW__124287-17808984.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746751626383,
+          "updated_at": 1746751626383,
+          "id": "681d508ac334923422080020"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "124287-17804782.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746751608448__96170__124287_17804782_webp",
+          "size": 42902,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746751608603__93427__PREVIEW__124287-17804782.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746751608633,
+          "updated_at": 1746751608633,
+          "id": "681d5078c33492342208001d"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Ackuretta CURIE - Unité de polymérisation pour l'impression 3D",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 6000,
+        "shipping": {},
+        "key": "",
+        "imageId": "681d508ac334923422080020",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1746751198398,
+        "updated_at": 1765241185329,
+        "id": "681d4edec33492342207ffd9",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "124287-17808984.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746751626262__19278__124287_17808984_webp",
+          "size": 17066,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746751626332__37487__PREVIEW__124287-17808984.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746751626383,
+          "updated_at": 1746751626383,
+          "id": "681d508ac334923422080020"
+        },
+        "formattedPrice": "6 000DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "polymerisateurs",
+          "name": "Polymérisateurs",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131355095,
+          "updated_at": 1747527010233,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdbe94d9e80832580ee",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:10",
+          "formatted_created_at": "2023-05-03 16:29:15"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "accessoires-imprimante-3d",
+          "name": "Accessoires Imprimante 3d",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1717537603520,
+          "updated_at": 1747527009474,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "665f8b43a174b1f51e782429",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:09",
+          "formatted_created_at": "2024-06-04 21:46:43"
+        }
+      ],
+      "price": "6 000DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/681d4edec33492342207ffda-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:25",
+      "formatted_created_at": "2025-05-09 00:39:58"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:47:18.623130"
+}

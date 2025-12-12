@@ -1,0 +1,281 @@
+{
+  "collection": {
+    "key": "produit-de-pulpotomie",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "produit-de-pulpotomie",
+      "name": "produit de pulpotomie",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 3,
+      "parentId": "64528b9a11171505cf20062f",
+      "created_at": 1683131429802,
+      "updated_at": 1747526716035,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c2511171505cf200715",
+      "parent": {
+        "name": "Pédodontie prévention",
+        "key": "pedodontie-prevention"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:16",
+      "formatted_created_at": "2023-05-03 16:30:29"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=produit-de-pulpotomie&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "CIMENT BIOACTIF POUR PULPOTOMIE TheraCal PT - BISCO",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 235,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p class=\"product_fctn\">* Matériau bioactif pour pulpotomie des dents temporaires</p> <div id=\"short_description_block\"> <div id=\"short_description_content\" class=\"rte align_justify\"> <p>* Dual-cure</p> <p>* Libération continue de calcium</p> <p>* Procédure rapide</p> <p>* Radio-opaque</p> <p>* En double-seringue automélangeuse</p> </div> </div> <div id=\"short_description_block\"> <div id=\"short_description_content\" class=\"rte align_justify\"> <p><em><strong>Contenu :</strong></em></p> <p>* 1 double-seringue TheraCal PT (4 g)</p> <p>* 15 embouts mélangeurs avec aiguille Gauge 20</p> </div> </div>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6455386d524c69f6f12503d6"
+      ],
+      "collectionsKeys": [
+        "produit-de-pulpotomie"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6455386d524c69f6f12503d7",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 235,
+        "maxPrice": 235
+      },
+      "sideAdditionalAttributes": {
+        "mark": "bisco"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683306605117,
+      "updated_at": 1765239339359,
+      "id": "6455386d524c69f6f12503d8",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "TheraCal_PT_430x430_Website_Image.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306604996__93281__theracal_pt_430x430_website_image_jpg",
+          "size": 29396,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306605063__21404__PREVIEW__TheraCal_PT_430x430_Website_Image.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306605093,
+          "updated_at": 1683306605093,
+          "id": "6455386d524c69f6f12503d6",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CIMENT BIOACTIF POUR PULPOTOMIE TheraCal PT - BISCO",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 235,
+        "shipping": {},
+        "key": "",
+        "imageId": "6455386d524c69f6f12503d6",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683306605116,
+        "updated_at": 1765239339357,
+        "id": "6455386d524c69f6f12503d7",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "TheraCal_PT_430x430_Website_Image.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306604996__93281__theracal_pt_430x430_website_image_jpg",
+          "size": 29396,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306605063__21404__PREVIEW__TheraCal_PT_430x430_Website_Image.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306605093,
+          "updated_at": 1683306605093,
+          "id": "6455386d524c69f6f12503d6",
+          "hidden": false
+        },
+        "formattedPrice": "235DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "produit-de-pulpotomie",
+          "name": "produit de pulpotomie",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b9a11171505cf20062f",
+          "created_at": 1683131429802,
+          "updated_at": 1747526716035,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2511171505cf200715",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pedodontie-prevention",
+            "name": "Pédodontie prévention",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290151,
+            "updated_at": 1747526715765,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf20062f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:15",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:29"
+        }
+      ],
+      "price": "235DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6455386d524c69f6f12503d8-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:15:39",
+      "formatted_created_at": "2023-05-05 17:10:05"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:36:02.290177"
+}

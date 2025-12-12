@@ -1,0 +1,998 @@
+{
+  "collection": {
+    "key": "eugenol",
+    "count": 4,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "eugenol",
+      "name": "eugénol",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 15,
+      "parentId": "64528b9811171505cf20062e",
+      "created_at": 1683131379965,
+      "updated_at": 1747526666138,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bf3e94d9e8083258136",
+      "parent": {
+        "name": "Restauration",
+        "key": "restauration"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:04:26",
+      "formatted_created_at": "2023-05-03 16:29:39"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=eugenol&tags_filters="
+  },
+  "products_count": 4,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "EUGENOL (110 ML) - Prime Dental",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 35,
+      "description": "<ul><li><p>Matériau dentaire temporaire à base d'eugénol</p></li><li><p>Offre un soulagement et une protection temporaires</p></li><li><p>Compatible avec diverses interventions dentaires</p></li><li><p>Convient aux fonds de cavité et aux pansements</p></li><li><p>Offre des propriétés analgésiques légères</p></li><li><p>Présente des propriétés antimicrobiennes</p></li><li><p>Facile à mélanger et à appliquer</p></li><li><p>Solution temporaire pour une utilisation à court terme</p></li></ul><p><strong>Composition :</strong> Matériau à base d'eugénol mélangé à de la poudre d'oxyde de zinc<br><strong>Utilisation prévue :</strong> Obturations temporaires, fond de cavité/revêtement, pansements<br><strong>Indications :</strong> Pansements temporaires, fond de cavité/revêtement, obturations temporaires d'une durée de vie inférieure à un an<br><strong>Ingrédient actif :</strong> Eugénol<br><strong>Propriétés :</strong> Analgésique, antimicrobien<br><strong>Durée d'utilisation :</strong> Temporaire, moins d'un an<br><strong>Compatibilité :</strong> Compatible avec les matériaux et tissus dentaires<br><strong>Durée de conservation :</strong> Généralement longue en cas de stockage approprié</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67f06443b5c19e04ee4d36db"
+      ],
+      "collectionsKeys": [
+        "eugenol"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67f06320b5c19e04ee4d36d8",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 35,
+        "maxPrice": 35
+      },
+      "sideAdditionalAttributes": {
+        "mark": "prime-dental-products-pvt-ltd"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743807264992,
+      "updated_at": 1765240995967,
+      "id": "67f06320b5c19e04ee4d36d9",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "cscdc.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743807555478__43208__cscdc_webp",
+          "size": 40954,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743807555643__36293__PREVIEW__cscdc.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743807555685,
+          "updated_at": 1743807555685,
+          "id": "67f06443b5c19e04ee4d36db"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "EUGENOL (110 ML) - Prime Dental",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 35,
+        "shipping": {},
+        "key": "",
+        "imageId": "67f06443b5c19e04ee4d36db",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743807264917,
+        "updated_at": 1765240995964,
+        "id": "67f06320b5c19e04ee4d36d8",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "cscdc.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743807555478__43208__cscdc_webp",
+          "size": 40954,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743807555643__36293__PREVIEW__cscdc.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743807555685,
+          "updated_at": 1743807555685,
+          "id": "67f06443b5c19e04ee4d36db"
+        },
+        "formattedPrice": "35DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "eugenol",
+          "name": "eugénol",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 15,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131379965,
+          "updated_at": 1747526666138,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf3e94d9e8083258136",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:39"
+        }
+      ],
+      "price": "35DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67f06320b5c19e04ee4d36d9-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:15",
+      "formatted_created_at": "2025-04-04 22:54:24"
+    },
+    {
+      "version": "1.0.0",
+      "title": "EUGENOL 125ML - PARACHIMIC",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 40,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                EUGENOL 125ML\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64552b95524c69f6f124fd87"
+      ],
+      "collectionsKeys": [
+        "eugenol"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64552b95524c69f6f124fd88",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 5,
+        "scrapeWebsitesCount": 5,
+        "minPrice": 40,
+        "maxPrice": 55
+      },
+      "sideAdditionalAttributes": {
+        "mark": "parachmic"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683303317695,
+      "updated_at": 1765239287147,
+      "id": "64552b95524c69f6f124fd89",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "eugenol.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683303317594__76194__eugenol_jpg",
+          "size": 12791,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683303317654__10096__PREVIEW__eugenol.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683303317672,
+          "updated_at": 1683303317672,
+          "id": "64552b95524c69f6f124fd87",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "EUGENOL 125ML - PARACHIMIC",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 40,
+        "shipping": {},
+        "key": "",
+        "imageId": "64552b95524c69f6f124fd87",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683303317694,
+        "updated_at": 1765239287144,
+        "id": "64552b95524c69f6f124fd88",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "eugenol.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683303317594__76194__eugenol_jpg",
+          "size": 12791,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683303317654__10096__PREVIEW__eugenol.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683303317672,
+          "updated_at": 1683303317672,
+          "id": "64552b95524c69f6f124fd87",
+          "hidden": false
+        },
+        "formattedPrice": "40DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "eugenol",
+          "name": "eugénol",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 15,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131379965,
+          "updated_at": 1747526666138,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf3e94d9e8083258136",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:39"
+        }
+      ],
+      "price": "40DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64552b95524c69f6f124fd89-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:14:47",
+      "formatted_created_at": "2023-05-05 16:15:17"
+    },
+    {
+      "version": "1.0.0",
+      "title": "EUGENOL 100ML - PD DENTAL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 61,
+      "description": "<div class=\"woocommerce et-dynamic-content-woo et-dynamic-content-woo--product_description\"><p>DESCRIPTION<br>\nMélangés ensemble, l’Eugénol et l’Oxyde de Zinc forment une pâte utilisée comme pansement dentaire temporaire. L’action temporaire du ciment est liée à la présence d’huile essentielle de girofle (partie eugénol). La pâte est également indiquée pour l’obturation temporaire et le coiffage pulpaire indirect.</p>\n<p>Les deux composants sont chimiquement purs (&gt; 99%). La réaction chimique entre l’eugénol et l’oxyde de zinc créée un ciment stable.</p>\n<p> </p>\n</div></div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67a00609a9e78da5fdeeec82"
+      ],
+      "collectionsKeys": [
+        "eugenol"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67a00586a9e78da5fdeeec7f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 61,
+        "maxPrice": 65.75
+      },
+      "sideAdditionalAttributes": {
+        "mark": "pd-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738540422394,
+      "updated_at": 1765240779762,
+      "id": "67a00586a9e78da5fdeeec80",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "EUGENOL.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738540553016__58965__eugenol_png",
+          "size": 44693,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738540553316__86509__PREVIEW__EUGENOL.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738540553345,
+          "updated_at": 1738540553345,
+          "id": "67a00609a9e78da5fdeeec82"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "EUGENOL 100ML - PD DENTAL",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 61,
+        "shipping": {},
+        "key": "",
+        "imageId": "67a00609a9e78da5fdeeec82",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738540422392,
+        "updated_at": 1765240779757,
+        "id": "67a00586a9e78da5fdeeec7f",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "EUGENOL.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738540553016__58965__eugenol_png",
+          "size": 44693,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738540553316__86509__PREVIEW__EUGENOL.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738540553345,
+          "updated_at": 1738540553345,
+          "id": "67a00609a9e78da5fdeeec82"
+        },
+        "formattedPrice": "61DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "eugenol",
+          "name": "eugénol",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 15,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131379965,
+          "updated_at": 1747526666138,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf3e94d9e8083258136",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:39"
+        }
+      ],
+      "price": "61DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67a00586a9e78da5fdeeec80-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:39",
+      "formatted_created_at": "2025-02-02 23:53:42"
+    },
+    {
+      "version": "1.0.0",
+      "title": "i-ZOE N (Eugénol 125 ml)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 70,
+      "description": "<p>i-ZOE Eugénol 125 ml</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "688c9e39817bca87a62db743"
+      ],
+      "collectionsKeys": [
+        "eugenol"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "688c9d53817bca87a62db73c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 70,
+        "maxPrice": 70
+      },
+      "sideAdditionalAttributes": {
+        "mark": "i-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1754045779432,
+      "updated_at": 1765241198768,
+      "id": "688c9d53817bca87a62db73d",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "40124_1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754046002105__24114__40124_1_jpg",
+          "size": 257245,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754046009374__29027__PREVIEW__40124_1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754046009398,
+          "updated_at": 1754046009398,
+          "id": "688c9e39817bca87a62db743"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "i-ZOE N (Eugénol 125 ml)",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 70,
+        "shipping": {},
+        "key": "",
+        "imageId": "688c9e39817bca87a62db743",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1754045779431,
+        "updated_at": 1765241198749,
+        "id": "688c9d53817bca87a62db73c",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "40124_1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754046002105__24114__40124_1_jpg",
+          "size": 257245,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754046009374__29027__PREVIEW__40124_1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754046009398,
+          "updated_at": 1754046009398,
+          "id": "688c9e39817bca87a62db743"
+        },
+        "formattedPrice": "70DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "eugenol",
+          "name": "eugénol",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 15,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131379965,
+          "updated_at": 1747526666138,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf3e94d9e8083258136",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:39"
+        }
+      ],
+      "price": "70DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/688c9d53817bca87a62db73d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:38",
+      "formatted_created_at": "2025-08-01 10:56:19"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:35:43.138412"
+}

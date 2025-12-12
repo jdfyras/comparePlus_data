@@ -1,0 +1,255 @@
+{
+  "collection": {
+    "key": "pack-desinfectant",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "pack-desinfectant",
+      "name": "pack désinfectant",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 10,
+      "parentId": "64528b8911171505cf200603",
+      "created_at": 1683131344327,
+      "updated_at": 1747526946547,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bd0e94d9e80832580cf",
+      "parent": {
+        "name": "Hygiène et désinfection",
+        "key": "hygiene-et-desinfection"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:09:06",
+      "formatted_created_at": "2023-05-03 16:29:04"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=pack-desinfectant&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Mini pack désinfectant",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 146,
+      "description": "<p><strong>1 litre concentré désinfectant instruments&nbsp;</strong></p><p><strong>1 litre concentré désinfectant Sol et surfaces&nbsp;</strong></p><p><strong>1 litre concentré désinfectant aspiration&nbsp;</strong></p><p><strong>1 paquet de lingettes désinfectantes pour instruments</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68911450f75387c43daa8e46"
+      ],
+      "collectionsKeys": [
+        "pack-desinfectant"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68911403f75387c43daa8e43",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 146,
+        "maxPrice": 146
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1754338307638,
+      "updated_at": 1765241206604,
+      "id": "68911403f75387c43daa8e44",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Disinfezione-e-sterilizzazione.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754338383376__79148__disinfezione_e_sterilizzazione_jpg",
+          "size": 189585,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754338383998__26457__PREVIEW__Disinfezione-e-sterilizzazione.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754338384026,
+          "updated_at": 1754338384026,
+          "id": "68911450f75387c43daa8e46"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Mini pack désinfectant",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 146,
+        "shipping": {},
+        "key": "",
+        "imageId": "68911450f75387c43daa8e46",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1754338307637,
+        "updated_at": 1765241206601,
+        "id": "68911403f75387c43daa8e43",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Disinfezione-e-sterilizzazione.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754338383376__79148__disinfezione_e_sterilizzazione_jpg",
+          "size": 189585,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754338383998__26457__PREVIEW__Disinfezione-e-sterilizzazione.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754338384026,
+          "updated_at": 1754338384026,
+          "id": "68911450f75387c43daa8e46"
+        },
+        "formattedPrice": "146DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pack-desinfectant",
+          "name": "pack désinfectant",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 10,
+          "parentId": "64528b8911171505cf200603",
+          "created_at": 1683131344327,
+          "updated_at": 1747526946547,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bd0e94d9e80832580cf",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "hygiene-et-desinfection",
+            "name": "Hygiène et désinfection",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 17,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273573,
+            "updated_at": 1747526944858,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8911171505cf200603",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:09:04",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:09:06",
+          "formatted_created_at": "2023-05-03 16:29:04"
+        }
+      ],
+      "price": "146DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68911403f75387c43daa8e44-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:46",
+      "formatted_created_at": "2025-08-04 20:11:47"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:48:45.221813"
+}

@@ -1,0 +1,13 @@
+{
+  "timestamp": "20251209_135540",
+  "success": [
+    "products",
+    "daily_tasks_stats"
+  ],
+  "failed": [
+    "scraped_products",
+    "scrape_websites",
+    "marks",
+    "invoices"
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "collection": {
+    "key": "chaine-bouton",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "chaine-bouton",
+      "name": "chaine bouton",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 21,
+      "parentId": "64528b8811171505cf200601",
+      "created_at": 1683131322834,
+      "updated_at": 1747526886499,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bbae94d9e80832580af",
+      "parent": {
+        "name": "Orthodontie",
+        "key": "orthodontie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:08:06",
+      "formatted_created_at": "2023-05-03 16:28:42"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=chaine-bouton&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "2 lingual button silver chain",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 20,
+      "description": "<p>2 lingual button silver chain</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65595cc8e9f0004075aff45a"
+      ],
+      "collectionsKeys": [
+        "chaine-bouton"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65595cb0e9f0004075aff458",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 20,
+        "maxPrice": 20
+      },
+      "sideAdditionalAttributes": {
+        "mark": "azdent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700355248166,
+      "updated_at": 1765239562067,
+      "id": "65595cb0e9f0004075aff459",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "images (4).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700355272154__99724__images__4__jpg",
+          "size": 2991,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700355272251__17635__PREVIEW__images (4).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700355272280,
+          "updated_at": 1700355272280,
+          "id": "65595cc8e9f0004075aff45a",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "2 lingual button silver chain",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 20,
+        "shipping": {},
+        "key": "",
+        "imageId": "65595cc8e9f0004075aff45a",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700355248165,
+        "updated_at": 1765239562064,
+        "id": "65595cb0e9f0004075aff458",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "images (4).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700355272154__99724__images__4__jpg",
+          "size": 2991,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700355272251__17635__PREVIEW__images (4).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700355272280,
+          "updated_at": 1700355272280,
+          "id": "65595cc8e9f0004075aff45a",
+          "hidden": false
+        },
+        "formattedPrice": "20DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "chaine-bouton",
+          "name": "chaine bouton",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 21,
+          "parentId": "64528b8811171505cf200601",
+          "created_at": 1683131322834,
+          "updated_at": 1747526886499,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bbae94d9e80832580af",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "orthodontie",
+            "name": "Orthodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272862,
+            "updated_at": 1747526882465,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf200601",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:06",
+          "formatted_created_at": "2023-05-03 16:28:42"
+        }
+      ],
+      "price": "20DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65595cb0e9f0004075aff459-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:22",
+      "formatted_created_at": "2023-11-19 00:54:08"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:38:06.105942"
+}

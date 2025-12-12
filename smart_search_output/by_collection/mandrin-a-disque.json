@@ -1,0 +1,468 @@
+{
+  "collection": {
+    "key": "mandrin-a-disque",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "mandrin-a-disque",
+      "name": "mandrin à disque",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 16,
+      "parentId": "64528b88e94d9e8083258035",
+      "created_at": 1683131310737,
+      "updated_at": 1747526826386,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bae11171505cf20065a",
+      "parent": {
+        "name": "Fraises",
+        "key": "fraises"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:07:06",
+      "formatted_created_at": "2023-05-03 16:28:30"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=mandrin-a-disque&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "MANDRIN À DISQUES N°80 - D+Z",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 8.89,
+      "description": "<p>D+Z P305.104.080</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663bfc02fb36134d99b73405"
+      ],
+      "collectionsKeys": [
+        "mandrin-a-disque"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663bfb6bfb36134d99b73403",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 8.89,
+        "maxPrice": 8.89
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dz"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715207019727,
+      "updated_at": 1765240418612,
+      "id": "663bfb6bfb36134d99b73404",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "DZP305104050-2.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715207170589__70334__dzp305104050_2_jpg",
+          "size": 9274,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715207170712__45732__PREVIEW__DZP305104050-2.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715207170762,
+          "updated_at": 1715207170762,
+          "id": "663bfc02fb36134d99b73405",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "MANDRIN À DISQUES N°80 - D+Z",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 8.89,
+        "shipping": {},
+        "key": "",
+        "imageId": "663bfc02fb36134d99b73405",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715207019725,
+        "updated_at": 1765240418609,
+        "id": "663bfb6bfb36134d99b73403",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "DZP305104050-2.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715207170589__70334__dzp305104050_2_jpg",
+          "size": 9274,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715207170712__45732__PREVIEW__DZP305104050-2.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715207170762,
+          "updated_at": 1715207170762,
+          "id": "663bfc02fb36134d99b73405",
+          "hidden": false
+        },
+        "formattedPrice": "9DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "mandrin-a-disque",
+          "name": "mandrin à disque",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 16,
+          "parentId": "64528b88e94d9e8083258035",
+          "created_at": 1683131310737,
+          "updated_at": 1747526826386,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bae11171505cf20065a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "fraises",
+            "name": "Fraises",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 10,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272326,
+            "updated_at": 1747526822878,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258035",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:06",
+          "formatted_created_at": "2023-05-03 16:28:30"
+        }
+      ],
+      "price": "9DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663bfb6bfb36134d99b73404-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:33:38",
+      "formatted_created_at": "2024-05-08 22:23:39"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Mandrin a disque sur piece a main",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 9,
+      "description": "<p>Mandrin a disque sur piece a main</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65614d80e9f0004075affa0e"
+      ],
+      "collectionsKeys": [
+        "mandrin-a-disque"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65614d6ee9f0004075affa0c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 9,
+        "maxPrice": 9
+      },
+      "sideAdditionalAttributes": {
+        "mark": "microdont"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700875630896,
+      "updated_at": 1765239715210,
+      "id": "65614d6ee9f0004075affa0d",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "mandrin.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700875648370__24069__mandrin_jpg",
+          "size": 14627,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700875648471__58041__PREVIEW__mandrin.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700875648501,
+          "updated_at": 1700875648501,
+          "id": "65614d80e9f0004075affa0e",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Mandrin a disque sur piece a main",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 9,
+        "shipping": {},
+        "key": "",
+        "imageId": "65614d80e9f0004075affa0e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700875630895,
+        "updated_at": 1765239715207,
+        "id": "65614d6ee9f0004075affa0c",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "mandrin.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700875648370__24069__mandrin_jpg",
+          "size": 14627,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700875648471__58041__PREVIEW__mandrin.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700875648501,
+          "updated_at": 1700875648501,
+          "id": "65614d80e9f0004075affa0e",
+          "hidden": false
+        },
+        "formattedPrice": "9DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "mandrin-a-disque",
+          "name": "mandrin à disque",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 16,
+          "parentId": "64528b88e94d9e8083258035",
+          "created_at": 1683131310737,
+          "updated_at": 1747526826386,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bae11171505cf20065a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "fraises",
+            "name": "Fraises",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 10,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272326,
+            "updated_at": 1747526822878,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258035",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:06",
+          "formatted_created_at": "2023-05-03 16:28:30"
+        }
+      ],
+      "price": "9DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65614d6ee9f0004075affa0d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:21:55",
+      "formatted_created_at": "2023-11-25 01:27:10"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:39:38.593179"
+}

@@ -1,0 +1,201 @@
+{
+  "collection": {
+    "key": "marteau--reflexes",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "marteau--reflexes",
+      "name": "Marteau à reflexes",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 6,
+      "parentId": "64528b8911171505cf200604",
+      "created_at": 1708126383994,
+      "updated_at": 1747527117313,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "65cff0af02f2a9d15aec33c3",
+      "parent": {
+        "name": "Médical et Paramédical",
+        "key": "medical-et-paramedical"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:57",
+      "formatted_created_at": "2024-02-16 23:33:03"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=marteau--reflexes&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Marteau à Réflexes en Inox",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 35,
+      "description": "Léger et maniable",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65cff0d802f2a9d15aec33c6"
+      ],
+      "collectionsKeys": [
+        "marteau--reflexes"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65cff0c302f2a9d15aec33c4",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 35,
+        "maxPrice": 35
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708126403143,
+      "updated_at": 1765239917105,
+      "id": "65cff0c302f2a9d15aec33c5",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-1720ea7d-a98d-4fa8-9a9d-b270a1e76c29.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708126424284__33443__pimage_1720ea7d_a98d_4fa8_9a9d_b270a1e76c29_jpg",
+          "size": 2592,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708126424376__67779__PREVIEW__pImage-1720ea7d-a98d-4fa8-9a9d-b270a1e76c29.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708126424410,
+          "updated_at": 1708126424410,
+          "id": "65cff0d802f2a9d15aec33c6",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Marteau à Réflexes en Inox",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 35,
+        "shipping": {},
+        "key": "",
+        "imageId": "65cff0d802f2a9d15aec33c6",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708126403140,
+        "updated_at": 1765239917102,
+        "id": "65cff0c302f2a9d15aec33c4",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-1720ea7d-a98d-4fa8-9a9d-b270a1e76c29.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708126424284__33443__pimage_1720ea7d_a98d_4fa8_9a9d_b270a1e76c29_jpg",
+          "size": 2592,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708126424376__67779__PREVIEW__pImage-1720ea7d-a98d-4fa8-9a9d-b270a1e76c29.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708126424410,
+          "updated_at": 1708126424410,
+          "id": "65cff0d802f2a9d15aec33c6",
+          "hidden": false
+        },
+        "formattedPrice": "35DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "marteau--reflexes",
+          "name": "Marteau à reflexes",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b8911171505cf200604",
+          "created_at": 1708126383994,
+          "updated_at": 1747527117313,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "65cff0af02f2a9d15aec33c3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "medical-et-paramedical",
+            "name": "Médical et Paramédical",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": null,
+            "created_at": 1683131273949,
+            "updated_at": 1747527116022,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8911171505cf200604",
+            "parent": null,
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:56",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:57",
+          "formatted_created_at": "2024-02-16 23:33:03"
+        }
+      ],
+      "price": "35DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65cff0c302f2a9d15aec33c5-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:17",
+      "formatted_created_at": "2024-02-16 23:33:23"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:42:32.407949"
+}

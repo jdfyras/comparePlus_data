@@ -1,0 +1,255 @@
+{
+  "collection": {
+    "key": "pilote-dimplant",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "pilote-dimplant",
+      "name": "Pilote d'implant",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 30,
+      "parentId": "64528b88e94d9e8083258036",
+      "created_at": 1683131317288,
+      "updated_at": 1747526880342,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bb5e94d9e80832580a1",
+      "parent": {
+        "name": "Implantologie",
+        "key": "implantologie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:08:00",
+      "formatted_created_at": "2023-05-03 16:28:37"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=pilote-dimplant&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Pilote d'implant de pièce à main - BioHorizons",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 175,
+      "description": "Engage la connexion interne de l'implant pour le placement dans l'ostéotomie. À utiliser avec les implants Tapered 3.0, Laser-Lok 3.0 et 3.8mm Tapered Plus. Les fossettes sur les pilotes sont indexées sur les plats hexagonaux internes pour atteindre l'orientation hexadécimale souhaitée; compatible avec n'importe quelle pièce à main à verrou. Le pilote est 2 mm plus court que le TP3IDH et est livré en standard sur le TSK4000.",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e59f18578468c75f6ba361"
+      ],
+      "collectionsKeys": [
+        "pilote-dimplant"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e59ec6578468c75f6ba35e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 175,
+        "maxPrice": 175
+      },
+      "sideAdditionalAttributes": {
+        "mark": "biohorizons"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743101639000,
+      "updated_at": 1765240945148,
+      "id": "67e59ec7578468c75f6ba35f",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "pilote-d-implant-de-piece-a-main.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743101719850__4662__pilote_d_implant_de_piece_a_main_jpg",
+          "size": 12704,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743101719973__42710__PREVIEW__pilote-d-implant-de-piece-a-main.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743101720076,
+          "updated_at": 1743101720076,
+          "id": "67e59f18578468c75f6ba361"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Pilote d'implant de pièce à main - BioHorizons",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 175,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e59f18578468c75f6ba361",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743101638996,
+        "updated_at": 1765240945145,
+        "id": "67e59ec6578468c75f6ba35e",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "pilote-d-implant-de-piece-a-main.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743101719850__4662__pilote_d_implant_de_piece_a_main_jpg",
+          "size": 12704,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743101719973__42710__PREVIEW__pilote-d-implant-de-piece-a-main.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743101720076,
+          "updated_at": 1743101720076,
+          "id": "67e59f18578468c75f6ba361"
+        },
+        "formattedPrice": "175DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pilote-dimplant",
+          "name": "Pilote d'implant",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 30,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131317288,
+          "updated_at": 1747526880342,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb5e94d9e80832580a1",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:00",
+          "formatted_created_at": "2023-05-03 16:28:37"
+        }
+      ],
+      "price": "175DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e59ec7578468c75f6ba35f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:25",
+      "formatted_created_at": "2025-03-27 18:53:59"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:47:48.391176"
+}

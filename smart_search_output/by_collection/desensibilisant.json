@@ -1,0 +1,281 @@
+{
+  "collection": {
+    "key": "desensibilisant",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "desensibilisant",
+      "name": "Désensibilisant",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 5,
+      "parentId": "64528b9ae94d9e8083258065",
+      "created_at": 1683131431674,
+      "updated_at": 1747526716785,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c2711171505cf20071a",
+      "parent": {
+        "name": "Prophylaxie Polissage",
+        "key": "prophylaxie-polissage"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:16",
+      "formatted_created_at": "2023-05-03 16:30:31"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=desensibilisant&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "DESENSIBILIZE KF GEL (2.5 GR) - FGM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 29.5,
+      "description": "<p><strong>DESENSIBILIZE KF GEL A FAIBLE VISCOSITE A DOUBLE ACTION DESENSIBILISANTE SERINGUE 2.5G</strong></p><p>Gel à faible viscosité à double action désensibilisante.</p><p>Prévient l’hypersensibilité dentaire résultant des interventions avec des agents de blanchiment.</p><p>Confort immédiat</p><p><strong><em>Avantages :</em></strong></p><p><strong>Double action désensibilisante :</strong><br>Résultant de l’association du nitrate de potassium (action neuronale) et du fluorure de sodium (action occlusive).</p><p><strong>Disponible en 2 concentrations de fluorure :</strong><br>KF 0,2 % : concentration de 0,2 % de fluorure de sodium, peut être donné au patient pour une application à domicile dans les gouttières. KF 2% : concentration de 2 % de fluorure de sodium, cette version est à l’usage exclusif du dentiste pour une application en cabinet.</p><p><strong>Excellente consistance :</strong><br>Application facile sur la gouttière et sur les dents.</p><p><strong><em>Recommandations :</em></strong></p><p>Traitement de la sensibilité dentaire : avant, pendant et/ou après le blanchiment des dents, occasionnée par des récessions gingivales ou un traitement parodontal.&nbsp;</p><p><strong><em>Disponibilité commerciale :</em></strong></p><p><strong>Emballage contenant</strong><br>• 1 seringue contenant 2,5 g de gel.<br>• 1 embout applicateur.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67f1afdf7e0599ecd07ac18e"
+      ],
+      "collectionsKeys": [
+        "desensibilisant"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67f1ae647e0599ecd07ac18b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 29.5,
+        "maxPrice": 29.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "fgm"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743892068110,
+      "updated_at": 1765241003170,
+      "id": "67f1ae647e0599ecd07ac18c",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "kf-11.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743892447329__79161__kf_11_png",
+          "size": 36763,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743892447535__86053__PREVIEW__kf-11.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743892447632,
+          "updated_at": 1743892447632,
+          "id": "67f1afdf7e0599ecd07ac18e"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "DESENSIBILIZE KF GEL (2.5 GR) - FGM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 29.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "67f1afdf7e0599ecd07ac18e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743892068081,
+        "updated_at": 1765241003166,
+        "id": "67f1ae647e0599ecd07ac18b",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "kf-11.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743892447329__79161__kf_11_png",
+          "size": 36763,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743892447535__86053__PREVIEW__kf-11.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743892447632,
+          "updated_at": 1743892447632,
+          "id": "67f1afdf7e0599ecd07ac18e"
+        },
+        "formattedPrice": "30DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "desensibilisant",
+          "name": "Désensibilisant",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 5,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431674,
+          "updated_at": 1747526716785,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2711171505cf20071a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "30DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67f1ae647e0599ecd07ac18c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:23",
+      "formatted_created_at": "2025-04-05 22:27:48"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:48:06.618417"
+}

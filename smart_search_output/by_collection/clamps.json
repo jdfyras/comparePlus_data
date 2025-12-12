@@ -1,0 +1,912 @@
+{
+  "collection": {
+    "key": "clamps",
+    "count": 4,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "clamps",
+      "name": "clamps",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 14,
+      "parentId": "64528b8811171505cf2005ff",
+      "created_at": 1683131292367,
+      "updated_at": 1747526767469,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528b9ce94d9e808325806b",
+      "parent": {
+        "name": "Instrumentation",
+        "key": "instrumentation"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:06:07",
+      "formatted_created_at": "2023-05-03 16:28:12"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=clamps&tags_filters="
+  },
+  "products_count": 4,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "CLAMPS N.0 MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 32,
+      "description": "<p>5595/0</p><p>Pour monter correctement la digue dentaire isolant les dents à traiter, il est nécessaire de la fixer avec des clamps spéciales. La gamme de clamps pour digues dentaires Medesy est variée et complète et comprend plusieurs modèles spécifiques pour chaque dent. Grâce à un acier de premier choix et à un traitement thermique spécial, les nouvelles clamps MEDESY conservent leur élasticité inchangée dans le temps. Les trous d'ancrage sont universellement compatibles avec diverses formes de pinces, tandis que les bords sont fraisés pour plus de commodité.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "661c49189617bed94af309a2"
+      ],
+      "collectionsKeys": [
+        "clamps"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "661c49079617bed94af309a0",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 32,
+        "maxPrice": 32
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713129735292,
+      "updated_at": 1765240034868,
+      "id": "661c49079617bed94af309a1",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "CLAMPS-POUR-DIGUES-N.0.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713129752131__6954__clamps_pour_digues_n_0_png",
+          "size": 25648,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713129752256__90917__PREVIEW__CLAMPS-POUR-DIGUES-N.0.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713129752287,
+          "updated_at": 1713129752287,
+          "id": "661c49189617bed94af309a2",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CLAMPS N.0 MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 32,
+        "shipping": {},
+        "key": "",
+        "imageId": "661c49189617bed94af309a2",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713129735264,
+        "updated_at": 1765240034864,
+        "id": "661c49079617bed94af309a0",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "CLAMPS-POUR-DIGUES-N.0.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713129752131__6954__clamps_pour_digues_n_0_png",
+          "size": 25648,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713129752256__90917__PREVIEW__CLAMPS-POUR-DIGUES-N.0.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713129752287,
+          "updated_at": 1713129752287,
+          "id": "661c49189617bed94af309a2",
+          "hidden": false
+        },
+        "formattedPrice": "32DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "clamps",
+          "name": "clamps",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 14,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131292367,
+          "updated_at": 1747526767469,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b9ce94d9e808325806b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:07",
+          "formatted_created_at": "2023-05-03 16:28:12"
+        }
+      ],
+      "price": "32DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/661c49079617bed94af309a1-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:27:14",
+      "formatted_created_at": "2024-04-14 21:22:15"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Clamps Pour Digue 00 (5595/00) - MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 32,
+      "description": "<p>-Fabriquées en acier brossé et à la main pour répondre à des spécifications précises et atteindre des normes de qualité.</p><p style=\"text-align: left\">-Conçues et traitées thermiquement pour obtenir un équilibre parfait entre résistance, flexibilité et mémoire.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67db68a03f33bb1bbfbda711",
+        "67db68b13f33bb1bbfbda712"
+      ],
+      "collectionsKeys": [
+        "clamps"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67db68423f33bb1bbfbda70e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 32,
+        "maxPrice": 32
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742432322165,
+      "updated_at": 1765240883309,
+      "id": "67db68423f33bb1bbfbda70f",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "prevest-26.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742432416319__99140__prevest_26_png",
+          "size": 33882,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742432416442__26879__PREVIEW__prevest-26.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742432416505,
+          "updated_at": 1742432416505,
+          "id": "67db68a03f33bb1bbfbda711"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "prevest-27.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742432432948__35230__prevest_27_webp",
+          "size": 11456,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742432433010__12162__PREVIEW__prevest-27.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742432433026,
+          "updated_at": 1742432433026,
+          "id": "67db68b13f33bb1bbfbda712"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Clamps Pour Digue 00 (5595/00) - MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 32,
+        "shipping": {},
+        "key": "",
+        "imageId": "67db68a03f33bb1bbfbda711",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742432322163,
+        "updated_at": 1765240883306,
+        "id": "67db68423f33bb1bbfbda70e",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "prevest-26.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742432416319__99140__prevest_26_png",
+          "size": 33882,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742432416442__26879__PREVIEW__prevest-26.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742432416505,
+          "updated_at": 1742432416505,
+          "id": "67db68a03f33bb1bbfbda711"
+        },
+        "formattedPrice": "32DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "clamps",
+          "name": "clamps",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 14,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131292367,
+          "updated_at": 1747526767469,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b9ce94d9e808325806b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:07",
+          "formatted_created_at": "2023-05-03 16:28:12"
+        }
+      ],
+      "price": "32DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67db68423f33bb1bbfbda70f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:41:23",
+      "formatted_created_at": "2025-03-20 00:58:42"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Jeu De CLAMPS 12 Pièces (KD283) - MEDEA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 80.9,
+      "description": "Jeu De CLAMPS 12 Pièces  MEDEA KD283",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65c6bf8002f2a9d15aec2e42"
+      ],
+      "collectionsKeys": [
+        "clamps"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65c6bf5002f2a9d15aec2e40",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 80.9,
+        "maxPrice": 88
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medea"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1707523920479,
+      "updated_at": 1765239824265,
+      "id": "65c6bf5002f2a9d15aec2e41",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-2c379900-f6ea-4eae-9983-9eaff23e784e.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707523967504__14684__pimage_2c379900_f6ea_4eae_9983_9eaff23e784e_png",
+          "size": 203819,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707523968126__1823__PREVIEW__pImage-2c379900-f6ea-4eae-9983-9eaff23e784e.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1707523968181,
+          "updated_at": 1707523968181,
+          "id": "65c6bf8002f2a9d15aec2e42",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Jeu De CLAMPS 12 Pièces (KD283) - MEDEA",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 80.9,
+        "shipping": {},
+        "key": "",
+        "imageId": "65c6bf8002f2a9d15aec2e42",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1707523920474,
+        "updated_at": 1765239824260,
+        "id": "65c6bf5002f2a9d15aec2e40",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-2c379900-f6ea-4eae-9983-9eaff23e784e.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707523967504__14684__pimage_2c379900_f6ea_4eae_9983_9eaff23e784e_png",
+          "size": 203819,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707523968126__1823__PREVIEW__pImage-2c379900-f6ea-4eae-9983-9eaff23e784e.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1707523968181,
+          "updated_at": 1707523968181,
+          "id": "65c6bf8002f2a9d15aec2e42",
+          "hidden": false
+        },
+        "formattedPrice": "81DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "clamps",
+          "name": "clamps",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 14,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131292367,
+          "updated_at": 1747526767469,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b9ce94d9e808325806b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:07",
+          "formatted_created_at": "2023-05-03 16:28:12"
+        }
+      ],
+      "price": "81DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65c6bf5002f2a9d15aec2e41-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:23:44",
+      "formatted_created_at": "2024-02-10 00:12:00"
+    },
+    {
+      "version": "1.0.0",
+      "title": "ELITE RUBBER DAM CLAMP KIT ED-200-139 - MEDIXDENT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 100,
+      "description": "<p><strong>12 PCS WITH S/S TRAY</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6646742ffb36134d99b73bcb"
+      ],
+      "collectionsKeys": [
+        "clamps"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66467353fb36134d99b73bc4",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 100,
+        "maxPrice": 100
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medixdent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715893075172,
+      "updated_at": 1765240542897,
+      "id": "66467353fb36134d99b73bc5",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "rubber-dam-clamp-kit.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715893294946__80625__rubber_dam_clamp_kit_jpg",
+          "size": 40497,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715893295151__62479__PREVIEW__rubber-dam-clamp-kit.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715893295190,
+          "updated_at": 1715893295190,
+          "id": "6646742ffb36134d99b73bcb",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ELITE RUBBER DAM CLAMP KIT ED-200-139 - MEDIXDENT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 100,
+        "shipping": {},
+        "key": "",
+        "imageId": "6646742ffb36134d99b73bcb",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715893075165,
+        "updated_at": 1765240542894,
+        "id": "66467353fb36134d99b73bc4",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "rubber-dam-clamp-kit.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715893294946__80625__rubber_dam_clamp_kit_jpg",
+          "size": 40497,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715893295151__62479__PREVIEW__rubber-dam-clamp-kit.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715893295190,
+          "updated_at": 1715893295190,
+          "id": "6646742ffb36134d99b73bcb",
+          "hidden": false
+        },
+        "formattedPrice": "100DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "clamps",
+          "name": "clamps",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 14,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131292367,
+          "updated_at": 1747526767469,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b9ce94d9e808325806b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:07",
+          "formatted_created_at": "2023-05-03 16:28:12"
+        }
+      ],
+      "price": "100DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66467353fb36134d99b73bc5-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:35:42",
+      "formatted_created_at": "2024-05-16 20:57:55"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:41:30.612436"
+}

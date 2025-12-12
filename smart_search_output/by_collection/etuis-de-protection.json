@@ -1,0 +1,471 @@
+{
+  "collection": {
+    "key": "etuis-de-protection",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "etuis-de-protection",
+      "name": "Étuis de protection",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 2,
+      "parentId": "64528b89e94d9e8083258037",
+      "created_at": 1683131338497,
+      "updated_at": 1747526892016,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bcae94d9e80832580bf",
+      "parent": {
+        "name": "Radiologie",
+        "key": "radiologie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:08:12",
+      "formatted_created_at": "2023-05-03 16:28:58"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=etuis-de-protection&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Sachets de protection - DURR DENTAL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 65,
+      "description": "Les sachets de protection Vista Scan sont composés de matériaux sanitairement contrôlés,hygiéniques à 100 % et protègent de la lumière et des contaminations",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67fc5046ac200f2ce10ad25f"
+      ],
+      "collectionsKeys": [
+        "etuis-de-protection",
+        "porte-radio-x",
+        "divers-articles-radio"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67fc4f89ac200f2ce10ad25c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 65,
+        "maxPrice": 65
+      },
+      "sideAdditionalAttributes": {
+        "mark": "durr-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1744588681782,
+      "updated_at": 1765241044967,
+      "id": "67fc4f89ac200f2ce10ad25d",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Sachet-de-protection.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744588870287__27785__sachet_de_protection_jpg",
+          "size": 21701,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744588870558__90812__PREVIEW__Sachet-de-protection.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744588870937,
+          "updated_at": 1744588870937,
+          "id": "67fc5046ac200f2ce10ad25f"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Sachets de protection - DURR DENTAL",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 65,
+        "shipping": {},
+        "key": "",
+        "imageId": "67fc5046ac200f2ce10ad25f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1744588681780,
+        "updated_at": 1765241044965,
+        "id": "67fc4f89ac200f2ce10ad25c",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Sachet-de-protection.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744588870287__27785__sachet_de_protection_jpg",
+          "size": 21701,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744588870558__90812__PREVIEW__Sachet-de-protection.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744588870937,
+          "updated_at": 1744588870937,
+          "id": "67fc5046ac200f2ce10ad25f"
+        },
+        "formattedPrice": "65DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "etuis-de-protection",
+          "name": "Étuis de protection",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528b89e94d9e8083258037",
+          "created_at": 1683131338497,
+          "updated_at": 1747526892016,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bcae94d9e80832580bf",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "radiologie",
+            "name": "Radiologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 14,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273037,
+            "updated_at": 1747526891369,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b89e94d9e8083258037",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:11",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:12",
+          "formatted_created_at": "2023-05-03 16:28:58"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "porte-radio-x",
+          "name": "porte radio X",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b89e94d9e8083258037",
+          "created_at": 1683131338675,
+          "updated_at": 1747526892267,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bca11171505cf20068a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "radiologie",
+            "name": "Radiologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 14,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273037,
+            "updated_at": 1747526891369,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b89e94d9e8083258037",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:11",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:12",
+          "formatted_created_at": "2023-05-03 16:28:58"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "divers-articles-radio",
+          "name": "Divers articles radio",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b89e94d9e8083258037",
+          "created_at": 1683131338165,
+          "updated_at": 1747526891561,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bcae94d9e80832580be",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "radiologie",
+            "name": "Radiologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 14,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273037,
+            "updated_at": 1747526891369,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b89e94d9e8083258037",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:11",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:11",
+          "formatted_created_at": "2023-05-03 16:28:58"
+        }
+      ],
+      "price": "65DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67fc4f89ac200f2ce10ad25d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:44:04",
+      "formatted_created_at": "2025-04-13 23:58:01"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:48:20.215475"
+}

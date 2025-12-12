@@ -1,0 +1,135 @@
+{
+  "success": true,
+  "data": {
+    "lastCalculatedProduct": {
+      "id": "692a161f7e15de2ea78eb686",
+      "time": 1765241317004,
+      "finished": true,
+      "productsCount": 5549,
+      "lastProductIndex": 5549,
+      "isBlocked": true
+    },
+    "dailyScrapeStatus": {
+      "64a99f516a8b1d2b5864d74e": {
+        "websiteId": "64a99f516a8b1d2b5864d74e",
+        "websiteName": "MedUse",
+        "startedScrapingAt": 1765280257163,
+        "completedScrapingAt": 1765280265813,
+        "status": "completed",
+        "statusMessage": "-"
+      },
+      "64b07be554deb93ea70fa2ed": {
+        "websiteId": "64b07be554deb93ea70fa2ed",
+        "websiteName": "Dental Teka",
+        "startedScrapingAt": 1765262257462,
+        "completedScrapingAt": 1765262384672,
+        "status": "completed",
+        "statusMessage": "-"
+      },
+      "64b07c0c54deb93ea70fa2ee": {
+        "websiteId": "64b07c0c54deb93ea70fa2ee",
+        "websiteName": "medicaldeal",
+        "startedScrapingAt": 1765249657277,
+        "completedScrapingAt": 1765249795368,
+        "status": "completed",
+        "statusMessage": "-"
+      },
+      "65354ed92819883a56d5e2d8": {
+        "websiteId": "65354ed92819883a56d5e2d8",
+        "websiteName": "Dental Store",
+        "startedScrapingAt": 1765283857415,
+        "completedScrapingAt": 1765279365267,
+        "status": "in-progress",
+        "statusMessage": "Cannot read properties of undefined (reading 'endsWith')"
+      },
+      "65cc86ef02f2a9d15aec31e3": {
+        "websiteId": "65cc86ef02f2a9d15aec31e3",
+        "websiteName": "NewMed",
+        "startedScrapingAt": 1765271256933,
+        "completedScrapingAt": 1765271538928,
+        "status": "completed",
+        "statusMessage": "-"
+      },
+      "65ccc68302f2a9d15aec31f6": {
+        "websiteId": "65ccc68302f2a9d15aec31f6",
+        "websiteName": "Ims",
+        "startedScrapingAt": 1765282057105,
+        "completedScrapingAt": 1765282715013,
+        "status": "completed",
+        "statusMessage": "-"
+      },
+      "65d3c9000e96d2f28c5dc383": {
+        "websiteId": "65d3c9000e96d2f28c5dc383",
+        "websiteName": "NMP (newmedplus)",
+        "startedScrapingAt": 1765256857486,
+        "completedScrapingAt": 1765256906179,
+        "status": "completed",
+        "statusMessage": "-"
+      },
+      "65d3d2f10e96d2f28c5dc397": {
+        "websiteId": "65d3d2f10e96d2f28c5dc397",
+        "websiteName": "Medical World Company",
+        "startedScrapingAt": 1765258657347,
+        "completedScrapingAt": 1765258802336,
+        "status": "completed",
+        "statusMessage": "-"
+      },
+      "665bc41009d254be07831f0c": {
+        "websiteId": "665bc41009d254be07831f0c",
+        "websiteName": "Dental Concept",
+        "startedScrapingAt": 1765255057421,
+        "completedScrapingAt": 1765255112294,
+        "status": "completed",
+        "statusMessage": "-"
+      },
+      "665bce9209d254be07831fd5": {
+        "websiteId": "665bce9209d254be07831fd5",
+        "websiteName": "Medikair",
+        "startedScrapingAt": 1765274857180,
+        "completedScrapingAt": 1765274907733,
+        "status": "completed",
+        "statusMessage": "-"
+      },
+      "66614faea174b1f51e7825c1": {
+        "websiteId": "66614faea174b1f51e7825c1",
+        "websiteName": "Pmd Med",
+        "startedScrapingAt": 1765267657154,
+        "completedScrapingAt": 1765267693887,
+        "status": "completed",
+        "statusMessage": "-"
+      },
+      "68aeede661d58dc4e22febac": {
+        "websiteId": "68aeede661d58dc4e22febac",
+        "websiteName": "Excellence Medicale",
+        "startedScrapingAt": 1765253257381,
+        "completedScrapingAt": 1765253407293,
+        "status": "completed",
+        "statusMessage": "-"
+      },
+      "68affa08456171c01b84db87": {
+        "websiteId": "68affa08456171c01b84db87",
+        "websiteName": "Hygiene Pro",
+        "startedScrapingAt": 1765278457517,
+        "completedScrapingAt": 1765278466961,
+        "status": "completed",
+        "statusMessage": "-"
+      },
+      "68b149f961d58dc4e22ff78d": {
+        "websiteId": "68b149f961d58dc4e22ff78d",
+        "websiteName": "AA Medical Sup",
+        "startedScrapingAt": 1765269457076,
+        "completedScrapingAt": 1765269465786,
+        "status": "completed",
+        "statusMessage": "-"
+      },
+      "68b1563461d58dc4e22ff7de": {
+        "websiteId": "68b1563461d58dc4e22ff7de",
+        "websiteName": "Medical Ponos",
+        "startedScrapingAt": 1765265857702,
+        "completedScrapingAt": 1765266261121,
+        "status": "completed",
+        "statusMessage": "-"
+      }
+    }
+  }
+}

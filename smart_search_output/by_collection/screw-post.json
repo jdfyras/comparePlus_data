@@ -1,0 +1,1733 @@
+{
+  "collection": {
+    "key": "screw-post",
+    "count": 7,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "screw-post",
+      "name": "screw post",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 24,
+      "parentId": "64528b9811171505cf20062e",
+      "created_at": 1683131381489,
+      "updated_at": 1747526666577,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bf511171505cf200705",
+      "parent": {
+        "name": "Restauration",
+        "key": "restauration"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:04:26",
+      "formatted_created_at": "2023-05-03 16:29:41"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=screw-post&tags_filters="
+  },
+  "products_count": 7,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "SCREW POST \"1M\" (12 UNITES)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 12,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                SCREW POST \"1M\" (12 UNITES)\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64551bd5524c69f6f124f5f1"
+      ],
+      "collectionsKeys": [
+        "screw-post"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64551bd5524c69f6f124f5f2",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 12,
+        "maxPrice": 13
+      },
+      "sideAdditionalAttributes": {
+        "mark": "umg"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683299285427,
+      "updated_at": 1765238924844,
+      "id": "64551bd5524c69f6f124f5f3",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "SCREW.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299285313__87069__screw_jpg",
+          "size": 6108,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299285380__47587__PREVIEW__SCREW.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683299285399,
+          "updated_at": 1683299285399,
+          "id": "64551bd5524c69f6f124f5f1",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SCREW POST \"1M\" (12 UNITES)",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 12,
+        "shipping": {},
+        "key": "",
+        "imageId": "64551bd5524c69f6f124f5f1",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683299285426,
+        "updated_at": 1765238924840,
+        "id": "64551bd5524c69f6f124f5f2",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "SCREW.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299285313__87069__screw_jpg",
+          "size": 6108,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299285380__47587__PREVIEW__SCREW.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683299285399,
+          "updated_at": 1683299285399,
+          "id": "64551bd5524c69f6f124f5f1",
+          "hidden": false
+        },
+        "formattedPrice": "12DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "screw-post",
+          "name": "screw post",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 24,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381489,
+          "updated_at": 1747526666577,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf511171505cf200705",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "12DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64551bd5524c69f6f124f5f3-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:08:44",
+      "formatted_created_at": "2023-05-05 15:08:05"
+    },
+    {
+      "version": "1.0.0",
+      "title": "SCREW POST \"1S\" (12 UNITES)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 12,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                SCREW POST 1S\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64552108524c69f6f124f873"
+      ],
+      "collectionsKeys": [
+        "screw-post"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64552108524c69f6f124f874",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 12,
+        "maxPrice": 13
+      },
+      "sideAdditionalAttributes": {
+        "mark": "umg"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683300616404,
+      "updated_at": 1765239014622,
+      "id": "64552108524c69f6f124f875",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "SCREW.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683300616012__2852__screw_jpg",
+          "size": 6108,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683300616346__30711__PREVIEW__SCREW.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683300616375,
+          "updated_at": 1683300616375,
+          "id": "64552108524c69f6f124f873",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SCREW POST \"1S\" (12 UNITES)",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 12,
+        "shipping": {},
+        "key": "",
+        "imageId": "64552108524c69f6f124f873",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683300616403,
+        "updated_at": 1765239014620,
+        "id": "64552108524c69f6f124f874",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "SCREW.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683300616012__2852__screw_jpg",
+          "size": 6108,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683300616346__30711__PREVIEW__SCREW.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683300616375,
+          "updated_at": 1683300616375,
+          "id": "64552108524c69f6f124f873",
+          "hidden": false
+        },
+        "formattedPrice": "12DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "screw-post",
+          "name": "screw post",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 24,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381489,
+          "updated_at": 1747526666577,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf511171505cf200705",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "12DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64552108524c69f6f124f875-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:10:14",
+      "formatted_created_at": "2023-05-05 15:30:16"
+    },
+    {
+      "version": "1.0.0",
+      "title": "SCREW POST L1 (12 UNITES)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 12,
+      "description": "SCREW POST L1",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "679e7f64a9e78da5fdeeeb92",
+        "679e7f75a9e78da5fdeeeb93"
+      ],
+      "collectionsKeys": [
+        "screw-post"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "679e7edca9e78da5fdeeeb8f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 12,
+        "maxPrice": 13
+      },
+      "sideAdditionalAttributes": {
+        "mark": "umg"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738440412753,
+      "updated_at": 1765240766063,
+      "id": "679e7edca9e78da5fdeeeb90",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "screw-post-l1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738440547878__39965__screw_post_l1_jpg",
+          "size": 37103,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738440547983__22176__PREVIEW__screw-post-l1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738440548019,
+          "updated_at": 1738440548019,
+          "id": "679e7f64a9e78da5fdeeeb92"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "screw-post-l1 (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738440565580__34512__screw_post_l1__1__jpg",
+          "size": 48785,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738440565709__48532__PREVIEW__screw-post-l1 (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738440565735,
+          "updated_at": 1738440565735,
+          "id": "679e7f75a9e78da5fdeeeb93"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SCREW POST L1 (12 UNITES)",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 12,
+        "shipping": {},
+        "key": "",
+        "imageId": "679e7f64a9e78da5fdeeeb92",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738440412752,
+        "updated_at": 1765240766061,
+        "id": "679e7edca9e78da5fdeeeb8f",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "screw-post-l1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738440547878__39965__screw_post_l1_jpg",
+          "size": 37103,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738440547983__22176__PREVIEW__screw-post-l1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738440548019,
+          "updated_at": 1738440548019,
+          "id": "679e7f64a9e78da5fdeeeb92"
+        },
+        "formattedPrice": "12DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "screw-post",
+          "name": "screw post",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 24,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381489,
+          "updated_at": 1747526666577,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf511171505cf200705",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "12DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/679e7edca9e78da5fdeeeb90-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:26",
+      "formatted_created_at": "2025-02-01 20:06:52"
+    },
+    {
+      "version": "1.0.0",
+      "title": "SCREW POST \"2S\" (12 UNITES)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 13,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                SCREW POST \"2S\" (12 UNITES)\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645520fb524c69f6f124f86d"
+      ],
+      "collectionsKeys": [
+        "screw-post"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645520fc524c69f6f124f86e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 13,
+        "maxPrice": 13
+      },
+      "sideAdditionalAttributes": {
+        "mark": "umg"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683300604008,
+      "updated_at": 1765239013713,
+      "id": "645520fc524c69f6f124f86f",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "SCREW.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683300603875__23110__screw_jpg",
+          "size": 6108,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683300603953__7740__PREVIEW__SCREW.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683300603984,
+          "updated_at": 1683300603984,
+          "id": "645520fb524c69f6f124f86d",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SCREW POST \"2S\" (12 UNITES)",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 13,
+        "shipping": {},
+        "key": "",
+        "imageId": "645520fb524c69f6f124f86d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683300604008,
+        "updated_at": 1765239013709,
+        "id": "645520fc524c69f6f124f86e",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "SCREW.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683300603875__23110__screw_jpg",
+          "size": 6108,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683300603953__7740__PREVIEW__SCREW.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683300603984,
+          "updated_at": 1683300603984,
+          "id": "645520fb524c69f6f124f86d",
+          "hidden": false
+        },
+        "formattedPrice": "13DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "screw-post",
+          "name": "screw post",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 24,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381489,
+          "updated_at": 1747526666577,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf511171505cf200705",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "13DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645520fc524c69f6f124f86f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:10:13",
+      "formatted_created_at": "2023-05-05 15:30:04"
+    },
+    {
+      "version": "1.0.0",
+      "title": "SCREW POST \"2M\" (12 UNITES)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 13,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                SCREW POST \"2M\" (12 UNITES)\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6455210e524c69f6f124f876"
+      ],
+      "collectionsKeys": [
+        "screw-post"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6455210e524c69f6f124f877",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 13,
+        "maxPrice": 13
+      },
+      "sideAdditionalAttributes": {
+        "mark": "umg"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683300622119,
+      "updated_at": 1765239015084,
+      "id": "6455210e524c69f6f124f878",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "SCREW.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683300622009__64804__screw_jpg",
+          "size": 6108,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683300622067__64886__PREVIEW__SCREW.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683300622094,
+          "updated_at": 1683300622094,
+          "id": "6455210e524c69f6f124f876",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SCREW POST \"2M\" (12 UNITES)",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 13,
+        "shipping": {},
+        "key": "",
+        "imageId": "6455210e524c69f6f124f876",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683300622118,
+        "updated_at": 1765239015079,
+        "id": "6455210e524c69f6f124f877",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "SCREW.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683300622009__64804__screw_jpg",
+          "size": 6108,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683300622067__64886__PREVIEW__SCREW.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683300622094,
+          "updated_at": 1683300622094,
+          "id": "6455210e524c69f6f124f876",
+          "hidden": false
+        },
+        "formattedPrice": "13DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "screw-post",
+          "name": "screw post",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 24,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381489,
+          "updated_at": 1747526666577,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf511171505cf200705",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "13DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6455210e524c69f6f124f878-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:10:15",
+      "formatted_created_at": "2023-05-05 15:30:22"
+    },
+    {
+      "version": "1.0.0",
+      "title": "SCREW POST - Anthogyr",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 30.8,
+      "description": "<p>– 20 screw post</p><p style=\"text-align: left\">– Taille 16</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67d6f1887cd7132252d414fe"
+      ],
+      "collectionsKeys": [
+        "screw-post"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67d6f10b7cd7132252d414fb",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 30.8,
+        "maxPrice": 30.8
+      },
+      "sideAdditionalAttributes": {
+        "mark": "anthogyr"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742139659787,
+      "updated_at": 1765240876786,
+      "id": "67d6f10b7cd7132252d414fc",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "SCREW-POST.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742139783652__4758__screw_post_png",
+          "size": 58603,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742139784077__80757__PREVIEW__SCREW-POST.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742139784242,
+          "updated_at": 1742139784242,
+          "id": "67d6f1887cd7132252d414fe"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SCREW POST - Anthogyr",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 30.8,
+        "shipping": {},
+        "key": "",
+        "imageId": "67d6f1887cd7132252d414fe",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742139659786,
+        "updated_at": 1765240876784,
+        "id": "67d6f10b7cd7132252d414fb",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "SCREW-POST.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742139783652__4758__screw_post_png",
+          "size": 58603,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742139784077__80757__PREVIEW__SCREW-POST.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742139784242,
+          "updated_at": 1742139784242,
+          "id": "67d6f1887cd7132252d414fe"
+        },
+        "formattedPrice": "31DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "screw-post",
+          "name": "screw post",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 24,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381489,
+          "updated_at": 1747526666577,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf511171505cf200705",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "31DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67d6f10b7cd7132252d414fc-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:41:16",
+      "formatted_created_at": "2025-03-16 15:40:59"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Kit Screw Post",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 80,
+      "description": "Tenons à vis radiculaires plaqués or.\n\nFabriqués dans un alliage de cuivre et zinc recouvert d’une couche protectrice d’or uniforme\nUne sous-couche de cuivre garantie la parfaite adhérence de la couche d’or\nTête carrée facilitant sa mise en place et le dévissage\nPas de risque de corrosion, si le tenon n’est pas retouché\nA utiliser avec les clés manuelles- Forme conique.\n-Short :1,2,3,4,5,6 -Medium:1,2,3,4,5,6 -Long:1,2,3,4,5,6 -XL:4,6 -Key",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "679e7d30a9e78da5fdeeeb8e"
+      ],
+      "collectionsKeys": [
+        "screw-post"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "679e7c81a9e78da5fdeeeb8b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 80,
+        "maxPrice": 80
+      },
+      "sideAdditionalAttributes": {
+        "mark": "denco"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738439809742,
+      "updated_at": 1765240765611,
+      "id": "679e7c81a9e78da5fdeeeb8c",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "kit-screw-post.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738439984125__92800__kit_screw_post_jpg",
+          "size": 138761,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738439984571__93560__PREVIEW__kit-screw-post.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738439984786,
+          "updated_at": 1738439984786,
+          "id": "679e7d30a9e78da5fdeeeb8e"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Kit Screw Post",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 80,
+        "shipping": {},
+        "key": "",
+        "imageId": "679e7d30a9e78da5fdeeeb8e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738439809741,
+        "updated_at": 1765240765608,
+        "id": "679e7c81a9e78da5fdeeeb8b",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "kit-screw-post.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738439984125__92800__kit_screw_post_jpg",
+          "size": 138761,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738439984571__93560__PREVIEW__kit-screw-post.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738439984786,
+          "updated_at": 1738439984786,
+          "id": "679e7d30a9e78da5fdeeeb8e"
+        },
+        "formattedPrice": "80DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "screw-post",
+          "name": "screw post",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 24,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381489,
+          "updated_at": 1747526666577,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf511171505cf200705",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "80DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/679e7c81a9e78da5fdeeeb8c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:25",
+      "formatted_created_at": "2025-02-01 19:56:49"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:31:10.813798"
+}

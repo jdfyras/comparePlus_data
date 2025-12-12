@@ -1,0 +1,3905 @@
+{
+  "collection": {
+    "key": "brosse-et-brossette",
+    "count": 15,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "brosse-et-brossette",
+      "name": "Brosse et Brossette",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 6,
+      "parentId": "64528b9ae94d9e8083258065",
+      "created_at": 1683131431844,
+      "updated_at": 1747526716855,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c27e94d9e8083258150",
+      "parent": {
+        "name": "Prophylaxie Polissage",
+        "key": "prophylaxie-polissage"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:16",
+      "formatted_created_at": "2023-05-03 16:30:31"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=brosse-et-brossette&tags_filters="
+  },
+  "products_count": 15,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Brossette de detartrage flat styl",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1,
+      "description": " Brossette de detartrage flat styl",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655aa680e9f0004075aff4fe"
+      ],
+      "collectionsKeys": [
+        "brosse-et-brossette"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655aa66fe9f0004075aff4fc",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1,
+        "maxPrice": 1
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700439663266,
+      "updated_at": 1765239581704,
+      "id": "655aa66fe9f0004075aff4fd",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "prophy-brush-500x500.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700439680624__70987__prophy_brush_500x500_png",
+          "size": 58090,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700439680866__90228__PREVIEW__prophy-brush-500x500.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700439680891,
+          "updated_at": 1700439680891,
+          "id": "655aa680e9f0004075aff4fe",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Brossette de detartrage flat styl",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1,
+        "shipping": {},
+        "key": "",
+        "imageId": "655aa680e9f0004075aff4fe",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700439663264,
+        "updated_at": 1765239581700,
+        "id": "655aa66fe9f0004075aff4fc",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "prophy-brush-500x500.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700439680624__70987__prophy_brush_500x500_png",
+          "size": 58090,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700439680866__90228__PREVIEW__prophy-brush-500x500.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700439680891,
+          "updated_at": 1700439680891,
+          "id": "655aa680e9f0004075aff4fe",
+          "hidden": false
+        },
+        "formattedPrice": "1DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "brosse-et-brossette",
+          "name": "Brosse et Brossette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431844,
+          "updated_at": 1747526716855,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e8083258150",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "1DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655aa66fe9f0004075aff4fd-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:41",
+      "formatted_created_at": "2023-11-20 00:21:03"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Brossette colorée detartrage flat styl",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1.1,
+      "description": " Brossette colorée de detartrage flat styl",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655aa621e9f0004075aff4fb"
+      ],
+      "collectionsKeys": [
+        "brosse-et-brossette"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655aa60fe9f0004075aff4f9",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1.1,
+        "maxPrice": 1.1
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700439567746,
+      "updated_at": 1765239581273,
+      "id": "655aa60fe9f0004075aff4fa",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "dental_rotary_brush_polish_propilaksis_isi_20.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700439585265__12348__dental_rotary_brush_polish_propilaksis_isi_20_jpg",
+          "size": 46770,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700439585501__40544__PREVIEW__dental_rotary_brush_polish_propilaksis_isi_20.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700439585534,
+          "updated_at": 1700439585534,
+          "id": "655aa621e9f0004075aff4fb",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Brossette colorée detartrage flat styl",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1.1,
+        "shipping": {},
+        "key": "",
+        "imageId": "655aa621e9f0004075aff4fb",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700439567745,
+        "updated_at": 1765239581270,
+        "id": "655aa60fe9f0004075aff4f9",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "dental_rotary_brush_polish_propilaksis_isi_20.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700439585265__12348__dental_rotary_brush_polish_propilaksis_isi_20_jpg",
+          "size": 46770,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700439585501__40544__PREVIEW__dental_rotary_brush_polish_propilaksis_isi_20.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700439585534,
+          "updated_at": 1700439585534,
+          "id": "655aa621e9f0004075aff4fb",
+          "hidden": false
+        },
+        "formattedPrice": "1DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "brosse-et-brossette",
+          "name": "Brosse et Brossette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431844,
+          "updated_at": 1747526716855,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e8083258150",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "1DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655aa60fe9f0004075aff4fa-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:41",
+      "formatted_created_at": "2023-11-20 00:19:27"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Brossette black de detartrage flat styl",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1.1,
+      "description": " Brossette black de detartrage flat styl",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655bae53e9f0004075aff530"
+      ],
+      "collectionsKeys": [
+        "brosse-et-brossette"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655bae43e9f0004075aff52e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1.1,
+        "maxPrice": 1.1
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700507203380,
+      "updated_at": 1765239583436,
+      "id": "655bae43e9f0004075aff52f",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "s-l400 (8).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700507219853__96861__s_l400__8__jpg",
+          "size": 6048,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700507219949__65962__PREVIEW__s-l400 (8).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700507219986,
+          "updated_at": 1700507219986,
+          "id": "655bae53e9f0004075aff530",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Brossette black de detartrage flat styl",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1.1,
+        "shipping": {},
+        "key": "",
+        "imageId": "655bae53e9f0004075aff530",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700507203378,
+        "updated_at": 1765239583432,
+        "id": "655bae43e9f0004075aff52e",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "s-l400 (8).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700507219853__96861__s_l400__8__jpg",
+          "size": 6048,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700507219949__65962__PREVIEW__s-l400 (8).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700507219986,
+          "updated_at": 1700507219986,
+          "id": "655bae53e9f0004075aff530",
+          "hidden": false
+        },
+        "formattedPrice": "1DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "brosse-et-brossette",
+          "name": "Brosse et Brossette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431844,
+          "updated_at": 1747526716855,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e8083258150",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "1DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655bae43e9f0004075aff52f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:43",
+      "formatted_created_at": "2023-11-20 19:06:43"
+    },
+    {
+      "version": "1.0.0",
+      "title": "BROSSETTE POLISSAGE BRINS SILICONE - MICRODONT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1.5,
+      "description": "<p>MICRODONT</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6660c5c0a174b1f51e7824ee"
+      ],
+      "collectionsKeys": [
+        "brosse-et-brossette"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6660c58ba174b1f51e7824ec",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1.5,
+        "maxPrice": 1.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "microdont"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1717618059120,
+      "updated_at": 1765240674599,
+      "id": "6660c58ba174b1f51e7824ed",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "brossette-polissage-brins-silicone-microdont.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717618112242__94312__brossette_polissage_brins_silicone_microdont_jpg",
+          "size": 13366,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717618112411__10472__PREVIEW__brossette-polissage-brins-silicone-microdont.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717618112457,
+          "updated_at": 1717618112457,
+          "id": "6660c5c0a174b1f51e7824ee"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "BROSSETTE POLISSAGE BRINS SILICONE - MICRODONT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "6660c5c0a174b1f51e7824ee",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1717618059116,
+        "updated_at": 1765240674596,
+        "id": "6660c58ba174b1f51e7824ec",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "brossette-polissage-brins-silicone-microdont.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717618112242__94312__brossette_polissage_brins_silicone_microdont_jpg",
+          "size": 13366,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717618112411__10472__PREVIEW__brossette-polissage-brins-silicone-microdont.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717618112457,
+          "updated_at": 1717618112457,
+          "id": "6660c5c0a174b1f51e7824ee"
+        },
+        "formattedPrice": "2DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "brosse-et-brossette",
+          "name": "Brosse et Brossette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431844,
+          "updated_at": 1747526716855,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e8083258150",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "2DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6660c58ba174b1f51e7824ed-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:37:54",
+      "formatted_created_at": "2024-06-05 20:07:39"
+    },
+    {
+      "version": "1.0.0",
+      "title": "BROSSETTE DETARTRAGE EN NYLON (10 pcs)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 10,
+      "description": "<p>Brossettes poils en nylon. Brossettes miniatures pour le nettoyage et le polissage des dents, pour contre-angles. Sans vibrations pour le confort du patient. À usage unique, non stérile. Un paquet contenant 10 pièces.</p><p>Brossettes de haute qualité pour le nettoyage et le polissage des dents. Utilisation avec contre-angle.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65b847d4fbf2733ab1cecb55"
+      ],
+      "collectionsKeys": [
+        "brosse-et-brossette"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65b847bffbf2733ab1cecb53",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 10,
+        "maxPrice": 10
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1706575807177,
+      "updated_at": 1765239809059,
+      "id": "65b847bffbf2733ab1cecb54",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-24d23976-f68e-4b30-8bf0-3adb2f430dd3.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1706575828195__72296__pimage_24d23976_f68e_4b30_8bf0_3adb2f430dd3_jpg",
+          "size": 45132,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1706575828360__44325__PREVIEW__pImage-24d23976-f68e-4b30-8bf0-3adb2f430dd3.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1706575828463,
+          "updated_at": 1706575828463,
+          "id": "65b847d4fbf2733ab1cecb55",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "BROSSETTE DETARTRAGE EN NYLON (10 pcs)",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 10,
+        "shipping": {},
+        "key": "",
+        "imageId": "65b847d4fbf2733ab1cecb55",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1706575807173,
+        "updated_at": 1765239809055,
+        "id": "65b847bffbf2733ab1cecb53",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-24d23976-f68e-4b30-8bf0-3adb2f430dd3.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1706575828195__72296__pimage_24d23976_f68e_4b30_8bf0_3adb2f430dd3_jpg",
+          "size": 45132,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1706575828360__44325__PREVIEW__pImage-24d23976-f68e-4b30-8bf0-3adb2f430dd3.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1706575828463,
+          "updated_at": 1706575828463,
+          "id": "65b847d4fbf2733ab1cecb55",
+          "hidden": false
+        },
+        "formattedPrice": "10DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "brosse-et-brossette",
+          "name": "Brosse et Brossette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431844,
+          "updated_at": 1747526716855,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e8083258150",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "10DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65b847bffbf2733ab1cecb54-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:23:29",
+      "formatted_created_at": "2024-01-30 00:50:07"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Brossettes De Détartrage En Nylon Tg Br Jcn1 (20 piéces)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 22.4,
+      "description": "<p><strong>Junior Cup R.A Nylon</strong></p><p>BR JCN1</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67dec0812b23508384b53983"
+      ],
+      "collectionsKeys": [
+        "brosse-et-brossette"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67debfce2b23508384b53980",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 22.4,
+        "maxPrice": 22.4
+      },
+      "sideAdditionalAttributes": {
+        "mark": "tg"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742651342893,
+      "updated_at": 1765240889808,
+      "id": "67debfce2b23508384b53981",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "brosette.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742651521180__9844__brosette_png",
+          "size": 24271,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742651521292__8314__PREVIEW__brosette.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742651521322,
+          "updated_at": 1742651521322,
+          "id": "67dec0812b23508384b53983"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Brossettes De Détartrage En Nylon Tg Br Jcn1 (20 piéces)",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 22.4,
+        "shipping": {},
+        "key": "",
+        "imageId": "67dec0812b23508384b53983",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742651342738,
+        "updated_at": 1765240889805,
+        "id": "67debfce2b23508384b53980",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "brosette.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742651521180__9844__brosette_png",
+          "size": 24271,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742651521292__8314__PREVIEW__brosette.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742651521322,
+          "updated_at": 1742651521322,
+          "id": "67dec0812b23508384b53983"
+        },
+        "formattedPrice": "22DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "brosse-et-brossette",
+          "name": "Brosse et Brossette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431844,
+          "updated_at": 1747526716855,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e8083258150",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "22DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67debfce2b23508384b53981-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:41:29",
+      "formatted_created_at": "2025-03-22 13:49:02"
+    },
+    {
+      "version": "1.0.0",
+      "title": "BROSSETTE DETARTRAGE EN NYLON (50 pcs)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 35,
+      "description": "Brossettes poils en nylon. Brossettes miniatures pour le nettoyage et le polissage des dents, pour contre-angles. Sans vibrations pour le confort du patient. À usage unique, non stérile.",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65d511da0e96d2f28c5dc3fd"
+      ],
+      "collectionsKeys": [
+        "brosse-et-brossette"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65d511c80e96d2f28c5dc3fb",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 35,
+        "maxPrice": 35
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708462536492,
+      "updated_at": 1765239962508,
+      "id": "65d511c80e96d2f28c5dc3fc",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-1c002cbb-8069-488f-af0b-e3a2b8c11e31.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708462554687__23856__pimage_1c002cbb_8069_488f_af0b_e3a2b8c11e31_jpg",
+          "size": 45132,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708462554914__78857__PREVIEW__pImage-1c002cbb-8069-488f-af0b-e3a2b8c11e31.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708462554961,
+          "updated_at": 1708462554961,
+          "id": "65d511da0e96d2f28c5dc3fd",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "BROSSETTE DETARTRAGE EN NYLON (50 pcs)",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 35,
+        "shipping": {},
+        "key": "",
+        "imageId": "65d511da0e96d2f28c5dc3fd",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708462536491,
+        "updated_at": 1765239962505,
+        "id": "65d511c80e96d2f28c5dc3fb",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-1c002cbb-8069-488f-af0b-e3a2b8c11e31.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708462554687__23856__pimage_1c002cbb_8069_488f_af0b_e3a2b8c11e31_jpg",
+          "size": 45132,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708462554914__78857__PREVIEW__pImage-1c002cbb-8069-488f-af0b-e3a2b8c11e31.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708462554961,
+          "updated_at": 1708462554961,
+          "id": "65d511da0e96d2f28c5dc3fd",
+          "hidden": false
+        },
+        "formattedPrice": "35DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "brosse-et-brossette",
+          "name": "Brosse et Brossette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431844,
+          "updated_at": 1747526716855,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e8083258150",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "35DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65d511c80e96d2f28c5dc3fc-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:26:02",
+      "formatted_created_at": "2024-02-20 20:55:36"
+    },
+    {
+      "version": "1.0.0",
+      "title": "100 brossette pour polissage dentaire",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 69,
+      "description": "<p><strong>100 brossette pour polissage dentaire</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6559392be9f0004075aff3cd"
+      ],
+      "collectionsKeys": [
+        "brosse-et-brossette"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655938e9e9f0004075aff3cb",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 69,
+        "maxPrice": 69
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cotisen"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700346089186,
+      "updated_at": 1765239541867,
+      "id": "655938e9e9f0004075aff3cc",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "309289428_1040882496576165_7020533450477978062_n.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700346154685__85630__309289428_1040882496576165_7020533450477978062_n_jpg",
+          "size": 98359,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700346155141__38338__PREVIEW__309289428_1040882496576165_7020533450477978062_n.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700346155220,
+          "updated_at": 1700346155220,
+          "id": "6559392be9f0004075aff3cd",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "100 brossette pour polissage dentaire",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 69,
+        "shipping": {},
+        "key": "",
+        "imageId": "6559392be9f0004075aff3cd",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700346089185,
+        "updated_at": 1765239541863,
+        "id": "655938e9e9f0004075aff3cb",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "309289428_1040882496576165_7020533450477978062_n.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700346154685__85630__309289428_1040882496576165_7020533450477978062_n_jpg",
+          "size": 98359,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700346155141__38338__PREVIEW__309289428_1040882496576165_7020533450477978062_n.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700346155220,
+          "updated_at": 1700346155220,
+          "id": "6559392be9f0004075aff3cd",
+          "hidden": false
+        },
+        "formattedPrice": "69DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "brosse-et-brossette",
+          "name": "Brosse et Brossette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431844,
+          "updated_at": 1747526716855,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e8083258150",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "69DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655938e9e9f0004075aff3cc-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:01",
+      "formatted_created_at": "2023-11-18 22:21:29"
+    },
+    {
+      "version": "1.0.0",
+      "title": "100 Brossettes de détartrage flat style",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 70,
+      "description": " Box de Brossettes de detartrage flat styl",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655aa680e9f0004075aff4fe"
+      ],
+      "collectionsKeys": [
+        "brosse-et-brossette"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655bae8ee9f0004075aff531",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 70,
+        "maxPrice": 70
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700507278334,
+      "updated_at": 1765239583865,
+      "id": "655bae8ee9f0004075aff532",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "prophy-brush-500x500.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700439680624__70987__prophy_brush_500x500_png",
+          "size": 58090,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700439680866__90228__PREVIEW__prophy-brush-500x500.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700439680891,
+          "updated_at": 1700439680891,
+          "id": "655aa680e9f0004075aff4fe",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "100 Brossettes de détartrage flat style",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 70,
+        "shipping": {},
+        "key": "",
+        "imageId": "655aa680e9f0004075aff4fe",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700507278332,
+        "updated_at": 1765239583862,
+        "id": "655bae8ee9f0004075aff531",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "prophy-brush-500x500.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700439680624__70987__prophy_brush_500x500_png",
+          "size": 58090,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700439680866__90228__PREVIEW__prophy-brush-500x500.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700439680891,
+          "updated_at": 1700439680891,
+          "id": "655aa680e9f0004075aff4fe",
+          "hidden": false
+        },
+        "formattedPrice": "70DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "brosse-et-brossette",
+          "name": "Brosse et Brossette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431844,
+          "updated_at": 1747526716855,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e8083258150",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "70DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655bae8ee9f0004075aff532-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:43",
+      "formatted_created_at": "2023-11-20 19:07:58"
+    },
+    {
+      "version": "1.0.0",
+      "title": "100 Brossettes black de detartrage flat style",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 75,
+      "description": " Box Brossette black de detartrage flat styl",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "656937c1802f54681933fca2"
+      ],
+      "collectionsKeys": [
+        "brosse-et-brossette"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "656937b1802f54681933fca0",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 75,
+        "maxPrice": 75
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1701394353716,
+      "updated_at": 1765239779903,
+      "id": "656937b1802f54681933fca1",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "s-l400 (8) (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701394369798__79202__s_l400__8___1__jpg",
+          "size": 6048,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701394369968__32935__PREVIEW__s-l400 (8) (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1701394369991,
+          "updated_at": 1701394369991,
+          "id": "656937c1802f54681933fca2",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "100 Brossettes black de detartrage flat style",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 75,
+        "shipping": {},
+        "key": "",
+        "imageId": "656937c1802f54681933fca2",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1701394353715,
+        "updated_at": 1765239779900,
+        "id": "656937b1802f54681933fca0",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "s-l400 (8) (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701394369798__79202__s_l400__8___1__jpg",
+          "size": 6048,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701394369968__32935__PREVIEW__s-l400 (8) (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1701394369991,
+          "updated_at": 1701394369991,
+          "id": "656937c1802f54681933fca2",
+          "hidden": false
+        },
+        "formattedPrice": "75DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "brosse-et-brossette",
+          "name": "Brosse et Brossette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431844,
+          "updated_at": 1747526716855,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e8083258150",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "75DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/656937b1802f54681933fca1-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:22:59",
+      "formatted_created_at": "2023-12-01 01:32:33"
+    },
+    {
+      "version": "1.0.0",
+      "title": "100 Brossettes colorées",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 89,
+      "description": "<p>100 Brossettes colorées</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65593d32e9f0004075aff3d8",
+        "65593d28e9f0004075aff3d7"
+      ],
+      "collectionsKeys": [
+        "brosse-et-brossette"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65593d02e9f0004075aff3d5",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 89,
+        "maxPrice": 89
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cotisen"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700347138411,
+      "updated_at": 1765239543168,
+      "id": "65593d02e9f0004075aff3d6",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20230119104146.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700347186469__68799__20230119104146_jpg",
+          "size": 63821,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700347186696__13893__PREVIEW__20230119104146.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700347186721,
+          "updated_at": 1700347186721,
+          "id": "65593d32e9f0004075aff3d8",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20230119095720.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700347176550__45597__20230119095720_jpg",
+          "size": 18914,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700347176676__51920__PREVIEW__20230119095720.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700347176705,
+          "updated_at": 1700347176705,
+          "id": "65593d28e9f0004075aff3d7",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "100 Brossettes colorées",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 89,
+        "shipping": {},
+        "key": "",
+        "imageId": "65593d32e9f0004075aff3d8",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700347138409,
+        "updated_at": 1765239543164,
+        "id": "65593d02e9f0004075aff3d5",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20230119104146.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700347186469__68799__20230119104146_jpg",
+          "size": 63821,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700347186696__13893__PREVIEW__20230119104146.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700347186721,
+          "updated_at": 1700347186721,
+          "id": "65593d32e9f0004075aff3d8",
+          "hidden": false
+        },
+        "formattedPrice": "89DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "brosse-et-brossette",
+          "name": "Brosse et Brossette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431844,
+          "updated_at": 1747526716855,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e8083258150",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "89DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65593d02e9f0004075aff3d6-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:03",
+      "formatted_created_at": "2023-11-18 22:38:58"
+    },
+    {
+      "version": "1.0.0",
+      "title": "20 BROSSETTES DE DETARTRAGE - DOCHEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 90,
+      "description": "<p>Dochem</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6623083f0ff19edc6bb10cd8"
+      ],
+      "collectionsKeys": [
+        "brosse-et-brossette"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "662307f10ff19edc6bb10cd6",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 90,
+        "maxPrice": 90
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dochem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713571825067,
+      "updated_at": 1765240096089,
+      "id": "662307f10ff19edc6bb10cd7",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "BROSSETTE-DE-DETARTRAGE-SACHET-DE-20-1-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713571903503__21590__brossette_de_detartrage_sachet_de_20_1_1_png",
+          "size": 20714,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713571903746__91906__PREVIEW__BROSSETTE-DE-DETARTRAGE-SACHET-DE-20-1-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713571903776,
+          "updated_at": 1713571903776,
+          "id": "6623083f0ff19edc6bb10cd8",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "20 BROSSETTES DE DETARTRAGE - DOCHEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 90,
+        "shipping": {},
+        "key": "",
+        "imageId": "6623083f0ff19edc6bb10cd8",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713571825066,
+        "updated_at": 1765240096085,
+        "id": "662307f10ff19edc6bb10cd6",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "BROSSETTE-DE-DETARTRAGE-SACHET-DE-20-1-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713571903503__21590__brossette_de_detartrage_sachet_de_20_1_1_png",
+          "size": 20714,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713571903746__91906__PREVIEW__BROSSETTE-DE-DETARTRAGE-SACHET-DE-20-1-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713571903776,
+          "updated_at": 1713571903776,
+          "id": "6623083f0ff19edc6bb10cd8",
+          "hidden": false
+        },
+        "formattedPrice": "90DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "brosse-et-brossette",
+          "name": "Brosse et Brossette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431844,
+          "updated_at": 1747526716855,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e8083258150",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "90DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/662307f10ff19edc6bb10cd7-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:28:16",
+      "formatted_created_at": "2024-04-20 00:10:25"
+    },
+    {
+      "version": "1.0.0",
+      "title": "BROSSETTE DETARTRAGE (100 PCS )",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 98,
+      "description": "<p>BOITE DE 100 PCS&nbsp;</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6609ec739617bed94af304b0",
+        "6609ec829617bed94af304b1"
+      ],
+      "collectionsKeys": [
+        "brosse-et-brossette"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6609ec149617bed94af304ae",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 98,
+        "maxPrice": 98
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1711926292608,
+      "updated_at": 1765240013546,
+      "id": "6609ec149617bed94af304af",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "brocette.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711926387701__11514__brocette_jpg",
+          "size": 14500,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711926387813__3023__PREVIEW__brocette.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1711926387860,
+          "updated_at": 1711926387860,
+          "id": "6609ec739617bed94af304b0",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "brocette (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711926402460__82407__brocette__1__jpg",
+          "size": 47029,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711926402764__87220__PREVIEW__brocette (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1711926402797,
+          "updated_at": 1711926402797,
+          "id": "6609ec829617bed94af304b1",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "BROSSETTE DETARTRAGE (100 PCS )",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 98,
+        "shipping": {},
+        "key": "",
+        "imageId": "6609ec739617bed94af304b0",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1711926292606,
+        "updated_at": 1765240013543,
+        "id": "6609ec149617bed94af304ae",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "brocette.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711926387701__11514__brocette_jpg",
+          "size": 14500,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711926387813__3023__PREVIEW__brocette.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1711926387860,
+          "updated_at": 1711926387860,
+          "id": "6609ec739617bed94af304b0",
+          "hidden": false
+        },
+        "formattedPrice": "98DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "brosse-et-brossette",
+          "name": "Brosse et Brossette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431844,
+          "updated_at": 1747526716855,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e8083258150",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "98DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6609ec149617bed94af304af-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:26:53",
+      "formatted_created_at": "2024-03-31 23:04:52"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Brossettes prophylactiques - BECHT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 100,
+      "description": "<p><strong>Brossettes</strong></p><p>Les brossettes prophylactiques sont conçues pour éliminer la plaque dentaire et polir les surfaces dentaires</p><ul><li><p>Des surfaces dentaires esthétiquement propres</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6806cbf5760ea6441152d160"
+      ],
+      "collectionsKeys": [
+        "brosse-et-brossette"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6806cb61760ea6441152d15d",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 100,
+        "maxPrice": 100
+      },
+      "sideAdditionalAttributes": {
+        "mark": "becht"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745275745647,
+      "updated_at": 1765241105335,
+      "id": "6806cb61760ea6441152d15e",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "brossettes-en-crin-de-cheval.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745275893543__16166__brossettes_en_crin_de_cheval_jpg",
+          "size": 29382,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745275893786__36509__PREVIEW__brossettes-en-crin-de-cheval.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745275893863,
+          "updated_at": 1745275893863,
+          "id": "6806cbf5760ea6441152d160"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Brossettes prophylactiques - BECHT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 100,
+        "shipping": {},
+        "key": "",
+        "imageId": "6806cbf5760ea6441152d160",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745275745643,
+        "updated_at": 1765241105332,
+        "id": "6806cb61760ea6441152d15d",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "brossettes-en-crin-de-cheval.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745275893543__16166__brossettes_en_crin_de_cheval_jpg",
+          "size": 29382,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745275893786__36509__PREVIEW__brossettes-en-crin-de-cheval.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745275893863,
+          "updated_at": 1745275893863,
+          "id": "6806cbf5760ea6441152d160"
+        },
+        "formattedPrice": "100DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "brosse-et-brossette",
+          "name": "Brosse et Brossette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431844,
+          "updated_at": 1747526716855,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e8083258150",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "100DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6806cb61760ea6441152d15e-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:05",
+      "formatted_created_at": "2025-04-21 22:49:05"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Versa Brush™ - Brosse dentaire rotative utilitaire - Vista Apex",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 233,
+      "description": "<p><strong>Versa Brush™</strong></p><p>Brosse dentaire rotative utilitaire</p><p><span style=\"color: rgb(35, 35, 35)\"><strong>Référence : </strong></span><span style=\"color: rgb(32, 32, 32)\"><strong>204320-2</strong></span></p><p><span style=\"color: rgb(122, 122, 122)\"><strong><em>Utiliser avec de l'EDTA ou de l'acide citrique</em></strong></span></p><p>Pour nettoyer les trous des tenons et les ouvertures d’abords coronaires </p><p><strong>Mode d’emploi: </strong></p><p>1) Fixez la brosse sur la pièce basse vitesse. </p><p>2) Placez la brosse dans la préparation et activez la pièce. - La rotation dans le sens des aiguilles d’une montre déplace les débris à l’apex - La rotation dans le sens inverse des aiguilles d’une montre déplace les débris coronairement </p><p>3) Après usage, retirez et jetez la brosse.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "681d53bdc33492342208009f"
+      ],
+      "collectionsKeys": [
+        "brosse-et-brossette",
+        "brosse-de-nettoyage",
+        "divers-produits-endo"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "681d516dc334923422080042",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 233,
+        "maxPrice": 233
+      },
+      "sideAdditionalAttributes": {
+        "mark": "vista-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1746751853960,
+      "updated_at": 1765241185766,
+      "id": "681d516dc334923422080043",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "VersaBrush.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746752445368__86562__versabrush_jpeg",
+          "size": 72159,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746752445591__41373__PREVIEW__VersaBrush.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746752445622,
+          "updated_at": 1746752445622,
+          "id": "681d53bdc33492342208009f"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Versa Brush™ - Brosse dentaire rotative utilitaire - Vista Apex",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 233,
+        "shipping": {},
+        "key": "",
+        "imageId": "681d53bdc33492342208009f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1746751853959,
+        "updated_at": 1765241185763,
+        "id": "681d516dc334923422080042",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "VersaBrush.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746752445368__86562__versabrush_jpeg",
+          "size": 72159,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746752445591__41373__PREVIEW__VersaBrush.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746752445622,
+          "updated_at": 1746752445622,
+          "id": "681d53bdc33492342208009f"
+        },
+        "formattedPrice": "233DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "brosse-et-brossette",
+          "name": "Brosse et Brossette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431844,
+          "updated_at": 1747526716855,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e8083258150",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "brosse-de-nettoyage",
+          "name": "brosse de nettoyage",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 12,
+          "parentId": "64528b8911171505cf200603",
+          "created_at": 1683131344709,
+          "updated_at": 1747526946942,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bd0e94d9e80832580d0",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "hygiene-et-desinfection",
+            "name": "Hygiène et désinfection",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 17,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273573,
+            "updated_at": 1747526944858,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8911171505cf200603",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:09:04",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:09:06",
+          "formatted_created_at": "2023-05-03 16:29:04"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "divers-produits-endo",
+          "name": "divers produits endo",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 22,
+          "parentId": "64528b99e94d9e8083258064",
+          "created_at": 1683131429136,
+          "updated_at": 1747526715639,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2511171505cf200713",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "endodontie",
+            "name": "Endodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131289602,
+            "updated_at": 1747526666866,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b99e94d9e8083258064",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:26",
+            "formatted_created_at": "2023-05-03 16:28:09"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:15",
+          "formatted_created_at": "2023-05-03 16:30:29"
+        }
+      ],
+      "price": "233DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/681d516dc334923422080043-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:25",
+      "formatted_created_at": "2025-05-09 00:50:53"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:37:51.394361"
+}

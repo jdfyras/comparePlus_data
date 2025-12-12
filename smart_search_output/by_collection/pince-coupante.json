@@ -1,0 +1,263 @@
+{
+  "collection": {
+    "key": "pince-coupante",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "pince-coupante",
+      "name": "pince coupante",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 7,
+      "parentId": "64528b8a11171505cf200606",
+      "created_at": 1683131369987,
+      "updated_at": 1747527112956,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be911171505cf2006e4",
+      "parent": {
+        "name": "instrumentations labo",
+        "key": "instrumentations-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:52",
+      "formatted_created_at": "2023-05-03 16:29:29"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=pince-coupante&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "PINCE COUPANTE 1271CH Longueur 13 cm – Carl Martin",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 104.2,
+      "description": "Carl Martin pince coupante 1271CH Longueur 13 cm",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "679ea74ea9e78da5fdeeebca",
+        "679ea75ea9e78da5fdeeebcb",
+        "679ea76ea9e78da5fdeeebcc"
+      ],
+      "collectionsKeys": [
+        "pince-coupante"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "679ea636a9e78da5fdeeebc6",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 104.2,
+        "maxPrice": 104.2
+      },
+      "sideAdditionalAttributes": {
+        "mark": "carl-martin"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738450486822,
+      "updated_at": 1765240767386,
+      "id": "679ea636a9e78da5fdeeebc7",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "198013_4BkQKIPyJQh7cg9aaIni.JPG",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738450766624__38199__198013_4bkqkipyjqh7cg9aaini_jpg",
+          "size": 47274,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738450766772__40717__PREVIEW__198013_4BkQKIPyJQh7cg9aaIni.JPG",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738450766901,
+          "updated_at": 1738450766901,
+          "id": "679ea74ea9e78da5fdeeebca"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "198013_5L7MP65Y8SXnc5cSr8aA.JPG",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738450781839__59876__198013_5l7mp65y8sxnc5csr8aa_jpg",
+          "size": 47616,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738450782026__3384__PREVIEW__198013_5L7MP65Y8SXnc5cSr8aA.JPG",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738450782085,
+          "updated_at": 1738450782085,
+          "id": "679ea75ea9e78da5fdeeebcb"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "198013_DosBtttPbxiMUK8udqxS.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738450798019__5140__198013_dosbtttpbximuk8udqxs_jpeg",
+          "size": 45150,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738450798099__82777__PREVIEW__198013_DosBtttPbxiMUK8udqxS.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738450798174,
+          "updated_at": 1738450798175,
+          "id": "679ea76ea9e78da5fdeeebcc"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PINCE COUPANTE 1271CH Longueur 13 cm – Carl Martin",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 104.2,
+        "shipping": {},
+        "key": "",
+        "imageId": "679ea74ea9e78da5fdeeebca",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738450486818,
+        "updated_at": 1765240767383,
+        "id": "679ea636a9e78da5fdeeebc6",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "198013_4BkQKIPyJQh7cg9aaIni.JPG",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738450766624__38199__198013_4bkqkipyjqh7cg9aaini_jpg",
+          "size": 47274,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738450766772__40717__PREVIEW__198013_4BkQKIPyJQh7cg9aaIni.JPG",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738450766901,
+          "updated_at": 1738450766901,
+          "id": "679ea74ea9e78da5fdeeebca"
+        },
+        "formattedPrice": "104DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pince-coupante",
+          "name": "pince coupante",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 7,
+          "parentId": "64528b8a11171505cf200606",
+          "created_at": 1683131369987,
+          "updated_at": 1747527112956,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be911171505cf2006e4",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentations-labo",
+            "name": "instrumentations labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274672,
+            "updated_at": 1747527111331,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200606",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:51",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:52",
+          "formatted_created_at": "2023-05-03 16:29:29"
+        }
+      ],
+      "price": "104DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/679ea636a9e78da5fdeeebc7-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:27",
+      "formatted_created_at": "2025-02-01 22:54:46"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:46:53.081317"
+}

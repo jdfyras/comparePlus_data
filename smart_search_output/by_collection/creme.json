@@ -1,0 +1,3222 @@
+{
+  "collection": {
+    "key": "creme",
+    "count": 12,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "creme",
+      "name": "edta gel",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 0,
+      "parentId": "64528bf9e94d9e8083258142",
+      "created_at": 1683131458898,
+      "updated_at": 1747526712349,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c4211171505cf200751",
+      "parent": {
+        "name": "edta",
+        "key": "edta"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:12",
+      "formatted_created_at": "2023-05-03 16:30:58"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=creme&tags_filters="
+  },
+  "products_count": 12,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "EDTA GEL PROSIMI (2x3ML) - IMICRYL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                EDTA GEL PROSIMI (2x3ML) - IMICRYL\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64552d86524c69f6f124fe6e"
+      ],
+      "collectionsKeys": [
+        "creme"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64552d86524c69f6f124fe6f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 15,
+        "maxPrice": 18
+      },
+      "sideAdditionalAttributes": {
+        "mark": "imicryl"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683303814526,
+      "updated_at": 1765239321536,
+      "id": "64552d86524c69f6f124fe70",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "prosimi-77804-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683303814401__45755__prosimi_77804_min_jpg",
+          "size": 19245,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683303814465__69381__PREVIEW__prosimi-77804-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683303814493,
+          "updated_at": 1683303814493,
+          "id": "64552d86524c69f6f124fe6e",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "EDTA GEL PROSIMI (2x3ML) - IMICRYL",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "64552d86524c69f6f124fe6e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683303814525,
+        "updated_at": 1765239321533,
+        "id": "64552d86524c69f6f124fe6f",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "prosimi-77804-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683303814401__45755__prosimi_77804_min_jpg",
+          "size": 19245,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683303814465__69381__PREVIEW__prosimi-77804-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683303814493,
+          "updated_at": 1683303814493,
+          "id": "64552d86524c69f6f124fe6e",
+          "hidden": false
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "creme",
+          "name": "edta gel",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528bf9e94d9e8083258142",
+          "created_at": 1683131458898,
+          "updated_at": 1747526712349,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4211171505cf200751",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "edta",
+            "name": "edta",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131385411,
+            "updated_at": 1747526712084,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf9e94d9e8083258142",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:12",
+            "formatted_created_at": "2023-05-03 16:29:45"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:12",
+          "formatted_created_at": "2023-05-03 16:30:58"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64552d86524c69f6f124fe70-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:15:21",
+      "formatted_created_at": "2023-05-05 16:23:34"
+    },
+    {
+      "version": "1.0.0",
+      "title": "EDTA GEL RC-CREAM (2x9gr.) - PRIME DENTAL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 16,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p><strong><span><span class=\"\">RC-Cream de Prime Dental</span></span></strong><span><span class=\"\"> convient à la préparation des canaux radiculaires. </span>Il permet un nettoyage rapide et une plus grande pénétration de la crème pour remplir les canaux radiculaires. Le Kit contient : 2 seringues de 9gr. </span></p> <p><strong><span>Fonctionalités:</span></strong></p> <p><span>* Pour la préparation des canaux radiculaires.</span></p> <p><span>* Formule unique : Glycol, peroxyde d'urée et EDTA.</span></p> <p><span>* Soluble dans l'eau.</span></p> <p><span>* Nettoyage rapide.</span></p> <p><span>* Une plus grande pénétration de la crème pour sceller les conduits.</span></p> <p><span>* Manipulation et contrôle faciles.</span></p> <p><span>* Il peut être appliqué sur un fichier ou directement dans les conduits.</span></p> <p><span><strong>Contenu :</strong> </span></p> <p><span>*2 seringues de 9g.</span></p>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64552d7a524c69f6f124fe68"
+      ],
+      "collectionsKeys": [
+        "creme"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64552d7a524c69f6f124fe69",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 16,
+        "maxPrice": 16
+      },
+      "sideAdditionalAttributes": {
+        "mark": "prime-dental-manufacturing-inc"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683303802541,
+      "updated_at": 1765239320644,
+      "id": "64552d7a524c69f6f124fe6a",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "s-l400pd.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683303802052__38646__s_l400pd_jpg",
+          "size": 27655,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683303802497__11890__PREVIEW__s-l400pd.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683303802516,
+          "updated_at": 1683303802516,
+          "id": "64552d7a524c69f6f124fe68",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "EDTA GEL RC-CREAM (2x9gr.) - PRIME DENTAL",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 16,
+        "shipping": {},
+        "key": "",
+        "imageId": "64552d7a524c69f6f124fe68",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683303802540,
+        "updated_at": 1765239320641,
+        "id": "64552d7a524c69f6f124fe69",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "s-l400pd.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683303802052__38646__s_l400pd_jpg",
+          "size": 27655,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683303802497__11890__PREVIEW__s-l400pd.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683303802516,
+          "updated_at": 1683303802516,
+          "id": "64552d7a524c69f6f124fe68",
+          "hidden": false
+        },
+        "formattedPrice": "16DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "creme",
+          "name": "edta gel",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528bf9e94d9e8083258142",
+          "created_at": 1683131458898,
+          "updated_at": 1747526712349,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4211171505cf200751",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "edta",
+            "name": "edta",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131385411,
+            "updated_at": 1747526712084,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf9e94d9e8083258142",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:12",
+            "formatted_created_at": "2023-05-03 16:29:45"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:12",
+          "formatted_created_at": "2023-05-03 16:30:58"
+        }
+      ],
+      "price": "16DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64552d7a524c69f6f124fe6a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:15:20",
+      "formatted_created_at": "2023-05-05 16:23:22"
+    },
+    {
+      "version": "1.0.0",
+      "title": "RC Help 3Gr ( EDTA ) - Prime Dental",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 18,
+      "description": "<p>Prime Dental RC Help 3 gr<br>Pâte lubrifiante à base d'EDTA et de peroxyde de carbamide favorisant la biomécanique canalaire.</p><p><strong>Caractéristiques :</strong></p><p><br>Prime Dental RC Helps 3 gr facilite la recherche de calcifications canalaires.<br>Prime Dental RC Help facilite le nettoyage et la formation des parois canalaires grâce à la dissolution des sels de calcium.<br>Isole l'oxygène atomique actif lors de l'interaction chimique avec l'hypochlorite de sodium.<br>Agit comme blanchissant.<br>Plus la mousse est active, plus le matériau pénètre profondément dans la dentine et plus le ramollissement des tissus durs est efficace.<br>Lubrification lors de la préparation biomécanique.<br>Chélation de la dentine grâce à la présence d'EDTA.<br>Nettoyage canalaire grâce à la présence de peroxyde de carbamide.</p><p><br><strong>Description :</strong></p><p><br>Prime Dental RC Help est une pâte lubrifiante pour la biomécanique canalaire. Contient 15 % d'EDTA et du cétrimide, utilisé avec succès en biomécanique canalaire depuis plus de 20 ans.<br><br><strong>Composition:</strong><br><br>La pâte EDTA contient du peroxyde de carbamide.<br><br><strong>Indication:</strong></p><p><br>Aide au débridement, au nettoyage et à l'élargissement du canal radiculaire.<br>Adoucit également la dentine et facilite l'instrumentation.<br>Pâte lubrifiante pour prothèses dentaires en plaques.</p><p><strong>Spécifications principales: </strong></p><p><br>Après la biomécanique, rincer à l'hypochlorite de sodium (arôme de menthe) ou à l'eau distillée.<br>Pâte lubrifiante pour biomécanique RC.<br>Pâte EDTA.<br>Contient du peroxyde de carbamide.<br>Prolonge la durée de vie de l'instrument RCT.<br>Libération douce d'O2 lors de l'irrigation au NaOCl.<br>Nettoie le canal.</p><p><br><strong>Conditionnement :</strong></p><p><br>1 seringue de 3 gr<br>5 embouts<br>1 manuel<br><br><strong>Mode d'emploi :</strong></p><p><br>RC HELP peut être administré directement par une aiguille dans la chambre pulpaire ou être facilement prélevé avec l'instrument pour être introduit dans le canal.<br>Poursuivre l'instrumentation avec la pâte dans le canal.<br><br>Après la biomécanique, rincer à l'hypochlorite de sodium (arôme de menthe) ou à l'eau distillée.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67f06063b5c19e04ee4d36d6"
+      ],
+      "collectionsKeys": [
+        "creme"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67f05fadb5c19e04ee4d36d3",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 18,
+        "maxPrice": 18
+      },
+      "sideAdditionalAttributes": {
+        "mark": "prime-dental-products-pvt-ltd"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743806382047,
+      "updated_at": 1765240995531,
+      "id": "67f05faeb5c19e04ee4d36d4",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "prime_rc_help.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743806563396__69033__prime_rc_help_jpg",
+          "size": 47844,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743806563791__19279__PREVIEW__prime_rc_help.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743806563927,
+          "updated_at": 1743806563927,
+          "id": "67f06063b5c19e04ee4d36d6"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "RC Help 3Gr ( EDTA ) - Prime Dental",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 18,
+        "shipping": {},
+        "key": "",
+        "imageId": "67f06063b5c19e04ee4d36d6",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743806381783,
+        "updated_at": 1765240995528,
+        "id": "67f05fadb5c19e04ee4d36d3",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "prime_rc_help.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743806563396__69033__prime_rc_help_jpg",
+          "size": 47844,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743806563791__19279__PREVIEW__prime_rc_help.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743806563927,
+          "updated_at": 1743806563927,
+          "id": "67f06063b5c19e04ee4d36d6"
+        },
+        "formattedPrice": "18DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "creme",
+          "name": "edta gel",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528bf9e94d9e8083258142",
+          "created_at": 1683131458898,
+          "updated_at": 1747526712349,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4211171505cf200751",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "edta",
+            "name": "edta",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131385411,
+            "updated_at": 1747526712084,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf9e94d9e8083258142",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:12",
+            "formatted_created_at": "2023-05-03 16:29:45"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:12",
+          "formatted_created_at": "2023-05-03 16:30:58"
+        }
+      ],
+      "price": "18DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67f05faeb5c19e04ee4d36d4-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:15",
+      "formatted_created_at": "2025-04-04 22:39:42"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Endo-Prep Gel (2 ML) - CERKAMED",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 25,
+      "description": "<p>EDTA 17%</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "664fb76609d254be07831ae1"
+      ],
+      "collectionsKeys": [
+        "creme"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "664fb6fb09d254be07831adf",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 25,
+        "maxPrice": 25
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cerkamed"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1716500219787,
+      "updated_at": 1765240610630,
+      "id": "664fb6fb09d254be07831ae0",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "endo-prep-gel-2-ml.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716500325384__63319__endo_prep_gel_2_ml_jpg",
+          "size": 57081,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716500326020__45635__PREVIEW__endo-prep-gel-2-ml.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716500326082,
+          "updated_at": 1716500326082,
+          "id": "664fb76609d254be07831ae1"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Endo-Prep Gel (2 ML) - CERKAMED",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 25,
+        "shipping": {},
+        "key": "",
+        "imageId": "664fb76609d254be07831ae1",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1716500219785,
+        "updated_at": 1765240610628,
+        "id": "664fb6fb09d254be07831adf",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "endo-prep-gel-2-ml.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716500325384__63319__endo_prep_gel_2_ml_jpg",
+          "size": 57081,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716500326020__45635__PREVIEW__endo-prep-gel-2-ml.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716500326082,
+          "updated_at": 1716500326082,
+          "id": "664fb76609d254be07831ae1"
+        },
+        "formattedPrice": "25DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "creme",
+          "name": "edta gel",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528bf9e94d9e8083258142",
+          "created_at": 1683131458898,
+          "updated_at": 1747526712349,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4211171505cf200751",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "edta",
+            "name": "edta",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131385411,
+            "updated_at": 1747526712084,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf9e94d9e8083258142",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:12",
+            "formatted_created_at": "2023-05-03 16:29:45"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:12",
+          "formatted_created_at": "2023-05-03 16:30:58"
+        }
+      ],
+      "price": "25DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/664fb6fb09d254be07831ae0-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:36:50",
+      "formatted_created_at": "2024-05-23 21:36:59"
+    },
+    {
+      "version": "1.0.0",
+      "title": "EDTA GEL ENDO PREP CREAM - MDCLUS",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 45,
+      "description": "<p><strong>EDTA crème ENDO PREP 2 Seringues 9 ML * 2</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655bd0c5e9f0004075aff61d"
+      ],
+      "collectionsKeys": [
+        "creme"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655bd05de9f0004075aff61b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 45,
+        "maxPrice": 45
+      },
+      "sideAdditionalAttributes": {
+        "mark": "mdclus"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700515933695,
+      "updated_at": 1765239593285,
+      "id": "655bd05de9f0004075aff61c",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20221209112744.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516037426__84813__20221209112744_jpg",
+          "size": 81537,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516037789__63601__PREVIEW__20221209112744.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700516037819,
+          "updated_at": 1700516037819,
+          "id": "655bd0c5e9f0004075aff61d",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "EDTA GEL ENDO PREP CREAM - MDCLUS",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 45,
+        "shipping": {},
+        "key": "",
+        "imageId": "655bd0c5e9f0004075aff61d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700515933693,
+        "updated_at": 1765239593281,
+        "id": "655bd05de9f0004075aff61b",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20221209112744.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516037426__84813__20221209112744_jpg",
+          "size": 81537,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516037789__63601__PREVIEW__20221209112744.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700516037819,
+          "updated_at": 1700516037819,
+          "id": "655bd0c5e9f0004075aff61d",
+          "hidden": false
+        },
+        "formattedPrice": "45DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "creme",
+          "name": "edta gel",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528bf9e94d9e8083258142",
+          "created_at": 1683131458898,
+          "updated_at": 1747526712349,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4211171505cf200751",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "edta",
+            "name": "edta",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131385411,
+            "updated_at": 1747526712084,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf9e94d9e8083258142",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:12",
+            "formatted_created_at": "2023-05-03 16:29:45"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:12",
+          "formatted_created_at": "2023-05-03 16:30:58"
+        }
+      ],
+      "price": "45DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655bd05de9f0004075aff61c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:53",
+      "formatted_created_at": "2023-11-20 21:32:13"
+    },
+    {
+      "version": "1.0.0",
+      "title": "B&E PREP (Edta Gel)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 45,
+      "description": "B&E Prep is a 18% EDTA for lubricant and chelating in root canal \r\n\t B&E Prep makes smooth binding and prevents files from breaking \r\n\t Gives the cleanest Canal wall after Smear Layer Removal \r\n\t Make the preparation of narrow canals faster and easier \r\n\t B&E Prep 6g syringe x 2ea, tip",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "679694dc478ac8d44dfccdf8"
+      ],
+      "collectionsKeys": [
+        "creme"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6796947e478ac8d44dfccdf4",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 45,
+        "maxPrice": 45
+      },
+      "sideAdditionalAttributes": {
+        "mark": "be"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1737921662153,
+      "updated_at": 1765240736126,
+      "id": "6796947e478ac8d44dfccdf5",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "prep-600x600-1-600x600.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737921756829__135__prep_600x600_1_600x600_jpg",
+          "size": 19982,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737921756944__71526__PREVIEW__prep-600x600-1-600x600.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1737921756983,
+          "updated_at": 1737921756983,
+          "id": "679694dc478ac8d44dfccdf8"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "B&E PREP (Edta Gel)",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 45,
+        "shipping": {},
+        "key": "",
+        "imageId": "679694dc478ac8d44dfccdf8",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1737921662151,
+        "updated_at": 1765240736121,
+        "id": "6796947e478ac8d44dfccdf4",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "prep-600x600-1-600x600.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737921756829__135__prep_600x600_1_600x600_jpg",
+          "size": 19982,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737921756944__71526__PREVIEW__prep-600x600-1-600x600.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1737921756983,
+          "updated_at": 1737921756983,
+          "id": "679694dc478ac8d44dfccdf8"
+        },
+        "formattedPrice": "45DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "creme",
+          "name": "edta gel",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528bf9e94d9e8083258142",
+          "created_at": 1683131458898,
+          "updated_at": 1747526712349,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4211171505cf200751",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "edta",
+            "name": "edta",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131385411,
+            "updated_at": 1747526712084,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf9e94d9e8083258142",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:12",
+            "formatted_created_at": "2023-05-03 16:29:45"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:12",
+          "formatted_created_at": "2023-05-03 16:30:58"
+        }
+      ],
+      "price": "45DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6796947e478ac8d44dfccdf5-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:38:56",
+      "formatted_created_at": "2025-01-26 20:01:02"
+    },
+    {
+      "version": "1.0.0",
+      "title": "EDTA GEL \"MD-ChelCream\" - META BIOMED",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 45.4,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p>Le MD-ChelCream est un gel composé d'un chélatant (EDTA) et d'un agent oxydant (peroxyde de carbamide) mélangés dans une base hydrosoluble. </p><p> <b>Indications : </b> </p><p> Quelque soit la technique de préparation canalaire, le gel MD-ChelCream, utilisé en alternance avec l'hypochlorite de sodium, assure un nettoyage efficace des canaux radiculaires tout en facilitant leur mise en forme. </p><p> <b>Propriétés : </b></p><p> Action antibactérienne (germes anaérobies). </p><p> \tBase totalement hydrosoluble : s'élimine facilement et complètement. </p><p> \tMise en place facile grâce à la présentation en seringue avec embouts coudés. </p><p> \tPas de risque de contamination croisée : Embouts jetables. </p><p> <b>Présentation : </b> </p><p> Le coffret MD-ChelCream contient : 2 seringues de 7,5 g de gel + embouts jetables. </p><p>\n            </p></div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64552d99524c69f6f124fe77"
+      ],
+      "collectionsKeys": [
+        "creme"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64552d99524c69f6f124fe78",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 5,
+        "scrapeWebsitesCount": 5,
+        "minPrice": 45.4,
+        "maxPrice": 50
+      },
+      "sideAdditionalAttributes": {
+        "mark": "metabiomed"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683303833754,
+      "updated_at": 1765239322896,
+      "id": "64552d99524c69f6f124fe79",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "edtaaaaa.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683303833626__25419__edtaaaaa_jpg",
+          "size": 41296,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683303833710__95140__PREVIEW__edtaaaaa.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683303833726,
+          "updated_at": 1683303833726,
+          "id": "64552d99524c69f6f124fe77",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "EDTA GEL \"MD-ChelCream\" - META BIOMED",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 45.4,
+        "shipping": {},
+        "key": "",
+        "imageId": "64552d99524c69f6f124fe77",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683303833753,
+        "updated_at": 1765239322893,
+        "id": "64552d99524c69f6f124fe78",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "edtaaaaa.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683303833626__25419__edtaaaaa_jpg",
+          "size": 41296,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683303833710__95140__PREVIEW__edtaaaaa.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683303833726,
+          "updated_at": 1683303833726,
+          "id": "64552d99524c69f6f124fe77",
+          "hidden": false
+        },
+        "formattedPrice": "45DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "creme",
+          "name": "edta gel",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528bf9e94d9e8083258142",
+          "created_at": 1683131458898,
+          "updated_at": 1747526712349,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4211171505cf200751",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "edta",
+            "name": "edta",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131385411,
+            "updated_at": 1747526712084,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf9e94d9e8083258142",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:12",
+            "formatted_created_at": "2023-05-03 16:29:45"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:12",
+          "formatted_created_at": "2023-05-03 16:30:58"
+        }
+      ],
+      "price": "45DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64552d99524c69f6f124fe79-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:15:22",
+      "formatted_created_at": "2023-05-05 16:23:53"
+    },
+    {
+      "version": "1.0.0",
+      "title": "SoftPrep (Crème EDTA 17%) 2 seringues de 6g - Spident",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 48,
+      "description": "<p>Crème EDTA préparation de canal radiculaire SoftPrep® est un EDTA à 17% pour lubrifiant et chélation dans le traitement de canal. SoftPrep® facilite la liaison et empêche les fichiers d’être cassés. La base soluble dans l’eau ne produit aucun résidu et élimine facilement les calcifications.</p><p><span><strong>CARACTÉRISTIQUES :</strong></span></p><ul><li><p><span>17% d’EDTA dans une base soluble dans l’eau ne produit aucun résidu et élimine facilement les calcifications</span></p></li><li><p><span>Assure un nettoyage et un élargissement rapides des canaux</span></p></li><li><p><span>Lubrification pour minimiser la liaison et la rupture des instruments endodontiques&nbsp;</span></p></li><li><p><span>Chélation et élimination de la calcification</span></p></li><li><p><span>L’agent chélatant aide à instrumenter les lubrifiants de canal radiculaire pour minimiser la liaison et la rupture des instruments endodontiques</span></p></li></ul><p style=\"text-align: left\"><strong>Contenu :</strong></p><ul><li><p><span>02 seringues de 6g</span></p></li><li><p><span>Emboutsd'application</span></p></li></ul><p style=\"text-align: left\"><span><strong>Indication&nbsp;:</strong></span></p><ul><li><p><span>Lubrifier pour minimiser la friction et la cassure des instruments&nbsp;endodontique</span></p></li><li><p><span>Eliminer les calcifications&nbsp;</span></p></li></ul><p style=\"text-align: left\"><span><strong>MODE D’UTILISATION :</strong></span></p><ul><li><p><span>Ouvrez le capuchon de la seringue et placez un embout jetable sur la seringue.</span></p></li><li><p><span>Élargir le traitement de canal avec un instrument de canal radiculaire recouvert de&nbsp;<strong>SoftPrep</strong>.</span></p></li><li><p><span>Remplissez&nbsp;<strong>SoftPrep&nbsp;</strong>dans un canal expansé et faites attention de ne pas trop remplir.</span></p></li><li><p><span>Retirez-le après 1-2 minutes et nettoyez-le suffisamment pour ne pas avoir de résidus.</span></p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68cc8e9ca0b131cd28d5a05f"
+      ],
+      "collectionsKeys": [
+        "creme"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68cc8e56a0b131cd28d5a05c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 48,
+        "maxPrice": 48
+      },
+      "sideAdditionalAttributes": {
+        "mark": "spident"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1758236246162,
+      "updated_at": 1765241238641,
+      "id": "68cc8e56a0b131cd28d5a05d",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "c93ae2_cdd819c5c37c48ed9c188d05d4f74dd3~mv2.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1758236316336__42233__c93ae2_cdd819c5c37c48ed9c188d05d4f74dd3_mv2_webp",
+          "size": 11758,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1758236316413__84425__PREVIEW__c93ae2_cdd819c5c37c48ed9c188d05d4f74dd3~mv2.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1758236316447,
+          "updated_at": 1758236316447,
+          "id": "68cc8e9ca0b131cd28d5a05f"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SoftPrep (Crème EDTA 17%) 2 seringues de 6g - Spident",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 48,
+        "shipping": {},
+        "key": "",
+        "imageId": "68cc8e9ca0b131cd28d5a05f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1758236246161,
+        "updated_at": 1765241238638,
+        "id": "68cc8e56a0b131cd28d5a05c",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "c93ae2_cdd819c5c37c48ed9c188d05d4f74dd3~mv2.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1758236316336__42233__c93ae2_cdd819c5c37c48ed9c188d05d4f74dd3_mv2_webp",
+          "size": 11758,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1758236316413__84425__PREVIEW__c93ae2_cdd819c5c37c48ed9c188d05d4f74dd3~mv2.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1758236316447,
+          "updated_at": 1758236316447,
+          "id": "68cc8e9ca0b131cd28d5a05f"
+        },
+        "formattedPrice": "48DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "creme",
+          "name": "edta gel",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528bf9e94d9e8083258142",
+          "created_at": 1683131458898,
+          "updated_at": 1747526712349,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4211171505cf200751",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "edta",
+            "name": "edta",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131385411,
+            "updated_at": 1747526712084,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf9e94d9e8083258142",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:12",
+            "formatted_created_at": "2023-05-03 16:29:45"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:12",
+          "formatted_created_at": "2023-05-03 16:30:58"
+        }
+      ],
+      "price": "48DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68cc8e56a0b131cd28d5a05d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:47:18",
+      "formatted_created_at": "2025-09-18 22:57:26"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Endo-Prep Gel (10 ML) - CERKAMED",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 55,
+      "description": "<p>EDTA 17%</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "660f1b7d9617bed94af3067e"
+      ],
+      "collectionsKeys": [
+        "creme"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "660f1b519617bed94af3067c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 55,
+        "maxPrice": 70
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cerkamed"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1712266065092,
+      "updated_at": 1765240019203,
+      "id": "660f1b519617bed94af3067d",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "endo-prep-gel-10-ml.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1712266108542__63977__endo_prep_gel_10_ml_jpg",
+          "size": 57081,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1712266108996__25647__PREVIEW__endo-prep-gel-10-ml.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1712266109034,
+          "updated_at": 1712266109034,
+          "id": "660f1b7d9617bed94af3067e",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Endo-Prep Gel (10 ML) - CERKAMED",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 55,
+        "shipping": {},
+        "key": "",
+        "imageId": "660f1b7d9617bed94af3067e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1712266065090,
+        "updated_at": 1765240019199,
+        "id": "660f1b519617bed94af3067c",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "endo-prep-gel-10-ml.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1712266108542__63977__endo_prep_gel_10_ml_jpg",
+          "size": 57081,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1712266108996__25647__PREVIEW__endo-prep-gel-10-ml.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1712266109034,
+          "updated_at": 1712266109034,
+          "id": "660f1b7d9617bed94af3067e",
+          "hidden": false
+        },
+        "formattedPrice": "55DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "creme",
+          "name": "edta gel",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528bf9e94d9e8083258142",
+          "created_at": 1683131458898,
+          "updated_at": 1747526712349,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4211171505cf200751",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "edta",
+            "name": "edta",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131385411,
+            "updated_at": 1747526712084,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf9e94d9e8083258142",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:12",
+            "formatted_created_at": "2023-05-03 16:29:45"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:12",
+          "formatted_created_at": "2023-05-03 16:30:58"
+        }
+      ],
+      "price": "55DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/660f1b519617bed94af3067d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:26:59",
+      "formatted_created_at": "2024-04-04 21:27:45"
+    },
+    {
+      "version": "1.0.0",
+      "title": "EDTA GEL 17% DOLO 4X2GR - PREVEST DENPRO",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 59.9,
+      "description": "<ul><li><p>Pour la préparation chimico-mécanique des canaux radiculaires</p></li><li><p>Nettoyage et élargissement du canal radiculaire calcifié</p></li><li><p>Contient un lubrifiant approprié pour minimiser le risque de rupture de lime</p></li></ul><p><strong>Avantages du produit :</strong></p><ul><li><p>Aide au nettoyage mécanique et chimique des préparations de canaux radiculaires</p></li><li><p>17% d’EDTA aide à chélater les sels de calcium</p></li><li><p>Le gel aide à lubrifier l’instrument endodontique et facilite la pénétration</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655d1af6e9f0004075aff701"
+      ],
+      "collectionsKeys": [
+        "creme"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655d1adae9f0004075aff6ff",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 59.9,
+        "maxPrice": 59.9
+      },
+      "sideAdditionalAttributes": {
+        "mark": "prevest-denpro"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700600538516,
+      "updated_at": 1765239621811,
+      "id": "655d1adae9f0004075aff700",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "dolo.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700600566469__5108__dolo_jpg",
+          "size": 46364,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700600566765__4043__PREVIEW__dolo.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700600566788,
+          "updated_at": 1700600566788,
+          "id": "655d1af6e9f0004075aff701",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "EDTA GEL 17% DOLO 4X2GR - PREVEST DENPRO",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 59.9,
+        "shipping": {},
+        "key": "",
+        "imageId": "655d1af6e9f0004075aff701",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700600538515,
+        "updated_at": 1765239621808,
+        "id": "655d1adae9f0004075aff6ff",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "dolo.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700600566469__5108__dolo_jpg",
+          "size": 46364,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700600566765__4043__PREVIEW__dolo.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700600566788,
+          "updated_at": 1700600566788,
+          "id": "655d1af6e9f0004075aff701",
+          "hidden": false
+        },
+        "formattedPrice": "60DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "creme",
+          "name": "edta gel",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528bf9e94d9e8083258142",
+          "created_at": 1683131458898,
+          "updated_at": 1747526712349,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4211171505cf200751",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "edta",
+            "name": "edta",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131385411,
+            "updated_at": 1747526712084,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf9e94d9e8083258142",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:12",
+            "formatted_created_at": "2023-05-03 16:29:45"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:12",
+          "formatted_created_at": "2023-05-03 16:30:58"
+        }
+      ],
+      "price": "60DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655d1adae9f0004075aff700-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:20:21",
+      "formatted_created_at": "2023-11-21 21:02:18"
+    },
+    {
+      "version": "1.0.0",
+      "title": "DIA-PREP PRO (EDTA CREAM) - DIADENT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 60,
+      "description": "<p><strong>INDICATIONS:</strong></p><p><strong>(use in conjunction with sodium hypochlorite)</strong></p><p><strong>Debridement in the root canal</strong></p><p><strong>Dissolution of pulp remnants</strong></p><p><strong>Removal of smear layer</strong></p><p><strong>Facile movements of canal instruments</strong></p><p><strong>Microbicidal treatment within the canal</strong></p><p><strong>Clearance of dentin tubules and apical area</strong></p><p><strong>BENEFITS &amp; EFFECTIVENESS:</strong></p><p><strong>EDTA removes smear layer, softens dentin, and facilitates the removal of calcific obstruction</strong></p><p><strong>Urea Hydrogen Peroxide reacts with Sodium Hypochlorite to produce oxygen bubbles that flush out debris within the canal</strong></p><p><strong>The lubricant medium facilitates instrument movement within the canal to eliminate instrument binding or breakage</strong></p><p><strong>Unclogged dentin tubules and apical area permit better penetration of root canal medicaments and fillings</strong></p><p><strong>Rapid cleaning and enlarging of canals because EDTA softens canal walls and removes calcium deposits</strong></p><p><strong>EDTA paste is easier to place into canals than EDTA liquid solution</strong></p><p><strong>COMPOSITION:</strong></p><p><strong>Ethylenediamine Tetraacetic Acid (EDTA) 17%</strong></p><p><strong>Urea Peroxide 3.5%</strong></p><p><strong>Polypropylene Glycol &amp; Polyethylene Glycol</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65663776802f54681933fab4"
+      ],
+      "collectionsKeys": [
+        "creme"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6566373c802f54681933fab2",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 60,
+        "maxPrice": 60
+      },
+      "sideAdditionalAttributes": {
+        "mark": "diadent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1701197628535,
+      "updated_at": 1765239746220,
+      "id": "6566373c802f54681933fab3",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "DiaPrepPro_720x.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701197686096__88930__diapreppro_720x_jpg",
+          "size": 38394,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701197686366__37069__PREVIEW__DiaPrepPro_720x.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1701197686399,
+          "updated_at": 1701197686399,
+          "id": "65663776802f54681933fab4",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "DIA-PREP PRO (EDTA CREAM) - DIADENT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 60,
+        "shipping": {},
+        "key": "",
+        "imageId": "65663776802f54681933fab4",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1701197628533,
+        "updated_at": 1765239746213,
+        "id": "6566373c802f54681933fab2",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "DiaPrepPro_720x.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701197686096__88930__diapreppro_720x_jpg",
+          "size": 38394,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701197686366__37069__PREVIEW__DiaPrepPro_720x.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1701197686399,
+          "updated_at": 1701197686399,
+          "id": "65663776802f54681933fab4",
+          "hidden": false
+        },
+        "formattedPrice": "60DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "creme",
+          "name": "edta gel",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528bf9e94d9e8083258142",
+          "created_at": 1683131458898,
+          "updated_at": 1747526712349,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4211171505cf200751",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "edta",
+            "name": "edta",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131385411,
+            "updated_at": 1747526712084,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf9e94d9e8083258142",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:12",
+            "formatted_created_at": "2023-05-03 16:29:45"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:12",
+          "formatted_created_at": "2023-05-03 16:30:58"
+        }
+      ],
+      "price": "60DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6566373c802f54681933fab3-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:22:26",
+      "formatted_created_at": "2023-11-28 18:53:48"
+    },
+    {
+      "version": "1.0.0",
+      "title": "WELL-PREP (EDTA Gel 3 x 6g) - Vericom",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 70,
+      "description": "<p>EDTA Gel (Ethylène Diamine Tétra-Acétique) prêt à l'emploi conditionné en seringue</p><p>3 seringues de 6g&nbsp; + Embouts d’application</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66048f9d4b33a11e0952eb53"
+      ],
+      "collectionsKeys": [
+        "creme"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66048e664b33a11e0952eb51",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 70,
+        "maxPrice": 70
+      },
+      "sideAdditionalAttributes": {
+        "mark": "vericom"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1711574630088,
+      "updated_at": 1765240001735,
+      "id": "66048e664b33a11e0952eb52",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "ceramy-edta-root-canal-cleaner-6g3syringues.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711574940726__67286__ceramy_edta_root_canal_cleaner_6g3syringues_jpg",
+          "size": 90879,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711574941488__33769__PREVIEW__ceramy-edta-root-canal-cleaner-6g3syringues.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1711574941531,
+          "updated_at": 1711574941532,
+          "id": "66048f9d4b33a11e0952eb53",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "WELL-PREP (EDTA Gel 3 x 6g) - Vericom",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 70,
+        "shipping": {},
+        "key": "",
+        "imageId": "66048f9d4b33a11e0952eb53",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1711574630058,
+        "updated_at": 1765240001732,
+        "id": "66048e664b33a11e0952eb51",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "ceramy-edta-root-canal-cleaner-6g3syringues.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711574940726__67286__ceramy_edta_root_canal_cleaner_6g3syringues_jpg",
+          "size": 90879,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711574941488__33769__PREVIEW__ceramy-edta-root-canal-cleaner-6g3syringues.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1711574941531,
+          "updated_at": 1711574941532,
+          "id": "66048f9d4b33a11e0952eb53",
+          "hidden": false
+        },
+        "formattedPrice": "70DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "creme",
+          "name": "edta gel",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528bf9e94d9e8083258142",
+          "created_at": 1683131458898,
+          "updated_at": 1747526712349,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4211171505cf200751",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "edta",
+            "name": "edta",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131385411,
+            "updated_at": 1747526712084,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf9e94d9e8083258142",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:12",
+            "formatted_created_at": "2023-05-03 16:29:45"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:12",
+          "formatted_created_at": "2023-05-03 16:30:58"
+        }
+      ],
+      "price": "70DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66048e664b33a11e0952eb52-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:26:41",
+      "formatted_created_at": "2024-03-27 21:23:50"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:35:51.115262"
+}

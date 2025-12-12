@@ -1,0 +1,1273 @@
+{
+  "collection": {
+    "key": "presentoir-pince-ortho",
+    "count": 5,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "presentoir-pince-ortho",
+      "name": "présentoir pince ortho",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 10,
+      "parentId": "64528bc111171505cf20067f",
+      "created_at": 1683131444975,
+      "updated_at": 1747526889116,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c3411171505cf20073e",
+      "parent": {
+        "name": "pinces orthodontiques",
+        "key": "pinces-orthodontiques"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:08:09",
+      "formatted_created_at": "2023-05-03 16:30:44"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=presentoir-pince-ortho&tags_filters="
+  },
+  "products_count": 5,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "PORTE PINCES COURT (6140) - MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 50,
+      "description": "<p>– Petit support pratique pour ranger les accessoires et les instruments tout au long de leur utilisation ou de leur lavage.</p><p style=\"text-align: left\">– Dimensions: 150x120mm</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e03b8a2b23508384b54c75"
+      ],
+      "collectionsKeys": [
+        "presentoir-pince-ortho"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e03ad62b23508384b54c72",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 50,
+        "maxPrice": 50
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742748374131,
+      "updated_at": 1765240903555,
+      "id": "67e03ad62b23508384b54c73",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "PORTE-PINCE-COURT.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742748553679__73012__porte_pince_court_png",
+          "size": 122748,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742748554374__66849__PREVIEW__PORTE-PINCE-COURT.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742748554437,
+          "updated_at": 1742748554437,
+          "id": "67e03b8a2b23508384b54c75"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PORTE PINCES COURT (6140) - MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 50,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e03b8a2b23508384b54c75",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742748374125,
+        "updated_at": 1765240903552,
+        "id": "67e03ad62b23508384b54c72",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "PORTE-PINCE-COURT.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742748553679__73012__porte_pince_court_png",
+          "size": 122748,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742748554374__66849__PREVIEW__PORTE-PINCE-COURT.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742748554437,
+          "updated_at": 1742748554437,
+          "id": "67e03b8a2b23508384b54c75"
+        },
+        "formattedPrice": "50DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "presentoir-pince-ortho",
+          "name": "présentoir pince ortho",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 10,
+          "parentId": "64528bc111171505cf20067f",
+          "created_at": 1683131444975,
+          "updated_at": 1747526889116,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3411171505cf20073e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pinces-orthodontiques",
+            "name": "pinces orthodontiques",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 32,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131329869,
+            "updated_at": 1747526887963,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bc111171505cf20067f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:07",
+            "formatted_created_at": "2023-05-03 16:28:49"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:09",
+          "formatted_created_at": "2023-05-03 16:30:44"
+        }
+      ],
+      "price": "50DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e03ad62b23508384b54c73-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:41:43",
+      "formatted_created_at": "2025-03-23 16:46:14"
+    },
+    {
+      "version": "1.0.0",
+      "title": "PORTE PINCES SIMPLE (6141) - MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 60,
+      "description": "<p>Grand support pratique pour ranger les accessoires et les instruments tout au long de leur utilisation ou de leur lavage.</p><p><span style=\"color: rgb(119, 119, 119)\"><strong>Dimensions: 240x120mm</strong></span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "661d8e830ff19edc6bb10859"
+      ],
+      "collectionsKeys": [
+        "presentoir-pince-ortho"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "661d8e3d0ff19edc6bb10857",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 60,
+        "maxPrice": 60
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713212989343,
+      "updated_at": 1765240039200,
+      "id": "661d8e3d0ff19edc6bb10858",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "PORTE-PINCES-LONG.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713213059193__12272__porte_pinces_long_png",
+          "size": 59663,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713213059607__65319__PREVIEW__PORTE-PINCES-LONG.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713213059647,
+          "updated_at": 1713213059647,
+          "id": "661d8e830ff19edc6bb10859",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PORTE PINCES SIMPLE (6141) - MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 60,
+        "shipping": {},
+        "key": "",
+        "imageId": "661d8e830ff19edc6bb10859",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713212989339,
+        "updated_at": 1765240039196,
+        "id": "661d8e3d0ff19edc6bb10857",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "PORTE-PINCES-LONG.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713213059193__12272__porte_pinces_long_png",
+          "size": 59663,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713213059607__65319__PREVIEW__PORTE-PINCES-LONG.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713213059647,
+          "updated_at": 1713213059647,
+          "id": "661d8e830ff19edc6bb10859",
+          "hidden": false
+        },
+        "formattedPrice": "60DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "presentoir-pince-ortho",
+          "name": "présentoir pince ortho",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 10,
+          "parentId": "64528bc111171505cf20067f",
+          "created_at": 1683131444975,
+          "updated_at": 1747526889116,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3411171505cf20073e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pinces-orthodontiques",
+            "name": "pinces orthodontiques",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 32,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131329869,
+            "updated_at": 1747526887963,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bc111171505cf20067f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:07",
+            "formatted_created_at": "2023-05-03 16:28:49"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:09",
+          "formatted_created_at": "2023-05-03 16:30:44"
+        }
+      ],
+      "price": "60DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/661d8e3d0ff19edc6bb10858-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:27:19",
+      "formatted_created_at": "2024-04-15 20:29:49"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Support Pour Pinces Ortho",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 75,
+      "description": "<p>Support Pour Pinces Ortho en acier inoxydable durable et solide.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65d50ff50e96d2f28c5dc3fa",
+        "67f2ebc54dae86cd66428a12"
+      ],
+      "collectionsKeys": [
+        "presentoir-pince-ortho"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65d50fe20e96d2f28c5dc3f8",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 75,
+        "maxPrice": 100
+      },
+      "sideAdditionalAttributes": {
+        "mark": "chine"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708462050813,
+      "updated_at": 1765239962073,
+      "id": "65d50fe20e96d2f28c5dc3f9",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-e5192283-79bd-488b-a492-ac8623d5dc51.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708462069326__11615__pimage_e5192283_79bd_488b_a492_ac8623d5dc51_jpg",
+          "size": 21208,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708462069423__72217__PREVIEW__pImage-e5192283-79bd-488b-a492-ac8623d5dc51.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708462069448,
+          "updated_at": 1708462069448,
+          "id": "65d50ff50e96d2f28c5dc3fa",
+          "hidden": false
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Support-de-pince-orthodontique-en-acier-inoxydable-T1-pr-sentoir-de-pinces-dentaires-outil-de-clinique.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743973314531__91296__support_de_pince_orthodontique_en_acier_inoxydable_t1_pr_sentoir_de_pinces_dentaires_outil_de_clinique_jpg",
+          "size": 193323,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743973316880__88707__PREVIEW__Support-de-pince-orthodontique-en-acier-inoxydable-T1-pr-sentoir-de-pinces-dentaires-outil-de-clinique.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743973317453,
+          "updated_at": 1743973317453,
+          "id": "67f2ebc54dae86cd66428a12"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Support Pour Pinces Ortho",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 75,
+        "shipping": {},
+        "key": "",
+        "imageId": "65d50ff50e96d2f28c5dc3fa",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708462050812,
+        "updated_at": 1765239962065,
+        "id": "65d50fe20e96d2f28c5dc3f8",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-e5192283-79bd-488b-a492-ac8623d5dc51.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708462069326__11615__pimage_e5192283_79bd_488b_a492_ac8623d5dc51_jpg",
+          "size": 21208,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708462069423__72217__PREVIEW__pImage-e5192283-79bd-488b-a492-ac8623d5dc51.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708462069448,
+          "updated_at": 1708462069448,
+          "id": "65d50ff50e96d2f28c5dc3fa",
+          "hidden": false
+        },
+        "formattedPrice": "75DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "presentoir-pince-ortho",
+          "name": "présentoir pince ortho",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 10,
+          "parentId": "64528bc111171505cf20067f",
+          "created_at": 1683131444975,
+          "updated_at": 1747526889116,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3411171505cf20073e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pinces-orthodontiques",
+            "name": "pinces orthodontiques",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 32,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131329869,
+            "updated_at": 1747526887963,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bc111171505cf20067f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:07",
+            "formatted_created_at": "2023-05-03 16:28:49"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:09",
+          "formatted_created_at": "2023-05-03 16:30:44"
+        }
+      ],
+      "price": "75DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65d50fe20e96d2f28c5dc3f9-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:26:02",
+      "formatted_created_at": "2024-02-20 20:47:30"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Présentoir pour pinces orthodontique",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 90,
+      "description": " Présentoir pour pinces orthodontique",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6557e7ece9f0004075aff345",
+        "6557e7f8e9f0004075aff346"
+      ],
+      "collectionsKeys": [
+        "presentoir-pince-ortho"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6557e7cbe9f0004075aff343",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 90,
+        "maxPrice": 90
+      },
+      "sideAdditionalAttributes": {
+        "mark": "ysas"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700259787726,
+      "updated_at": 1765239527679,
+      "id": "6557e7cbe9f0004075aff344",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_449195880329761.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700259819983__85220__received_449195880329761_jpeg",
+          "size": 170637,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700259820660__6959__PREVIEW__received_449195880329761.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700259820689,
+          "updated_at": 1700259820689,
+          "id": "6557e7ece9f0004075aff345",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_929176467958070.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700259831815__72698__received_929176467958070_jpeg",
+          "size": 151851,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700259832247__1981__PREVIEW__received_929176467958070.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700259832280,
+          "updated_at": 1700259832280,
+          "id": "6557e7f8e9f0004075aff346",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Présentoir pour pinces orthodontique",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 90,
+        "shipping": {},
+        "key": "",
+        "imageId": "6557e7ece9f0004075aff345",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700259787725,
+        "updated_at": 1765239527676,
+        "id": "6557e7cbe9f0004075aff343",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_449195880329761.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700259819983__85220__received_449195880329761_jpeg",
+          "size": 170637,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700259820660__6959__PREVIEW__received_449195880329761.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700259820689,
+          "updated_at": 1700259820689,
+          "id": "6557e7ece9f0004075aff345",
+          "hidden": false
+        },
+        "formattedPrice": "90DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "presentoir-pince-ortho",
+          "name": "présentoir pince ortho",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 10,
+          "parentId": "64528bc111171505cf20067f",
+          "created_at": 1683131444975,
+          "updated_at": 1747526889116,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3411171505cf20073e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pinces-orthodontiques",
+            "name": "pinces orthodontiques",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 32,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131329869,
+            "updated_at": 1747526887963,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bc111171505cf20067f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:07",
+            "formatted_created_at": "2023-05-03 16:28:49"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:09",
+          "formatted_created_at": "2023-05-03 16:30:44"
+        }
+      ],
+      "price": "90DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6557e7cbe9f0004075aff344-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:47",
+      "formatted_created_at": "2023-11-17 22:23:07"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Portoir d'instruments dentaires DTC P201-04",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 160,
+      "description": "<p><strong>DESCRIPTION</strong></p><p>Supports entièrement en acier inoxydable </p><p>Nouvellement conçu, stérilisé à haute température.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66455d96fb36134d99b73b48"
+      ],
+      "collectionsKeys": [
+        "presentoir-pince-ortho"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66455cf1fb36134d99b73b46",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 160,
+        "maxPrice": 160
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dtc"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715821809032,
+      "updated_at": 1765240534223,
+      "id": "66455cf1fb36134d99b73b47",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "116409-16878174.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715821974138__92043__116409_16878174_webp",
+          "size": 3966,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715821974234__92832__PREVIEW__116409-16878174.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715821974270,
+          "updated_at": 1715821974270,
+          "id": "66455d96fb36134d99b73b48",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Portoir d'instruments dentaires DTC P201-04",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 160,
+        "shipping": {},
+        "key": "",
+        "imageId": "66455d96fb36134d99b73b48",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715821809030,
+        "updated_at": 1765240534219,
+        "id": "66455cf1fb36134d99b73b46",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "116409-16878174.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715821974138__92043__116409_16878174_webp",
+          "size": 3966,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715821974234__92832__PREVIEW__116409-16878174.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715821974270,
+          "updated_at": 1715821974270,
+          "id": "66455d96fb36134d99b73b48",
+          "hidden": false
+        },
+        "formattedPrice": "160DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "presentoir-pince-ortho",
+          "name": "présentoir pince ortho",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 10,
+          "parentId": "64528bc111171505cf20067f",
+          "created_at": 1683131444975,
+          "updated_at": 1747526889116,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3411171505cf20073e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pinces-orthodontiques",
+            "name": "pinces orthodontiques",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 32,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131329869,
+            "updated_at": 1747526887963,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bc111171505cf20067f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:07",
+            "formatted_created_at": "2023-05-03 16:28:49"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:09",
+          "formatted_created_at": "2023-05-03 16:30:44"
+        }
+      ],
+      "price": "160DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66455cf1fb36134d99b73b47-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:35:34",
+      "formatted_created_at": "2024-05-16 01:10:09"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:37:27.257274"
+}

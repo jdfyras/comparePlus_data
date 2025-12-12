@@ -1,0 +1,1630 @@
+{
+  "collection": {
+    "key": "pinceaux",
+    "count": 8,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "pinceaux",
+      "name": "pinceaux",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 9,
+      "parentId": "64528b8a11171505cf200606",
+      "created_at": 1683131370315,
+      "updated_at": 1747527113476,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bea11171505cf2006e5",
+      "parent": {
+        "name": "instrumentations labo",
+        "key": "instrumentations-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:53",
+      "formatted_created_at": "2023-05-03 16:29:30"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=pinceaux&tags_filters="
+  },
+  "products_count": 8,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "5 Têtes de recharge Pinceau Glaze 2 - Smile Line",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 200,
+      "description": "<p><strong>Pinceau Glaze 2</strong></p><p>Tête de recharge #2</p><p>&nbsp;5pcs&nbsp;&nbsp;</p><p><span style=\"color: rgb(82, 82, 82)\">4001-N</span></p><table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p>Weight</p></th><td colspan=\"1\" rowspan=\"1\"><p>0.01 kg</p></td></tr><tr><th colspan=\"1\" rowspan=\"1\"><p>Dimensions</p></th><td colspan=\"1\" rowspan=\"1\"><p>0.012 × 0.14 × 0.05 m</p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e8a59da3b397fe4c73fd7a"
+      ],
+      "collectionsKeys": [
+        "pinceaux"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e8a46ea3b397fe4c73fd77",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 200,
+        "maxPrice": 200
+      },
+      "sideAdditionalAttributes": {
+        "mark": "smile-line"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743299695519,
+      "updated_at": 1765240958233,
+      "id": "67e8a46fa3b397fe4c73fd78",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "pinceau-glaze-2.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743299996094__5901__pinceau_glaze_2_jpg",
+          "size": 10762,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743299997384__11577__PREVIEW__pinceau-glaze-2.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743299997883,
+          "updated_at": 1743299997883,
+          "id": "67e8a59da3b397fe4c73fd7a"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "5 Têtes de recharge Pinceau Glaze 2 - Smile Line",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 200,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e8a59da3b397fe4c73fd7a",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743299694856,
+        "updated_at": 1765240958230,
+        "id": "67e8a46ea3b397fe4c73fd77",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "pinceau-glaze-2.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743299996094__5901__pinceau_glaze_2_jpg",
+          "size": 10762,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743299997384__11577__PREVIEW__pinceau-glaze-2.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743299997883,
+          "updated_at": 1743299997883,
+          "id": "67e8a59da3b397fe4c73fd7a"
+        },
+        "formattedPrice": "200DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pinceaux",
+          "name": "pinceaux",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 9,
+          "parentId": "64528b8a11171505cf200606",
+          "created_at": 1683131370315,
+          "updated_at": 1747527113476,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bea11171505cf2006e5",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentations-labo",
+            "name": "instrumentations labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274672,
+            "updated_at": 1747527111331,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200606",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:51",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:53",
+          "formatted_created_at": "2023-05-03 16:29:30"
+        }
+      ],
+      "price": "200DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e8a46fa3b397fe4c73fd78-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:38",
+      "formatted_created_at": "2025-03-30 01:54:55"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Pinceau N.ERA Brush INTENSO-1 Smile Line",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 200,
+      "description": "<p><strong>N.ERA Brush INTENSO-1</strong></p><p><span style=\"color: rgb(102, 102, 102)\">ces pinceaux sont uniques et allient à la fois une haute résilience (nécessaire pour les masses à viscosité élevée / consistance mielleuse) et une pointe hyper-acérée extrêmement stable. Vos meilleurs outils pour une précision extrême et un confort de travail inégalé</span></p><table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p>Weight</p></th><td colspan=\"1\" rowspan=\"1\"><p>0.028 kg</p></td></tr><tr><th colspan=\"1\" rowspan=\"1\"><p>Dimensions</p></th><td colspan=\"1\" rowspan=\"1\"><p>0.012 × 0.218 × 0.05 m</p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67eda9736c55fc0db3d88942"
+      ],
+      "collectionsKeys": [
+        "pinceaux"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67eda87e6c55fc0db3d8893f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 200,
+        "maxPrice": 200
+      },
+      "sideAdditionalAttributes": {
+        "mark": "smile-line"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743628414947,
+      "updated_at": 1765240983776,
+      "id": "67eda87e6c55fc0db3d88940",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Intenso.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743628658149__5921__intenso_png",
+          "size": 71453,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743628659034__40670__PREVIEW__Intenso.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743628659470,
+          "updated_at": 1743628659470,
+          "id": "67eda9736c55fc0db3d88942"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Pinceau N.ERA Brush INTENSO-1 Smile Line",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 200,
+        "shipping": {},
+        "key": "",
+        "imageId": "67eda9736c55fc0db3d88942",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743628414898,
+        "updated_at": 1765240983772,
+        "id": "67eda87e6c55fc0db3d8893f",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Intenso.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743628658149__5921__intenso_png",
+          "size": 71453,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743628659034__40670__PREVIEW__Intenso.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743628659470,
+          "updated_at": 1743628659470,
+          "id": "67eda9736c55fc0db3d88942"
+        },
+        "formattedPrice": "200DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pinceaux",
+          "name": "pinceaux",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 9,
+          "parentId": "64528b8a11171505cf200606",
+          "created_at": 1683131370315,
+          "updated_at": 1747527113476,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bea11171505cf2006e5",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentations-labo",
+            "name": "instrumentations labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274672,
+            "updated_at": 1747527111331,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200606",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:51",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:53",
+          "formatted_created_at": "2023-05-03 16:29:30"
+        }
+      ],
+      "price": "200DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67eda87e6c55fc0db3d88940-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:03",
+      "formatted_created_at": "2025-04-02 21:13:34"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Têtes rechange PINCEAUX N.ERA (2pcs ) - Smile Line",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 250,
+      "description": "<p><strong>N.ERA BRRRUSH</strong></p><p><strong><em>LA VIBRATION QUI CHANGE TOUT</em></strong></p><p>N.era bRRRush est une idée de Roberto Devolio, MDT à Curitiba, Brésil. Alors que bRRRush reprend la tête révolutionnaire N.era, une « zone de vibration » a été usinée sur son manche.</p><p>En passant l’ongle de votre index sur cette zone, vous créez <strong>une micro-vibration qui se propage jusqu’à la pointe du pinceau.</strong> La petite portion de céramique sur votre pinceau va quasiment se détacher tout en se transformant en une gouttelette très facile à déposer sur votre montage, voir la démonstration via le clip vidéo ci-dessous.</p><p>L’avantage de cette technique réside dans le fait que <strong>nettement moins d’air est inclus lors du montage,</strong> synonyme de moins de porosités dans la céramique après cuisson.</p><p>Les pinceaux N.era bRRRush sont disponibles en set de quatre tailles, n° 8, 6, 4 et 1 et peuvent également être commandés à l’unité. Les têtes de rechange N.era bRRRush sont exactement les mêmes que celles des pinceaux N.era. Le manche bRRRush, quant à lui, peut être commandé seul pour y adapter, si souhaité, une tête de pinceau Kolinsky.</p><p>4201-8<br>Têtes de rechange N.era #8 (2 pces)</p><p>4201-6<br>Têtes de rechange N.era #6 (2 pces)</p><p>4201-4<br>Têtes de rechange N.era #4 (2 pces)</p><p>4201-1<br>Têtes de rechange N.era #1 (2 pces)</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e9e70df32321c2b051089f",
+        "67e9e6a6f32321c2b051089b",
+        "67e9e6b8f32321c2b051089c",
+        "67e9e6d4f32321c2b051089d",
+        "67e9e6e3f32321c2b051089e"
+      ],
+      "collectionsKeys": [
+        "pinceaux"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e9e459f32321c2b0510897",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 250,
+        "maxPrice": 300
+      },
+      "sideAdditionalAttributes": {
+        "mark": "smile-line"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743381593176,
+      "updated_at": 1765240963124,
+      "id": "67e9e459f32321c2b0510898",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Screenshot (741).png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743382284693__60859__screenshot__741__png",
+          "size": 83647,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743382285214__99662__PREVIEW__Screenshot (741).png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743382285475,
+          "updated_at": 1743382285475,
+          "id": "67e9e70df32321c2b051089f"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "9-4201-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743382182510__10340__9_4201_1_jpg",
+          "size": 12116,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743382182749__65799__PREVIEW__9-4201-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743382182807,
+          "updated_at": 1743382182807,
+          "id": "67e9e6a6f32321c2b051089b"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "8-4201-4.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743382199559__99475__8_4201_4_jpg",
+          "size": 13300,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743382199975__76799__PREVIEW__8-4201-4.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743382200186,
+          "updated_at": 1743382200186,
+          "id": "67e9e6b8f32321c2b051089c"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "7-4201-6.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743382227965__35776__7_4201_6_jpg",
+          "size": 13451,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743382228092__21046__PREVIEW__7-4201-6.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743382228165,
+          "updated_at": 1743382228165,
+          "id": "67e9e6d4f32321c2b051089d"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "6-4201-8.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743382243624__89548__6_4201_8_jpg",
+          "size": 14813,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743382243719__11645__PREVIEW__6-4201-8.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743382243753,
+          "updated_at": 1743382243753,
+          "id": "67e9e6e3f32321c2b051089e"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Têtes rechange PINCEAUX N.ERA (2pcs ) - Smile Line",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 250,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e9e70df32321c2b051089f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743381593171,
+        "updated_at": 1765240963121,
+        "id": "67e9e459f32321c2b0510897",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Screenshot (741).png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743382284693__60859__screenshot__741__png",
+          "size": 83647,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743382285214__99662__PREVIEW__Screenshot (741).png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743382285475,
+          "updated_at": 1743382285475,
+          "id": "67e9e70df32321c2b051089f"
+        },
+        "formattedPrice": "250DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pinceaux",
+          "name": "pinceaux",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 9,
+          "parentId": "64528b8a11171505cf200606",
+          "created_at": 1683131370315,
+          "updated_at": 1747527113476,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bea11171505cf2006e5",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentations-labo",
+            "name": "instrumentations labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274672,
+            "updated_at": 1747527111331,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200606",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:51",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:53",
+          "formatted_created_at": "2023-05-03 16:29:30"
+        }
+      ],
+      "price": "250DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e9e459f32321c2b0510898-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:43",
+      "formatted_created_at": "2025-03-31 00:39:53"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Pinceaux build-up RSPCT 6 - Smile Line",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 275,
+      "description": "<p><strong>Pinceaux build-up RSPCT 6</strong></p><p>&nbsp;pinceau complet #6R</p><p>&nbsp;RSPCT. Pour montage céramique.</p><p>- Incroyable stabilité de la pointe</p><p>- Pointe hyper acérée</p><p>- Très bonne nervosité/ressort</p><p>- Absorption d’eau idéale</p><p>- Longue durée de vie</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67ef256a9387e102e8b8c882"
+      ],
+      "collectionsKeys": [
+        "pinceaux"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67ef24c69387e102e8b8c7ec",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 275,
+        "maxPrice": 275
+      },
+      "sideAdditionalAttributes": {
+        "mark": "smile-line"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743725766882,
+      "updated_at": 1765240991650,
+      "id": "67ef24c69387e102e8b8c7ed",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "pinceaux-build-up-rspct-6.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743725929475__22423__pinceaux_build_up_rspct_6_jpg",
+          "size": 11514,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743725930301__95956__PREVIEW__pinceaux-build-up-rspct-6.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743725930715,
+          "updated_at": 1743725930715,
+          "id": "67ef256a9387e102e8b8c882"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Pinceaux build-up RSPCT 6 - Smile Line",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 275,
+        "shipping": {},
+        "key": "",
+        "imageId": "67ef256a9387e102e8b8c882",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743725766847,
+        "updated_at": 1765240991647,
+        "id": "67ef24c69387e102e8b8c7ec",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "pinceaux-build-up-rspct-6.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743725929475__22423__pinceaux_build_up_rspct_6_jpg",
+          "size": 11514,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743725930301__95956__PREVIEW__pinceaux-build-up-rspct-6.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743725930715,
+          "updated_at": 1743725930715,
+          "id": "67ef256a9387e102e8b8c882"
+        },
+        "formattedPrice": "275DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pinceaux",
+          "name": "pinceaux",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 9,
+          "parentId": "64528b8a11171505cf200606",
+          "created_at": 1683131370315,
+          "updated_at": 1747527113476,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bea11171505cf2006e5",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentations-labo",
+            "name": "instrumentations labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274672,
+            "updated_at": 1747527111331,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200606",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:51",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:53",
+          "formatted_created_at": "2023-05-03 16:29:30"
+        }
+      ],
+      "price": "275DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67ef24c69387e102e8b8c7ed-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:11",
+      "formatted_created_at": "2025-04-04 00:16:06"
+    },
+    {
+      "version": "1.0.0",
+      "title": "3 PINCEAUX POUR CÉRAMIQUE KOLINSKY 4000-W (module n°4) - Smile Line",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 300,
+      "description": "<p><strong>Kolinsky brush</strong></p><p>Brush tips #4</p><p>3PCS</p><p><strong>PINCEAUX DE MONTAGE CÉRAMIQUE EN POIL DE MARTRE KOLINSKY</strong></p><p>Exceptionnel, exclusif et sur mesure, Instrument by Smile Line est<br>100 % modulaire et vous offre des possibilités de combinaisons quasi illimitées<br>pour compléter votre sélection.<br>FABRICATION – Chaque combinaison nécessite plus de cinquante opérations avant d'être soigneusement contrôlée et emballée. </p><p>Les pièces mécaniques sont fabriquées en Suisse par des spécialistes de l'horlogerie et de la mécanique et tous les embouts sont de la plus haute qualité, certifiés en Suisse et en Europe.<br>Avec INSTRUMENT by Smile Line, vous composez votre propre sélection d'outils selon vos besoins, vos goûts et votre sensibilité. </p><p>À tout moment, vous avez la possibilité de compléter votre collection et de la faire évoluer à votre guise.</p><table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p>Weight</p></th><td colspan=\"1\" rowspan=\"1\"><p>0.011 kg</p></td></tr><tr><th colspan=\"1\" rowspan=\"1\"><p>Dimensions</p></th><td colspan=\"1\" rowspan=\"1\"><p>0.012 × 0.14 × 0.05 m</p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e5d018578468c75f6ba3a7",
+        "67e5cbff578468c75f6ba3a1",
+        "67e5cac2578468c75f6ba3a0"
+      ],
+      "collectionsKeys": [
+        "pinceaux"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e5c605578468c75f6ba39d",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 300,
+        "maxPrice": 300
+      },
+      "sideAdditionalAttributes": {
+        "mark": "smile-line"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743111685248,
+      "updated_at": 1765240949933,
+      "id": "67e5c605578468c75f6ba39e",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "kolinsky-brush.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743114264376__46575__kolinsky_brush_jpg",
+          "size": 10627,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743114264481__94395__PREVIEW__kolinsky-brush.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743114264531,
+          "updated_at": 1743114264531,
+          "id": "67e5d018578468c75f6ba3a7"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "4001-W.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743113215046__15658__4001_w_png",
+          "size": 52064,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743113215410__40734__PREVIEW__4001-W.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743113215472,
+          "updated_at": 1743113215472,
+          "id": "67e5cbff578468c75f6ba3a1"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "4000-W-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743112898122__88393__4000_w_1_jpg",
+          "size": 55864,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743112898355__45190__PREVIEW__4000-W-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743112898402,
+          "updated_at": 1743112898402,
+          "id": "67e5cac2578468c75f6ba3a0"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "3 PINCEAUX POUR CÉRAMIQUE KOLINSKY 4000-W (module n°4) - Smile Line",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 300,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e5d018578468c75f6ba3a7",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743111685241,
+        "updated_at": 1765240949930,
+        "id": "67e5c605578468c75f6ba39d",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "kolinsky-brush.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743114264376__46575__kolinsky_brush_jpg",
+          "size": 10627,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743114264481__94395__PREVIEW__kolinsky-brush.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743114264531,
+          "updated_at": 1743114264531,
+          "id": "67e5d018578468c75f6ba3a7"
+        },
+        "formattedPrice": "300DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pinceaux",
+          "name": "pinceaux",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 9,
+          "parentId": "64528b8a11171505cf200606",
+          "created_at": 1683131370315,
+          "updated_at": 1747527113476,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bea11171505cf2006e5",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentations-labo",
+            "name": "instrumentations labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274672,
+            "updated_at": 1747527111331,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200606",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:51",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:53",
+          "formatted_created_at": "2023-05-03 16:29:30"
+        }
+      ],
+      "price": "300DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e5c605578468c75f6ba39e-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:29",
+      "formatted_created_at": "2025-03-27 21:41:25"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Têtes rechange PINCEAUX N.ERA #4 (2 pcs) - Smile Line",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 300,
+      "description": "<p><span style=\"color: rgb(25, 25, 25)\">4201-4</span><br><span style=\"color: rgb(25, 25, 25)\">Têtes de rechange N.era #4 (2 pces)</span></p><p><strong>PINCEAUX N.ERA</strong></p><p><strong><em>LE DÉBUT D'UNE NOUVELLE ÈRE</em></strong></p><p>Les pinceaux N.era brushes sont fabriqués d’une fibre d’une nouvelle ère, encore jamais vue dans l’industrie dentaire. Nous parlons ici d’un filament de type polyamide qui a subi plusieurs traitements chimiques très spéciaux.</p><p>Ses propriétés (ressort, absorption d’eau, stabilité de la pointe) sont égales voire supérieures à la meilleure qualité de poil Kolinsky.</p><p>Dès lors que l’on parle de la durée de vie de N.era, on entre dans une autre dimension puisqu’elle est de beaucoup supérieure à celle d’un pinceau traditionnel.</p><p>Argument choc&nbsp;: au contact de la chaleur (pistolet à vapeur, eau distillée en ébullition), la fibre N.era se régénère et prolonge sa durée de vie&nbsp;!&nbsp;</p><p>Nous vous souhaitons beaucoup de plaisir avec N.era !</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6816a136473d0da5e0f8b916"
+      ],
+      "collectionsKeys": [
+        "pinceaux"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6816a0d5473d0da5e0f8b913",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 300,
+        "maxPrice": 300
+      },
+      "sideAdditionalAttributes": {
+        "mark": "smile-line"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1746313429705,
+      "updated_at": 1765241162708,
+      "id": "6816a0d5473d0da5e0f8b914",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "9-4201-4.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746313525900__39109__9_4201_4_jpg",
+          "size": 13300,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746313525998__95228__PREVIEW__9-4201-4.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746313526029,
+          "updated_at": 1746313526029,
+          "id": "6816a136473d0da5e0f8b916"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Têtes rechange PINCEAUX N.ERA #4 (2 pcs) - Smile Line",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 300,
+        "shipping": {},
+        "key": "",
+        "imageId": "6816a136473d0da5e0f8b916",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1746313429702,
+        "updated_at": 1765241162705,
+        "id": "6816a0d5473d0da5e0f8b913",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "9-4201-4.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746313525900__39109__9_4201_4_jpg",
+          "size": 13300,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746313525998__95228__PREVIEW__9-4201-4.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746313526029,
+          "updated_at": 1746313526029,
+          "id": "6816a136473d0da5e0f8b916"
+        },
+        "formattedPrice": "300DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pinceaux",
+          "name": "pinceaux",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 9,
+          "parentId": "64528b8a11171505cf200606",
+          "created_at": 1683131370315,
+          "updated_at": 1747527113476,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bea11171505cf2006e5",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentations-labo",
+            "name": "instrumentations labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274672,
+            "updated_at": 1747527111331,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200606",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:51",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:53",
+          "formatted_created_at": "2023-05-03 16:29:30"
+        }
+      ],
+      "price": "300DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6816a0d5473d0da5e0f8b914-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:02",
+      "formatted_created_at": "2025-05-03 23:03:49"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Pinceau céramique Kolinsky #8-LT - Smile Line",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 350,
+      "description": "<p><span style=\"color: rgb(25, 25, 25)\">FL-4020-SF-8LT</span><br><span style=\"color: rgb(25, 25, 25)\">Pinceau céramique Kolinsky #8-LT, virole courte, avec connexion flex – module</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67fc2897ac200f2ce10ad224"
+      ],
+      "collectionsKeys": [
+        "pinceaux"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67fc2767ac200f2ce10ad221",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 350,
+        "maxPrice": 350
+      },
+      "sideAdditionalAttributes": {
+        "mark": "smile-line"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1744578407742,
+      "updated_at": 1765241040206,
+      "id": "67fc2767ac200f2ce10ad222",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "11-fl-4020-sf-8lt.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744578710937__50513__11_fl_4020_sf_8lt_jpg",
+          "size": 21001,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744578711100__78626__PREVIEW__11-fl-4020-sf-8lt.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744578711337,
+          "updated_at": 1744578711337,
+          "id": "67fc2897ac200f2ce10ad224"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Pinceau céramique Kolinsky #8-LT - Smile Line",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 350,
+        "shipping": {},
+        "key": "",
+        "imageId": "67fc2897ac200f2ce10ad224",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1744578407708,
+        "updated_at": 1765241040203,
+        "id": "67fc2767ac200f2ce10ad221",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "11-fl-4020-sf-8lt.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744578710937__50513__11_fl_4020_sf_8lt_jpg",
+          "size": 21001,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744578711100__78626__PREVIEW__11-fl-4020-sf-8lt.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744578711337,
+          "updated_at": 1744578711337,
+          "id": "67fc2897ac200f2ce10ad224"
+        },
+        "formattedPrice": "350DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pinceaux",
+          "name": "pinceaux",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 9,
+          "parentId": "64528b8a11171505cf200606",
+          "created_at": 1683131370315,
+          "updated_at": 1747527113476,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bea11171505cf2006e5",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentations-labo",
+            "name": "instrumentations labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274672,
+            "updated_at": 1747527111331,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200606",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:51",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:53",
+          "formatted_created_at": "2023-05-03 16:29:30"
+        }
+      ],
+      "price": "350DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67fc2767ac200f2ce10ad222-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:44:00",
+      "formatted_created_at": "2025-04-13 21:06:47"
+    },
+    {
+      "version": "1.0.0",
+      "title": "MICRO LAYERING KIT - Smile Line",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 850,
+      "description": "<h3>MICRO LAYERING KIT</h3><p><strong>SLIMPAD MICRO : Gardez les masses humides !</strong></p><ul><li><p>Mini plaque de mélange pour céramiques</p></li><li><p>Convient parfaitement aux matériaux monolithiques et aux stains pour la réalisation unitaire de stratification traditionnelle</p></li></ul><p><strong>PINCEAUX N.ERA INTENSO : La nouvelle version</strong></p><ul><li><p>Adaptés aux nouveaux matériaux de recouvrement</p></li><li><p>Pointe hyper acérée et stable</p></li><li><p>Précision extrême</p></li><li><p>Idéal pour les textures à viscosité élevée</p></li><li><p>Grand confort de travail et longue durée de vie</p></li></ul><p><strong>CONTENU DU KIT :</strong></p><ul><li><p>1 SlimPad Micro noire</p></li><li><p>1 SlimPad Micro blanche</p></li><li><p>1 pinceau N.era Intenso #1</p></li><li><p>1 pinceau N.era Intenso #4</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e1ecc7578468c75f6b6a69"
+      ],
+      "collectionsKeys": [
+        "pinceaux"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e1ec1f578468c75f6b6a63",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 850,
+        "maxPrice": 850
+      },
+      "sideAdditionalAttributes": {
+        "mark": "smile-line"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742859295012,
+      "updated_at": 1765240922814,
+      "id": "67e1ec1f578468c75f6b6a64",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "micro-layering-kit-smile-line.main.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742859463510__6758__micro_layering_kit_smile_line_main_jpg",
+          "size": 67646,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742859463894__11340__PREVIEW__micro-layering-kit-smile-line.main.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742859463935,
+          "updated_at": 1742859463935,
+          "id": "67e1ecc7578468c75f6b6a69"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "MICRO LAYERING KIT - Smile Line",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 850,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e1ecc7578468c75f6b6a69",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742859295010,
+        "updated_at": 1765240922811,
+        "id": "67e1ec1f578468c75f6b6a63",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "micro-layering-kit-smile-line.main.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742859463510__6758__micro_layering_kit_smile_line_main_jpg",
+          "size": 67646,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742859463894__11340__PREVIEW__micro-layering-kit-smile-line.main.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742859463935,
+          "updated_at": 1742859463935,
+          "id": "67e1ecc7578468c75f6b6a69"
+        },
+        "formattedPrice": "850DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pinceaux",
+          "name": "pinceaux",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 9,
+          "parentId": "64528b8a11171505cf200606",
+          "created_at": 1683131370315,
+          "updated_at": 1747527113476,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bea11171505cf2006e5",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentations-labo",
+            "name": "instrumentations labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274672,
+            "updated_at": 1747527111331,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200606",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:51",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:53",
+          "formatted_created_at": "2023-05-03 16:29:30"
+        }
+      ],
+      "price": "850DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e1ec1f578468c75f6b6a64-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:02",
+      "formatted_created_at": "2025-03-24 23:34:55"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:47:35.677853"
+}

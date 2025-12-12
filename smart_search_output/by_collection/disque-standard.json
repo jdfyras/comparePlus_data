@@ -1,0 +1,412 @@
+{
+  "collection": {
+    "key": "disque-standard",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "disque-standard",
+      "name": "Disque Standard",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 1,
+      "parentId": "64528b8ae94d9e808325803b",
+      "created_at": 1743384375260,
+      "updated_at": 1747527059938,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "67e9ef37f32321c2b05108b3",
+      "parent": {
+        "name": "produits et consommables labo",
+        "key": "produits-et-consommables-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:59",
+      "formatted_created_at": "2025-03-31 01:26:15"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=disque-standard&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Disques à séparer pour alliages métalliques (N7004) - NTI",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1.95,
+      "description": "<h3><strong>Spécifications</strong></h3><table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Numéro ISO</p></td><td colspan=\"1\" rowspan=\"1\"><p>613 900 327 524 370</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Matériau abrasif</p></td><td colspan=\"1\" rowspan=\"1\"><p>Corindon grain normal liant plastique</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Tige</p></td><td colspan=\"1\" rowspan=\"1\"><p>unmontiert</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Grain</p></td><td colspan=\"1\" rowspan=\"1\"><p>Standard</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Application</p></td><td colspan=\"1\" rowspan=\"1\"><p>Couronnes et bridges</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Application</p></td><td colspan=\"1\" rowspan=\"1\"><p>Technique de la coulée sur modèle</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Diamètre</p></td><td colspan=\"1\" rowspan=\"1\"><p>375</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Conditionnement</p></td><td colspan=\"1\" rowspan=\"1\"><p>100 pièces</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Quantité par emballage</p></td><td colspan=\"1\" rowspan=\"1\"><p>100</p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e9eec3f32321c2b05108b2"
+      ],
+      "collectionsKeys": [
+        "disque-standard"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e9ee01f32321c2b05108af",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1.95,
+        "maxPrice": 1.95
+      },
+      "sideAdditionalAttributes": {
+        "mark": "nti"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743384065210,
+      "updated_at": 1765240964899,
+      "id": "67e9ee01f32321c2b05108b0",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "4763_n7004.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743384257593__78673__4763_n7004_png",
+          "size": 1002177,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743384259000__5491__PREVIEW__4763_n7004.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743384259270,
+          "updated_at": 1743384259270,
+          "id": "67e9eec3f32321c2b05108b2"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Disques à séparer pour alliages métalliques (N7004) - NTI",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1.95,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e9eec3f32321c2b05108b2",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743384065204,
+        "updated_at": 1765240964896,
+        "id": "67e9ee01f32321c2b05108af",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "4763_n7004.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743384257593__78673__4763_n7004_png",
+          "size": 1002177,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743384259000__5491__PREVIEW__4763_n7004.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743384259270,
+          "updated_at": 1743384259270,
+          "id": "67e9eec3f32321c2b05108b2"
+        },
+        "formattedPrice": "2DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "disque-standard",
+          "name": "Disque Standard",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1743384375260,
+          "updated_at": 1747527059938,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "67e9ef37f32321c2b05108b3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:59",
+          "formatted_created_at": "2025-03-31 01:26:15"
+        }
+      ],
+      "price": "2DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e9ee01f32321c2b05108b0-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:44",
+      "formatted_created_at": "2025-03-31 01:21:05"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Disque à tronçonner pour matériaux céramiques (SD7010KE) - NTI",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 20,
+      "description": "<p>Disque de coupe/séparation pour céramique 0,2 mm</p><p><strong>Spécifications</strong></p><table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Application</p></td><td colspan=\"1\" rowspan=\"1\"><p>Couronnes et bridges</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Diamètre</p></td><td colspan=\"1\" rowspan=\"1\"><p>200</p></td></tr></tbody></table><p></p><p><strong>Référence</strong><span style=\"color: rgb(85, 85, 85)\"> </span><span style=\"color: rgb(82, 82, 82)\">SD7010KE/1</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "689a6217f4bfc06742b9cd94"
+      ],
+      "collectionsKeys": [
+        "disque-standard"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "689a614ff4bfc06742b9cd8f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 20,
+        "maxPrice": 20
+      },
+      "sideAdditionalAttributes": {
+        "mark": "nti"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1754947919471,
+      "updated_at": 1765241225854,
+      "id": "689a614ff4bfc06742b9cd90",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "disque-pour-decouper-la-ceramique.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754948119190__43097__disque_pour_decouper_la_ceramique_jpg",
+          "size": 657895,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754948119648__65706__PREVIEW__disque-pour-decouper-la-ceramique.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754948119687,
+          "updated_at": 1754948119687,
+          "id": "689a6217f4bfc06742b9cd94"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Disque à tronçonner pour matériaux céramiques (SD7010KE) - NTI",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 20,
+        "shipping": {},
+        "key": "",
+        "imageId": "689a6217f4bfc06742b9cd94",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1754947919470,
+        "updated_at": 1765241225851,
+        "id": "689a614ff4bfc06742b9cd8f",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "disque-pour-decouper-la-ceramique.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754948119190__43097__disque_pour_decouper_la_ceramique_jpg",
+          "size": 657895,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754948119648__65706__PREVIEW__disque-pour-decouper-la-ceramique.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754948119687,
+          "updated_at": 1754948119687,
+          "id": "689a6217f4bfc06742b9cd94"
+        },
+        "formattedPrice": "20DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "disque-standard",
+          "name": "Disque Standard",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1743384375260,
+          "updated_at": 1747527059938,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "67e9ef37f32321c2b05108b3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:59",
+          "formatted_created_at": "2025-03-31 01:26:15"
+        }
+      ],
+      "price": "20DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/689a614ff4bfc06742b9cd90-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:47:05",
+      "formatted_created_at": "2025-08-11 21:31:59"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:47:58.775582"
+}

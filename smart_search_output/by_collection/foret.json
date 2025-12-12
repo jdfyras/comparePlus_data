@@ -1,0 +1,612 @@
+{
+  "collection": {
+    "key": "foret",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "foret",
+      "name": "foret pilote",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 12,
+      "parentId": "64528b88e94d9e8083258036",
+      "created_at": 1683131313861,
+      "updated_at": 1747526830314,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bb1e94d9e8083258098",
+      "parent": {
+        "name": "Implantologie",
+        "key": "implantologie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:07:10",
+      "formatted_created_at": "2023-05-03 16:28:33"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=foret&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Foret pilote pour implant - NTI",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 85,
+      "description": "<p><strong>Foret pilote</strong></p><p>- Application : Implantologie<br>- Tige : CA ø 2,35 mm long<br>- Matériau abrasif : Acier inoxydable qualité la plus haute</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e8862ca43f189b49dd4831"
+      ],
+      "collectionsKeys": [
+        "foret"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e88598a43f189b49dd482e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 85,
+        "maxPrice": 85
+      },
+      "sideAdditionalAttributes": {
+        "mark": "nti"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743291800859,
+      "updated_at": 1765240955618,
+      "id": "67e88598a43f189b49dd482f",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "foret-pilote.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743291946764__94599__foret_pilote_jpg",
+          "size": 14576,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743291948304__22729__PREVIEW__foret-pilote.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743291948899,
+          "updated_at": 1743291948899,
+          "id": "67e8862ca43f189b49dd4831"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Foret pilote pour implant - NTI",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 85,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e8862ca43f189b49dd4831",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743291800619,
+        "updated_at": 1765240955615,
+        "id": "67e88598a43f189b49dd482e",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "foret-pilote.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743291946764__94599__foret_pilote_jpg",
+          "size": 14576,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743291948304__22729__PREVIEW__foret-pilote.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743291948899,
+          "updated_at": 1743291948899,
+          "id": "67e8862ca43f189b49dd4831"
+        },
+        "formattedPrice": "85DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "foret",
+          "name": "foret pilote",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 12,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131313861,
+          "updated_at": 1747526830314,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb1e94d9e8083258098",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:10",
+          "formatted_created_at": "2023-05-03 16:28:33"
+        }
+      ],
+      "price": "85DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e88598a43f189b49dd482f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:35",
+      "formatted_created_at": "2025-03-29 23:43:20"
+    },
+    {
+      "version": "1.0.0",
+      "title": "PLD-1.2 - MCT BIO",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 130,
+      "description": "<p>PLD-1.2</p><p>PLIOT DRILL 1.2</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "664a64dffb36134d99b73df2",
+        "664a61d0fb36134d99b73deb",
+        "664a6051fb36134d99b73dea"
+      ],
+      "collectionsKeys": [
+        "kit-mini-vis-membrane",
+        "foret"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "664a6491fb36134d99b73df0",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 130,
+        "maxPrice": 130
+      },
+      "sideAdditionalAttributes": {
+        "mark": "mct"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1716151441857,
+      "updated_at": 1765240586286,
+      "id": "664a6491fb36134d99b73df1",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "PLD.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716151518619__86128__pld_jpeg",
+          "size": 5712,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716151518845__95512__PREVIEW__PLD.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716151519362,
+          "updated_at": 1716151519362,
+          "id": "664a64dffb36134d99b73df2",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "tms-02-shaft-drill.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716150736535__94302__tms_02_shaft_drill_jpeg",
+          "size": 28899,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716150736687__52022__PREVIEW__tms-02-shaft-drill.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716150736730,
+          "updated_at": 1716150736730,
+          "id": "664a61d0fb36134d99b73deb",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1680302384-images_cf.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716150352739__59278__1680302384_images_cf_png",
+          "size": 165914,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716150353365__70182__PREVIEW__1680302384-images_cf.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716150353458,
+          "updated_at": 1716150353458,
+          "id": "664a6051fb36134d99b73dea",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PLD-1.2 - MCT BIO",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 130,
+        "shipping": {},
+        "key": "",
+        "imageId": "664a64dffb36134d99b73df2",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1716151441823,
+        "updated_at": 1765240586282,
+        "id": "664a6491fb36134d99b73df0",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "PLD.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716151518619__86128__pld_jpeg",
+          "size": 5712,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716151518845__95512__PREVIEW__PLD.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716151519362,
+          "updated_at": 1716151519362,
+          "id": "664a64dffb36134d99b73df2",
+          "hidden": false
+        },
+        "formattedPrice": "130DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "kit-mini-vis-membrane",
+          "name": "kit mini vis os et membrane",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 18,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131315393,
+          "updated_at": 1747526831130,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb311171505cf200666",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:11",
+          "formatted_created_at": "2023-05-03 16:28:35"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "foret",
+          "name": "foret pilote",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 12,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131313861,
+          "updated_at": 1747526830314,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb1e94d9e8083258098",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:10",
+          "formatted_created_at": "2023-05-03 16:28:33"
+        }
+      ],
+      "price": "130DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/664a6491fb36134d99b73df1-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:36:26",
+      "formatted_created_at": "2024-05-19 20:44:01"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:46:12.188251"
+}

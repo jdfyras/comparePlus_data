@@ -1,0 +1,789 @@
+{
+  "collection": {
+    "key": "precelle-adson",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "precelle-adson",
+      "name": "précelle adson",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 56,
+      "parentId": "64528b8811171505cf2005ff",
+      "created_at": 1683131304574,
+      "updated_at": 1747526820549,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528ba811171505cf20064a",
+      "parent": {
+        "name": "Instrumentation",
+        "key": "instrumentation"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:07:00",
+      "formatted_created_at": "2023-05-03 16:28:24"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=precelle-adson&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Pince Adson 16 cm à griffes",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 50,
+      "description": "<p><strong>Grâce à ses griffes, la précelle Adson permet une bonne préhension des greffons muqueux</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "656531bae9f0004075affc19"
+      ],
+      "collectionsKeys": [
+        "pince-a-griffe",
+        "precelle-adson"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "656531a8e9f0004075affc17",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 50,
+        "maxPrice": 50
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1701130664965,
+      "updated_at": 1765239740166,
+      "id": "656531a8e9f0004075affc18",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20230407111202.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701130682550__42313__20230407111202_jpg",
+          "size": 12349,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701130682645__22887__PREVIEW__20230407111202.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1701130682692,
+          "updated_at": 1701130682692,
+          "id": "656531bae9f0004075affc19",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Pince Adson 16 cm à griffes",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 50,
+        "shipping": {},
+        "key": "",
+        "imageId": "656531bae9f0004075affc19",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1701130664947,
+        "updated_at": 1765239740162,
+        "id": "656531a8e9f0004075affc17",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20230407111202.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701130682550__42313__20230407111202_jpg",
+          "size": 12349,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701130682645__22887__PREVIEW__20230407111202.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1701130682692,
+          "updated_at": 1701130682692,
+          "id": "656531bae9f0004075affc19",
+          "hidden": false
+        },
+        "formattedPrice": "50DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pince-a-griffe",
+          "name": "pince à griffe",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 39,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131301627,
+          "updated_at": 1747526771300,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528ba5e94d9e8083258077",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:11",
+          "formatted_created_at": "2023-05-03 16:28:21"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "precelle-adson",
+          "name": "précelle adson",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 56,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131304574,
+          "updated_at": 1747526820549,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528ba811171505cf20064a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:00",
+          "formatted_created_at": "2023-05-03 16:28:24"
+        }
+      ],
+      "price": "50DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/656531a8e9f0004075affc18-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:22:20",
+      "formatted_created_at": "2023-11-28 00:17:44"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Forceps dissecting Adson serrated 120mm BD.370.120",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 50,
+      "description": "<p><strong>Forceps dissecting Adson serrated 120mm</strong></p><p><strong>Réf : BD.370.120</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6567b159802f54681933fb68"
+      ],
+      "collectionsKeys": [
+        "precelle-adson"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6567b149802f54681933fb66",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 50,
+        "maxPrice": 50
+      },
+      "sideAdditionalAttributes": {
+        "mark": "falcon"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1701294409099,
+      "updated_at": 1765239763669,
+      "id": "6567b149802f54681933fb67",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "47562_2276.1800x1200w.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701294425256__11554__47562_2276_1800x1200w_jpg",
+          "size": 118173,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701294425683__89816__PREVIEW__47562_2276.1800x1200w.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1701294425710,
+          "updated_at": 1701294425710,
+          "id": "6567b159802f54681933fb68",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Forceps dissecting Adson serrated 120mm BD.370.120",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 50,
+        "shipping": {},
+        "key": "",
+        "imageId": "6567b159802f54681933fb68",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1701294409098,
+        "updated_at": 1765239763666,
+        "id": "6567b149802f54681933fb66",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "47562_2276.1800x1200w.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701294425256__11554__47562_2276_1800x1200w_jpg",
+          "size": 118173,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701294425683__89816__PREVIEW__47562_2276.1800x1200w.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1701294425710,
+          "updated_at": 1701294425710,
+          "id": "6567b159802f54681933fb68",
+          "hidden": false
+        },
+        "formattedPrice": "50DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "precelle-adson",
+          "name": "précelle adson",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 56,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131304574,
+          "updated_at": 1747526820549,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528ba811171505cf20064a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:00",
+          "formatted_created_at": "2023-05-03 16:28:24"
+        }
+      ],
+      "price": "50DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6567b149802f54681933fb67-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:22:43",
+      "formatted_created_at": "2023-11-29 21:46:49"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Forceps dissecting Adson serrated 150mm BD.370.150",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 70,
+      "description": "<p><strong>Forceps dissecting Adson serrated 150mm</strong></p><p><strong>Réf :&nbsp;BD.370.150</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6567b22f802f54681933fb6b"
+      ],
+      "collectionsKeys": [
+        "precelle-adson"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6567b21e802f54681933fb69",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 70,
+        "maxPrice": 70
+      },
+      "sideAdditionalAttributes": {
+        "mark": "falcon"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1701294622054,
+      "updated_at": 1765239764098,
+      "id": "6567b21e802f54681933fb6a",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "BD.370.150 penseta-anatomiczna-zabkowana-adson-120mm.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701294639496__6538__bd_370_150_penseta_anatomiczna_zabkowana_adson_120mm_jpg",
+          "size": 17348,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701294639841__95741__PREVIEW__BD.370.150 penseta-anatomiczna-zabkowana-adson-120mm.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1701294639875,
+          "updated_at": 1701294639875,
+          "id": "6567b22f802f54681933fb6b",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Forceps dissecting Adson serrated 150mm BD.370.150",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 70,
+        "shipping": {},
+        "key": "",
+        "imageId": "6567b22f802f54681933fb6b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1701294622052,
+        "updated_at": 1765239764095,
+        "id": "6567b21e802f54681933fb69",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "BD.370.150 penseta-anatomiczna-zabkowana-adson-120mm.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701294639496__6538__bd_370_150_penseta_anatomiczna_zabkowana_adson_120mm_jpg",
+          "size": 17348,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701294639841__95741__PREVIEW__BD.370.150 penseta-anatomiczna-zabkowana-adson-120mm.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1701294639875,
+          "updated_at": 1701294639875,
+          "id": "6567b22f802f54681933fb6b",
+          "hidden": false
+        },
+        "formattedPrice": "70DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "precelle-adson",
+          "name": "précelle adson",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 56,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131304574,
+          "updated_at": 1747526820549,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528ba811171505cf20064a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:00",
+          "formatted_created_at": "2023-05-03 16:28:24"
+        }
+      ],
+      "price": "70DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6567b21e802f54681933fb6a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:22:44",
+      "formatted_created_at": "2023-11-29 21:50:22"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:40:05.411357"
+}

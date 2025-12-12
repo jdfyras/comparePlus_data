@@ -1,0 +1,273 @@
+{
+  "collection": {
+    "key": "coton-clip",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "coton-clip",
+      "name": "coton clip",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 17,
+      "parentId": "64528b8811171505cf2005ff",
+      "created_at": 1683131292712,
+      "updated_at": 1747526767779,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528b9ce94d9e808325806c",
+      "parent": {
+        "name": "Instrumentation",
+        "key": "instrumentation"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:06:07",
+      "formatted_created_at": "2023-05-03 16:28:12"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=coton-clip&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Pince de rouleau de coton",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 4,
+      "description": "<p>pince à rouleau de coton</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65d296c202f2a9d15aec3540",
+        "65d296b502f2a9d15aec353f"
+      ],
+      "collectionsKeys": [
+        "coton-clip"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65d296a002f2a9d15aec353d",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 4,
+        "maxPrice": 4
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cotisen"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708299936296,
+      "updated_at": 1765239944312,
+      "id": "65d296a002f2a9d15aec353e",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-90965132-016f-417f-b21c-6236b7ba3c3a.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708299970607__2554__pimage_90965132_016f_417f_b21c_6236b7ba3c3a_jpg",
+          "size": 53483,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708299970744__81281__PREVIEW__pImage-90965132-016f-417f-b21c-6236b7ba3c3a.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708299970776,
+          "updated_at": 1708299970776,
+          "id": "65d296c202f2a9d15aec3540",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-7ed2168c-bcf4-4b33-a274-9ac1a4632882.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708299956386__24968__pimage_7ed2168c_bcf4_4b33_a274_9ac1a4632882_jpg",
+          "size": 33181,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708299956904__43059__PREVIEW__pImage-7ed2168c-bcf4-4b33-a274-9ac1a4632882.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708299957013,
+          "updated_at": 1708299957013,
+          "id": "65d296b502f2a9d15aec353f",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Pince de rouleau de coton",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 4,
+        "shipping": {},
+        "key": "",
+        "imageId": "65d296c202f2a9d15aec3540",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708299936294,
+        "updated_at": 1765239944309,
+        "id": "65d296a002f2a9d15aec353d",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-90965132-016f-417f-b21c-6236b7ba3c3a.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708299970607__2554__pimage_90965132_016f_417f_b21c_6236b7ba3c3a_jpg",
+          "size": 53483,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708299970744__81281__PREVIEW__pImage-90965132-016f-417f-b21c-6236b7ba3c3a.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708299970776,
+          "updated_at": 1708299970776,
+          "id": "65d296c202f2a9d15aec3540",
+          "hidden": false
+        },
+        "formattedPrice": "4DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "coton-clip",
+          "name": "coton clip",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 17,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131292712,
+          "updated_at": 1747526767779,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b9ce94d9e808325806c",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:07",
+          "formatted_created_at": "2023-05-03 16:28:12"
+        }
+      ],
+      "price": "4DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65d296a002f2a9d15aec353e-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:44",
+      "formatted_created_at": "2024-02-18 23:45:36"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:42:57.572073"
+}

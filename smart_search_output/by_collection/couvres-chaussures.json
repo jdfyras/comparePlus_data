@@ -1,0 +1,699 @@
+{
+  "collection": {
+    "key": "couvres-chaussures",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "couvres-chaussures",
+      "name": "Couvres chaussures",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 23,
+      "parentId": "64528b89e94d9e8083258039",
+      "created_at": 1683131349846,
+      "updated_at": 1747527002243,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bd511171505cf2006a9",
+      "parent": {
+        "name": "Usage unique",
+        "key": "usage-unique"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:02",
+      "formatted_created_at": "2023-05-03 16:29:09"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=couvres-chaussures&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "COUVRE CHAUSSURES (100PCS)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p>COUVRE CHAUSSURE (100PCS)</p>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645530d2524c69f6f124fff8"
+      ],
+      "collectionsKeys": [
+        "couvres-chaussures"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645530d2524c69f6f124fff9",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 15,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "wmt"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683304658759,
+      "updated_at": 1765239418265,
+      "id": "645530d2524c69f6f124fffa",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "61Rw+HHi4fL._AC_SX450_.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304658633__66720__61rw_hhi4fl__ac_sx450__jpg",
+          "size": 29200,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304658705__89050__PREVIEW__61Rw+HHi4fL._AC_SX450_.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683304658737,
+          "updated_at": 1683304658737,
+          "id": "645530d2524c69f6f124fff8",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "COUVRE CHAUSSURES (100PCS)",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "645530d2524c69f6f124fff8",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683304658758,
+        "updated_at": 1765239418262,
+        "id": "645530d2524c69f6f124fff9",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "61Rw+HHi4fL._AC_SX450_.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304658633__66720__61rw_hhi4fl__ac_sx450__jpg",
+          "size": 29200,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304658705__89050__PREVIEW__61Rw+HHi4fL._AC_SX450_.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683304658737,
+          "updated_at": 1683304658737,
+          "id": "645530d2524c69f6f124fff8",
+          "hidden": false
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "couvres-chaussures",
+          "name": "Couvres chaussures",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 23,
+          "parentId": "64528b89e94d9e8083258039",
+          "created_at": 1683131349846,
+          "updated_at": 1747527002243,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bd511171505cf2006a9",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "usage-unique",
+            "name": "Usage unique",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 18,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273765,
+            "updated_at": 1747526948258,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b89e94d9e8083258039",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:09:08",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:02",
+          "formatted_created_at": "2023-05-03 16:29:09"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645530d2524c69f6f124fffa-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:16:58",
+      "formatted_created_at": "2023-05-05 16:37:38"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Couvre-chaussures en PE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "Couvre-chaussures PERFECTO Couvre-chaussures jetables, en PE et TNT, disponibles en taille unique, avec fermeture élastique à la cheville. Caractérisés par une épaisseur, une légèreté et une imperméabilité réduites, ils sont idéaux pour les patients et les opérateurs.",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65cfb36902f2a9d15aec332e",
+        "65cfb35802f2a9d15aec332d"
+      ],
+      "collectionsKeys": [
+        "couvres-chaussures"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65cfb33102f2a9d15aec332b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 15,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dispotech"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708110641669,
+      "updated_at": 1765239900964,
+      "id": "65cfb33102f2a9d15aec332c",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-c887c004-5f1f-4817-bb5a-0ef0475f92fe.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708110696381__94937__pimage_c887c004_5f1f_4817_bb5a_0ef0475f92fe_jpg",
+          "size": 154051,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708110697252__98140__PREVIEW__pImage-c887c004-5f1f-4817-bb5a-0ef0475f92fe.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708110697365,
+          "updated_at": 1708110697365,
+          "id": "65cfb36902f2a9d15aec332e",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-c45add79-069f-47f8-981d-48f7b57417ac.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708110679987__3859__pimage_c45add79_069f_47f8_981d_48f7b57417ac_jpg",
+          "size": 33451,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708110680250__80933__PREVIEW__pImage-c45add79-069f-47f8-981d-48f7b57417ac.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708110680283,
+          "updated_at": 1708110680283,
+          "id": "65cfb35802f2a9d15aec332d",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Couvre-chaussures en PE",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "65cfb36902f2a9d15aec332e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708110641668,
+        "updated_at": 1765239900961,
+        "id": "65cfb33102f2a9d15aec332b",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-c887c004-5f1f-4817-bb5a-0ef0475f92fe.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708110696381__94937__pimage_c887c004_5f1f_4817_bb5a_0ef0475f92fe_jpg",
+          "size": 154051,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708110697252__98140__PREVIEW__pImage-c887c004-5f1f-4817-bb5a-0ef0475f92fe.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708110697365,
+          "updated_at": 1708110697365,
+          "id": "65cfb36902f2a9d15aec332e",
+          "hidden": false
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "couvres-chaussures",
+          "name": "Couvres chaussures",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 23,
+          "parentId": "64528b89e94d9e8083258039",
+          "created_at": 1683131349846,
+          "updated_at": 1747527002243,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bd511171505cf2006a9",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "usage-unique",
+            "name": "Usage unique",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 18,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273765,
+            "updated_at": 1747526948258,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b89e94d9e8083258039",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:09:08",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:02",
+          "formatted_created_at": "2023-05-03 16:29:09"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65cfb33102f2a9d15aec332c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:00",
+      "formatted_created_at": "2024-02-16 19:10:41"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Sur chaussures blancs 100 Unités",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 20,
+      "description": "<p>Sur chaussures blancs 100 Unités</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65594aebe9f0004075aff40e"
+      ],
+      "collectionsKeys": [
+        "couvres-chaussures"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65594acde9f0004075aff40c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 20,
+        "maxPrice": 20
+      },
+      "sideAdditionalAttributes": {
+        "mark": "lm-medical"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700350669795,
+      "updated_at": 1765239550528,
+      "id": "65594acde9f0004075aff40d",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_598250834505785.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700350699261__8957__received_598250834505785_jpeg",
+          "size": 21691,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700350699450__61390__PREVIEW__received_598250834505785.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700350699494,
+          "updated_at": 1700350699494,
+          "id": "65594aebe9f0004075aff40e",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Sur chaussures blancs 100 Unités",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 20,
+        "shipping": {},
+        "key": "",
+        "imageId": "65594aebe9f0004075aff40e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700350669794,
+        "updated_at": 1765239550525,
+        "id": "65594acde9f0004075aff40c",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_598250834505785.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700350699261__8957__received_598250834505785_jpeg",
+          "size": 21691,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700350699450__61390__PREVIEW__received_598250834505785.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700350699494,
+          "updated_at": 1700350699494,
+          "id": "65594aebe9f0004075aff40e",
+          "hidden": false
+        },
+        "formattedPrice": "20DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "couvres-chaussures",
+          "name": "Couvres chaussures",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 23,
+          "parentId": "64528b89e94d9e8083258039",
+          "created_at": 1683131349846,
+          "updated_at": 1747527002243,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bd511171505cf2006a9",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "usage-unique",
+            "name": "Usage unique",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 18,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273765,
+            "updated_at": 1747526948258,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b89e94d9e8083258039",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:09:08",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:02",
+          "formatted_created_at": "2023-05-03 16:29:09"
+        }
+      ],
+      "price": "20DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65594acde9f0004075aff40d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:10",
+      "formatted_created_at": "2023-11-18 23:37:49"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:36:29.111858"
+}

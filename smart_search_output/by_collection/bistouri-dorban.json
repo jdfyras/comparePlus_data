@@ -1,0 +1,681 @@
+{
+  "collection": {
+    "key": "bistouri-dorban",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "bistouri-dorban",
+      "name": "bistouri d'orban",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 8,
+      "parentId": "64528b8811171505cf2005ff",
+      "created_at": 1683131291348,
+      "updated_at": 1747526766874,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528b9be94d9e8083258068",
+      "parent": {
+        "name": "Instrumentation",
+        "key": "instrumentation"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:06:06",
+      "formatted_created_at": "2023-05-03 16:28:11"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=bistouri-dorban&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "COUTEAU A GENSIVE ORBAN 1 (AD053-1) - MEDEA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 22.5,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                FABRIQUE EN TUNISIE\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64551969524c69f6f124f4be"
+      ],
+      "collectionsKeys": [
+        "bistouri-dorban"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64551969524c69f6f124f4bf",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 22.5,
+        "maxPrice": 25.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medea"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683298665440,
+      "updated_at": 1765238880310,
+      "id": "64551969524c69f6f124f4c0",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "053-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298665291__6933__053_min_jpg",
+          "size": 24052,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298665358__5232__PREVIEW__053-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683298665397,
+          "updated_at": 1683298665397,
+          "id": "64551969524c69f6f124f4be",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "COUTEAU A GENSIVE ORBAN 1 (AD053-1) - MEDEA",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 22.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "64551969524c69f6f124f4be",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683298665438,
+        "updated_at": 1765238880306,
+        "id": "64551969524c69f6f124f4bf",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "053-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298665291__6933__053_min_jpg",
+          "size": 24052,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298665358__5232__PREVIEW__053-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683298665397,
+          "updated_at": 1683298665397,
+          "id": "64551969524c69f6f124f4be",
+          "hidden": false
+        },
+        "formattedPrice": "23DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bistouri-dorban",
+          "name": "bistouri d'orban",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 8,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131291348,
+          "updated_at": 1747526766874,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b9be94d9e8083258068",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:06",
+          "formatted_created_at": "2023-05-03 16:28:11"
+        }
+      ],
+      "price": "23DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64551969524c69f6f124f4c0-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:08:00",
+      "formatted_created_at": "2023-05-05 14:57:45"
+    },
+    {
+      "version": "1.0.0",
+      "title": "COUTEAU A GENSIVE ORBAN 2 (AD053-2) - MEDEA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 23.5,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                FABRIQUE EN TUNISIE\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645530fe524c69f6f125000e"
+      ],
+      "collectionsKeys": [
+        "bistouri-dorban"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645530fe524c69f6f125000f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 23.5,
+        "maxPrice": 25.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medea"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683304702431,
+      "updated_at": 1765239421365,
+      "id": "645530fe524c69f6f1250010",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "053.2-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304702313__54140__053_2_min_jpg",
+          "size": 27038,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304702375__8518__PREVIEW__053.2-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683304702404,
+          "updated_at": 1683304702404,
+          "id": "645530fe524c69f6f125000e",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "COUTEAU A GENSIVE ORBAN 2 (AD053-2) - MEDEA",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 23.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "645530fe524c69f6f125000e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683304702430,
+        "updated_at": 1765239421362,
+        "id": "645530fe524c69f6f125000f",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "053.2-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304702313__54140__053_2_min_jpg",
+          "size": 27038,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304702375__8518__PREVIEW__053.2-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683304702404,
+          "updated_at": 1683304702404,
+          "id": "645530fe524c69f6f125000e",
+          "hidden": false
+        },
+        "formattedPrice": "24DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bistouri-dorban",
+          "name": "bistouri d'orban",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 8,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131291348,
+          "updated_at": 1747526766874,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b9be94d9e8083258068",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:06",
+          "formatted_created_at": "2023-05-03 16:28:11"
+        }
+      ],
+      "price": "24DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645530fe524c69f6f1250010-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:17:01",
+      "formatted_created_at": "2023-05-05 16:38:22"
+    },
+    {
+      "version": "1.0.0",
+      "title": "COUTEAU A GENSIVE ORBAN 1/2 (AD053-D) - MEDEA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 30,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                FABRIQUE EN TUNISIE\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6455195d524c69f6f124f4b8"
+      ],
+      "collectionsKeys": [
+        "bistouri-dorban"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6455195d524c69f6f124f4b9",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 30,
+        "maxPrice": 33
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medea"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683298653837,
+      "updated_at": 1765238879400,
+      "id": "6455195d524c69f6f124f4ba",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "053.D-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298653729__74214__053_d_min_jpg",
+          "size": 27314,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298653790__54423__PREVIEW__053.D-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683298653808,
+          "updated_at": 1683298653808,
+          "id": "6455195d524c69f6f124f4b8",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "COUTEAU A GENSIVE ORBAN 1/2 (AD053-D) - MEDEA",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 30,
+        "shipping": {},
+        "key": "",
+        "imageId": "6455195d524c69f6f124f4b8",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683298653836,
+        "updated_at": 1765238879397,
+        "id": "6455195d524c69f6f124f4b9",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "053.D-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298653729__74214__053_d_min_jpg",
+          "size": 27314,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298653790__54423__PREVIEW__053.D-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683298653808,
+          "updated_at": 1683298653808,
+          "id": "6455195d524c69f6f124f4b8",
+          "hidden": false
+        },
+        "formattedPrice": "30DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bistouri-dorban",
+          "name": "bistouri d'orban",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 8,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131291348,
+          "updated_at": 1747526766874,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b9be94d9e8083258068",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:06",
+          "formatted_created_at": "2023-05-03 16:28:11"
+        }
+      ],
+      "price": "30DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6455195d524c69f6f124f4ba-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:07:59",
+      "formatted_created_at": "2023-05-05 14:57:33"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:29:52.588723"
+}

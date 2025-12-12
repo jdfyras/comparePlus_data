@@ -1,0 +1,818 @@
+{
+  "collection": {
+    "key": "sable-pour-sableuse",
+    "count": 4,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "sable-pour-sableuse",
+      "name": "SABLE POUR SABLEUSE",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 4,
+      "parentId": "64528b8ae94d9e808325803b",
+      "created_at": 1715385183217,
+      "updated_at": 1747527060353,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "663eb35ffb36134d99b7366e",
+      "parent": {
+        "name": "produits et consommables labo",
+        "key": "produits-et-consommables-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:00",
+      "formatted_created_at": "2024-05-10 23:53:03"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=sable-pour-sableuse&tags_filters="
+  },
+  "products_count": 4,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "SABLE POUR SABLEUSE ALUMINIUM OXYDE (110 MICRON) 5KG - ADENTATEC",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 102.95,
+      "description": "<p>ADENTATEC 2001110K</p><p>Bidon: <strong>5Kg</strong></p><p><strong>Matériau de sablage, blanc pur, 99,8% Al 2 O 3, sans fer</strong></p><ul><li><p>110 μm</p></li><li><p>Agent de sablage pour nettoyer et rendre les surfaces rugueuses</p></li><li><p>Sablage d’alliages d’or, d’alliages réduits précieux, et alliages non précieux</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663eb313fb36134d99b7366d"
+      ],
+      "collectionsKeys": [
+        "sable-pour-sableuse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663eb281fb36134d99b7366b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 102.95,
+        "maxPrice": 102.95
+      },
+      "sideAdditionalAttributes": {
+        "mark": "adentatec"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715384961802,
+      "updated_at": 1765240462232,
+      "id": "663eb281fb36134d99b7366c",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "AD2001110K-3.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715385107815__49647__ad2001110k_3_jpg",
+          "size": 9376,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715385107918__2376__PREVIEW__AD2001110K-3.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715385107955,
+          "updated_at": 1715385107955,
+          "id": "663eb313fb36134d99b7366d",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SABLE POUR SABLEUSE ALUMINIUM OXYDE (110 MICRON) 5KG - ADENTATEC",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 102.95,
+        "shipping": {},
+        "key": "",
+        "imageId": "663eb313fb36134d99b7366d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715384961799,
+        "updated_at": 1765240462229,
+        "id": "663eb281fb36134d99b7366b",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "AD2001110K-3.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715385107815__49647__ad2001110k_3_jpg",
+          "size": 9376,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715385107918__2376__PREVIEW__AD2001110K-3.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715385107955,
+          "updated_at": 1715385107955,
+          "id": "663eb313fb36134d99b7366d",
+          "hidden": false
+        },
+        "formattedPrice": "103DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "sable-pour-sableuse",
+          "name": "SABLE POUR SABLEUSE",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1715385183217,
+          "updated_at": 1747527060353,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "663eb35ffb36134d99b7366e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:00",
+          "formatted_created_at": "2024-05-10 23:53:03"
+        }
+      ],
+      "price": "103DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663eb281fb36134d99b7366c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:34:22",
+      "formatted_created_at": "2024-05-10 23:49:21"
+    },
+    {
+      "version": "1.0.0",
+      "title": "SABLE POUR SABLEUSE ALUMINIUM OXYDE (250 MICRON) 5KG - ADENTATEC",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 102.95,
+      "description": "<p>ADENTATEC 2001250K</p><p>Bidon: <strong>5Kg</strong></p><p><strong>Matériau de sablage, blanc pur, 99,8% Al 2 O 3, sans fer</strong></p><ul><li><p>250 μm</p></li><li><p>Agent de sablage pour nettoyer et rendre rugueuses les surfaces</p></li><li><p>Sablage d’alliages d’or, d’alliages réduits précieux et alliages non précieux</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663eb313fb36134d99b7366d"
+      ],
+      "collectionsKeys": [
+        "sable-pour-sableuse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663eb39afb36134d99b7366f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 102.95,
+        "maxPrice": 102.95
+      },
+      "sideAdditionalAttributes": {
+        "mark": "adentatec"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715385242329,
+      "updated_at": 1765240462671,
+      "id": "663eb39afb36134d99b73670",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "AD2001110K-3.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715385107815__49647__ad2001110k_3_jpg",
+          "size": 9376,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715385107918__2376__PREVIEW__AD2001110K-3.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715385107955,
+          "updated_at": 1715385107955,
+          "id": "663eb313fb36134d99b7366d",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SABLE POUR SABLEUSE ALUMINIUM OXYDE (250 MICRON) 5KG - ADENTATEC",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 102.95,
+        "shipping": {},
+        "key": "",
+        "imageId": "663eb313fb36134d99b7366d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715385242326,
+        "updated_at": 1765240462668,
+        "id": "663eb39afb36134d99b7366f",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "AD2001110K-3.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715385107815__49647__ad2001110k_3_jpg",
+          "size": 9376,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715385107918__2376__PREVIEW__AD2001110K-3.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715385107955,
+          "updated_at": 1715385107955,
+          "id": "663eb313fb36134d99b7366d",
+          "hidden": false
+        },
+        "formattedPrice": "103DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "sable-pour-sableuse",
+          "name": "SABLE POUR SABLEUSE",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1715385183217,
+          "updated_at": 1747527060353,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "663eb35ffb36134d99b7366e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:00",
+          "formatted_created_at": "2024-05-10 23:53:03"
+        }
+      ],
+      "price": "103DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663eb39afb36134d99b73670-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:34:22",
+      "formatted_created_at": "2024-05-10 23:54:02"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Rolloblast (Sable pour Sableuse) - RENFERT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 140,
+      "description": "<p><strong>Rolloblast</strong></p><p><strong>Abrasif</strong></p><p>Perles de verre non abrasives pour lisser et densifier les surfaces.</p><p><strong><em>Avantages :</em></strong></p><ul><li><p>Garantit une surface satinée matte sans réflexion de lumière.</p></li><li><p>Pour traiter les surfaces fines des métaux précieux et des alliages non précieux.</p></li><li><p>Ne provoque pas de silicose.</p></li></ul><p><strong><em>Variantes de produits :</em></strong></p><img src=\"https://www.renfert.com/fr/app/media/image/Ni81LzQvNC8zMDQ0NTYtMS1nZXItSU5UL2NhODk2MDBlNDA3Ny0xNThYWFhYWF9QUk9EXzAwMS5qcGc=-1808x2000-904-1000-0x0-0-1-ProductInfo-xsmall\" alt=\"\" style=\"width: inherit; height: inherit;\"><p><strong>Rolloblast, 100µm</strong></p><p>Référence 15891005</p><p><strong>Description:</strong></p><p>100 µm&nbsp;</p><p><strong>Étendue de la livraison:</strong><br>Bidon de 5 kg (11.04 lbs.)</p><img src=\"https://www.renfert.com/fr/app/media/image/Ni81LzQvNC8zMDQ0NTYtMS1nZXItSU5UL2NhODk2MDBlNDA3Ny0xNThYWFhYWF9QUk9EXzAwMS5qcGc=-1808x2000-904-1000-0x0-0-1-ProductInfo-xsmall\" alt=\"\" style=\"width: inherit; height: inherit;\"><p><strong>Rolloblast, 50 µm</strong></p><p>Référence 15941305</p><p><strong>Description:</strong></p><p>50 µm&nbsp;</p><p><strong>Étendue de la livraison:</strong><br>Bidon de 5 kg (11.04 lbs.)</p><p><strong><em>Données techniques :</em></strong></p><table style=\"min-width: 75px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p></p></th><th colspan=\"1\" rowspan=\"1\"><p><strong>Rolloblast, 100µm</strong></p></th><th colspan=\"1\" rowspan=\"1\"><p><strong>Rolloblast, 50 µm</strong></p></th></tr><tr><th colspan=\"1\" rowspan=\"1\"><p><strong>Référence</strong></p></th><td colspan=\"1\" rowspan=\"1\"><p>15891005</p></td><td colspan=\"1\" rowspan=\"1\"><p>15941305</p></td></tr><tr><th colspan=\"1\" rowspan=\"1\"><p><strong>Utilisation</strong></p></th><td colspan=\"1\" rowspan=\"1\"><p>Lisser/Condenser</p></td><td colspan=\"1\" rowspan=\"1\"><p>Lisser/Condenser</p></td></tr><tr><th colspan=\"1\" rowspan=\"1\"><p><strong>Type de produit</strong></p></th><td colspan=\"1\" rowspan=\"1\"><p>Perles de verre</p></td><td colspan=\"1\" rowspan=\"1\"><p>Perles de verre</p></td></tr><tr><th colspan=\"1\" rowspan=\"1\"><p><strong>Granulométrie</strong></p></th><td colspan=\"1\" rowspan=\"1\"><p>100 μm</p></td><td colspan=\"1\" rowspan=\"1\"><p>50 μm</p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68153444473d0da5e0f89c47",
+        "68153458473d0da5e0f89c48"
+      ],
+      "collectionsKeys": [
+        "sable-pour-sableuse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68153210473d0da5e0f89c40",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 140,
+        "maxPrice": 140
+      },
+      "sideAdditionalAttributes": {
+        "mark": "renfert"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1746219536133,
+      "updated_at": 1765241150458,
+      "id": "68153210473d0da5e0f89c41",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Ny8xLzQvNC8zMDQ0MTctMS1nZXItSU5ULzE3ZmM5N2I0YjUyOC0xNThYWFhYWF9DQVRfMDAxLmpwZw==-1808x2000-904-1000-0x0-0-1-ProductIntro-xlarge.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746220099739__86432__ny8xlzqvnc8zmdq0mtctms1nzxitsu5ulze3zmm5n2i0yjuyoc0xnthywfhywf9dqvrfmdaxlmpwzw___1808x2000_904_1000_0x0_0_1_productintro_xlarge_webp",
+          "size": 179244,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746220100557__36075__PREVIEW__Ny8xLzQvNC8zMDQ0MTctMS1nZXItSU5ULzE3ZmM5N2I0YjUyOC0xNThYWFhYWF9DQVRfMDAxLmpwZw==-1808x2000-904-1000-0x0-0-1-ProductIntro-xlarge.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746220100625,
+          "updated_at": 1746220100625,
+          "id": "68153444473d0da5e0f89c47"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "OC81LzgvNC8zMDQ4NTgtMS1nZXItSU5ULzUyZDA3MTkyZmUwZS0xNTk0MTMwNV9QUk9EXzAwMS5qcGc=-2000x1730-1000-865-0x0-0-1-ProductIntro-xlarge.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746220118186__81821__oc81lzgvnc8zmdq4ntgtms1nzxitsu5ulzuyzda3mtkyzmuwzs0xntk0mtmwnv9quk9exzawms5qcgc__2000x1730_1000_865_0x0_0_1_productintro_xlarge_webp",
+          "size": 454466,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746220119980__2081__PREVIEW__OC81LzgvNC8zMDQ4NTgtMS1nZXItSU5ULzUyZDA3MTkyZmUwZS0xNTk0MTMwNV9QUk9EXzAwMS5qcGc=-2000x1730-1000-865-0x0-0-1-ProductIntro-xlarge.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746220120052,
+          "updated_at": 1746220120052,
+          "id": "68153458473d0da5e0f89c48"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Rolloblast (Sable pour Sableuse) - RENFERT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 140,
+        "shipping": {},
+        "key": "",
+        "imageId": "68153444473d0da5e0f89c47",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1746219536130,
+        "updated_at": 1765241150455,
+        "id": "68153210473d0da5e0f89c40",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Ny8xLzQvNC8zMDQ0MTctMS1nZXItSU5ULzE3ZmM5N2I0YjUyOC0xNThYWFhYWF9DQVRfMDAxLmpwZw==-1808x2000-904-1000-0x0-0-1-ProductIntro-xlarge.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746220099739__86432__ny8xlzqvnc8zmdq0mtctms1nzxitsu5ulze3zmm5n2i0yjuyoc0xnthywfhywf9dqvrfmdaxlmpwzw___1808x2000_904_1000_0x0_0_1_productintro_xlarge_webp",
+          "size": 179244,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746220100557__36075__PREVIEW__Ny8xLzQvNC8zMDQ0MTctMS1nZXItSU5ULzE3ZmM5N2I0YjUyOC0xNThYWFhYWF9DQVRfMDAxLmpwZw==-1808x2000-904-1000-0x0-0-1-ProductIntro-xlarge.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746220100625,
+          "updated_at": 1746220100625,
+          "id": "68153444473d0da5e0f89c47"
+        },
+        "formattedPrice": "140DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "sable-pour-sableuse",
+          "name": "SABLE POUR SABLEUSE",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1715385183217,
+          "updated_at": 1747527060353,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "663eb35ffb36134d99b7366e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:00",
+          "formatted_created_at": "2024-05-10 23:53:03"
+        }
+      ],
+      "price": "140DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68153210473d0da5e0f89c41-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:50",
+      "formatted_created_at": "2025-05-02 20:58:56"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Cobra (Sable pour sableuse) - RENFERT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 150,
+      "description": "<p><strong>Cobra</strong></p><p><strong>Abrasif</strong></p><p>Cet abrasif est composé d’un des matériaux les plus durs: l’oxyde d’alumine (Al2O3).</p><p><strong>Avantages</strong></p><ul><li><p>Grains aux bords vifs.</p></li><li><p>Selon la grosseur effet abrasif allant de faible jusqu‘à très fort.</p></li><li><p>Très grande pureté – env. 99,7% Al2O3.</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68153681473d0da5e0f89c6e",
+        "68153693473d0da5e0f89c6f"
+      ],
+      "collectionsKeys": [
+        "sable-pour-sableuse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "681535a0473d0da5e0f89c69",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 150,
+        "maxPrice": 150
+      },
+      "sideAdditionalAttributes": {
+        "mark": "renfert"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1746220448596,
+      "updated_at": 1765241150893,
+      "id": "681535a0473d0da5e0f89c6a",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Ny8xLzQvNC8zMDQ0MTctMS1nZXItSU5ULzE3ZmM5N2I0YjUyOC0xNThYWFhYWF9DQVRfMDAxLmpwZw==-1808x2000-904-1000-0x0-0-1-ProductIntro-xlarge (1).webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746220672652__32001__ny8xlzqvnc8zmdq0mtctms1nzxitsu5ulze3zmm5n2i0yjuyoc0xnthywfhywf9dqvrfmdaxlmpwzw___1808x2000_904_1000_0x0_0_1_productintro_xlarge__1__webp",
+          "size": 179244,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746220673418__62814__PREVIEW__Ny8xLzQvNC8zMDQ0MTctMS1nZXItSU5ULzE3ZmM5N2I0YjUyOC0xNThYWFhYWF9DQVRfMDAxLmpwZw==-1808x2000-904-1000-0x0-0-1-ProductIntro-xlarge (1).webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746220673455,
+          "updated_at": 1746220673455,
+          "id": "68153681473d0da5e0f89c6e"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "MC82LzQvNC8zMDQ0NjAtMS1nZXItSU5ULzcxM2E3MjA0NDQyOS0xNTg3WFhYWF9QUk9EXzAwMS5qcGc=-2000x1157-1000-578.5-0x0-0-1-ProductIntro-xlarge",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746220691430__55298__mc82lzqvnc8zmdq0njatms1nzxitsu5ulzcxm2e3mja0ndqyos0xntg3wfhywf9quk9exzawms5qcgc__2000x1157_1000_578_5_0x0_0_1_productintro_xlarge",
+          "size": 105038,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746220691867__93031__PREVIEW__MC82LzQvNC8zMDQ0NjAtMS1nZXItSU5ULzcxM2E3MjA0NDQyOS0xNTg3WFhYWF9QUk9EXzAwMS5qcGc=-2000x1157-1000-578.5-0x0-0-1-ProductIntro-xlarge",
+          "type": "application/octet-stream",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746220691905,
+          "updated_at": 1746220691905,
+          "id": "68153693473d0da5e0f89c6f"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Cobra (Sable pour sableuse) - RENFERT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 150,
+        "shipping": {},
+        "key": "",
+        "imageId": "68153681473d0da5e0f89c6e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1746220448581,
+        "updated_at": 1765241150891,
+        "id": "681535a0473d0da5e0f89c69",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Ny8xLzQvNC8zMDQ0MTctMS1nZXItSU5ULzE3ZmM5N2I0YjUyOC0xNThYWFhYWF9DQVRfMDAxLmpwZw==-1808x2000-904-1000-0x0-0-1-ProductIntro-xlarge (1).webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746220672652__32001__ny8xlzqvnc8zmdq0mtctms1nzxitsu5ulze3zmm5n2i0yjuyoc0xnthywfhywf9dqvrfmdaxlmpwzw___1808x2000_904_1000_0x0_0_1_productintro_xlarge__1__webp",
+          "size": 179244,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746220673418__62814__PREVIEW__Ny8xLzQvNC8zMDQ0MTctMS1nZXItSU5ULzE3ZmM5N2I0YjUyOC0xNThYWFhYWF9DQVRfMDAxLmpwZw==-1808x2000-904-1000-0x0-0-1-ProductIntro-xlarge (1).webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746220673455,
+          "updated_at": 1746220673455,
+          "id": "68153681473d0da5e0f89c6e"
+        },
+        "formattedPrice": "150DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "sable-pour-sableuse",
+          "name": "SABLE POUR SABLEUSE",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1715385183217,
+          "updated_at": 1747527060353,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "663eb35ffb36134d99b7366e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:00",
+          "formatted_created_at": "2024-05-10 23:53:03"
+        }
+      ],
+      "price": "150DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/681535a0473d0da5e0f89c6a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:50",
+      "formatted_created_at": "2025-05-02 21:14:08"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:45:46.322821"
+}

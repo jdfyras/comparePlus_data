@@ -1,0 +1,389 @@
+{
+  "collection": {
+    "key": "packs-restauration",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "packs-restauration",
+      "name": "packs restauration",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 29,
+      "parentId": "64528b9811171505cf20062e",
+      "created_at": 1683131382317,
+      "updated_at": 1747526666821,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bf6e94d9e808325813d",
+      "parent": {
+        "name": "Restauration",
+        "key": "restauration"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:04:26",
+      "formatted_created_at": "2023-05-03 16:29:42"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=packs-restauration&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Kit Restauration avec cassette (KD151) - MEDEA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 310,
+      "description": "<p><strong>Kit Restauration composé par les éléments suivants :</strong></p><ul><li><p><strong>AD271-2 : Spatule à Ciment Double 2</strong></p></li><li><p><strong>AD151-1 : Spatule Dentaire HEIDEMANN 1</strong></p></li><li><p><strong>AD132-1 : Fouloir Amalgame 1-Strié</strong></p></li><li><p><strong>AD122-18 : Excavateur Double Rond 2mm</strong></p></li><li><p><strong>AD016-1&nbsp;&nbsp; : Instrument de placement 1</strong></p></li><li><p><strong>AD012-29 : Brunissoir BRU 28/29 T.Olive</strong></p></li><li><p><strong>AD011-18&nbsp; : Brunissoir 25/26</strong></p></li><li><p><strong>AD120-18&nbsp; : Excavateur 18 WHITE</strong></p></li><li><p><strong>AD282-2&nbsp;&nbsp; : Porte Amalgame Métallique 45°</strong></p></li><li><p><strong>AD211-1&nbsp;&nbsp; : Casette de stérilisation (1) 200<em>140</em>30</strong></p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655fb225e9f0004075aff871"
+      ],
+      "collectionsKeys": [
+        "packs-restauration",
+        "pack-instruments-avec-cassette"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655fb20fe9f0004075aff86f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 310,
+        "maxPrice": 334
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medea"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700770319252,
+      "updated_at": 1765239665515,
+      "id": "655fb20fe9f0004075aff870",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20230905102620.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700770340390__67916__20230905102620_jpg",
+          "size": 64826,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700770341613__66233__PREVIEW__20230905102620.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700770341643,
+          "updated_at": 1700770341643,
+          "id": "655fb225e9f0004075aff871",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Kit Restauration avec cassette (KD151) - MEDEA",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 310,
+        "shipping": {},
+        "key": "",
+        "imageId": "655fb225e9f0004075aff871",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700770319251,
+        "updated_at": 1765239665511,
+        "id": "655fb20fe9f0004075aff86f",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20230905102620.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700770340390__67916__20230905102620_jpg",
+          "size": 64826,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700770341613__66233__PREVIEW__20230905102620.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700770341643,
+          "updated_at": 1700770341643,
+          "id": "655fb225e9f0004075aff871",
+          "hidden": false
+        },
+        "formattedPrice": "310DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "packs-restauration",
+          "name": "packs restauration",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 29,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131382317,
+          "updated_at": 1747526666821,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf6e94d9e808325813d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:42"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pack-instruments-avec-cassette",
+          "name": "pack instruments avec cassette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 37,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131301280,
+          "updated_at": 1747526770362,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528ba5e94d9e8083258076",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:10",
+          "formatted_created_at": "2023-05-03 16:28:21"
+        }
+      ],
+      "price": "310DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655fb20fe9f0004075aff870-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:21:05",
+      "formatted_created_at": "2023-11-23 20:11:59"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:39:06.632304"
+}

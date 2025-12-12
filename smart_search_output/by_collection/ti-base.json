@@ -1,0 +1,681 @@
+{
+  "collection": {
+    "key": "ti-base",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "ti-base",
+      "name": "Ti-base",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 2,
+      "parentId": "64528b88e94d9e8083258036",
+      "created_at": 1743544299716,
+      "updated_at": 1747526829189,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "67ec5febf89a826f45b816d0",
+      "parent": {
+        "name": "Implantologie",
+        "key": "implantologie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:07:09",
+      "formatted_created_at": "2025-04-01 21:51:39"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=ti-base&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Pilier de base en titane JDC - jDentalCare",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 140,
+      "description": "<p><strong>Pilier de base en titane JDC</strong></p><p>Utilisé comme base en titane lors de la fabrication de piliers en zircone CAD / CAM fraisés sur mesure pour les prothèses unitaires et multi-unitaires scellées.&nbsp;</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "681156d7702a42ca00892a42"
+      ],
+      "collectionsKeys": [
+        "ti-base"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68115542702a42ca00892a35",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 140,
+        "maxPrice": 140
+      },
+      "sideAdditionalAttributes": {
+        "mark": "jdentalcare"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745966402773,
+      "updated_at": 1765241140273,
+      "id": "68115542702a42ca00892a36",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "pilier-de-base-en-titane-jdc (2).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745966807242__93750__pilier_de_base_en_titane_jdc__2__jpg",
+          "size": 18522,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745966807334__37591__PREVIEW__pilier-de-base-en-titane-jdc (2).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745966807377,
+          "updated_at": 1745966807377,
+          "id": "681156d7702a42ca00892a42"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Pilier de base en titane JDC - jDentalCare",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 140,
+        "shipping": {},
+        "key": "",
+        "imageId": "681156d7702a42ca00892a42",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745966402767,
+        "updated_at": 1765241140270,
+        "id": "68115542702a42ca00892a35",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "pilier-de-base-en-titane-jdc (2).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745966807242__93750__pilier_de_base_en_titane_jdc__2__jpg",
+          "size": 18522,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745966807334__37591__PREVIEW__pilier-de-base-en-titane-jdc (2).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745966807377,
+          "updated_at": 1745966807377,
+          "id": "681156d7702a42ca00892a42"
+        },
+        "formattedPrice": "140DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "ti-base",
+          "name": "Ti-base",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1743544299716,
+          "updated_at": 1747526829189,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "67ec5febf89a826f45b816d0",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:09",
+          "formatted_created_at": "2025-04-01 21:51:39"
+        }
+      ],
+      "price": "140DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68115542702a42ca00892a36-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:40",
+      "formatted_created_at": "2025-04-29 22:40:02"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Ti-base - RMEDICAL ITALY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 180,
+      "description": "Utilisé des piliers hexagonaux pour les restaurations unitaires, vissées ou scellées, en zircone hybride. Emballé avec une vis de pilier. Alliage de titane pour plus de solidité.",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65d534750e96d2f28c5dc436"
+      ],
+      "collectionsKeys": [
+        "ti-base"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65d534470e96d2f28c5dc434",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 180,
+        "maxPrice": 180
+      },
+      "sideAdditionalAttributes": {
+        "mark": "rmedical"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708471367983,
+      "updated_at": 1765239969526,
+      "id": "65d534470e96d2f28c5dc435",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-1a434c31-ca13-444f-bd22-35ac8e3f7b21.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708471413490__11867__pimage_1a434c31_ca13_444f_bd22_35ac8e3f7b21_jpg",
+          "size": 77022,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708471413813__38725__PREVIEW__pImage-1a434c31-ca13-444f-bd22-35ac8e3f7b21.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708471413841,
+          "updated_at": 1708471413841,
+          "id": "65d534750e96d2f28c5dc436",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Ti-base - RMEDICAL ITALY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 180,
+        "shipping": {},
+        "key": "",
+        "imageId": "65d534750e96d2f28c5dc436",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708471367979,
+        "updated_at": 1765239969522,
+        "id": "65d534470e96d2f28c5dc434",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-1a434c31-ca13-444f-bd22-35ac8e3f7b21.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708471413490__11867__pimage_1a434c31_ca13_444f_bd22_35ac8e3f7b21_jpg",
+          "size": 77022,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708471413813__38725__PREVIEW__pImage-1a434c31-ca13-444f-bd22-35ac8e3f7b21.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708471413841,
+          "updated_at": 1708471413841,
+          "id": "65d534750e96d2f28c5dc436",
+          "hidden": false
+        },
+        "formattedPrice": "180DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "ti-base",
+          "name": "Ti-base",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1743544299716,
+          "updated_at": 1747526829189,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "67ec5febf89a826f45b816d0",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:09",
+          "formatted_created_at": "2025-04-01 21:51:39"
+        }
+      ],
+      "price": "180DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65d534470e96d2f28c5dc435-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:26:09",
+      "formatted_created_at": "2024-02-20 23:22:47"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Ti-base (Hybrid Abutment Base) - BioHorizons",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 195,
+      "description": "<p><span style=\"color: rgb(245, 128, 37)\">•</span>&nbsp;use&nbsp;for single-unit, screw-retained or cement-retained, CAD/CAM hybrid zirconia restorations</p><p><span style=\"color: rgb(245, 128, 37)\">•</span>&nbsp;packaged with an abutment screw (PXMUAS)</p><p><span style=\"color: rgb(245, 128, 37)\">•</span>&nbsp;final&nbsp;torque to 30 Ncm utilizing .050” (1.25mm) Hex Driver</p><p>Refer to the&nbsp;Prosthetic Technique Manual&nbsp;for digital and traditional technique details.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68167c64473d0da5e0f8b829"
+      ],
+      "collectionsKeys": [
+        "ti-base"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68167b91473d0da5e0f8b824",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 195,
+        "maxPrice": 195
+      },
+      "sideAdditionalAttributes": {
+        "mark": "biohorizons"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1746303889310,
+      "updated_at": 1765241158769,
+      "id": "68167b91473d0da5e0f8b825",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "TP3HYB.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746304099448__28477__tp3hyb_png",
+          "size": 147534,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746304100145__77122__PREVIEW__TP3HYB.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746304100213,
+          "updated_at": 1746304100213,
+          "id": "68167c64473d0da5e0f8b829"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Ti-base (Hybrid Abutment Base) - BioHorizons",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 195,
+        "shipping": {},
+        "key": "",
+        "imageId": "68167c64473d0da5e0f8b829",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1746303889308,
+        "updated_at": 1765241158758,
+        "id": "68167b91473d0da5e0f8b824",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "TP3HYB.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746304099448__28477__tp3hyb_png",
+          "size": 147534,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746304100145__77122__PREVIEW__TP3HYB.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746304100213,
+          "updated_at": 1746304100213,
+          "id": "68167c64473d0da5e0f8b829"
+        },
+        "formattedPrice": "195DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "ti-base",
+          "name": "Ti-base",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1743544299716,
+          "updated_at": 1747526829189,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "67ec5febf89a826f45b816d0",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:09",
+          "formatted_created_at": "2025-04-01 21:51:39"
+        }
+      ],
+      "price": "195DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68167b91473d0da5e0f8b825-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:58",
+      "formatted_created_at": "2025-05-03 20:24:49"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:43:24.581015"
+}

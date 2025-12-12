@@ -1,0 +1,1400 @@
+{
+  "collection": {
+    "key": "godets-restauration",
+    "count": 4,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "godets-restauration",
+      "name": "godets restauration",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 27,
+      "parentId": "64528b9811171505cf20062e",
+      "created_at": 1683131381975,
+      "updated_at": 1747526666719,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bf5e94d9e808325813c",
+      "parent": {
+        "name": "Restauration",
+        "key": "restauration"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:04:26",
+      "formatted_created_at": "2023-05-03 16:29:41"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=godets-restauration&tags_filters="
+  },
+  "products_count": 4,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "GODET EN VERRE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 5,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                GODET EN VERRE \n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64551a80524c69f6f124f542"
+      ],
+      "collectionsKeys": [
+        "godet-prothese",
+        "godets-restauration"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64551a80524c69f6f124f543",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 5,
+        "maxPrice": 5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cotisen"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683298944209,
+      "updated_at": 1765238899818,
+      "id": "64551a80524c69f6f124f544",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "godet dappen.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298944056__40748__godet_dappen_jpg",
+          "size": 29901,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298944153__21577__PREVIEW__godet dappen.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683298944178,
+          "updated_at": 1683298944178,
+          "id": "64551a80524c69f6f124f542",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "GODET EN VERRE ",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 5,
+        "shipping": {},
+        "key": "",
+        "imageId": "64551a80524c69f6f124f542",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683298944208,
+        "updated_at": 1765238899815,
+        "id": "64551a80524c69f6f124f543",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "godet dappen.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298944056__40748__godet_dappen_jpg",
+          "size": 29901,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298944153__21577__PREVIEW__godet dappen.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683298944178,
+          "updated_at": 1683298944178,
+          "id": "64551a80524c69f6f124f542",
+          "hidden": false
+        },
+        "formattedPrice": "5DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "godet-prothese",
+          "name": "godet prothèse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 26,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131437626,
+          "updated_at": 1747526721464,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2d11171505cf200729",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:21",
+          "formatted_created_at": "2023-05-03 16:30:37"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "godets-restauration",
+          "name": "godets restauration",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 27,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381975,
+          "updated_at": 1747526666719,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813c",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "5DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64551a80524c69f6f124f544-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:08:19",
+      "formatted_created_at": "2023-05-05 15:02:24"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Godet en plastic COTISEN",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 10,
+      "description": "<p>COULEURS DISPONIBLES: BLANC, BLEU</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65cfd5a902f2a9d15aec339b"
+      ],
+      "collectionsKeys": [
+        "godets-restauration"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65cfd57b02f2a9d15aec3399",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 10,
+        "maxPrice": 10
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cotisen"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708119419395,
+      "updated_at": 1765239912340,
+      "id": "65cfd57b02f2a9d15aec339a",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-332839fd-4284-4735-8952-408a15e4fada.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708119465170__59058__pimage_332839fd_4284_4735_8952_408a15e4fada_jpg",
+          "size": 170311,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708119465522__62198__PREVIEW__pImage-332839fd-4284-4735-8952-408a15e4fada.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708119465551,
+          "updated_at": 1708119465551,
+          "id": "65cfd5a902f2a9d15aec339b",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Godet en plastic COTISEN",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 10,
+        "shipping": {},
+        "key": "",
+        "imageId": "65cfd5a902f2a9d15aec339b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708119419390,
+        "updated_at": 1765239912337,
+        "id": "65cfd57b02f2a9d15aec3399",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-332839fd-4284-4735-8952-408a15e4fada.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708119465170__59058__pimage_332839fd_4284_4735_8952_408a15e4fada_jpg",
+          "size": 170311,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708119465522__62198__PREVIEW__pImage-332839fd-4284-4735-8952-408a15e4fada.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708119465551,
+          "updated_at": 1708119465551,
+          "id": "65cfd5a902f2a9d15aec339b",
+          "hidden": false
+        },
+        "formattedPrice": "10DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "godets-restauration",
+          "name": "godets restauration",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 27,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381975,
+          "updated_at": 1747526666719,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813c",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "10DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65cfd57b02f2a9d15aec339a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:12",
+      "formatted_created_at": "2024-02-16 21:36:59"
+    },
+    {
+      "version": "1.0.0",
+      "title": "GODET TRANSPARENT - DOCHEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 11.9,
+      "description": "<p>-Matériaux en silicone souple</p><p>-Lavable pour un usage répété</p><p>-Deux tailles différentes pour répondre à différents besoins</p><p><strong>Dimensions</strong></p><ul><li><p>Taille Large : 65 x 55 mm</p></li><li><p>Taille Medium : 50 x 40 mm</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6626d45f85c225b6f0b02943"
+      ],
+      "collectionsKeys": [
+        "godets-restauration",
+        "godet-prothese"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6626d40d85c225b6f0b02941",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 11.9,
+        "maxPrice": 11.9
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dochem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713820685026,
+      "updated_at": 1765240156762,
+      "id": "6626d40d85c225b6f0b02942",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "godets.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713820766851__46423__godets_jpg",
+          "size": 23041,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713820766984__84845__PREVIEW__godets.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713820767015,
+          "updated_at": 1713820767015,
+          "id": "6626d45f85c225b6f0b02943",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "GODET TRANSPARENT - DOCHEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 11.9,
+        "shipping": {},
+        "key": "",
+        "imageId": "6626d45f85c225b6f0b02943",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713820685024,
+        "updated_at": 1765240156759,
+        "id": "6626d40d85c225b6f0b02941",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "godets.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713820766851__46423__godets_jpg",
+          "size": 23041,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713820766984__84845__PREVIEW__godets.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713820767015,
+          "updated_at": 1713820767015,
+          "id": "6626d45f85c225b6f0b02943",
+          "hidden": false
+        },
+        "formattedPrice": "12DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "godets-restauration",
+          "name": "godets restauration",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 27,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381975,
+          "updated_at": 1747526666719,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813c",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "godet-prothese",
+          "name": "godet prothèse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 26,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131437626,
+          "updated_at": 1747526721464,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2d11171505cf200729",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:21",
+          "formatted_created_at": "2023-05-03 16:30:37"
+        }
+      ],
+      "price": "12DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6626d40d85c225b6f0b02942-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:29:16",
+      "formatted_created_at": "2024-04-22 21:18:05"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Godet Dappen en verre - BECHT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<p><span style=\"color: rgb(102, 102, 102)\">Godet Dappen en verre coloré pour mélanger le ciment et des matières en plastique</span><br><span style=\"color: rgb(102, 102, 102)\">- Décagonal, tenant bien en main</span><br><span style=\"color: rgb(102, 102, 102)\">- Formés de différentes façons des deux côtés</span><br><span style=\"color: rgb(102, 102, 102)\">- Contenu de 2-3 ml</span><br><span style=\"color: rgb(102, 102, 102)\">- Non autoclavable</span><br><span style=\"color: rgb(102, 102, 102)\">- Assortis dans les couleurs clair, jaune,rosaline, vert, bleu</span><br><span style=\"color: rgb(102, 102, 102)\">- Ø 32 mm / Hauteur 30 mm</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68095d92f788da1a22a70ad1"
+      ],
+      "collectionsKeys": [
+        "godets-restauration",
+        "godet-prothese"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68095d0ff788da1a22a70abe",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 15,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "becht"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745444111984,
+      "updated_at": 1765241113666,
+      "id": "68095d0ff788da1a22a70abf",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "godet-d-appen.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745444241817__1651__godet_d_appen_jpg",
+          "size": 23938,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745444241951__65670__PREVIEW__godet-d-appen.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745444242001,
+          "updated_at": 1745444242001,
+          "id": "68095d92f788da1a22a70ad1"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Godet Dappen en verre - BECHT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "68095d92f788da1a22a70ad1",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745444111982,
+        "updated_at": 1765241113664,
+        "id": "68095d0ff788da1a22a70abe",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "godet-d-appen.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745444241817__1651__godet_d_appen_jpg",
+          "size": 23938,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745444241951__65670__PREVIEW__godet-d-appen.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745444242001,
+          "updated_at": 1745444242001,
+          "id": "68095d92f788da1a22a70ad1"
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "godets-restauration",
+          "name": "godets restauration",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 27,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381975,
+          "updated_at": 1747526666719,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813c",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "godet-prothese",
+          "name": "godet prothèse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 26,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131437626,
+          "updated_at": 1747526721464,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2d11171505cf200729",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:21",
+          "formatted_created_at": "2023-05-03 16:30:37"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68095d0ff788da1a22a70abf-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:13",
+      "formatted_created_at": "2025-04-23 21:35:11"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:30:28.152471"
+}

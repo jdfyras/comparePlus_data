@@ -1,0 +1,1034 @@
+{
+  "collection": {
+    "key": "pince-weingart",
+    "count": 4,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "pince-weingart",
+      "name": "pince weingart",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 9,
+      "parentId": "64528bc111171505cf20067f",
+      "created_at": 1683131444797,
+      "updated_at": 1747526889006,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c34e94d9e8083258173",
+      "parent": {
+        "name": "pinces orthodontiques",
+        "key": "pinces-orthodontiques"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:08:09",
+      "formatted_created_at": "2023-05-03 16:30:44"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=pince-weingart&tags_filters="
+  },
+  "products_count": 4,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "pince WEINGART en carbure de tungstène",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 70,
+      "description": "<p><strong>Pince WEINGART fine</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66579e1e09d254be07831d59"
+      ],
+      "collectionsKeys": [
+        "pince-weingart"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66579d9f09d254be07831d57",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 70,
+        "maxPrice": 70
+      },
+      "sideAdditionalAttributes": {
+        "mark": "muhadis"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1717018015034,
+      "updated_at": 1765240627513,
+      "id": "66579d9f09d254be07831d58",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20240206145453.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717018117049__44323__20240206145453_png",
+          "size": 122079,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717018142474__86935__PREVIEW__20240206145453.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717018142592,
+          "updated_at": 1717018142592,
+          "id": "66579e1e09d254be07831d59"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "pince WEINGART en carbure de tungstène",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 70,
+        "shipping": {},
+        "key": "",
+        "imageId": "66579e1e09d254be07831d59",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1717018015031,
+        "updated_at": 1765240627511,
+        "id": "66579d9f09d254be07831d57",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20240206145453.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717018117049__44323__20240206145453_png",
+          "size": 122079,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717018142474__86935__PREVIEW__20240206145453.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717018142592,
+          "updated_at": 1717018142592,
+          "id": "66579e1e09d254be07831d59"
+        },
+        "formattedPrice": "70DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pince-weingart",
+          "name": "pince weingart",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 9,
+          "parentId": "64528bc111171505cf20067f",
+          "created_at": 1683131444797,
+          "updated_at": 1747526889006,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c34e94d9e8083258173",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pinces-orthodontiques",
+            "name": "pinces orthodontiques",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 32,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131329869,
+            "updated_at": 1747526887963,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bc111171505cf20067f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:07",
+            "formatted_created_at": "2023-05-03 16:28:49"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:09",
+          "formatted_created_at": "2023-05-03 16:30:44"
+        }
+      ],
+      "price": "70DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66579d9f09d254be07831d58-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:37:07",
+      "formatted_created_at": "2024-05-29 21:26:55"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Pince WEINGART 3000/31 - MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 100,
+      "description": "<p>MEDESY 3000/31</p><p>ø max 0,7 mm / .028\" Fine serrated tips</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662bfe3928927fea4e6972c4",
+        "65c8114b02f2a9d15aec2f5d"
+      ],
+      "collectionsKeys": [
+        "pince-weingart"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65c8112302f2a9d15aec2f5b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 100,
+        "maxPrice": 240
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1707610403720,
+      "updated_at": 1765239838076,
+      "id": "65c8112302f2a9d15aec2f5c",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Immagine_zoom_3000slash31_over.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714159161528__11922__immagine_zoom_3000slash31_over_jpg",
+          "size": 17950,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714159161675__53281__PREVIEW__Immagine_zoom_3000slash31_over.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714159161719,
+          "updated_at": 1714159161719,
+          "id": "662bfe3928927fea4e6972c4",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "PINCE-CENTURY-WEINGART-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707610443521__58978__pince_century_weingart_1_png",
+          "size": 15898,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707610443665__69506__PREVIEW__PINCE-CENTURY-WEINGART-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1707610443706,
+          "updated_at": 1707610443706,
+          "id": "65c8114b02f2a9d15aec2f5d",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Pince WEINGART 3000/31 - MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 100,
+        "shipping": {},
+        "key": "",
+        "imageId": "662bfe3928927fea4e6972c4",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1707610403714,
+        "updated_at": 1765239838072,
+        "id": "65c8112302f2a9d15aec2f5b",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Immagine_zoom_3000slash31_over.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714159161528__11922__immagine_zoom_3000slash31_over_jpg",
+          "size": 17950,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714159161675__53281__PREVIEW__Immagine_zoom_3000slash31_over.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714159161719,
+          "updated_at": 1714159161719,
+          "id": "662bfe3928927fea4e6972c4",
+          "hidden": false
+        },
+        "formattedPrice": "100DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pince-weingart",
+          "name": "pince weingart",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 9,
+          "parentId": "64528bc111171505cf20067f",
+          "created_at": 1683131444797,
+          "updated_at": 1747526889006,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c34e94d9e8083258173",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pinces-orthodontiques",
+            "name": "pinces orthodontiques",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 32,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131329869,
+            "updated_at": 1747526887963,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bc111171505cf20067f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:07",
+            "formatted_created_at": "2023-05-03 16:28:49"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:09",
+          "formatted_created_at": "2023-05-03 16:30:44"
+        }
+      ],
+      "price": "100DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65c8112302f2a9d15aec2f5c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:23:58",
+      "formatted_created_at": "2024-02-11 00:13:23"
+    },
+    {
+      "version": "1.0.0",
+      "title": "PINCE WEINGART SLIM 3000/32 - MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 100,
+      "description": "<p>MED3000/32</p><p>– Type Weingart slim, pour la mise en place et le retrait des arcs. – Denture très fine sur les pointes.</p><p>– Dimensions: ø max 0,5 mm</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662bfddd28927fea4e6972c3",
+        "662bfdcf28927fea4e6972c2"
+      ],
+      "collectionsKeys": [
+        "pince-weingart"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "662bfd5028927fea4e6972c0",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 100,
+        "maxPrice": 100
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714158928958,
+      "updated_at": 1765240221503,
+      "id": "662bfd5028927fea4e6972c1",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Immagine_zoom_3000slash32_over.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714159069136__24162__immagine_zoom_3000slash32_over_jpg",
+          "size": 17619,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714159069281__36119__PREVIEW__Immagine_zoom_3000slash32_over.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714159069332,
+          "updated_at": 1714159069332,
+          "id": "662bfddd28927fea4e6972c3",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "PINCE-WEINGART-SLIM-TIPS.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714159055252__47811__pince_weingart_slim_tips_png",
+          "size": 22704,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714159055432__72651__PREVIEW__PINCE-WEINGART-SLIM-TIPS.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714159055466,
+          "updated_at": 1714159055466,
+          "id": "662bfdcf28927fea4e6972c2",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PINCE WEINGART SLIM 3000/32 - MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 100,
+        "shipping": {},
+        "key": "",
+        "imageId": "662bfddd28927fea4e6972c3",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714158928956,
+        "updated_at": 1765240221500,
+        "id": "662bfd5028927fea4e6972c0",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Immagine_zoom_3000slash32_over.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714159069136__24162__immagine_zoom_3000slash32_over_jpg",
+          "size": 17619,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714159069281__36119__PREVIEW__Immagine_zoom_3000slash32_over.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714159069332,
+          "updated_at": 1714159069332,
+          "id": "662bfddd28927fea4e6972c3",
+          "hidden": false
+        },
+        "formattedPrice": "100DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pince-weingart",
+          "name": "pince weingart",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 9,
+          "parentId": "64528bc111171505cf20067f",
+          "created_at": 1683131444797,
+          "updated_at": 1747526889006,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c34e94d9e8083258173",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pinces-orthodontiques",
+            "name": "pinces orthodontiques",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 32,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131329869,
+            "updated_at": 1747526887963,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bc111171505cf20067f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:07",
+            "formatted_created_at": "2023-05-03 16:28:49"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:09",
+          "formatted_created_at": "2023-05-03 16:30:44"
+        }
+      ],
+      "price": "100DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/662bfd5028927fea4e6972c1-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:30:21",
+      "formatted_created_at": "2024-04-26 19:15:28"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Pince orthodontique de Weingart DTC P105-07",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 210,
+      "description": "<p><strong>DESCRIPTION</strong></p><p>Dureté de la pointe : HRC 50-55, </p><p>Utilisée pour resserrer l'extrémité distale des arcs afin d'éviter toute blessure des tissus mous.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6645605afb36134d99b73b51"
+      ],
+      "collectionsKeys": [
+        "pince-weingart"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66456038fb36134d99b73b4f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 210,
+        "maxPrice": 210
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dtc"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715822648058,
+      "updated_at": 1765240535521,
+      "id": "66456038fb36134d99b73b50",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "116409-16878294.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715822682011__44424__116409_16878294_webp",
+          "size": 5168,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715822682115__21327__PREVIEW__116409-16878294.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715822682154,
+          "updated_at": 1715822682154,
+          "id": "6645605afb36134d99b73b51",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Pince orthodontique de Weingart DTC P105-07",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 210,
+        "shipping": {},
+        "key": "",
+        "imageId": "6645605afb36134d99b73b51",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715822648056,
+        "updated_at": 1765240535517,
+        "id": "66456038fb36134d99b73b4f",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "116409-16878294.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715822682011__44424__116409_16878294_webp",
+          "size": 5168,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715822682115__21327__PREVIEW__116409-16878294.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715822682154,
+          "updated_at": 1715822682154,
+          "id": "6645605afb36134d99b73b51",
+          "hidden": false
+        },
+        "formattedPrice": "210DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pince-weingart",
+          "name": "pince weingart",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 9,
+          "parentId": "64528bc111171505cf20067f",
+          "created_at": 1683131444797,
+          "updated_at": 1747526889006,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c34e94d9e8083258173",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pinces-orthodontiques",
+            "name": "pinces orthodontiques",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 32,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131329869,
+            "updated_at": 1747526887963,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bc111171505cf20067f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:07",
+            "formatted_created_at": "2023-05-03 16:28:49"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:09",
+          "formatted_created_at": "2023-05-03 16:30:44"
+        }
+      ],
+      "price": "210DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66456038fb36134d99b73b50-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:35:35",
+      "formatted_created_at": "2024-05-16 01:24:08"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:41:32.588723"
+}

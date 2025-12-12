@@ -1,0 +1,985 @@
+{
+  "collection": {
+    "key": "sableuse",
+    "count": 5,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "sableuse",
+      "name": "sableuse",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 40,
+      "parentId": "64528b8a11171505cf200605",
+      "created_at": 1683131361530,
+      "updated_at": 1747527058605,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be111171505cf2006cb",
+      "parent": {
+        "name": "équipement labo",
+        "key": "equipement-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:58",
+      "formatted_created_at": "2023-05-03 16:29:21"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=sableuse&tags_filters="
+  },
+  "products_count": 5,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Sableuse - ROKO",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 2000,
+      "description": "<p><strong>Sableuse roko</strong></p><p>Est une sableuse fixe qui peut être utilisée pour éliminer le revêtement des pièces métalliques. Avec sa buse de sablage conçue de manière efficace, il est possible pour cette sableuse d'utiliser de petites quantités d'air, et de travailler efficacement avec des pressions aussi faibles que 4 bar/60 psi.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "680e9f2ecc69aed45ed5bb21"
+      ],
+      "collectionsKeys": [
+        "sableuse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "680e9ec2cc69aed45ed5bb1e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 2000,
+        "maxPrice": 2000
+      },
+      "sideAdditionalAttributes": {
+        "mark": "roko"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745788610288,
+      "updated_at": 1765241118172,
+      "id": "680e9ec2cc69aed45ed5bb1f",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "sableuse-pneumatique-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745788718353__19986__sableuse_pneumatique__jpg",
+          "size": 56923,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745788718744__15019__PREVIEW__sableuse-pneumatique-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745788718780,
+          "updated_at": 1745788718780,
+          "id": "680e9f2ecc69aed45ed5bb21"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Sableuse - ROKO",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 2000,
+        "shipping": {},
+        "key": "",
+        "imageId": "680e9f2ecc69aed45ed5bb21",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745788610272,
+        "updated_at": 1765241118169,
+        "id": "680e9ec2cc69aed45ed5bb1e",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "sableuse-pneumatique-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745788718353__19986__sableuse_pneumatique__jpg",
+          "size": 56923,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745788718744__15019__PREVIEW__sableuse-pneumatique-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745788718780,
+          "updated_at": 1745788718780,
+          "id": "680e9f2ecc69aed45ed5bb21"
+        },
+        "formattedPrice": "2 000DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "sableuse",
+          "name": "sableuse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 40,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131361530,
+          "updated_at": 1747527058605,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be111171505cf2006cb",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:58",
+          "formatted_created_at": "2023-05-03 16:29:21"
+        }
+      ],
+      "price": "2 000DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/680e9ec2cc69aed45ed5bb1f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:18",
+      "formatted_created_at": "2025-04-27 21:16:50"
+    },
+    {
+      "version": "1.0.0",
+      "title": "SABLEUSE DE PRÉCISION ESB2 - EUROCEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 2670,
+      "description": "<p>EUROCEM ESB2</p><ul><li><p><strong>Input Voltage:</strong> 230 V ac 50 / 60 Hz</p></li><li><p><strong>Power:</strong> 9 W</p></li><li><p><strong>Overall dimensions (Cm):</strong> 39W x 43D x 43H</p></li><li><p><strong>Weight:</strong> 13 Kg</p></li></ul><p>– Two sand version.</p><p>– Possibility of sanding with aluminium oxide and / or glass microspheres from 25 μm to 250 μm.</p><p>– When placing the order the operator can select the modules to be installed according to his needs among three different sizes (25/50 μm nozzle d. 0,5 – 50/100 μm nozzle d. 0,8 – 110/250 μm nozzle d. 1,3).</p><p>– Preset for connecting the outside aspirator.</p><p>– Pedal control.</p><p>– Perfect visibility and excellent lighting.</p><p>– Single sand selector placed inside the sandblasting box.</p><p>– Pressure regulator and pressure gauge.</p><p>– Door with knob for a perfect closure of the sandblasting box.</p><p>– Air filter.</p><p>– With gloves.</p><p>– As standard outfit, one 50/100 μm module and one 110/250 μm module are installed.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663eb60cfb36134d99b73677"
+      ],
+      "collectionsKeys": [
+        "sableuse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663eb59cfb36134d99b73675",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 2670,
+        "maxPrice": 2670
+      },
+      "sideAdditionalAttributes": {
+        "mark": "eurocem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715385756096,
+      "updated_at": 1765240463547,
+      "id": "663eb59cfb36134d99b73676",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "esb2-700x467.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715385868278__30199__esb2_700x467_jpg",
+          "size": 25342,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715385868512__73833__PREVIEW__esb2-700x467.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715385868550,
+          "updated_at": 1715385868550,
+          "id": "663eb60cfb36134d99b73677",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SABLEUSE DE PRÉCISION ESB2 - EUROCEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 2670,
+        "shipping": {},
+        "key": "",
+        "imageId": "663eb60cfb36134d99b73677",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715385756094,
+        "updated_at": 1765240463543,
+        "id": "663eb59cfb36134d99b73675",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "esb2-700x467.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715385868278__30199__esb2_700x467_jpg",
+          "size": 25342,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715385868512__73833__PREVIEW__esb2-700x467.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715385868550,
+          "updated_at": 1715385868550,
+          "id": "663eb60cfb36134d99b73677",
+          "hidden": false
+        },
+        "formattedPrice": "2 670DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "sableuse",
+          "name": "sableuse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 40,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131361530,
+          "updated_at": 1747527058605,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be111171505cf2006cb",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:58",
+          "formatted_created_at": "2023-05-03 16:29:21"
+        }
+      ],
+      "price": "2 670DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663eb59cfb36134d99b73676-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:34:23",
+      "formatted_created_at": "2024-05-11 00:02:36"
+    },
+    {
+      "version": "1.0.0",
+      "title": "SABLEUSE AVEC BUSE ESB4 - EUROCEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 2841,
+      "description": "<p>EUROCEM ESB4</p><ul><li><p><strong>Input Voltage:</strong> 230 V ac 50 / 60 Hz</p></li><li><p><strong>Power:</strong> 9 W</p></li><li><p><strong>Overall dimensions (Cm): </strong>35W x 41D x 54H</p></li><li><p><strong>Weight:</strong> 15 Kg</p></li></ul><p>– For skeletal prostheses.</p><p>– With recycling / With d.4 mm fixed nozzle.</p><p>– Preset for connecting the outside aspirator.</p><p>– Pedal control.</p><p>– Perfect visibility and excellent lighting.</p><p>– Pressure regulator and pressure gauge.</p><p>– Door with knob for a perfect closure of the sandblasting box.</p><p>– Air filter.</p><p>– With gloves.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663eb53afb36134d99b73674"
+      ],
+      "collectionsKeys": [
+        "sableuse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663eb4ecfb36134d99b73672",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 2841,
+        "maxPrice": 2841
+      },
+      "sideAdditionalAttributes": {
+        "mark": "eurocem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715385580097,
+      "updated_at": 1765240463107,
+      "id": "663eb4ecfb36134d99b73673",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "IMG-20220317-WA0003-510x640-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715385657649__5812__img_20220317_wa0003_510x640_1_jpg",
+          "size": 73689,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715385657977__87838__PREVIEW__IMG-20220317-WA0003-510x640-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715385658013,
+          "updated_at": 1715385658013,
+          "id": "663eb53afb36134d99b73674",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SABLEUSE AVEC BUSE ESB4 - EUROCEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 2841,
+        "shipping": {},
+        "key": "",
+        "imageId": "663eb53afb36134d99b73674",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715385580095,
+        "updated_at": 1765240463104,
+        "id": "663eb4ecfb36134d99b73672",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "IMG-20220317-WA0003-510x640-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715385657649__5812__img_20220317_wa0003_510x640_1_jpg",
+          "size": 73689,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715385657977__87838__PREVIEW__IMG-20220317-WA0003-510x640-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715385658013,
+          "updated_at": 1715385658013,
+          "id": "663eb53afb36134d99b73674",
+          "hidden": false
+        },
+        "formattedPrice": "2 841DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "sableuse",
+          "name": "sableuse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 40,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131361530,
+          "updated_at": 1747527058605,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be111171505cf2006cb",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:58",
+          "formatted_created_at": "2023-05-03 16:29:21"
+        }
+      ],
+      "price": "2 841DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663eb4ecfb36134d99b73673-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:34:23",
+      "formatted_created_at": "2024-05-10 23:59:40"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Sableuse à crayon - Renfert - Basic Eco (10 L)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 3550,
+      "description": "<p><strong>Sableuse à crayon - Renfert - Basic Eco</strong></p><p><strong>Microsableuse 25-70 µm/70-250 µm, 230 V</strong></p><p>Microsableuse compacte dotée de 1 ou 2 silos.</p><ul><li><p>Économique grâce à la technique spéciale employée dans la chambre de mélange (principe Venturi).</p></li><li><p>Permet un sablage précis grâce à l’éclairage optimal de la cabine de sablage à l’aide de DEL.</p></li></ul><p>Liberté de mouvement suffisante dans la cabine de sablage (10 l).</p><table style=\"min-width: 100px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Tension de secteur admissible</p></td><td colspan=\"1\" rowspan=\"1\"><p>220 - 240 V</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Fréquence réseau admissible</p></td><td colspan=\"1\" rowspan=\"1\"><p>50 - 60 Hz</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Poids (vide à 2 silos)</p></td><td colspan=\"1\" rowspan=\"1\"><p>5,5 kg</p></td><td colspan=\"1\" rowspan=\"1\"><p>12,1 lbs</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Dimensions (l x h x p)</p></td><td colspan=\"1\" rowspan=\"1\"><p>350 x 275 x 400 mm</p></td><td colspan=\"1\" rowspan=\"1\"><p>13.8 x 10.8 x 15.7\"</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Pression de travail</p></td><td colspan=\"1\" rowspan=\"1\"><p>1 - 6 bar</p></td><td colspan=\"1\" rowspan=\"1\"><p>14,5 - 87 psi</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Pression raccordée</p></td><td colspan=\"1\" rowspan=\"1\"><p>6 - 8 bar</p></td><td colspan=\"1\" rowspan=\"1\"><p>87 - 116 psi</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Tension nominale</p></td><td colspan=\"1\" rowspan=\"1\"><p>230 V</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Débit volumique (max.)</p></td><td colspan=\"1\" rowspan=\"1\"><p>98 l/min&nbsp;</p></td><td colspan=\"1\" rowspan=\"1\"><p>3,46 cfm</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Puissance de la lampe</p></td><td colspan=\"1\" rowspan=\"1\"><p>9 W</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Intensité lumineuse</p></td><td colspan=\"1\" rowspan=\"1\"><p>4 800 lx</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr></tbody></table><table style=\"min-width: 100px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Volume de remplissage des silos</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p>1 000 ml</p></td><td colspan=\"1\" rowspan=\"1\"><p>34 fl.oz.</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Nombre de silos</p></td><td colspan=\"1\" rowspan=\"1\"><p>1 - 2</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr></tbody></table><table style=\"min-width: 100px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Volume de la cabine de sablage</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p>10 l</p></td><td colspan=\"1\" rowspan=\"1\"><p>2,64 gal</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Vitre revêtue de silicone</p></td><td colspan=\"1\" rowspan=\"1\"><p>non</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "680ead9dcc69aed45ed5bb75",
+        "680ead8ccc69aed45ed5bb74"
+      ],
+      "collectionsKeys": [
+        "sableuse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "680ead03cc69aed45ed5bb71",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 3550,
+        "maxPrice": 3550
+      },
+      "sideAdditionalAttributes": {
+        "mark": "renfert"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745792259652,
+      "updated_at": 1765241120356,
+      "id": "680ead03cc69aed45ed5bb72",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "basic-eco (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745792412431__8230__basic_eco__1__jpg",
+          "size": 496697,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745792413595__89861__PREVIEW__basic-eco (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745792413652,
+          "updated_at": 1745792413652,
+          "id": "680ead9dcc69aed45ed5bb75"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "basic-eco.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745792394203__94521__basic_eco_jpg",
+          "size": 539937,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745792396234__20187__PREVIEW__basic-eco.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745792396329,
+          "updated_at": 1745792396329,
+          "id": "680ead8ccc69aed45ed5bb74"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Sableuse à crayon - Renfert - Basic Eco (10 L)",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 3550,
+        "shipping": {},
+        "key": "",
+        "imageId": "680ead9dcc69aed45ed5bb75",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745792259650,
+        "updated_at": 1765241120353,
+        "id": "680ead03cc69aed45ed5bb71",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "basic-eco (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745792412431__8230__basic_eco__1__jpg",
+          "size": 496697,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745792413595__89861__PREVIEW__basic-eco (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745792413652,
+          "updated_at": 1745792413652,
+          "id": "680ead9dcc69aed45ed5bb75"
+        },
+        "formattedPrice": "3 550DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "sableuse",
+          "name": "sableuse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 40,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131361530,
+          "updated_at": 1747527058605,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be111171505cf2006cb",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:58",
+          "formatted_created_at": "2023-05-03 16:29:21"
+        }
+      ],
+      "price": "3 550DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/680ead03cc69aed45ed5bb72-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:20",
+      "formatted_created_at": "2025-04-27 22:17:39"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Sableuse à crayon - Renfert - Basic Classic (14 L)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 3950,
+      "description": "<p><strong>Sableuse à crayon - Renfert - Basic Classic</strong></p><p><strong>Microsableuse 25-70 µm/70-250 µm, 220-240 V</strong></p><ul><li><p>Microsableuse peu encombrante dotée de 1-2 silos.</p></li><li><p>Économique grâce à la technique spéciale employée dans la chambre de mélange (principe Venturi).</p></li><li><p>Permet un sablage précis grâce à l’éclairage optimal de la cabine de sablage à l’aide de DEL.</p></li></ul><p>Grande liberté de mouvement dans la cabine de sablage spacieuse (14 l).</p><table style=\"min-width: 100px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Fréquence réseau admissible</p></td><td colspan=\"1\" rowspan=\"1\"><p>50 - 60 Hz</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Poids (vide à 2 silos)</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p>6,5 kg</p></td><td colspan=\"1\" rowspan=\"1\"><p>14,3 lbs</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Dimensions (l x h x p)</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p>355 x 270 x 415 mm</p></td><td colspan=\"1\" rowspan=\"1\"><p>14.0 x 10.6 x 16.3\"</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Pression de travail</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p>1 - 6 bar</p></td><td colspan=\"1\" rowspan=\"1\"><p>14,5 - 87 psi</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Pression raccordée</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p>6 - 8 bar</p></td><td colspan=\"1\" rowspan=\"1\"><p>87 - 116 psi</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Tension nominale</p></td><td colspan=\"1\" rowspan=\"1\"><p>230 V</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Débit volumique (max.)</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p>98 l/min</p></td><td colspan=\"1\" rowspan=\"1\"><p>3,46 cfm</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Puissance de la lampe</p></td><td colspan=\"1\" rowspan=\"1\"><p>16 W</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Intensité lumineuse</p></td><td colspan=\"1\" rowspan=\"1\"><p>4 800 lx</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Volume de remplissage des silos</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p>1 000 ml</p></td><td colspan=\"1\" rowspan=\"1\"><p>34 fl.oz.</p></td></tr></tbody></table><table style=\"min-width: 100px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Nombre de silos</p></td><td colspan=\"1\" rowspan=\"1\"><p>1 - 2</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Volume de la cabine de sablage</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p>14 l</p></td><td colspan=\"1\" rowspan=\"1\"><p>3,7 gal</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Vitre revêtue de silicone</p></td><td colspan=\"1\" rowspan=\"1\"><p>en option</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "680eaea5cc69aed45ed5bb7d"
+      ],
+      "collectionsKeys": [
+        "sableuse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "680eae07cc69aed45ed5bb7a",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 3950,
+        "maxPrice": 3950
+      },
+      "sideAdditionalAttributes": {
+        "mark": "renfert"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745792519717,
+      "updated_at": 1765241120794,
+      "id": "680eae07cc69aed45ed5bb7b",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "basic-classic.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745792675204__25723__basic_classic_jpg",
+          "size": 453927,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745792677227__54927__PREVIEW__basic-classic.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745792677298,
+          "updated_at": 1745792677298,
+          "id": "680eaea5cc69aed45ed5bb7d"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Sableuse à crayon - Renfert - Basic Classic (14 L)",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 3950,
+        "shipping": {},
+        "key": "",
+        "imageId": "680eaea5cc69aed45ed5bb7d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745792519713,
+        "updated_at": 1765241120791,
+        "id": "680eae07cc69aed45ed5bb7a",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "basic-classic.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745792675204__25723__basic_classic_jpg",
+          "size": 453927,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745792677227__54927__PREVIEW__basic-classic.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745792677298,
+          "updated_at": 1745792677298,
+          "id": "680eaea5cc69aed45ed5bb7d"
+        },
+        "formattedPrice": "3 950DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "sableuse",
+          "name": "sableuse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 40,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131361530,
+          "updated_at": 1747527058605,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be111171505cf2006cb",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:58",
+          "formatted_created_at": "2023-05-03 16:29:21"
+        }
+      ],
+      "price": "3 950DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/680eae07cc69aed45ed5bb7b-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:20",
+      "formatted_created_at": "2025-04-27 22:21:59"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:45:48.416217"
+}

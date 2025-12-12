@@ -1,0 +1,3018 @@
+{
+  "collection": {
+    "key": "lame-bistouri",
+    "count": 12,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "lame-bistouri",
+      "name": "lame bistouri",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 0,
+      "parentId": "64528b9a11171505cf200631",
+      "created_at": 1683131441144,
+      "updated_at": 1747526765005,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c3111171505cf200733",
+      "parent": {
+        "name": "Chirurgie",
+        "key": "chirurgie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:06:05",
+      "formatted_created_at": "2023-05-03 16:30:41"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=lame-bistouri&tags_filters="
+  },
+  "products_count": 12,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "lame bistouri N°15",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 0.5,
+      "description": " lame bistouri N°15",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6549345ad5e0d8bebf19537f"
+      ],
+      "collectionsKeys": [
+        "lame-bistouri"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65493421d5e0d8bebf19537d",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 0.5,
+        "maxPrice": 0.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1699296289223,
+      "updated_at": 1765239457020,
+      "id": "65493421d5e0d8bebf19537e",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "_3_19.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699296346039__71821___3_19_jpg",
+          "size": 3756,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699296346157__90740__PREVIEW___3_19.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699296346194,
+          "updated_at": 1699296346194,
+          "id": "6549345ad5e0d8bebf19537f",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "lame bistouri N°15",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 0.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "6549345ad5e0d8bebf19537f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1699296289221,
+        "updated_at": 1765239457016,
+        "id": "65493421d5e0d8bebf19537d",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "_3_19.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699296346039__71821___3_19_jpg",
+          "size": 3756,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699296346157__90740__PREVIEW___3_19.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699296346194,
+          "updated_at": 1699296346194,
+          "id": "6549345ad5e0d8bebf19537f",
+          "hidden": false
+        },
+        "formattedPrice": "1DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lame-bistouri",
+          "name": "lame bistouri",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b9a11171505cf200631",
+          "created_at": 1683131441144,
+          "updated_at": 1747526765005,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3111171505cf200733",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "chirurgie",
+            "name": "Chirurgie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 6,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290841,
+            "updated_at": 1747526764898,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200631",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:04",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:05",
+          "formatted_created_at": "2023-05-03 16:30:41"
+        }
+      ],
+      "price": "1DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65493421d5e0d8bebf19537e-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:17:37",
+      "formatted_created_at": "2023-11-06 18:44:49"
+    },
+    {
+      "version": "1.0.0",
+      "title": "lame bistouri N°11",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 0.5,
+      "description": " lame bistouri N°11",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6549360bd5e0d8bebf195389"
+      ],
+      "collectionsKeys": [
+        "lame-bistouri"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "654935dfd5e0d8bebf195387",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 0.5,
+        "maxPrice": 0.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1699296735540,
+      "updated_at": 1765239457900,
+      "id": "654935dfd5e0d8bebf195388",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "lame-bistouri-sterile-n11-x100.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699296779346__74790__lame_bistouri_sterile_n11_x100_jpg",
+          "size": 10055,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699296779482__52780__PREVIEW__lame-bistouri-sterile-n11-x100.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699296779516,
+          "updated_at": 1699296779516,
+          "id": "6549360bd5e0d8bebf195389",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "lame bistouri N°11",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 0.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "6549360bd5e0d8bebf195389",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1699296735539,
+        "updated_at": 1765239457897,
+        "id": "654935dfd5e0d8bebf195387",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "lame-bistouri-sterile-n11-x100.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699296779346__74790__lame_bistouri_sterile_n11_x100_jpg",
+          "size": 10055,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699296779482__52780__PREVIEW__lame-bistouri-sterile-n11-x100.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699296779516,
+          "updated_at": 1699296779516,
+          "id": "6549360bd5e0d8bebf195389",
+          "hidden": false
+        },
+        "formattedPrice": "1DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lame-bistouri",
+          "name": "lame bistouri",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b9a11171505cf200631",
+          "created_at": 1683131441144,
+          "updated_at": 1747526765005,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3111171505cf200733",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "chirurgie",
+            "name": "Chirurgie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 6,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290841,
+            "updated_at": 1747526764898,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200631",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:04",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:05",
+          "formatted_created_at": "2023-05-03 16:30:41"
+        }
+      ],
+      "price": "1DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/654935dfd5e0d8bebf195388-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:17:37",
+      "formatted_created_at": "2023-11-06 18:52:15"
+    },
+    {
+      "version": "1.0.0",
+      "title": "LAME DE BISTOURI N°11 - Carl Martin",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 0.86,
+      "description": "<p>LAME DE BISTOURI N11 Carl Martin</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655fadfee9f0004075aff85b"
+      ],
+      "collectionsKeys": [
+        "lame-bistouri"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655fadeee9f0004075aff859",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 0.86,
+        "maxPrice": 1.1
+      },
+      "sideAdditionalAttributes": {
+        "mark": "carl-martin"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700769262150,
+      "updated_at": 1765239661962,
+      "id": "655fadeee9f0004075aff85a",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "100-lames-pour-bistouri-n-11.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700769278133__38487__100_lames_pour_bistouri_n_11_jpg",
+          "size": 4817,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700769278230__49091__PREVIEW__100-lames-pour-bistouri-n-11.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700769278264,
+          "updated_at": 1700769278264,
+          "id": "655fadfee9f0004075aff85b",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "LAME DE BISTOURI N°11 - Carl Martin",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 0.86,
+        "shipping": {},
+        "key": "",
+        "imageId": "655fadfee9f0004075aff85b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700769262149,
+        "updated_at": 1765239661959,
+        "id": "655fadeee9f0004075aff859",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "100-lames-pour-bistouri-n-11.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700769278133__38487__100_lames_pour_bistouri_n_11_jpg",
+          "size": 4817,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700769278230__49091__PREVIEW__100-lames-pour-bistouri-n-11.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700769278264,
+          "updated_at": 1700769278264,
+          "id": "655fadfee9f0004075aff85b",
+          "hidden": false
+        },
+        "formattedPrice": "1DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lame-bistouri",
+          "name": "lame bistouri",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b9a11171505cf200631",
+          "created_at": 1683131441144,
+          "updated_at": 1747526765005,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3111171505cf200733",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "chirurgie",
+            "name": "Chirurgie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 6,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290841,
+            "updated_at": 1747526764898,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200631",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:04",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:05",
+          "formatted_created_at": "2023-05-03 16:30:41"
+        }
+      ],
+      "price": "1DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655fadeee9f0004075aff85a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:21:01",
+      "formatted_created_at": "2023-11-23 19:54:22"
+    },
+    {
+      "version": "1.0.0",
+      "title": "LAME DE BISTOURI N°15 - Carl Martin",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 0.86,
+      "description": "<p>LAME DE BISTOURI N15 Carl Martin</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655faeb3e9f0004075aff861"
+      ],
+      "collectionsKeys": [
+        "lame-bistouri"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655faea2e9f0004075aff85f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 0.86,
+        "maxPrice": 1.15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "carl-martin"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700769442853,
+      "updated_at": 1765239662852,
+      "id": "655faea2e9f0004075aff860",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "_3_18.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700769459139__45592___3_18_jpg",
+          "size": 16152,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700769459230__48177__PREVIEW___3_18.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700769459256,
+          "updated_at": 1700769459256,
+          "id": "655faeb3e9f0004075aff861",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "LAME DE BISTOURI N°15 - Carl Martin",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 0.86,
+        "shipping": {},
+        "key": "",
+        "imageId": "655faeb3e9f0004075aff861",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700769442852,
+        "updated_at": 1765239662849,
+        "id": "655faea2e9f0004075aff85f",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "_3_18.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700769459139__45592___3_18_jpg",
+          "size": 16152,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700769459230__48177__PREVIEW___3_18.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700769459256,
+          "updated_at": 1700769459256,
+          "id": "655faeb3e9f0004075aff861",
+          "hidden": false
+        },
+        "formattedPrice": "1DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lame-bistouri",
+          "name": "lame bistouri",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b9a11171505cf200631",
+          "created_at": 1683131441144,
+          "updated_at": 1747526765005,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3111171505cf200733",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "chirurgie",
+            "name": "Chirurgie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 6,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290841,
+            "updated_at": 1747526764898,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200631",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:04",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:05",
+          "formatted_created_at": "2023-05-03 16:30:41"
+        }
+      ],
+      "price": "1DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655faea2e9f0004075aff860-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:21:02",
+      "formatted_created_at": "2023-11-23 19:57:22"
+    },
+    {
+      "version": "1.0.0",
+      "title": "LAME DE BISTOURI B/12 (CM873B12) - Carl Martin",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 0.86,
+      "description": "LAME DE BISTOURI EN ACIER CARBONE B/12",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "679e9fb1a9e78da5fdeeebbe",
+        "679e9fc5a9e78da5fdeeebbf"
+      ],
+      "collectionsKeys": [
+        "lame-bistouri"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "679e9ed4a9e78da5fdeeebbb",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 0.86,
+        "maxPrice": 0.86
+      },
+      "sideAdditionalAttributes": {
+        "mark": "carl-martin"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738448596786,
+      "updated_at": 1765240766948,
+      "id": "679e9ed4a9e78da5fdeeebbc",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "873b-12 (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738448816878__16913__873b_12__1__jpg",
+          "size": 75980,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738448817185__88146__PREVIEW__873b-12 (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738448817216,
+          "updated_at": 1738448817216,
+          "id": "679e9fb1a9e78da5fdeeebbe"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "873b-verpackung (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738448837615__39568__873b_verpackung__1__jpg",
+          "size": 58236,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738448837837__83774__PREVIEW__873b-verpackung (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738448837871,
+          "updated_at": 1738448837871,
+          "id": "679e9fc5a9e78da5fdeeebbf"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "LAME DE BISTOURI B/12 (CM873B12) - Carl Martin",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 0.86,
+        "shipping": {},
+        "key": "",
+        "imageId": "679e9fb1a9e78da5fdeeebbe",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738448596784,
+        "updated_at": 1765240766945,
+        "id": "679e9ed4a9e78da5fdeeebbb",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "873b-12 (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738448816878__16913__873b_12__1__jpg",
+          "size": 75980,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738448817185__88146__PREVIEW__873b-12 (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738448817216,
+          "updated_at": 1738448817216,
+          "id": "679e9fb1a9e78da5fdeeebbe"
+        },
+        "formattedPrice": "1DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lame-bistouri",
+          "name": "lame bistouri",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b9a11171505cf200631",
+          "created_at": 1683131441144,
+          "updated_at": 1747526765005,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3111171505cf200733",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "chirurgie",
+            "name": "Chirurgie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 6,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290841,
+            "updated_at": 1747526764898,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200631",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:04",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:05",
+          "formatted_created_at": "2023-05-03 16:30:41"
+        }
+      ],
+      "price": "1DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/679e9ed4a9e78da5fdeeebbc-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:26",
+      "formatted_created_at": "2025-02-01 22:23:16"
+    },
+    {
+      "version": "1.0.0",
+      "title": "LAME DE BISTOURI N°12 (CM871B12) - Carl Martin",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 0.95,
+      "description": "<h3><strong>Feuilles de scalpel stériles fabriquées en acier de carbone chirurgical.</strong></h3>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "679e9d71a9e78da5fdeeebba",
+        "679e9d5ca9e78da5fdeeebb9"
+      ],
+      "collectionsKeys": [
+        "lame-bistouri"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655fac2ce9f0004075aff850",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 0.95,
+        "maxPrice": 1.1
+      },
+      "sideAdditionalAttributes": {
+        "mark": "carl-martin"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700768812005,
+      "updated_at": 1765239660646,
+      "id": "655fac2ce9f0004075aff851",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "871-b-12.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738448240926__18919__871_b_12_jpg",
+          "size": 13321,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738448241067__45634__PREVIEW__871-b-12.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738448241229,
+          "updated_at": 1738448241229,
+          "id": "679e9d71a9e78da5fdeeebba"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "871b-12-packung.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738448219123__87674__871b_12_packung_png",
+          "size": 2389900,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738448220836__90036__PREVIEW__871b-12-packung.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738448220907,
+          "updated_at": 1738448220907,
+          "id": "679e9d5ca9e78da5fdeeebb9"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "LAME DE BISTOURI N°12 (CM871B12) - Carl Martin",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 0.95,
+        "shipping": {},
+        "key": "",
+        "imageId": "679e9d71a9e78da5fdeeebba",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700768812004,
+        "updated_at": 1765239660641,
+        "id": "655fac2ce9f0004075aff850",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "871-b-12.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738448240926__18919__871_b_12_jpg",
+          "size": 13321,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738448241067__45634__PREVIEW__871-b-12.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738448241229,
+          "updated_at": 1738448241229,
+          "id": "679e9d71a9e78da5fdeeebba"
+        },
+        "formattedPrice": "1DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lame-bistouri",
+          "name": "lame bistouri",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b9a11171505cf200631",
+          "created_at": 1683131441144,
+          "updated_at": 1747526765005,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3111171505cf200733",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "chirurgie",
+            "name": "Chirurgie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 6,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290841,
+            "updated_at": 1747526764898,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200631",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:04",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:05",
+          "formatted_created_at": "2023-05-03 16:30:41"
+        }
+      ],
+      "price": "1DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655fac2ce9f0004075aff851-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:21:00",
+      "formatted_created_at": "2023-11-23 19:46:52"
+    },
+    {
+      "version": "1.0.0",
+      "title": "LAME DE BISTOURI N15C - CARL MARTIN",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 0.95,
+      "description": "<p>LAME DE BISTOURI EN ACIER CARBONE B/15C</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6635879f28927fea4e6979d9"
+      ],
+      "collectionsKeys": [
+        "lame-bistouri"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6635874728927fea4e6979d7",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 0.95,
+        "maxPrice": 0.95
+      },
+      "sideAdditionalAttributes": {
+        "mark": "carl-martin"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714784071783,
+      "updated_at": 1765240347592,
+      "id": "6635874728927fea4e6979d8",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "873B15C.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714784159135__28860__873b15c_jpg",
+          "size": 4632,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714784159230__69767__PREVIEW__873B15C.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714784159270,
+          "updated_at": 1714784159270,
+          "id": "6635879f28927fea4e6979d9",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "LAME DE BISTOURI N15C - CARL MARTIN",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 0.95,
+        "shipping": {},
+        "key": "",
+        "imageId": "6635879f28927fea4e6979d9",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714784071781,
+        "updated_at": 1765240347589,
+        "id": "6635874728927fea4e6979d7",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "873B15C.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714784159135__28860__873b15c_jpg",
+          "size": 4632,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714784159230__69767__PREVIEW__873B15C.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714784159270,
+          "updated_at": 1714784159270,
+          "id": "6635879f28927fea4e6979d9",
+          "hidden": false
+        },
+        "formattedPrice": "1DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lame-bistouri",
+          "name": "lame bistouri",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b9a11171505cf200631",
+          "created_at": 1683131441144,
+          "updated_at": 1747526765005,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3111171505cf200733",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "chirurgie",
+            "name": "Chirurgie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 6,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290841,
+            "updated_at": 1747526764898,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200631",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:04",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:05",
+          "formatted_created_at": "2023-05-03 16:30:41"
+        }
+      ],
+      "price": "1DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6635874728927fea4e6979d8-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:32:27",
+      "formatted_created_at": "2024-05-04 00:54:31"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Lames de bistouri Kiato N°15 (Boîte de 100) ",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 30,
+      "description": "Lames de bistouri Kiato N°15 (Boîte de 100)",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65d0be7802f2a9d15aec3410"
+      ],
+      "collectionsKeys": [
+        "lame-bistouri"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65d0be4602f2a9d15aec340e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 30,
+        "maxPrice": 30
+      },
+      "sideAdditionalAttributes": {
+        "mark": "kiato"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708179014946,
+      "updated_at": 1765239921904,
+      "id": "65d0be4602f2a9d15aec340f",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-99f8ec75-3763-480e-ab61-9aadac403ee4.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708179063383__83322__pimage_99f8ec75_3763_480e_ab61_9aadac403ee4_jpg",
+          "size": 220784,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708179064742__9428__PREVIEW__pImage-99f8ec75-3763-480e-ab61-9aadac403ee4.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708179064779,
+          "updated_at": 1708179064779,
+          "id": "65d0be7802f2a9d15aec3410",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Lames de bistouri Kiato N°15 (Boîte de 100) ",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 30,
+        "shipping": {},
+        "key": "",
+        "imageId": "65d0be7802f2a9d15aec3410",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708179014943,
+        "updated_at": 1765239921901,
+        "id": "65d0be4602f2a9d15aec340e",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-99f8ec75-3763-480e-ab61-9aadac403ee4.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708179063383__83322__pimage_99f8ec75_3763_480e_ab61_9aadac403ee4_jpg",
+          "size": 220784,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708179064742__9428__PREVIEW__pImage-99f8ec75-3763-480e-ab61-9aadac403ee4.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708179064779,
+          "updated_at": 1708179064779,
+          "id": "65d0be7802f2a9d15aec3410",
+          "hidden": false
+        },
+        "formattedPrice": "30DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lame-bistouri",
+          "name": "lame bistouri",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b9a11171505cf200631",
+          "created_at": 1683131441144,
+          "updated_at": 1747526765005,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3111171505cf200733",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "chirurgie",
+            "name": "Chirurgie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 6,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290841,
+            "updated_at": 1747526764898,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200631",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:04",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:05",
+          "formatted_created_at": "2023-05-03 16:30:41"
+        }
+      ],
+      "price": "30DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65d0be4602f2a9d15aec340f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:21",
+      "formatted_created_at": "2024-02-17 14:10:14"
+    },
+    {
+      "version": "1.0.0",
+      "title": "100 LAMES BISTOURI - N°15",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 40,
+      "description": "<p><strong>Lames de bistouri stériles à usage unique</strong></p><p><strong>Marque :Techno-cut</strong></p><p><strong>S’adaptant sur tous manches de bistouris de norme B52982</strong></p><p><strong>En acier inoxydable au carbone. Stérilisation par gamma irradiation</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "656137d6e9f0004075aff9df",
+        "656137cbe9f0004075aff9de",
+        "656137bfe9f0004075aff9dd"
+      ],
+      "collectionsKeys": [
+        "lame-bistouri"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "656137aee9f0004075aff9db",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 40,
+        "maxPrice": 40
+      },
+      "sideAdditionalAttributes": {
+        "mark": "hmd"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700870062280,
+      "updated_at": 1765239708664,
+      "id": "656137aee9f0004075aff9dc",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20221208110824.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700870102169__15592__20221208110824_jpg",
+          "size": 7991,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700870102242__68456__PREVIEW__20221208110824.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700870102264,
+          "updated_at": 1700870102264,
+          "id": "656137d6e9f0004075aff9df",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20221208110319.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700870090780__19722__20221208110319_jpg",
+          "size": 157877,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700870091305__26075__PREVIEW__20221208110319.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700870091420,
+          "updated_at": 1700870091420,
+          "id": "656137cbe9f0004075aff9de",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Surgical-blades-Techno-cut-4 (1) (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700870079000__54343__surgical_blades_techno_cut_4__1___1__jpg",
+          "size": 102291,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700870079490__25349__PREVIEW__Surgical-blades-Techno-cut-4 (1) (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700870079522,
+          "updated_at": 1700870079522,
+          "id": "656137bfe9f0004075aff9dd",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "100 LAMES BISTOURI - N°15",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 40,
+        "shipping": {},
+        "key": "",
+        "imageId": "656137d6e9f0004075aff9df",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700870062278,
+        "updated_at": 1765239708662,
+        "id": "656137aee9f0004075aff9db",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20221208110824.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700870102169__15592__20221208110824_jpg",
+          "size": 7991,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700870102242__68456__PREVIEW__20221208110824.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700870102264,
+          "updated_at": 1700870102264,
+          "id": "656137d6e9f0004075aff9df",
+          "hidden": false
+        },
+        "formattedPrice": "40DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lame-bistouri",
+          "name": "lame bistouri",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b9a11171505cf200631",
+          "created_at": 1683131441144,
+          "updated_at": 1747526765005,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3111171505cf200733",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "chirurgie",
+            "name": "Chirurgie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 6,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290841,
+            "updated_at": 1747526764898,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200631",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:04",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:05",
+          "formatted_created_at": "2023-05-03 16:30:41"
+        }
+      ],
+      "price": "40DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/656137aee9f0004075aff9dc-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:21:48",
+      "formatted_created_at": "2023-11-24 23:54:22"
+    },
+    {
+      "version": "1.0.0",
+      "title": "100 LAMES BISTOURI - N°11",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 40,
+      "description": "<p><strong>Lames de bistouri stériles à usage unique</strong></p><p><strong>Marque :Techno-cut</strong></p><p><strong>S’adaptant sur tous manches de bistouris de norme B52982</strong></p><p><strong>En acier inoxydable au carbone. Stérilisation par gamma irradiation</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6561383ce9f0004075aff9e2",
+        "6561384fe9f0004075aff9e3",
+        "656137bfe9f0004075aff9dd"
+      ],
+      "collectionsKeys": [
+        "lame-bistouri"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65613808e9f0004075aff9e0",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 40,
+        "maxPrice": 40
+      },
+      "sideAdditionalAttributes": {
+        "mark": "hmd"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700870152169,
+      "updated_at": 1765239709096,
+      "id": "65613808e9f0004075aff9e1",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20221208111033.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700870204650__39297__20221208111033_jpg",
+          "size": 35663,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700870204785__43653__PREVIEW__20221208111033.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700870204810,
+          "updated_at": 1700870204810,
+          "id": "6561383ce9f0004075aff9e2",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20221208110615.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700870222585__55795__20221208110615_jpg",
+          "size": 203751,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700870223143__15955__PREVIEW__20221208110615.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700870223164,
+          "updated_at": 1700870223164,
+          "id": "6561384fe9f0004075aff9e3",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Surgical-blades-Techno-cut-4 (1) (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700870079000__54343__surgical_blades_techno_cut_4__1___1__jpg",
+          "size": 102291,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700870079490__25349__PREVIEW__Surgical-blades-Techno-cut-4 (1) (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700870079522,
+          "updated_at": 1700870079522,
+          "id": "656137bfe9f0004075aff9dd",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "100 LAMES BISTOURI - N°11",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 40,
+        "shipping": {},
+        "key": "",
+        "imageId": "6561383ce9f0004075aff9e2",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700870152169,
+        "updated_at": 1765239709093,
+        "id": "65613808e9f0004075aff9e0",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20221208111033.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700870204650__39297__20221208111033_jpg",
+          "size": 35663,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700870204785__43653__PREVIEW__20221208111033.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700870204810,
+          "updated_at": 1700870204810,
+          "id": "6561383ce9f0004075aff9e2",
+          "hidden": false
+        },
+        "formattedPrice": "40DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lame-bistouri",
+          "name": "lame bistouri",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b9a11171505cf200631",
+          "created_at": 1683131441144,
+          "updated_at": 1747526765005,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3111171505cf200733",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "chirurgie",
+            "name": "Chirurgie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 6,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290841,
+            "updated_at": 1747526764898,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200631",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:04",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:05",
+          "formatted_created_at": "2023-05-03 16:30:41"
+        }
+      ],
+      "price": "40DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65613808e9f0004075aff9e1-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:21:49",
+      "formatted_created_at": "2023-11-24 23:55:52"
+    },
+    {
+      "version": "1.0.0",
+      "title": "100 LAMES BISTOURI N°11 - 3635/11 - MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 60,
+      "description": "<p>MEDESY 3635/11</p><p>– Paquet de LAMES DE SCALPEL STÉRILES N. 11 POUR MANCHES DE SCALPEL N.3 (Fitment No.3 Bard Par) </p><p>– Lame triangulaire à pointe acérée, tranchant plat parallèle au manche et dos plat. </p><p>– Pour les petites incisions et les coupes de précision. </p><p>– Paquet de 100 pièces.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662851fd85c225b6f0b02a9b"
+      ],
+      "collectionsKeys": [
+        "lame-bistouri"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6628516885c225b6f0b02a99",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 60,
+        "maxPrice": 60
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713918312080,
+      "updated_at": 1765240190130,
+      "id": "6628516885c225b6f0b02a9a",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "LAMES-DE-SCALPEL-STERILES-N.11-â-100-PCS.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713918461228__25130__lames_de_scalpel_steriles_n_11_____100_pcs_webp",
+          "size": 7484,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713918461338__74902__PREVIEW__LAMES-DE-SCALPEL-STERILES-N.11--100-PCS.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713918461386,
+          "updated_at": 1713918461386,
+          "id": "662851fd85c225b6f0b02a9b",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "100 LAMES BISTOURI N°11 - 3635/11 - MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 60,
+        "shipping": {},
+        "key": "",
+        "imageId": "662851fd85c225b6f0b02a9b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713918312078,
+        "updated_at": 1765240190127,
+        "id": "6628516885c225b6f0b02a99",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "LAMES-DE-SCALPEL-STERILES-N.11-â-100-PCS.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713918461228__25130__lames_de_scalpel_steriles_n_11_____100_pcs_webp",
+          "size": 7484,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713918461338__74902__PREVIEW__LAMES-DE-SCALPEL-STERILES-N.11--100-PCS.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713918461386,
+          "updated_at": 1713918461386,
+          "id": "662851fd85c225b6f0b02a9b",
+          "hidden": false
+        },
+        "formattedPrice": "60DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lame-bistouri",
+          "name": "lame bistouri",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b9a11171505cf200631",
+          "created_at": 1683131441144,
+          "updated_at": 1747526765005,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3111171505cf200733",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "chirurgie",
+            "name": "Chirurgie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 6,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290841,
+            "updated_at": 1747526764898,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200631",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:04",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:05",
+          "formatted_created_at": "2023-05-03 16:30:41"
+        }
+      ],
+      "price": "60DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6628516885c225b6f0b02a9a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:29:50",
+      "formatted_created_at": "2024-04-24 00:25:12"
+    },
+    {
+      "version": "1.0.0",
+      "title": "100 LAMES BISTOURI N°15 - 3635/15 - MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 84.6,
+      "description": "<p>MEDESY 3635/15</p><p>– Paquet de 100 pcs LAMES DE SCALPEL STÉRILES N. 15 POUR MANCHES DE SCALPEL N.3 (Fitment No.3 Bard Parker). </p><p>– Forme de lame traditionnelle: Tranchant incurvé avec un bord arrière non affuté. Pour les grandes incisions (une version plus petite de N.10)</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66284f9085c225b6f0b02a98"
+      ],
+      "collectionsKeys": [
+        "lame-bistouri"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66284ef985c225b6f0b02a96",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 84.6,
+        "maxPrice": 89
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713917689265,
+      "updated_at": 1765240189698,
+      "id": "66284ef985c225b6f0b02a97",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "15.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713917839656__67671__15_jpg",
+          "size": 31791,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713917840020__58934__PREVIEW__15.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713917840057,
+          "updated_at": 1713917840057,
+          "id": "66284f9085c225b6f0b02a98",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "100 LAMES BISTOURI N°15 - 3635/15 - MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 84.6,
+        "shipping": {},
+        "key": "",
+        "imageId": "66284f9085c225b6f0b02a98",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713917689263,
+        "updated_at": 1765240189695,
+        "id": "66284ef985c225b6f0b02a96",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "15.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713917839656__67671__15_jpg",
+          "size": 31791,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713917840020__58934__PREVIEW__15.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713917840057,
+          "updated_at": 1713917840057,
+          "id": "66284f9085c225b6f0b02a98",
+          "hidden": false
+        },
+        "formattedPrice": "85DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lame-bistouri",
+          "name": "lame bistouri",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b9a11171505cf200631",
+          "created_at": 1683131441144,
+          "updated_at": 1747526765005,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3111171505cf200733",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "chirurgie",
+            "name": "Chirurgie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 6,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290841,
+            "updated_at": 1747526764898,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200631",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:04",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:05",
+          "formatted_created_at": "2023-05-03 16:30:41"
+        }
+      ],
+      "price": "85DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66284ef985c225b6f0b02a97-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:29:49",
+      "formatted_created_at": "2024-04-24 00:14:49"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:36:49.993548"
+}

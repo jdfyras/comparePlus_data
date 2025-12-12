@@ -1,0 +1,468 @@
+{
+  "collection": {
+    "key": "mucotome",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "mucotome",
+      "name": "Mucotome",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 5,
+      "parentId": "64528b88e94d9e8083258036",
+      "created_at": 1714007740105,
+      "updated_at": 1747526829522,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "6629aebc28927fea4e697112",
+      "parent": {
+        "name": "Implantologie",
+        "key": "implantologie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:07:09",
+      "formatted_created_at": "2024-04-25 01:15:40"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=mucotome&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "MUCOTOME CIRCULAIRE 5,1MM - EXT 5.9 MM - 1318/5,1 - MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 111.3,
+      "description": "<p>MEDESY 1318/5,1</p><p>Mucotome circulaire utilisé pour retirer la gencive et découvrir les implants afin d’insérer la vis de cicatrisation (classe IIa).</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6629a89128927fea4e69710b"
+      ],
+      "collectionsKeys": [
+        "mucotome"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6629a7b628927fea4e697109",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 111.3,
+        "maxPrice": 111.3
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714005942252,
+      "updated_at": 1765240204871,
+      "id": "6629a7b628927fea4e69710a",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "MUCOTOMO-CIRCULAIRE-MM51.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714006161161__81139__mucotomo_circulaire_mm51_png",
+          "size": 17017,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714006161256__52450__PREVIEW__MUCOTOMO-CIRCULAIRE-MM51.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714006161305,
+          "updated_at": 1714006161305,
+          "id": "6629a89128927fea4e69710b",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "MUCOTOME CIRCULAIRE 5,1MM - EXT 5.9 MM - 1318/5,1 - MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 111.3,
+        "shipping": {},
+        "key": "",
+        "imageId": "6629a89128927fea4e69710b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714005942251,
+        "updated_at": 1765240204868,
+        "id": "6629a7b628927fea4e697109",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "MUCOTOMO-CIRCULAIRE-MM51.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714006161161__81139__mucotomo_circulaire_mm51_png",
+          "size": 17017,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714006161256__52450__PREVIEW__MUCOTOMO-CIRCULAIRE-MM51.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714006161305,
+          "updated_at": 1714006161305,
+          "id": "6629a89128927fea4e69710b",
+          "hidden": false
+        },
+        "formattedPrice": "111DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "mucotome",
+          "name": "Mucotome",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 5,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1714007740105,
+          "updated_at": 1747526829522,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "6629aebc28927fea4e697112",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:09",
+          "formatted_created_at": "2024-04-25 01:15:40"
+        }
+      ],
+      "price": "111DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6629a7b628927fea4e69710a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:30:04",
+      "formatted_created_at": "2024-04-25 00:45:42"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Kit Mucotome",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 220,
+      "description": "<p>Kit Tissue Punch</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65ca796502f2a9d15aec3099"
+      ],
+      "collectionsKeys": [
+        "mucotome"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65ca795202f2a9d15aec3097",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 220,
+        "maxPrice": 220
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1707768146005,
+      "updated_at": 1765239852990,
+      "id": "65ca795202f2a9d15aec3098",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "DSC_9476.JPG",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707768164222__2651__dsc_9476_jpg",
+          "size": 582784,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707768165071__35434__PREVIEW__DSC_9476.JPG",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1707768165105,
+          "updated_at": 1707768165105,
+          "id": "65ca796502f2a9d15aec3099",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Kit Mucotome",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 220,
+        "shipping": {},
+        "key": "",
+        "imageId": "65ca796502f2a9d15aec3099",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1707768146004,
+        "updated_at": 1765239852986,
+        "id": "65ca795202f2a9d15aec3097",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "DSC_9476.JPG",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707768164222__2651__dsc_9476_jpg",
+          "size": 582784,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707768165071__35434__PREVIEW__DSC_9476.JPG",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1707768165105,
+          "updated_at": 1707768165105,
+          "id": "65ca796502f2a9d15aec3099",
+          "hidden": false
+        },
+        "formattedPrice": "220DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "mucotome",
+          "name": "Mucotome",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 5,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1714007740105,
+          "updated_at": 1747526829522,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "6629aebc28927fea4e697112",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:09",
+          "formatted_created_at": "2024-04-25 01:15:40"
+        }
+      ],
+      "price": "220DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65ca795202f2a9d15aec3098-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:24:12",
+      "formatted_created_at": "2024-02-12 20:02:26"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:41:40.601203"
+}

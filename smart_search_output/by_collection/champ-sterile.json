@@ -1,0 +1,893 @@
+{
+  "collection": {
+    "key": "champ-sterile",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "champ-sterile",
+      "name": "Champ stérile",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 0,
+      "parentId": "64528bd411171505cf2006a4",
+      "created_at": 1683131445311,
+      "updated_at": 1747526951231,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c3511171505cf20073f",
+      "parent": {
+        "name": "Champ jetable",
+        "key": "champ-jetable"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:09:11",
+      "formatted_created_at": "2023-05-03 16:30:45"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=champ-sterile&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Champs de soin standard stérile",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 5.8,
+      "description": "<p><strong>Champs de soin standard stérile</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65482256d5e0d8bebf195345"
+      ],
+      "collectionsKeys": [
+        "champ-sterile"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "654821a7d5e0d8bebf195343",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 5.8,
+        "maxPrice": 5.8
+      },
+      "sideAdditionalAttributes": {
+        "mark": "lm-medical"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1699226023800,
+      "updated_at": 1765239450659,
+      "id": "654821a7d5e0d8bebf195344",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "champs-de-soins-steriles-standards (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699226198307__95472__champs_de_soins_steriles_standards__1__jpg",
+          "size": 66234,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699226198592__65397__PREVIEW__champs-de-soins-steriles-standards (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699226198661,
+          "updated_at": 1699226198661,
+          "id": "65482256d5e0d8bebf195345",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Champs de soin standard stérile",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 5.8,
+        "shipping": {},
+        "key": "",
+        "imageId": "65482256d5e0d8bebf195345",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1699226023798,
+        "updated_at": 1765239450656,
+        "id": "654821a7d5e0d8bebf195343",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "champs-de-soins-steriles-standards (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699226198307__95472__champs_de_soins_steriles_standards__1__jpg",
+          "size": 66234,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699226198592__65397__PREVIEW__champs-de-soins-steriles-standards (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699226198661,
+          "updated_at": 1699226198661,
+          "id": "65482256d5e0d8bebf195345",
+          "hidden": false
+        },
+        "formattedPrice": "6DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "champ-sterile",
+          "name": "Champ stérile",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528bd411171505cf2006a4",
+          "created_at": 1683131445311,
+          "updated_at": 1747526951231,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3511171505cf20073f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "champ-jetable",
+            "name": "Champ jetable",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "64528b89e94d9e8083258039",
+            "created_at": 1683131348072,
+            "updated_at": 1747526950824,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bd411171505cf2006a4",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "usage-unique",
+              "name": "Usage unique",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 18,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131273765,
+              "updated_at": 1747526948258,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b89e94d9e8083258039",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:09:08",
+              "formatted_created_at": "2023-05-03 16:27:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:09:10",
+            "formatted_created_at": "2023-05-03 16:29:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:09:11",
+          "formatted_created_at": "2023-05-03 16:30:45"
+        }
+      ],
+      "price": "6DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/654821a7d5e0d8bebf195344-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:17:30",
+      "formatted_created_at": "2023-11-05 23:13:43"
+    },
+    {
+      "version": "1.0.0",
+      "title": "CHAMP TROUE STERILE - LM MEDICAL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 6.3,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p><strong>* Ouverture 13*17 cm;</strong></p> <p><strong>* Longueur 75*120 cm.</strong></p>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64553704524c69f6f125032e"
+      ],
+      "collectionsKeys": [
+        "champ-sterile"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64553704524c69f6f125032f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 6.3,
+        "maxPrice": 6.3
+      },
+      "sideAdditionalAttributes": {
+        "mark": "lm-medical"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683306244523,
+      "updated_at": 1765239201339,
+      "id": "64553704524c69f6f1250330",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "rsz_chaaaaaaaaaaaaaaamps-trouee-logo-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306244378__4492__rsz_chaaaaaaaaaaaaaaamps_trouee_logo_min_jpg",
+          "size": 14062,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306244453__38940__PREVIEW__rsz_chaaaaaaaaaaaaaaamps-trouee-logo-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306244494,
+          "updated_at": 1683306244494,
+          "id": "64553704524c69f6f125032e",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CHAMP TROUE STERILE - LM MEDICAL",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 6.3,
+        "shipping": {},
+        "key": "",
+        "imageId": "64553704524c69f6f125032e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683306244522,
+        "updated_at": 1765239201335,
+        "id": "64553704524c69f6f125032f",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "rsz_chaaaaaaaaaaaaaaamps-trouee-logo-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306244378__4492__rsz_chaaaaaaaaaaaaaaamps_trouee_logo_min_jpg",
+          "size": 14062,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306244453__38940__PREVIEW__rsz_chaaaaaaaaaaaaaaamps-trouee-logo-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306244494,
+          "updated_at": 1683306244494,
+          "id": "64553704524c69f6f125032e",
+          "hidden": false
+        },
+        "formattedPrice": "6DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "champ-sterile",
+          "name": "Champ stérile",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528bd411171505cf2006a4",
+          "created_at": 1683131445311,
+          "updated_at": 1747526951231,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3511171505cf20073f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "champ-jetable",
+            "name": "Champ jetable",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "64528b89e94d9e8083258039",
+            "created_at": 1683131348072,
+            "updated_at": 1747526950824,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bd411171505cf2006a4",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "usage-unique",
+              "name": "Usage unique",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 18,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131273765,
+              "updated_at": 1747526948258,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b89e94d9e8083258039",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:09:08",
+              "formatted_created_at": "2023-05-03 16:27:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:09:10",
+            "formatted_created_at": "2023-05-03 16:29:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:09:11",
+          "formatted_created_at": "2023-05-03 16:30:45"
+        }
+      ],
+      "price": "6DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64553704524c69f6f1250330-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:13:21",
+      "formatted_created_at": "2023-05-05 17:04:04"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Kit champs LM 03 ouverture ovale",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 9.9,
+      "description": "<p><strong>Kit champs LM 03</strong></p><p><strong>Contenant:</strong></p><ul><li><p><strong>1 champ 75X120 cm ouverture OVALE bordures adhésives</strong></p></li><li><p><strong>1 champs opératoire 50X60 cm</strong></p></li><li><p><strong>1 serviette 40X40 cm</strong></p></li><li><p><strong>1 champ de collecte 50X60 cm</strong></p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "654802d8d5e0d8bebf19531f"
+      ],
+      "collectionsKeys": [
+        "champ-sterile",
+        "champs-carres"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6548020ad5e0d8bebf19531d",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 9.9,
+        "maxPrice": 9.9
+      },
+      "sideAdditionalAttributes": {
+        "mark": "lm-medical"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1699217930732,
+      "updated_at": 1765239445001,
+      "id": "6548020ad5e0d8bebf19531e",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20220922134006.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699218136396__63196__20220922134006_jpg",
+          "size": 13503,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699218136532__99539__PREVIEW__20220922134006.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699218136588,
+          "updated_at": 1699218136588,
+          "id": "654802d8d5e0d8bebf19531f",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Kit champs LM 03 ouverture ovale",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 9.9,
+        "shipping": {},
+        "key": "",
+        "imageId": "654802d8d5e0d8bebf19531f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1699217930729,
+        "updated_at": 1765239444997,
+        "id": "6548020ad5e0d8bebf19531d",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20220922134006.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699218136396__63196__20220922134006_jpg",
+          "size": 13503,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699218136532__99539__PREVIEW__20220922134006.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699218136588,
+          "updated_at": 1699218136588,
+          "id": "654802d8d5e0d8bebf19531f",
+          "hidden": false
+        },
+        "formattedPrice": "10DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "champ-sterile",
+          "name": "Champ stérile",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528bd411171505cf2006a4",
+          "created_at": 1683131445311,
+          "updated_at": 1747526951231,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3511171505cf20073f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "champ-jetable",
+            "name": "Champ jetable",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "64528b89e94d9e8083258039",
+            "created_at": 1683131348072,
+            "updated_at": 1747526950824,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bd411171505cf2006a4",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "usage-unique",
+              "name": "Usage unique",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 18,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131273765,
+              "updated_at": 1747526948258,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b89e94d9e8083258039",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:09:08",
+              "formatted_created_at": "2023-05-03 16:27:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:09:10",
+            "formatted_created_at": "2023-05-03 16:29:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:09:11",
+          "formatted_created_at": "2023-05-03 16:30:45"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "champs-carres",
+          "name": "Champs carrés",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528bd411171505cf2006a4",
+          "created_at": 1683131446035,
+          "updated_at": 1747526954713,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3611171505cf200741",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "champ-jetable",
+            "name": "Champ jetable",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "64528b89e94d9e8083258039",
+            "created_at": 1683131348072,
+            "updated_at": 1747526950824,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bd411171505cf2006a4",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "usage-unique",
+              "name": "Usage unique",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 18,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131273765,
+              "updated_at": 1747526948258,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b89e94d9e8083258039",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:09:08",
+              "formatted_created_at": "2023-05-03 16:27:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:09:10",
+            "formatted_created_at": "2023-05-03 16:29:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:09:14",
+          "formatted_created_at": "2023-05-03 16:30:46"
+        }
+      ],
+      "price": "10DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6548020ad5e0d8bebf19531e-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:17:25",
+      "formatted_created_at": "2023-11-05 20:58:50"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:35:07.269303"
+}

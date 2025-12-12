@@ -1,0 +1,572 @@
+{
+  "collection": {
+    "key": "resine-auto",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "resine-auto",
+      "name": "résine auto",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 31,
+      "parentId": "64528b8ae94d9e808325803b",
+      "created_at": 1683131367264,
+      "updated_at": 1747527108560,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be711171505cf2006dc",
+      "parent": {
+        "name": "produits et consommables labo",
+        "key": "produits-et-consommables-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:48",
+      "formatted_created_at": "2023-05-03 16:29:27"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=resine-auto&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "AKROCOLD (POT DE 500GR) RESINE A FROID POUDRE TEINTE 55 VEINEE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 59.99,
+      "description": "<div class=\"woocommerce et-dynamic-content-woo et-dynamic-content-woo--product_description\"><p><strong>Polymère à base de poly-methylmethacrylate pour prothèse dentaire (Poudre)</strong></p>\n<p>Akrocold produit une prothèse de haute clarté, prend après un court cycle de durcissement et</p>\n<p>peut être utilisé pour les réparations, le regarnissage et les ajouts aux prothèses existantes.</p>\n<p>C’est un matériau acrylique à base de PMMA utilisé dans la réparation des prothèses complètes et partielles.</p>\n<p>Avec autopolymérisation, sans cadmium, sans porosité.</p>\n<p>Convient également aux extensions de prothèses dentaires.</p>\n<p>Cet acrylique peut être polymérisé en 10 minutes à l’aide d’un récipient sous pression.</p>\n<ul>\n<li>Excellente stabilité des couleurs</li>\n<li>Haute résistance à la flexion</li>\n<li>Stabilité de forme</li>\n<li>Résistance à la casse</li>\n<li>Finition et polissage faciles</li>\n</ul>\n</div></div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67a52946be5b132a0b3b15ce"
+      ],
+      "collectionsKeys": [
+        "resine-a-froid",
+        "resine-auto"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67a528b5be5b132a0b3b15cb",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 59.99,
+        "maxPrice": 59.99
+      },
+      "sideAdditionalAttributes": {
+        "mark": "akrodent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738877109017,
+      "updated_at": 1765240783684,
+      "id": "67a528b5be5b132a0b3b15cc",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "akrocold-p-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738877254601__65219__akrocold_p_1_jpg",
+          "size": 8899,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738877254788__51648__PREVIEW__akrocold-p-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738877254926,
+          "updated_at": 1738877254926,
+          "id": "67a52946be5b132a0b3b15ce"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "AKROCOLD (POT DE 500GR) RESINE A FROID POUDRE TEINTE 55 VEINEE",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 59.99,
+        "shipping": {},
+        "key": "",
+        "imageId": "67a52946be5b132a0b3b15ce",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738877109014,
+        "updated_at": 1765240783681,
+        "id": "67a528b5be5b132a0b3b15cb",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "akrocold-p-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738877254601__65219__akrocold_p_1_jpg",
+          "size": 8899,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738877254788__51648__PREVIEW__akrocold-p-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738877254926,
+          "updated_at": 1738877254926,
+          "id": "67a52946be5b132a0b3b15ce"
+        },
+        "formattedPrice": "60DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-a-froid",
+          "name": "résine à froid",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 30,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131367101,
+          "updated_at": 1747527108209,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be7e94d9e8083258111",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:48",
+          "formatted_created_at": "2023-05-03 16:29:27"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-auto",
+          "name": "résine auto",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 31,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131367264,
+          "updated_at": 1747527108560,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be711171505cf2006dc",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:48",
+          "formatted_created_at": "2023-05-03 16:29:27"
+        }
+      ],
+      "price": "60DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67a528b5be5b132a0b3b15cc-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:43",
+      "formatted_created_at": "2025-02-06 21:25:09"
+    },
+    {
+      "version": "1.0.0",
+      "title": "AKROORTHO - RESINE POUR ORTHO (PDR 500GR) - AKRODENT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 78,
+      "description": "<div class=\"woocommerce et-dynamic-content-woo et-dynamic-content-woo--product_description\"><p><strong>Polymère à base de poly-methylmethacrylate pour prothèse dentaire (Poudre)</strong></p>\n<p>Akroortho a une excellente acceptation des pigments, une clarté supérieure et offre une stabilité améliorée des poils.</p>\n<p>Il s’agit d’un matériau acrylique à base de PMMA utilisé dans les appareils orthodontiques à autopolymérisation.</p>\n<p>La poudre orthodontique Akrortho est disponible en transparent.</p>\n<p>Particulièrement adapté à la technique « sel et poivre ».</p>\n<p>De plus, il est également très bien adapté à une utilisation avec la technique du « pâte ».</p>\n<ul>\n<li>Excellente stabilité des couleurs</li>\n<li>Haute résistance à la flexion</li>\n<li>Stabilité de forme</li>\n<li>Résistance à la casse</li>\n<li>Finition et polissage faciles</li>\n</ul>\n",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "679fd55ca9e78da5fdeeec46"
+      ],
+      "collectionsKeys": [
+        "resine-a-froid",
+        "resine-auto"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "679fd494a9e78da5fdeeec43",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 78,
+        "maxPrice": 78
+      },
+      "sideAdditionalAttributes": {
+        "mark": "akrodent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738527892049,
+      "updated_at": 1765240774915,
+      "id": "679fd494a9e78da5fdeeec44",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "akroORTHO.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738528091924__41980__akroortho_jpg",
+          "size": 6611,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738528092011__66677__PREVIEW__akroORTHO.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738528092196,
+          "updated_at": 1738528092196,
+          "id": "679fd55ca9e78da5fdeeec46"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "AKROORTHO - RESINE POUR ORTHO (PDR 500GR) - AKRODENT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 78,
+        "shipping": {},
+        "key": "",
+        "imageId": "679fd55ca9e78da5fdeeec46",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738527892046,
+        "updated_at": 1765240774912,
+        "id": "679fd494a9e78da5fdeeec43",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "akroORTHO.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738528091924__41980__akroortho_jpg",
+          "size": 6611,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738528092011__66677__PREVIEW__akroORTHO.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738528092196,
+          "updated_at": 1738528092196,
+          "id": "679fd55ca9e78da5fdeeec46"
+        },
+        "formattedPrice": "78DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-a-froid",
+          "name": "résine à froid",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 30,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131367101,
+          "updated_at": 1747527108209,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be7e94d9e8083258111",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:48",
+          "formatted_created_at": "2023-05-03 16:29:27"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-auto",
+          "name": "résine auto",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 31,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131367264,
+          "updated_at": 1747527108560,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be711171505cf2006dc",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:48",
+          "formatted_created_at": "2023-05-03 16:29:27"
+        }
+      ],
+      "price": "78DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/679fd494a9e78da5fdeeec44-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:34",
+      "formatted_created_at": "2025-02-02 20:24:52"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:46:56.820436"
+}

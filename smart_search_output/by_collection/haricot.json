@@ -1,0 +1,681 @@
+{
+  "collection": {
+    "key": "haricot",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "haricot",
+      "name": "haricot",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 1,
+      "parentId": "64528b87e94d9e8083258033",
+      "created_at": 1700253237907,
+      "updated_at": 1747526663195,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "6557ce35e9f0004075aff2f8",
+      "parent": {
+        "name": "Examen et Diagnostic",
+        "key": "examen-et-diagnostic"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:04:23",
+      "formatted_created_at": "2023-11-17 20:33:57"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=haricot&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "HARICOT 25X15X40 MM AD212-1 MEDEA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 40,
+      "description": "<p><strong>Code: AD212-1</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6557cd90e9f0004075aff2f3"
+      ],
+      "collectionsKeys": [
+        "haricot"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6557cd2de9f0004075aff2f1",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 40,
+        "maxPrice": 45
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medea"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700252973543,
+      "updated_at": 1765239522445,
+      "id": "6557cd2de9f0004075aff2f2",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20221101103511.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700253072150__89170__20221101103511_jpg",
+          "size": 41331,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700253072384__71736__PREVIEW__20221101103511.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700253072421,
+          "updated_at": 1700253072421,
+          "id": "6557cd90e9f0004075aff2f3",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "HARICOT 25X15X40 MM AD212-1 MEDEA",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 40,
+        "shipping": {},
+        "key": "",
+        "imageId": "6557cd90e9f0004075aff2f3",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700252973541,
+        "updated_at": 1765239522442,
+        "id": "6557cd2de9f0004075aff2f1",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20221101103511.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700253072150__89170__20221101103511_jpg",
+          "size": 41331,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700253072384__71736__PREVIEW__20221101103511.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700253072421,
+          "updated_at": 1700253072421,
+          "id": "6557cd90e9f0004075aff2f3",
+          "hidden": false
+        },
+        "formattedPrice": "40DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "haricot",
+          "name": "haricot",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b87e94d9e8083258033",
+          "created_at": 1700253237907,
+          "updated_at": 1747526663195,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "6557ce35e9f0004075aff2f8",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "examen-et-diagnostic",
+            "name": "Examen et Diagnostic",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 6,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271590,
+            "updated_at": 1747526663030,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258033",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:23",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:23",
+          "formatted_created_at": "2023-11-17 20:33:57"
+        }
+      ],
+      "price": "40DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6557cd2de9f0004075aff2f2-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:42",
+      "formatted_created_at": "2023-11-17 20:29:33"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Haricot Grand Modéle",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 42,
+      "description": " Haricot ",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655e9629e9f0004075aff818"
+      ],
+      "collectionsKeys": [
+        "haricot"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655e9618e9f0004075aff816",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 42,
+        "maxPrice": 42
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700697624029,
+      "updated_at": 1765239657613,
+      "id": "655e9618e9f0004075aff817",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "haricot.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700697641221__42242__haricot_jpg",
+          "size": 4308,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700697641297__23645__PREVIEW__haricot.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700697641320,
+          "updated_at": 1700697641320,
+          "id": "655e9629e9f0004075aff818",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Haricot Grand Modéle",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 42,
+        "shipping": {},
+        "key": "",
+        "imageId": "655e9629e9f0004075aff818",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700697624028,
+        "updated_at": 1765239657608,
+        "id": "655e9618e9f0004075aff816",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "haricot.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700697641221__42242__haricot_jpg",
+          "size": 4308,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700697641297__23645__PREVIEW__haricot.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700697641320,
+          "updated_at": 1700697641320,
+          "id": "655e9629e9f0004075aff818",
+          "hidden": false
+        },
+        "formattedPrice": "42DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "haricot",
+          "name": "haricot",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b87e94d9e8083258033",
+          "created_at": 1700253237907,
+          "updated_at": 1747526663195,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "6557ce35e9f0004075aff2f8",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "examen-et-diagnostic",
+            "name": "Examen et Diagnostic",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 6,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271590,
+            "updated_at": 1747526663030,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258033",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:23",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:23",
+          "formatted_created_at": "2023-11-17 20:33:57"
+        }
+      ],
+      "price": "42DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655e9618e9f0004075aff817-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:20:57",
+      "formatted_created_at": "2023-11-23 00:00:24"
+    },
+    {
+      "version": "1.0.0",
+      "title": "CUVETTE HARICOT (250MM) 4035 - Carl Martin",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 55.5,
+      "description": "<p>CARL MARTIN 4035</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6631901728927fea4e6976ca"
+      ],
+      "collectionsKeys": [
+        "haricot"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66318fd928927fea4e6976c8",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 55.5,
+        "maxPrice": 55.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "carl-martin"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714524121770,
+      "updated_at": 1765240301263,
+      "id": "66318fd928927fea4e6976c9",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "CM4035.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714524183038__66022__cm4035_jpg",
+          "size": 10533,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714524183132__70139__PREVIEW__CM4035.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714524183175,
+          "updated_at": 1714524183175,
+          "id": "6631901728927fea4e6976ca",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CUVETTE HARICOT (250MM) 4035 - Carl Martin",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 55.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "6631901728927fea4e6976ca",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714524121768,
+        "updated_at": 1765240301261,
+        "id": "66318fd928927fea4e6976c8",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "CM4035.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714524183038__66022__cm4035_jpg",
+          "size": 10533,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714524183132__70139__PREVIEW__CM4035.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714524183175,
+          "updated_at": 1714524183175,
+          "id": "6631901728927fea4e6976ca",
+          "hidden": false
+        },
+        "formattedPrice": "56DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "haricot",
+          "name": "haricot",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b87e94d9e8083258033",
+          "created_at": 1700253237907,
+          "updated_at": 1747526663195,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "6557ce35e9f0004075aff2f8",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "examen-et-diagnostic",
+            "name": "Examen et Diagnostic",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 6,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271590,
+            "updated_at": 1747526663030,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258033",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:23",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:23",
+          "formatted_created_at": "2023-11-17 20:33:57"
+        }
+      ],
+      "price": "56DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66318fd928927fea4e6976c9-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:31:41",
+      "formatted_created_at": "2024-05-01 00:42:01"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:37:15.261696"
+}

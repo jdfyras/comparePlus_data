@@ -1,0 +1,255 @@
+{
+  "collection": {
+    "key": "dveloppeuse-film-radio",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "dveloppeuse-film-radio",
+      "name": "Développeuse Film Radio",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 2,
+      "parentId": "64528b87e94d9e8083258032",
+      "created_at": 1714691568428,
+      "updated_at": 1747526602479,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "66341df028927fea4e697804",
+      "parent": {
+        "name": "Equipement",
+        "key": "equipement"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:03:22",
+      "formatted_created_at": "2024-05-02 23:12:48"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=dveloppeuse-film-radio&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "DÉVELOPPEUSE FILM RX MANUELLE SANS AFFICHEUR - RUNYES",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 306.85,
+      "description": "<p>RUNYES FV2</p><ul><li><p><strong>Poids:</strong> 2,75 Kg</p></li></ul><ul><li><p><strong>Taille:</strong> 421 x 265 x 272 mm</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66341e0528927fea4e697805"
+      ],
+      "collectionsKeys": [
+        "dveloppeuse-film-radio"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66341c5428927fea4e697802",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 306.85,
+        "maxPrice": 306.85
+      },
+      "sideAdditionalAttributes": {
+        "mark": "runyes"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714691156497,
+      "updated_at": 1765240316293,
+      "id": "66341c5428927fea4e697803",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "RYFV2.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714691588960__36282__ryfv2_jpg",
+          "size": 13698,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714691589079__73484__PREVIEW__RYFV2.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714691589122,
+          "updated_at": 1714691589122,
+          "id": "66341e0528927fea4e697805",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "DÉVELOPPEUSE FILM RX MANUELLE SANS AFFICHEUR - RUNYES",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 306.85,
+        "shipping": {},
+        "key": "",
+        "imageId": "66341e0528927fea4e697805",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714691156494,
+        "updated_at": 1765240316289,
+        "id": "66341c5428927fea4e697802",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "RYFV2.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714691588960__36282__ryfv2_jpg",
+          "size": 13698,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714691589079__73484__PREVIEW__RYFV2.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714691589122,
+          "updated_at": 1714691589122,
+          "id": "66341e0528927fea4e697805",
+          "hidden": false
+        },
+        "formattedPrice": "307DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "dveloppeuse-film-radio",
+          "name": "Développeuse Film Radio",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1714691568428,
+          "updated_at": 1747526602479,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "66341df028927fea4e697804",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2024-05-02 23:12:48"
+        }
+      ],
+      "price": "307DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66341c5428927fea4e697803-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:31:56",
+      "formatted_created_at": "2024-05-02 23:05:56"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:45:07.591628"
+}

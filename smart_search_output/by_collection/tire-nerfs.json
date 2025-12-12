@@ -1,0 +1,1016 @@
+{
+  "collection": {
+    "key": "tire-nerfs",
+    "count": 4,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "tire-nerfs",
+      "name": "tire nerfs",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 4,
+      "parentId": "64528b99e94d9e8083258064",
+      "created_at": 1683131384302,
+      "updated_at": 1747526710550,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bf811171505cf20070a",
+      "parent": {
+        "name": "Endodontie",
+        "key": "endodontie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:10",
+      "formatted_created_at": "2023-05-03 16:29:44"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=tire-nerfs&tags_filters="
+  },
+  "products_count": 4,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Tire-nerf N°25 L21 plaquette de 12 - MICRO-MEGA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 12.84,
+      "description": "<p><strong>- Pour l’extraction du filament nerveux.</strong></p><p><strong>- Manche spirale en acier.</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655941efe9f0004075aff3ec"
+      ],
+      "collectionsKeys": [
+        "tire-nerfs"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655941d9e9f0004075aff3ea",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 6,
+        "scrapeWebsitesCount": 4,
+        "minPrice": 12.84,
+        "maxPrice": 15.9
+      },
+      "sideAdditionalAttributes": {
+        "mark": "micro-mega"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700348377965,
+      "updated_at": 1765239546203,
+      "id": "655941d9e9f0004075aff3eb",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "tire_nerfs_1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700348399194__53777__tire_nerfs_1_jpg",
+          "size": 110836,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700348399709__29068__PREVIEW__tire_nerfs_1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700348399743,
+          "updated_at": 1700348399743,
+          "id": "655941efe9f0004075aff3ec",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Tire-nerf N°25 L21 plaquette de 12 - MICRO-MEGA",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 12.84,
+        "shipping": {},
+        "key": "",
+        "imageId": "655941efe9f0004075aff3ec",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700348377964,
+        "updated_at": 1765239546199,
+        "id": "655941d9e9f0004075aff3ea",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "tire_nerfs_1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700348399194__53777__tire_nerfs_1_jpg",
+          "size": 110836,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700348399709__29068__PREVIEW__tire_nerfs_1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700348399743,
+          "updated_at": 1700348399743,
+          "id": "655941efe9f0004075aff3ec",
+          "hidden": false
+        },
+        "formattedPrice": "13DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tire-nerfs",
+          "name": "tire nerfs",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b99e94d9e8083258064",
+          "created_at": 1683131384302,
+          "updated_at": 1747526710550,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf811171505cf20070a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "endodontie",
+            "name": "Endodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131289602,
+            "updated_at": 1747526666866,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b99e94d9e8083258064",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:26",
+            "formatted_created_at": "2023-05-03 16:28:09"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:10",
+          "formatted_created_at": "2023-05-03 16:29:44"
+        }
+      ],
+      "price": "13DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655941d9e9f0004075aff3eb-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:06",
+      "formatted_created_at": "2023-11-18 22:59:37"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Tire-nerf N°30 L21 plaquette de 12 - MICRO-MEGA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 12.84,
+      "description": "<p>-Pour l’extraction du filament nerveux.</p><p>- Manche spirale en acier.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655a822ae9f0004075aff49b",
+        "655a821de9f0004075aff49a"
+      ],
+      "collectionsKeys": [
+        "tire-nerfs"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655a81fde9f0004075aff498",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 5,
+        "scrapeWebsitesCount": 4,
+        "minPrice": 12.84,
+        "maxPrice": 15.9
+      },
+      "sideAdditionalAttributes": {
+        "mark": "micro-mega"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700430333773,
+      "updated_at": 1765239566008,
+      "id": "655a81fde9f0004075aff499",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "images1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700430378239__12480__images1_jpg",
+          "size": 10600,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700430378319__26769__PREVIEW__images1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700430378344,
+          "updated_at": 1700430378344,
+          "id": "655a822ae9f0004075aff49b",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "i-475530.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700430364909__58418__i_475530_jpeg",
+          "size": 35866,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700430365097__5972__PREVIEW__i-475530.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700430365121,
+          "updated_at": 1700430365121,
+          "id": "655a821de9f0004075aff49a",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Tire-nerf N°30 L21 plaquette de 12 - MICRO-MEGA",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 12.84,
+        "shipping": {},
+        "key": "",
+        "imageId": "655a822ae9f0004075aff49b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700430333771,
+        "updated_at": 1765239566005,
+        "id": "655a81fde9f0004075aff498",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "images1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700430378239__12480__images1_jpg",
+          "size": 10600,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700430378319__26769__PREVIEW__images1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700430378344,
+          "updated_at": 1700430378344,
+          "id": "655a822ae9f0004075aff49b",
+          "hidden": false
+        },
+        "formattedPrice": "13DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tire-nerfs",
+          "name": "tire nerfs",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b99e94d9e8083258064",
+          "created_at": 1683131384302,
+          "updated_at": 1747526710550,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf811171505cf20070a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "endodontie",
+            "name": "Endodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131289602,
+            "updated_at": 1747526666866,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b99e94d9e8083258064",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:26",
+            "formatted_created_at": "2023-05-03 16:28:09"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:10",
+          "formatted_created_at": "2023-05-03 16:29:44"
+        }
+      ],
+      "price": "13DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655a81fde9f0004075aff499-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:26",
+      "formatted_created_at": "2023-11-19 21:45:33"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Tire-nerf N°20 L21 plaquette de 12 - MICRO-MEGA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 12.84,
+      "description": "<p>-Pour l’extraction du filament nerveux.</p><p>- Manche spirale en acier.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655a843ee9f0004075aff4a5"
+      ],
+      "collectionsKeys": [
+        "tire-nerfs"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655a841fe9f0004075aff4a3",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 5,
+        "scrapeWebsitesCount": 4,
+        "minPrice": 12.84,
+        "maxPrice": 15.9
+      },
+      "sideAdditionalAttributes": {
+        "mark": "micro-mega"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700430879835,
+      "updated_at": 1765239567328,
+      "id": "655a841fe9f0004075aff4a4",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "index2.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700430909999__64287__index2_jpg",
+          "size": 10712,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700430910103__57575__PREVIEW__index2.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700430910143,
+          "updated_at": 1700430910143,
+          "id": "655a843ee9f0004075aff4a5",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Tire-nerf N°20 L21 plaquette de 12 - MICRO-MEGA",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 12.84,
+        "shipping": {},
+        "key": "",
+        "imageId": "655a843ee9f0004075aff4a5",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700430879834,
+        "updated_at": 1765239567325,
+        "id": "655a841fe9f0004075aff4a3",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "index2.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700430909999__64287__index2_jpg",
+          "size": 10712,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700430910103__57575__PREVIEW__index2.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700430910143,
+          "updated_at": 1700430910143,
+          "id": "655a843ee9f0004075aff4a5",
+          "hidden": false
+        },
+        "formattedPrice": "13DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tire-nerfs",
+          "name": "tire nerfs",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b99e94d9e8083258064",
+          "created_at": 1683131384302,
+          "updated_at": 1747526710550,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf811171505cf20070a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "endodontie",
+            "name": "Endodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131289602,
+            "updated_at": 1747526666866,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b99e94d9e8083258064",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:26",
+            "formatted_created_at": "2023-05-03 16:28:09"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:10",
+          "formatted_created_at": "2023-05-03 16:29:44"
+        }
+      ],
+      "price": "13DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655a841fe9f0004075aff4a4-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:27",
+      "formatted_created_at": "2023-11-19 21:54:39"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Broches tire nerfs - Endostar",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 13.5,
+      "description": "<p><span style=\"color: rgb(96, 97, 100);\">Instruments manuels de base utilisés pour extirper la pulpe vitale.</span></p><p>Les broches barbelées Endostar sont des instruments à main de base. Ces instruments représentent les formes les plus anciennes d’instruments canalaires. Les broches sont utilisées pour extirper la pulpe vitale. La partie active est constituée de 40 barbes flexibles disposées en spirale.</p><ul><li><p>Excellente élimination de la pulpe</p></li><li><p>Pièce de travail en acier inoxydable souple</p></li><li><p>Barbes disposées en spirale</p></li><li><p>Poignée ergonomique avec symboles ISO</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68fa8c28a3856172d059c96a"
+      ],
+      "collectionsKeys": [
+        "tire-nerfs"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68fa8b83a3856172d059c967",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 13.5,
+        "maxPrice": 13.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "endostar"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1761250179151,
+      "updated_at": 1765241296779,
+      "id": "68fa8b83a3856172d059c968",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "broches-endostar.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1761250344337__84577__broches_endostar_jpg",
+          "size": 6569,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1761250344508__4188__PREVIEW__broches-endostar.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1761250344535,
+          "updated_at": 1761250344535,
+          "id": "68fa8c28a3856172d059c96a"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Broches tire nerfs - Endostar",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 13.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "68fa8c28a3856172d059c96a",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1761250179143,
+        "updated_at": 1765241296776,
+        "id": "68fa8b83a3856172d059c967",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "broches-endostar.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1761250344337__84577__broches_endostar_jpg",
+          "size": 6569,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1761250344508__4188__PREVIEW__broches-endostar.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1761250344535,
+          "updated_at": 1761250344535,
+          "id": "68fa8c28a3856172d059c96a"
+        },
+        "formattedPrice": "14DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tire-nerfs",
+          "name": "tire nerfs",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b99e94d9e8083258064",
+          "created_at": 1683131384302,
+          "updated_at": 1747526710550,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf811171505cf20070a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "endodontie",
+            "name": "Endodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131289602,
+            "updated_at": 1747526666866,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b99e94d9e8083258064",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:26",
+            "formatted_created_at": "2023-05-03 16:28:09"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:10",
+          "formatted_created_at": "2023-05-03 16:29:44"
+        }
+      ],
+      "price": "14DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68fa8b83a3856172d059c968-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:48:16",
+      "formatted_created_at": "2025-10-23 20:09:39"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:37:55.318095"
+}

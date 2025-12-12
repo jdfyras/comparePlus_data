@@ -1,0 +1,855 @@
+{
+  "collection": {
+    "key": "hydroxyde-de-calcium-poudre",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "hydroxyde-de-calcium-poudre",
+      "name": "hydroxyde de calcium poudre",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 1,
+      "parentId": "64528bffe94d9e8083258144",
+      "created_at": 1683131459417,
+      "updated_at": 1747526713486,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c43e94d9e8083258188",
+      "parent": {
+        "name": "hydroxyde de calcium",
+        "key": "hydroxyde-de-calcium"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:13",
+      "formatted_created_at": "2023-05-03 16:30:59"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=hydroxyde-de-calcium-poudre&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "HYDROXYDE DE CALCIUM 100G - PRE PHARMA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<p>HYDROXYDE DE CALCIUM 100G</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67918ea899ce22ba5e44530d",
+        "660dd58d9617bed94af3060b"
+      ],
+      "collectionsKeys": [
+        "hydroxyde-de-calcium-poudre"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645526c1524c69f6f124fb33",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 15,
+        "maxPrice": 60
+      },
+      "sideAdditionalAttributes": {
+        "mark": "prepharma"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683302081376,
+      "updated_at": 1765239109961,
+      "id": "645526c1524c69f6f124fb34",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "hydroxyde-de-calcium-100g.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737592487957__37162__hydroxyde_de_calcium_100g_jpg",
+          "size": 114737,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737592488447__6483__PREVIEW__hydroxyde-de-calcium-100g.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1737592488481,
+          "updated_at": 1737592488481,
+          "id": "67918ea899ce22ba5e44530d"
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-baa83f46-3f60-4ea3-8397-74c348063cfd.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1712182669526__14296__pimage_baa83f46_3f60_4ea3_8397_74c348063cfd_jpg",
+          "size": 22213,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1712182669658__16977__PREVIEW__pImage-baa83f46-3f60-4ea3-8397-74c348063cfd.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1712182669707,
+          "updated_at": 1712182669707,
+          "id": "660dd58d9617bed94af3060b",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "HYDROXYDE DE CALCIUM 100G - PRE PHARMA",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "67918ea899ce22ba5e44530d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683302081375,
+        "updated_at": 1765239109956,
+        "id": "645526c1524c69f6f124fb33",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "hydroxyde-de-calcium-100g.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737592487957__37162__hydroxyde_de_calcium_100g_jpg",
+          "size": 114737,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737592488447__6483__PREVIEW__hydroxyde-de-calcium-100g.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1737592488481,
+          "updated_at": 1737592488481,
+          "id": "67918ea899ce22ba5e44530d"
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "hydroxyde-de-calcium-poudre",
+          "name": "hydroxyde de calcium poudre",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bffe94d9e8083258144",
+          "created_at": 1683131459417,
+          "updated_at": 1747526713486,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c43e94d9e8083258188",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "hydroxyde-de-calcium",
+            "name": "hydroxyde de calcium",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131391052,
+            "updated_at": 1747526713234,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bffe94d9e8083258144",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:13",
+            "formatted_created_at": "2023-05-03 16:29:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:13",
+          "formatted_created_at": "2023-05-03 16:30:59"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645526c1524c69f6f124fb34-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:11:49",
+      "formatted_created_at": "2023-05-05 15:54:41"
+    },
+    {
+      "version": "1.0.0",
+      "title": "HYDROXYDE DE CALCIUM (50GR) - PD DENTAL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 48,
+      "description": "<p>PD 11025</p><p>Hydroxyde de calcium en poudre, chimiquement pur. </p><p>Pot de 50g.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663a787428927fea4e6983b8"
+      ],
+      "collectionsKeys": [
+        "hydroxyde-de-calcium-poudre"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663a789728927fea4e6983b9",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 48,
+        "maxPrice": 51.65
+      },
+      "sideAdditionalAttributes": {
+        "mark": "pd-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715107991501,
+      "updated_at": 1765240401768,
+      "id": "663a789728927fea4e6983ba",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "POUDRE-HYDROXYDE-DE-CALCIUM-50G-11025-PD.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715107956601__71357__poudre_hydroxyde_de_calcium_50g_11025_pd_jpg",
+          "size": 39588,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715107956733__54691__PREVIEW__POUDRE-HYDROXYDE-DE-CALCIUM-50G-11025-PD.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715107956778,
+          "updated_at": 1715107956778,
+          "id": "663a787428927fea4e6983b8",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "HYDROXYDE DE CALCIUM (50GR) - PD DENTAL",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 48,
+        "shipping": {},
+        "key": "",
+        "imageId": "663a787428927fea4e6983b8",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715107991500,
+        "updated_at": 1765240401765,
+        "id": "663a789728927fea4e6983b9",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "POUDRE-HYDROXYDE-DE-CALCIUM-50G-11025-PD.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715107956601__71357__poudre_hydroxyde_de_calcium_50g_11025_pd_jpg",
+          "size": 39588,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715107956733__54691__PREVIEW__POUDRE-HYDROXYDE-DE-CALCIUM-50G-11025-PD.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715107956778,
+          "updated_at": 1715107956778,
+          "id": "663a787428927fea4e6983b8",
+          "hidden": false
+        },
+        "formattedPrice": "48DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "hydroxyde-de-calcium-poudre",
+          "name": "hydroxyde de calcium poudre",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bffe94d9e8083258144",
+          "created_at": 1683131459417,
+          "updated_at": 1747526713486,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c43e94d9e8083258188",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "hydroxyde-de-calcium",
+            "name": "hydroxyde de calcium",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131391052,
+            "updated_at": 1747526713234,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bffe94d9e8083258144",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:13",
+            "formatted_created_at": "2023-05-03 16:29:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:13",
+          "formatted_created_at": "2023-05-03 16:30:59"
+        }
+      ],
+      "price": "48DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663a789728927fea4e6983ba-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:33:21",
+      "formatted_created_at": "2024-05-07 18:53:11"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Hydroxyde de calcium (Poudre 100 Gr) - Prime Dental",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 50,
+      "description": "<p>Il peut être utilisé pour l'obturation canalaire provisoire et comme ciment dentaire pour fond de cavité. Il doit être mélangé à de l'eau pour préparations injectables afin d'obtenir une pâte de la consistance souhaitée.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67f0566ab5c19e04ee4d36cc"
+      ],
+      "collectionsKeys": [
+        "hydroxyde-de-calcium-poudre"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67f0558cb5c19e04ee4d36c9",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 50,
+        "maxPrice": 50
+      },
+      "sideAdditionalAttributes": {
+        "mark": "prime-dental-products-pvt-ltd"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743803788818,
+      "updated_at": 1765240994674,
+      "id": "67f0558cb5c19e04ee4d36ca",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "CALCIUUUUUM.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743804009102__35016__calciuuuuum_png",
+          "size": 154872,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743804010300__69956__PREVIEW__CALCIUUUUUM.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743804010921,
+          "updated_at": 1743804010921,
+          "id": "67f0566ab5c19e04ee4d36cc"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Hydroxyde de calcium (Poudre 100 Gr) - Prime Dental",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 50,
+        "shipping": {},
+        "key": "",
+        "imageId": "67f0566ab5c19e04ee4d36cc",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743803788790,
+        "updated_at": 1765240994672,
+        "id": "67f0558cb5c19e04ee4d36c9",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "CALCIUUUUUM.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743804009102__35016__calciuuuuum_png",
+          "size": 154872,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743804010300__69956__PREVIEW__CALCIUUUUUM.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743804010921,
+          "updated_at": 1743804010921,
+          "id": "67f0566ab5c19e04ee4d36cc"
+        },
+        "formattedPrice": "50DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "hydroxyde-de-calcium-poudre",
+          "name": "hydroxyde de calcium poudre",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bffe94d9e8083258144",
+          "created_at": 1683131459417,
+          "updated_at": 1747526713486,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c43e94d9e8083258188",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "hydroxyde-de-calcium",
+            "name": "hydroxyde de calcium",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131391052,
+            "updated_at": 1747526713234,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bffe94d9e8083258144",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:13",
+            "formatted_created_at": "2023-05-03 16:29:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:13",
+          "formatted_created_at": "2023-05-03 16:30:59"
+        }
+      ],
+      "price": "50DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67f0558cb5c19e04ee4d36ca-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:14",
+      "formatted_created_at": "2025-04-04 21:56:28"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:34:02.015749"
+}

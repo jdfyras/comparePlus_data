@@ -1,0 +1,486 @@
+{
+  "collection": {
+    "key": "kit-mini-vis",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "kit-mini-vis",
+      "name": "kit mini vis ortho",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 15,
+      "parentId": "64528b8811171505cf200601",
+      "created_at": 1683131321990,
+      "updated_at": 1747526884989,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bb911171505cf200677",
+      "parent": {
+        "name": "Orthodontie",
+        "key": "orthodontie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:08:04",
+      "formatted_created_at": "2023-05-03 16:28:41"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=kit-mini-vis&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Pack 20 mini vis + 2 blades",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1380,
+      "description": "<p><strong>20 mini vis acier au choix + blades</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "656a675349d2b4c7e62fd6e3"
+      ],
+      "collectionsKeys": [
+        "kit-mini-vis"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "656a673e49d2b4c7e62fd6e1",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1380,
+        "maxPrice": 1380
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dentalstore"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1701472062487,
+      "updated_at": 1765239785087,
+      "id": "656a673e49d2b4c7e62fd6e2",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "InShot_20220311_164211022.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701472079981__61812__inshot_20220311_164211022_jpg",
+          "size": 868304,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701472083431__37752__PREVIEW__InShot_20220311_164211022.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1701472083466,
+          "updated_at": 1701472083466,
+          "id": "656a675349d2b4c7e62fd6e3",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Pack 20 mini vis + 2 blades",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1380,
+        "shipping": {},
+        "key": "",
+        "imageId": "656a675349d2b4c7e62fd6e3",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1701472062486,
+        "updated_at": 1765239785085,
+        "id": "656a673e49d2b4c7e62fd6e1",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "InShot_20220311_164211022.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701472079981__61812__inshot_20220311_164211022_jpg",
+          "size": 868304,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701472083431__37752__PREVIEW__InShot_20220311_164211022.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1701472083466,
+          "updated_at": 1701472083466,
+          "id": "656a675349d2b4c7e62fd6e3",
+          "hidden": false
+        },
+        "formattedPrice": "1 380DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "kit-mini-vis",
+          "name": "kit mini vis ortho",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 15,
+          "parentId": "64528b8811171505cf200601",
+          "created_at": 1683131321990,
+          "updated_at": 1747526884989,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb911171505cf200677",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "orthodontie",
+            "name": "Orthodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272862,
+            "updated_at": 1747526882465,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf200601",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:04",
+          "formatted_created_at": "2023-05-03 16:28:41"
+        }
+      ],
+      "price": "1 380DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/656a673e49d2b4c7e62fd6e2-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:23:05",
+      "formatted_created_at": "2023-12-01 23:07:42"
+    },
+    {
+      "version": "1.0.0",
+      "title": "MINI ORTHODONTIC SCREW MASTER OS (SCREW 54EA) MOS-01 - MCT BIO",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 2800,
+      "description": "<p><strong>MOS-01</strong></p><p>OS: For Elastic Band and Wire</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "664a7c1ffb36134d99b73e13",
+        "664a7bb9fb36134d99b73e11"
+      ],
+      "collectionsKeys": [
+        "kit-mini-vis"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "664a7aedfb36134d99b73e0f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 2800,
+        "maxPrice": 2800
+      },
+      "sideAdditionalAttributes": {
+        "mark": "mct"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1716157165243,
+      "updated_at": 1765240588888,
+      "id": "664a7aedfb36134d99b73e10",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "mos-01.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716157470976__83287__mos_01_jpg",
+          "size": 38022,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716157471101__10064__PREVIEW__mos-01.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716157471136,
+          "updated_at": 1716157471136,
+          "id": "664a7c1ffb36134d99b73e13",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Screenshot (300).png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716157368881__50307__screenshot__300__png",
+          "size": 66691,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716157369092__20355__PREVIEW__Screenshot (300).png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716157369133,
+          "updated_at": 1716157369133,
+          "id": "664a7bb9fb36134d99b73e11",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "MINI ORTHODONTIC SCREW MASTER OS (SCREW 54EA) MOS-01 - MCT BIO",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 2800,
+        "shipping": {},
+        "key": "",
+        "imageId": "664a7c1ffb36134d99b73e13",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1716157165241,
+        "updated_at": 1765240588884,
+        "id": "664a7aedfb36134d99b73e0f",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "mos-01.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716157470976__83287__mos_01_jpg",
+          "size": 38022,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716157471101__10064__PREVIEW__mos-01.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716157471136,
+          "updated_at": 1716157471136,
+          "id": "664a7c1ffb36134d99b73e13",
+          "hidden": false
+        },
+        "formattedPrice": "2 800DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "kit-mini-vis",
+          "name": "kit mini vis ortho",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 15,
+          "parentId": "64528b8811171505cf200601",
+          "created_at": 1683131321990,
+          "updated_at": 1747526884989,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb911171505cf200677",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "orthodontie",
+            "name": "Orthodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272862,
+            "updated_at": 1747526882465,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf200601",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:04",
+          "formatted_created_at": "2023-05-03 16:28:41"
+        }
+      ],
+      "price": "2 800DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/664a7aedfb36134d99b73e10-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:36:28",
+      "formatted_created_at": "2024-05-19 22:19:25"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:40:42.256735"
+}

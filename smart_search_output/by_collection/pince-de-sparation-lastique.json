@@ -1,0 +1,538 @@
+{
+  "collection": {
+    "key": "pince-de-sparation-lastique",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "pince-de-sparation-lastique",
+      "name": "Pince de séparation élastique",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 2,
+      "parentId": "64528bc111171505cf20067f",
+      "created_at": 1715884286175,
+      "updated_at": 1747526888278,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "664650fefb36134d99b73b97",
+      "parent": {
+        "name": "pinces orthodontiques",
+        "key": "pinces-orthodontiques"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:08:08",
+      "formatted_created_at": "2024-05-16 18:31:26"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=pince-de-sparation-lastique&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "ELITE Pince pour séparateur élastiques ED-130  - MEDIXDENT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 65,
+      "description": "<p>MEDIXDENT ED-130</p><p>Pince de placement de séparateur élastiques 15 cm</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6655ea4209d254be07831c9b",
+        "6655ea5909d254be07831c9c"
+      ],
+      "collectionsKeys": [
+        "pince-de-sparation-lastique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6655e8f009d254be07831c99",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 65,
+        "maxPrice": 65
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medixdent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1716906224344,
+      "updated_at": 1765240621907,
+      "id": "6655e8f009d254be07831c9a",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "f6ba7773a8d3c988c6b8d52817037ccf.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716906561909__61563__f6ba7773a8d3c988c6b8d52817037ccf_jpg",
+          "size": 36691,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716906562081__61907__PREVIEW__f6ba7773a8d3c988c6b8d52817037ccf.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716906562121,
+          "updated_at": 1716906562121,
+          "id": "6655ea4209d254be07831c9b"
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pince-pour-separateur-elastiques-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716906585115__65872__pince_pour_separateur_elastiques__jpg",
+          "size": 58204,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716906585236__46545__PREVIEW__pince-pour-separateur-elastiques-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716906585266,
+          "updated_at": 1716906585266,
+          "id": "6655ea5909d254be07831c9c"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ELITE Pince pour séparateur élastiques ED-130  - MEDIXDENT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 65,
+        "shipping": {},
+        "key": "",
+        "imageId": "6655ea4209d254be07831c9b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1716906224341,
+        "updated_at": 1765240621904,
+        "id": "6655e8f009d254be07831c99",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "f6ba7773a8d3c988c6b8d52817037ccf.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716906561909__61563__f6ba7773a8d3c988c6b8d52817037ccf_jpg",
+          "size": 36691,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716906562081__61907__PREVIEW__f6ba7773a8d3c988c6b8d52817037ccf.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716906562121,
+          "updated_at": 1716906562121,
+          "id": "6655ea4209d254be07831c9b"
+        },
+        "formattedPrice": "65DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "pince-de-sparation-lastique",
+          "name": "Pince de séparation élastique",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528bc111171505cf20067f",
+          "created_at": 1715884286175,
+          "updated_at": 1747526888278,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "664650fefb36134d99b73b97",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pinces-orthodontiques",
+            "name": "pinces orthodontiques",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 32,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131329869,
+            "updated_at": 1747526887963,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bc111171505cf20067f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:07",
+            "formatted_created_at": "2023-05-03 16:28:49"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:08",
+          "formatted_created_at": "2024-05-16 18:31:26"
+        }
+      ],
+      "price": "65DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6655e8f009d254be07831c9a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:37:01",
+      "formatted_created_at": "2024-05-28 14:23:44"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Pince de pose de bagues orthodontiques DTC P103-01",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 240,
+      "description": "<p><strong>DESCRIPTION</strong></p><p>Dureté de la pointe : HRC 50-55, </p><p>Pour l'expansion des anneaux de séparation élastiques avant la séparation de l'espace molaire.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66464e0dfb36134d99b73b96"
+      ],
+      "collectionsKeys": [
+        "pince-de-sparation-lastique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66464df7fb36134d99b73b94",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 240,
+        "maxPrice": 240
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dtc"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715883511919,
+      "updated_at": 1765240538564,
+      "id": "66464df7fb36134d99b73b95",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "116409-15233311.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715883533247__42108__116409_15233311_webp",
+          "size": 6614,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715883533392__55021__PREVIEW__116409-15233311.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715883533434,
+          "updated_at": 1715883533434,
+          "id": "66464e0dfb36134d99b73b96",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Pince de pose de bagues orthodontiques DTC P103-01",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 240,
+        "shipping": {},
+        "key": "",
+        "imageId": "66464e0dfb36134d99b73b96",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715883511907,
+        "updated_at": 1765240538560,
+        "id": "66464df7fb36134d99b73b94",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "116409-15233311.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715883533247__42108__116409_15233311_webp",
+          "size": 6614,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715883533392__55021__PREVIEW__116409-15233311.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715883533434,
+          "updated_at": 1715883533434,
+          "id": "66464e0dfb36134d99b73b96",
+          "hidden": false
+        },
+        "formattedPrice": "240DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "pince-de-sparation-lastique",
+          "name": "Pince de séparation élastique",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528bc111171505cf20067f",
+          "created_at": 1715884286175,
+          "updated_at": 1747526888278,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "664650fefb36134d99b73b97",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pinces-orthodontiques",
+            "name": "pinces orthodontiques",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 32,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131329869,
+            "updated_at": 1747526887963,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bc111171505cf20067f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:07",
+            "formatted_created_at": "2023-05-03 16:28:49"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:08",
+          "formatted_created_at": "2024-05-16 18:31:26"
+        }
+      ],
+      "price": "240DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66464df7fb36134d99b73b95-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:35:38",
+      "formatted_created_at": "2024-05-16 18:18:31"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:46:08.422415"
+}

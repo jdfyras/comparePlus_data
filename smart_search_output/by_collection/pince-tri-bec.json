@@ -1,0 +1,1150 @@
+{
+  "collection": {
+    "key": "pince-tri-bec",
+    "count": 4,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "pince-tri-bec",
+      "name": "pince tri bec",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 8,
+      "parentId": "64528bc111171505cf20067f",
+      "created_at": 1683131444623,
+      "updated_at": 1747526888898,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c3411171505cf20073d",
+      "parent": {
+        "name": "pinces orthodontiques",
+        "key": "pinces-orthodontiques"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:08:08",
+      "formatted_created_at": "2023-05-03 16:30:44"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=pince-tri-bec&tags_filters="
+  },
+  "products_count": 4,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Pince ADRER tri bec",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 90,
+      "description": "<p>Pince ADRER tri bec</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67f2f408b2a3db2076254a43"
+      ],
+      "collectionsKeys": [
+        "pince-tri-bec"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67f2f2b1b2a3db2076254a3e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 90,
+        "maxPrice": 90
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743975090039,
+      "updated_at": 1765241007977,
+      "id": "67f2f2b2b2a3db2076254a3f",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "20-52-442XN_8e7057d3-2d16-45e3-91f7-d10601e2c73f_1024x1024 (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743975431159__86107__20_52_442xn_8e7057d3_2d16_45e3_91f7_d10601e2c73f_1024x1024__1__jpg",
+          "size": 33918,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743975432374__14035__PREVIEW__20-52-442XN_8e7057d3-2d16-45e3-91f7-d10601e2c73f_1024x1024 (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743975432902,
+          "updated_at": 1743975432902,
+          "id": "67f2f408b2a3db2076254a43"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Pince ADRER tri bec",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 90,
+        "shipping": {},
+        "key": "",
+        "imageId": "67f2f408b2a3db2076254a43",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743975089916,
+        "updated_at": 1765241007965,
+        "id": "67f2f2b1b2a3db2076254a3e",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "20-52-442XN_8e7057d3-2d16-45e3-91f7-d10601e2c73f_1024x1024 (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743975431159__86107__20_52_442xn_8e7057d3_2d16_45e3_91f7_d10601e2c73f_1024x1024__1__jpg",
+          "size": 33918,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743975432374__14035__PREVIEW__20-52-442XN_8e7057d3-2d16-45e3-91f7-d10601e2c73f_1024x1024 (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743975432902,
+          "updated_at": 1743975432902,
+          "id": "67f2f408b2a3db2076254a43"
+        },
+        "formattedPrice": "90DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pince-tri-bec",
+          "name": "pince tri bec",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 8,
+          "parentId": "64528bc111171505cf20067f",
+          "created_at": 1683131444623,
+          "updated_at": 1747526888898,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3411171505cf20073d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pinces-orthodontiques",
+            "name": "pinces orthodontiques",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 32,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131329869,
+            "updated_at": 1747526887963,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bc111171505cf20067f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:07",
+            "formatted_created_at": "2023-05-03 16:28:49"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:08",
+          "formatted_created_at": "2023-05-03 16:30:44"
+        }
+      ],
+      "price": "90DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67f2f2b2b2a3db2076254a3f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:27",
+      "formatted_created_at": "2025-04-06 21:31:30"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Pince orthodontique DTC P105-14",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 210,
+      "description": "<p><strong>DESCRIPTION</strong></p><p>Dureté de la pointe : HRC 50-55, </p><p>Pour réaliser des boucles en V et plier des fils d'arcs. </p><p>Diamètre des fils jusqu'à 0.030'' (0.76mm)</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66456370fb36134d99b73b5a"
+      ],
+      "collectionsKeys": [
+        "pince-tri-bec"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66456351fb36134d99b73b58",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 210,
+        "maxPrice": 210
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dtc"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715823441130,
+      "updated_at": 1765240536825,
+      "id": "66456351fb36134d99b73b59",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "116409-16878687.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715823472194__52086__116409_16878687_webp",
+          "size": 3810,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715823472294__25835__PREVIEW__116409-16878687.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715823472339,
+          "updated_at": 1715823472339,
+          "id": "66456370fb36134d99b73b5a",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Pince orthodontique DTC P105-14",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 210,
+        "shipping": {},
+        "key": "",
+        "imageId": "66456370fb36134d99b73b5a",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715823441129,
+        "updated_at": 1765240536822,
+        "id": "66456351fb36134d99b73b58",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "116409-16878687.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715823472194__52086__116409_16878687_webp",
+          "size": 3810,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715823472294__25835__PREVIEW__116409-16878687.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715823472339,
+          "updated_at": 1715823472339,
+          "id": "66456370fb36134d99b73b5a",
+          "hidden": false
+        },
+        "formattedPrice": "210DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pince-tri-bec",
+          "name": "pince tri bec",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 8,
+          "parentId": "64528bc111171505cf20067f",
+          "created_at": 1683131444623,
+          "updated_at": 1747526888898,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3411171505cf20073d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pinces-orthodontiques",
+            "name": "pinces orthodontiques",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 32,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131329869,
+            "updated_at": 1747526887963,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bc111171505cf20067f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:07",
+            "formatted_created_at": "2023-05-03 16:28:49"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:08",
+          "formatted_created_at": "2023-05-03 16:30:44"
+        }
+      ],
+      "price": "210DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66456351fb36134d99b73b59-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:35:36",
+      "formatted_created_at": "2024-05-16 01:37:21"
+    },
+    {
+      "version": "1.0.0",
+      "title": "PINCE TRI BEC COURT 120mm - 3000/57 - MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 240,
+      "description": "<p>MED3000/57</p><p>Type court Aderer, 3 mors, pointes légèrement arrondies pour le contournage et le pliage des arcs.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662bfc4128927fea4e6972bf",
+        "662bfc1728927fea4e6972be"
+      ],
+      "collectionsKeys": [
+        "pince-tri-bec"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "662bfb1328927fea4e6972b8",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 240,
+        "maxPrice": 240
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714158355189,
+      "updated_at": 1765240221065,
+      "id": "662bfb1328927fea4e6972b9",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Immagine_zoom_3000slash57_over.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714158657742__28046__immagine_zoom_3000slash57_over_jpg",
+          "size": 20833,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714158657962__28639__PREVIEW__Immagine_zoom_3000slash57_over.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714158657995,
+          "updated_at": 1714158657995,
+          "id": "662bfc4128927fea4e6972bf",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "PINCE-ADERER-COURTE-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714158615121__10923__pince_aderer_courte_1_png",
+          "size": 24794,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714158615370__11858__PREVIEW__PINCE-ADERER-COURTE-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714158615413,
+          "updated_at": 1714158615413,
+          "id": "662bfc1728927fea4e6972be",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PINCE TRI BEC COURT 120mm - 3000/57 - MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 240,
+        "shipping": {},
+        "key": "",
+        "imageId": "662bfc4128927fea4e6972bf",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714158355187,
+        "updated_at": 1765240221062,
+        "id": "662bfb1328927fea4e6972b8",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Immagine_zoom_3000slash57_over.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714158657742__28046__immagine_zoom_3000slash57_over_jpg",
+          "size": 20833,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714158657962__28639__PREVIEW__Immagine_zoom_3000slash57_over.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714158657995,
+          "updated_at": 1714158657995,
+          "id": "662bfc4128927fea4e6972bf",
+          "hidden": false
+        },
+        "formattedPrice": "240DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pince-tri-bec",
+          "name": "pince tri bec",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 8,
+          "parentId": "64528bc111171505cf20067f",
+          "created_at": 1683131444623,
+          "updated_at": 1747526888898,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3411171505cf20073d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pinces-orthodontiques",
+            "name": "pinces orthodontiques",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 32,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131329869,
+            "updated_at": 1747526887963,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bc111171505cf20067f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:07",
+            "formatted_created_at": "2023-05-03 16:28:49"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:08",
+          "formatted_created_at": "2023-05-03 16:30:44"
+        }
+      ],
+      "price": "240DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/662bfb1328927fea4e6972b9-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:30:21",
+      "formatted_created_at": "2024-04-26 19:05:55"
+    },
+    {
+      "version": "1.0.0",
+      "title": "PINCE ADERER LONGUE max ø 0.7 mm (3000/54) - MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 240,
+      "description": "<p>Pinces à plier les fils<br>La gamme de pinces à plier les fils orthodontiques est très variée et complète. Elle comprend des modèles comme l'Adams et l'Angle, avec leurs pointes triangulaires et carrées robustes, parfaites pour réaliser des plis et des boucles, mais aussi les modèles Tweed, Aderer, Young, De La Rosa, Nance, V-Stop et bien d'autres. De nombreux modèles sont équipés d'inserts en carbure de tungstène à la pointe, garantissant une constance et une durabilité optimales.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e03eac2b23508384b54c7d"
+      ],
+      "collectionsKeys": [
+        "pince-de-pliage",
+        "pince-tri-bec"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e03d042b23508384b54c7a",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 240,
+        "maxPrice": 240
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742748932148,
+      "updated_at": 1765240904445,
+      "id": "67e03d042b23508384b54c7b",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Immagine_zoom_3000slash54_over.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742749355873__22105__immagine_zoom_3000slash54_over_jpg",
+          "size": 19987,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742749355976__2289__PREVIEW__Immagine_zoom_3000slash54_over.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742749356053,
+          "updated_at": 1742749356053,
+          "id": "67e03eac2b23508384b54c7d"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PINCE ADERER LONGUE max ø 0.7 mm (3000/54) - MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 240,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e03eac2b23508384b54c7d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742748932145,
+        "updated_at": 1765240904442,
+        "id": "67e03d042b23508384b54c7a",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Immagine_zoom_3000slash54_over.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742749355873__22105__immagine_zoom_3000slash54_over_jpg",
+          "size": 19987,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742749355976__2289__PREVIEW__Immagine_zoom_3000slash54_over.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742749356053,
+          "updated_at": 1742749356053,
+          "id": "67e03eac2b23508384b54c7d"
+        },
+        "formattedPrice": "240DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pince-de-pliage",
+          "name": "pince de pliage",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528bc111171505cf20067f",
+          "created_at": 1683131443897,
+          "updated_at": 1747526888481,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3311171505cf20073b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pinces-orthodontiques",
+            "name": "pinces orthodontiques",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 32,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131329869,
+            "updated_at": 1747526887963,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bc111171505cf20067f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:07",
+            "formatted_created_at": "2023-05-03 16:28:49"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:08",
+          "formatted_created_at": "2023-05-03 16:30:43"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pince-tri-bec",
+          "name": "pince tri bec",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 8,
+          "parentId": "64528bc111171505cf20067f",
+          "created_at": 1683131444623,
+          "updated_at": 1747526888898,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c3411171505cf20073d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pinces-orthodontiques",
+            "name": "pinces orthodontiques",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 32,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131329869,
+            "updated_at": 1747526887963,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bc111171505cf20067f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:07",
+            "formatted_created_at": "2023-05-03 16:28:49"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:08",
+          "formatted_created_at": "2023-05-03 16:30:44"
+        }
+      ],
+      "price": "240DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e03d042b23508384b54c7b-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:41:44",
+      "formatted_created_at": "2025-03-23 16:55:32"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:44:38.802490"
+}

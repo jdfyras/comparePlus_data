@@ -1,0 +1,699 @@
+{
+  "collection": {
+    "key": "enfonce-bague",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "enfonce-bague",
+      "name": "enfonce bague",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 35,
+      "parentId": "64528b8811171505cf200601",
+      "created_at": 1683131330350,
+      "updated_at": 1747526889539,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bc2e94d9e80832580b6",
+      "parent": {
+        "name": "Orthodontie",
+        "key": "orthodontie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:08:09",
+      "formatted_created_at": "2023-05-03 16:28:50"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=enfonce-bague&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "ELITE Enfonce Bague Métallique - MEDIXDENT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 35,
+      "description": "<p>Enfonce bague métallique :&nbsp; de haute qualité, léger et vigoureux.&nbsp;</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66429254fb36134d99b738d7"
+      ],
+      "collectionsKeys": [
+        "enfonce-bague"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6642922cfb36134d99b738d5",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 35,
+        "maxPrice": 35
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medixdent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715638828260,
+      "updated_at": 1765240500917,
+      "id": "6642922cfb36134d99b738d6",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "enfonce-bague-metallique.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715638868635__71315__enfonce_bague_metallique_jpg",
+          "size": 52079,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715638868850__88019__PREVIEW__enfonce-bague-metallique.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715638868894,
+          "updated_at": 1715638868894,
+          "id": "66429254fb36134d99b738d7",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ELITE Enfonce Bague Métallique - MEDIXDENT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 35,
+        "shipping": {},
+        "key": "",
+        "imageId": "66429254fb36134d99b738d7",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715638828258,
+        "updated_at": 1765240500914,
+        "id": "6642922cfb36134d99b738d5",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "enfonce-bague-metallique.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715638868635__71315__enfonce_bague_metallique_jpg",
+          "size": 52079,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715638868850__88019__PREVIEW__enfonce-bague-metallique.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715638868894,
+          "updated_at": 1715638868894,
+          "id": "66429254fb36134d99b738d7",
+          "hidden": false
+        },
+        "formattedPrice": "35DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "enfonce-bague",
+          "name": "enfonce bague",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 35,
+          "parentId": "64528b8811171505cf200601",
+          "created_at": 1683131330350,
+          "updated_at": 1747526889539,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bc2e94d9e80832580b6",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "orthodontie",
+            "name": "Orthodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272862,
+            "updated_at": 1747526882465,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf200601",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:09",
+          "formatted_created_at": "2023-05-03 16:28:50"
+        }
+      ],
+      "price": "35DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6642922cfb36134d99b738d6-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:35:00",
+      "formatted_created_at": "2024-05-13 22:20:28"
+    },
+    {
+      "version": "1.0.0",
+      "title": "POSITIONNEUR DE BAGUES TEFLON AUTOCLAVABLE 4871 - MEDESY ",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 65,
+      "description": "<p>MEDESY 4871</p><ul><li><p>Existe en bleu, vert, blanc et orange</p></li></ul><ul><li><p>Poignée en téflon.</p></li><li><p>Fin, léger et maniable, le positionneur de bande Medesy avec poignée en téflon est entièrement autoclavable, mesure 145 mm et est disponible en différentes couleurs.</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662e945628927fea4e6974b9",
+        "662e946328927fea4e6974ba"
+      ],
+      "collectionsKeys": [
+        "enfonce-bague"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "662e926128927fea4e6974b7",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 65,
+        "maxPrice": 65
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714328161431,
+      "updated_at": 1765240261011,
+      "id": "662e926128927fea4e6974b8",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "SPINGBANDE-4871.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714328662390__60028__spingbande_4871_png",
+          "size": 24193,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714328662504__10595__PREVIEW__SPINGBANDE-4871.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714328662544,
+          "updated_at": 1714328662544,
+          "id": "662e945628927fea4e6974b9",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Immagine_zoom_4871_over.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714328675435__27982__immagine_zoom_4871_over_jpg",
+          "size": 18224,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714328675634__17146__PREVIEW__Immagine_zoom_4871_over.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714328675679,
+          "updated_at": 1714328675679,
+          "id": "662e946328927fea4e6974ba",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "POSITIONNEUR DE BAGUES TEFLON AUTOCLAVABLE 4871 - MEDESY ",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 65,
+        "shipping": {},
+        "key": "",
+        "imageId": "662e945628927fea4e6974b9",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714328161424,
+        "updated_at": 1765240261008,
+        "id": "662e926128927fea4e6974b7",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "SPINGBANDE-4871.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714328662390__60028__spingbande_4871_png",
+          "size": 24193,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714328662504__10595__PREVIEW__SPINGBANDE-4871.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714328662544,
+          "updated_at": 1714328662544,
+          "id": "662e945628927fea4e6974b9",
+          "hidden": false
+        },
+        "formattedPrice": "65DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "enfonce-bague",
+          "name": "enfonce bague",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 35,
+          "parentId": "64528b8811171505cf200601",
+          "created_at": 1683131330350,
+          "updated_at": 1747526889539,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bc2e94d9e80832580b6",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "orthodontie",
+            "name": "Orthodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272862,
+            "updated_at": 1747526882465,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf200601",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:09",
+          "formatted_created_at": "2023-05-03 16:28:50"
+        }
+      ],
+      "price": "65DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/662e926128927fea4e6974b8-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:31:01",
+      "formatted_created_at": "2024-04-28 18:16:01"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Enfonce bague molaire 4873 - MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 140,
+      "description": "<p>MEDESY 4873</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6625addf85c225b6f0b0289b"
+      ],
+      "collectionsKeys": [
+        "enfonce-bague"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6625ad2285c225b6f0b02899",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 140,
+        "maxPrice": 140
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713745186009,
+      "updated_at": 1765240142883,
+      "id": "6625ad2285c225b6f0b0289a",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "SIEGE-BANDE-MOLAR.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713745374853__74819__siege_bande_molar_png",
+          "size": 20263,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713745374992__71944__PREVIEW__SIEGE-BANDE-MOLAR.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713745375048,
+          "updated_at": 1713745375048,
+          "id": "6625addf85c225b6f0b0289b",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Enfonce bague molaire 4873 - MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 140,
+        "shipping": {},
+        "key": "",
+        "imageId": "6625addf85c225b6f0b0289b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713745186004,
+        "updated_at": 1765240142880,
+        "id": "6625ad2285c225b6f0b02899",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "SIEGE-BANDE-MOLAR.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713745374853__74819__siege_bande_molar_png",
+          "size": 20263,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713745374992__71944__PREVIEW__SIEGE-BANDE-MOLAR.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713745375048,
+          "updated_at": 1713745375048,
+          "id": "6625addf85c225b6f0b0289b",
+          "hidden": false
+        },
+        "formattedPrice": "140DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "enfonce-bague",
+          "name": "enfonce bague",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 35,
+          "parentId": "64528b8811171505cf200601",
+          "created_at": 1683131330350,
+          "updated_at": 1747526889539,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bc2e94d9e80832580b6",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "orthodontie",
+            "name": "Orthodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272862,
+            "updated_at": 1747526882465,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf200601",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:09",
+          "formatted_created_at": "2023-05-03 16:28:50"
+        }
+      ],
+      "price": "140DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6625ad2285c225b6f0b0289a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:29:02",
+      "formatted_created_at": "2024-04-22 00:19:46"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:44:27.085943"
+}

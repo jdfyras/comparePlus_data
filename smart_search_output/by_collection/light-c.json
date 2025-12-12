@@ -1,0 +1,1385 @@
+{
+  "collection": {
+    "key": "light-c",
+    "count": 5,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "light-c",
+      "name": "Light C",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 2,
+      "parentId": "64528c2a11171505cf200721",
+      "created_at": 1683131461880,
+      "updated_at": 1747526718195,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c45e94d9e808325818f",
+      "parent": {
+        "name": "silicone type C de condensation",
+        "key": "silicone-type-c-de-condensation"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:18",
+      "formatted_created_at": "2023-05-03 16:31:01"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=light-c&tags_filters="
+  },
+  "products_count": 5,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Sililight (140 ml) - BMS DENTAL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 30,
+      "description": "SILILIGHT est un Silicone léger (Light Body) à base de polysiloxane par condensation, spécialement formulé pour la technique de la double empreinte (deux phases) ainsi que pour l’empreinte simultanée (une phase). Matériel à basse viscosité. Excellente reproduction des détails. Aucune libération de substances toxiques pendant et après la catalyse.\nTube de 140 ml",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67995d2410f6f190a7eec77d",
+        "67995d3710f6f190a7eec77e"
+      ],
+      "collectionsKeys": [
+        "light-c"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67995b8810f6f190a7eec77a",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 30,
+        "maxPrice": 30
+      },
+      "sideAdditionalAttributes": {
+        "mark": "bms-dental-"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738103688888,
+      "updated_at": 1765240747104,
+      "id": "67995b8810f6f190a7eec77b",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "materials_sililight-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738104099063__6126__materials_sililight_1_png",
+          "size": 143795,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738104100014__77466__PREVIEW__materials_sililight-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738104100058,
+          "updated_at": 1738104100058,
+          "id": "67995d2410f6f190a7eec77d"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "materials_sililight-2.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738104116162__73444__materials_sililight_2_png",
+          "size": 392073,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738104119001__50137__PREVIEW__materials_sililight-2.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738104119023,
+          "updated_at": 1738104119023,
+          "id": "67995d3710f6f190a7eec77e"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Sililight (140 ml) - BMS DENTAL",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 30,
+        "shipping": {},
+        "key": "",
+        "imageId": "67995d2410f6f190a7eec77d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738103688886,
+        "updated_at": 1765240747101,
+        "id": "67995b8810f6f190a7eec77a",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "materials_sililight-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738104099063__6126__materials_sililight_1_png",
+          "size": 143795,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738104100014__77466__PREVIEW__materials_sililight-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738104100058,
+          "updated_at": 1738104100058,
+          "id": "67995d2410f6f190a7eec77d"
+        },
+        "formattedPrice": "30DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "light-c",
+          "name": "Light C",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528c2a11171505cf200721",
+          "created_at": 1683131461880,
+          "updated_at": 1747526718195,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c45e94d9e808325818f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "silicone-type-c-de-condensation",
+            "name": "silicone type C de condensation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131434543,
+            "updated_at": 1747526717998,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2a11171505cf200721",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:30:34"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:31:01"
+        }
+      ],
+      "price": "30DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67995b8810f6f190a7eec77b-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:07",
+      "formatted_created_at": "2025-01-28 22:34:48"
+    },
+    {
+      "version": "1.0.0",
+      "title": "DENTFLEX - SILICONE LIGHT - DENTAL LINE ",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 32,
+      "description": "SILICONE LIGHT TYPE C",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68f6b7bf7e15de2ea78c2f6b"
+      ],
+      "collectionsKeys": [
+        "light-c"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68f6b7247e15de2ea78c2f68",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 32,
+        "maxPrice": 32
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dental-line-"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1760999204583,
+      "updated_at": 1765241290325,
+      "id": "68f6b7247e15de2ea78c2f69",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "silicone-light-dentflex.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1760999359328__75518__silicone_light_dentflex_jpg",
+          "size": 15218,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1760999359408__1286__PREVIEW__silicone-light-dentflex.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1760999359495,
+          "updated_at": 1760999359495,
+          "id": "68f6b7bf7e15de2ea78c2f6b"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "DENTFLEX - SILICONE LIGHT - DENTAL LINE ",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 32,
+        "shipping": {},
+        "key": "",
+        "imageId": "68f6b7bf7e15de2ea78c2f6b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1760999204582,
+        "updated_at": 1765241290322,
+        "id": "68f6b7247e15de2ea78c2f68",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "silicone-light-dentflex.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1760999359328__75518__silicone_light_dentflex_jpg",
+          "size": 15218,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1760999359408__1286__PREVIEW__silicone-light-dentflex.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1760999359495,
+          "updated_at": 1760999359495,
+          "id": "68f6b7bf7e15de2ea78c2f6b"
+        },
+        "formattedPrice": "32DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "light-c",
+          "name": "Light C",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528c2a11171505cf200721",
+          "created_at": 1683131461880,
+          "updated_at": 1747526718195,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c45e94d9e808325818f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "silicone-type-c-de-condensation",
+            "name": "silicone type C de condensation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131434543,
+            "updated_at": 1747526717998,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2a11171505cf200721",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:30:34"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:31:01"
+        }
+      ],
+      "price": "32DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68f6b7247e15de2ea78c2f69-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:48:10",
+      "formatted_created_at": "2025-10-20 22:26:44"
+    },
+    {
+      "version": "1.0.0",
+      "title": "PROTESIL SILICONE LIGHT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 33,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p>Élastomère silicone par condensation, extrêmement fluide et hydrocompatible, étudié pour la prise de la deuxième impresion de la technique de la double impression. Protesil light est applicable : réalisation de fabriquer fixe, fabriquer mobile, appareils orthodontiques, modèles d'étude, etc.</p> <p>Le produit est conforme aux Normes : ISO 4823, A.D.A 19.</p> <p>UNIQUEMENT POUR UTILISATION PROFESSIONEL DENTAIRE.</p> <p><strong>Caractéristiques :</strong></p> <p>* Temps mélangé : 30 secondes</p> <p>* Persistance dans la cavité orale : 3 min 30 sec</p> <p>* Setting time : 3 à 4 min</p> <p>* Lecture des détails (m): 2 micron</p> <p>* déformation à la compression : 3%-5%</p> <p>* Mémoire élastique : &gt; 99.5%</p> <p>* dureté Shore A : 24/30</p> <p>* Stabilité dimensionnelle 24 heures :</p> <p>* Type 3 faible cohérence</p> <p>* Couleur : vert-sans odeur</p>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64553224524c69f6f12500a2"
+      ],
+      "collectionsKeys": [
+        "light-c"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64553224524c69f6f12500a3",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 33,
+        "maxPrice": 35
+      },
+      "sideAdditionalAttributes": {
+        "mark": "vannini"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683304996347,
+      "updated_at": 1765239118392,
+      "id": "64553224524c69f6f12500a4",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "5116a42ada9c7d42f3571510ece9aa04.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304996203__72318__5116a42ada9c7d42f3571510ece9aa04_jpg",
+          "size": 57589,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304996293__25281__PREVIEW__5116a42ada9c7d42f3571510ece9aa04.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683304996318,
+          "updated_at": 1683304996318,
+          "id": "64553224524c69f6f12500a2",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PROTESIL SILICONE LIGHT",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 33,
+        "shipping": {},
+        "key": "",
+        "imageId": "64553224524c69f6f12500a2",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683304996346,
+        "updated_at": 1765239118388,
+        "id": "64553224524c69f6f12500a3",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "5116a42ada9c7d42f3571510ece9aa04.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304996203__72318__5116a42ada9c7d42f3571510ece9aa04_jpg",
+          "size": 57589,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304996293__25281__PREVIEW__5116a42ada9c7d42f3571510ece9aa04.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683304996318,
+          "updated_at": 1683304996318,
+          "id": "64553224524c69f6f12500a2",
+          "hidden": false
+        },
+        "formattedPrice": "33DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "light-c",
+          "name": "Light C",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528c2a11171505cf200721",
+          "created_at": 1683131461880,
+          "updated_at": 1747526718195,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c45e94d9e808325818f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "silicone-type-c-de-condensation",
+            "name": "silicone type C de condensation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131434543,
+            "updated_at": 1747526717998,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2a11171505cf200721",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:30:34"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:31:01"
+        }
+      ],
+      "price": "33DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64553224524c69f6f12500a4-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:11:58",
+      "formatted_created_at": "2023-05-05 16:43:16"
+    },
+    {
+      "version": "1.0.0",
+      "title": "ORMAMAX LIGHT - MAJOR",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 34.85,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <div dir=\"auto\">Matériau de basse viscosité, à base de silicone reticulant par condensation, pour la deuxième empreinte de précision.</div> <div dir=\"auto\">La formulation particulière de Ormamax Light garantit une viscosité idéale pour un parfait fluâge intraoral.</div> <div dir=\"auto\">OOrmamax Light ne coule pas, il est applicable à la seringue directement sur la préparation.</div> <div dir=\"auto\">L’hydro-compatibilité élevée et la consistance du produit permettent une parfaite précision pour la reproduction des détails dans toutes les conditions cliniques.</div> <div dir=\"auto\">Ormamax Light est le produit idéal soit pour la technique de double mélange soit pour la technique de la double empreinte.</div> <div dir=\"auto\"><strong>CARACTERISTIQUES PRINCIPALE:</strong></div> <div dir=\"auto\">* Haute resistance à la compression et au déchirement.</div> <div dir=\"auto\">* Temps de manipulation total approprié pour tous les emplois.</div> <div dir=\"auto\">* Contrôle facile du melange grâce au contraste chromatique avec le catalyseur gel.</div> <div dir=\"auto\"><strong>DONNEES TECHNIQUES:</strong></div> <div dir=\"auto\">Certification:ISO 4823</div> <div dir=\"auto\">Temps de mélange:40″</div> <div dir=\"auto\">Temps de travail total (23°C):1′ 30″</div> <div dir=\"auto\">Temps de prise (23°C):4′ 30″</div> <div dir=\"auto\">Déformation à la compression:6-10%</div> <div dir=\"auto\">Retour après la déformation:98,0%</div> <div dir=\"auto\">Variation dimentionelle linéaire:- 0,5%</div> <div dir=\"auto\"> <div dir=\"auto\"><strong>CONDITIONNEMENT:</strong></div> <div dir=\"auto\">M2010 Ormamax Light 150 ml / 165 g</div> </div>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64551bcd524c69f6f124f5ee"
+      ],
+      "collectionsKeys": [
+        "light-c"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64551bcd524c69f6f124f5ef",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 34.85,
+        "maxPrice": 56.24
+      },
+      "sideAdditionalAttributes": {
+        "mark": "major"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683299277611,
+      "updated_at": 1765238924384,
+      "id": "64551bcd524c69f6f124f5f0",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "LGHT.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299277476__55365__lght_jpg",
+          "size": 25621,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299277558__99281__PREVIEW__LGHT.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683299277584,
+          "updated_at": 1683299277584,
+          "id": "64551bcd524c69f6f124f5ee",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ORMAMAX LIGHT - MAJOR",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 34.85,
+        "shipping": {},
+        "key": "",
+        "imageId": "64551bcd524c69f6f124f5ee",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683299277610,
+        "updated_at": 1765238924382,
+        "id": "64551bcd524c69f6f124f5ef",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "LGHT.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299277476__55365__lght_jpg",
+          "size": 25621,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299277558__99281__PREVIEW__LGHT.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683299277584,
+          "updated_at": 1683299277584,
+          "id": "64551bcd524c69f6f124f5ee",
+          "hidden": false
+        },
+        "formattedPrice": "35DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "light-c",
+          "name": "Light C",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528c2a11171505cf200721",
+          "created_at": 1683131461880,
+          "updated_at": 1747526718195,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c45e94d9e808325818f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "silicone-type-c-de-condensation",
+            "name": "silicone type C de condensation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131434543,
+            "updated_at": 1747526717998,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2a11171505cf200721",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:30:34"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:31:01"
+        }
+      ],
+      "price": "35DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64551bcd524c69f6f124f5f0-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:08:44",
+      "formatted_created_at": "2023-05-05 15:07:57"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Silaxil light - LASCOD",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 35,
+      "description": "<p><span style=\"color: rgb(102, 102, 102)\">Silicones de condensation (type C) pour la deuxieme empreinte</span><br><span style=\"color: rgb(102, 102, 102)\">- Arome orange</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e2ffc0578468c75f6b7d68"
+      ],
+      "collectionsKeys": [
+        "light-c"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e2ff3e578468c75f6b7d65",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 35,
+        "maxPrice": 35
+      },
+      "sideAdditionalAttributes": {
+        "mark": "lascod"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742929726412,
+      "updated_at": 1765240931228,
+      "id": "67e2ff3e578468c75f6b7d66",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Silaxil-light.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742929856408__76192__silaxil_light_jpg",
+          "size": 46309,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742929856653__9688__PREVIEW__Silaxil-light.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742929856749,
+          "updated_at": 1742929856749,
+          "id": "67e2ffc0578468c75f6b7d68"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Silaxil light - LASCOD",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 35,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e2ffc0578468c75f6b7d68",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742929726399,
+        "updated_at": 1765240931225,
+        "id": "67e2ff3e578468c75f6b7d65",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Silaxil-light.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742929856408__76192__silaxil_light_jpg",
+          "size": 46309,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742929856653__9688__PREVIEW__Silaxil-light.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742929856749,
+          "updated_at": 1742929856749,
+          "id": "67e2ffc0578468c75f6b7d68"
+        },
+        "formattedPrice": "35DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "light-c",
+          "name": "Light C",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528c2a11171505cf200721",
+          "created_at": 1683131461880,
+          "updated_at": 1747526718195,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c45e94d9e808325818f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "silicone-type-c-de-condensation",
+            "name": "silicone type C de condensation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131434543,
+            "updated_at": 1747526717998,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2a11171505cf200721",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:30:34"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:31:01"
+        }
+      ],
+      "price": "35DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e2ff3e578468c75f6b7d66-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:11",
+      "formatted_created_at": "2025-03-25 19:08:46"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:31:08.845757"
+}

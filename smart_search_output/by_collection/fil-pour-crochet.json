@@ -1,0 +1,227 @@
+{
+  "collection": {
+    "key": "fil-pour-crochet",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "fil-pour-crochet",
+      "name": "Fil pour crochet",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 3,
+      "parentId": "64528b8ae94d9e808325803b",
+      "created_at": 1713476782253,
+      "updated_at": 1747527060220,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "662194ae0ff19edc6bb10c47",
+      "parent": {
+        "name": "produits et consommables labo",
+        "key": "produits-et-consommables-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:00",
+      "formatted_created_at": "2024-04-18 21:46:22"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=fil-pour-crochet&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "FIL DE CROCHET - DOCHEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<p>Les diamètres disponibles:</p><ul><li><p>0.3 mm</p></li><li><p>0.5 mm</p></li><li><p>0.6 mm</p></li><li><p>0.8 mm</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6621942a0ff19edc6bb10c46"
+      ],
+      "collectionsKeys": [
+        "fil-pour-crochet"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "662193ec0ff19edc6bb10c44",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 15,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dochem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713476588368,
+      "updated_at": 1765240085210,
+      "id": "662193ec0ff19edc6bb10c45",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "FIL-DE-CROCHET.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713476649605__83053__fil_de_crochet_jpg",
+          "size": 105426,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713476650342__83982__PREVIEW__FIL-DE-CROCHET.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713476650395,
+          "updated_at": 1713476650395,
+          "id": "6621942a0ff19edc6bb10c46",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "FIL DE CROCHET - DOCHEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "6621942a0ff19edc6bb10c46",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713476588366,
+        "updated_at": 1765240085207,
+        "id": "662193ec0ff19edc6bb10c44",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "FIL-DE-CROCHET.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713476649605__83053__fil_de_crochet_jpg",
+          "size": 105426,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713476650342__83982__PREVIEW__FIL-DE-CROCHET.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713476650395,
+          "updated_at": 1713476650395,
+          "id": "6621942a0ff19edc6bb10c46",
+          "hidden": false
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "fil-pour-crochet",
+          "name": "Fil pour crochet",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1713476782253,
+          "updated_at": 1747527060220,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "662194ae0ff19edc6bb10c47",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:00",
+          "formatted_created_at": "2024-04-18 21:46:22"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/662193ec0ff19edc6bb10c45-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:28:05",
+      "formatted_created_at": "2024-04-18 21:43:08"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:44:13.310924"
+}

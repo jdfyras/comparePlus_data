@@ -1,0 +1,597 @@
+{
+  "collection": {
+    "key": "revetement",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "revetement",
+      "name": "revêtement",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 35,
+      "parentId": "64528b8ae94d9e808325803b",
+      "created_at": 1683131367936,
+      "updated_at": 1747527109792,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be711171505cf2006de",
+      "parent": {
+        "name": "produits et consommables labo",
+        "key": "produits-et-consommables-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:49",
+      "formatted_created_at": "2023-05-03 16:29:27"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=revetement&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "ADENTA VEST CB: REVÊTEMENT COURONNES ET BRIDGES 160GR - ADENTATEC",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 5.15,
+      "description": "<p><strong>ADENTA VEST CB</strong> </p><p>– Pour les alliages précieux </p><p>– Pour les alliages non précieux </p><p>– Pour les céramiques de presse </p><p>– Pour la coulée conventionnelle et rapide </p><p>– Surface propre et lisse </p><p>– Haute précision d’ajustement </p><p>– Consistance lisse et dense </p><p>– Flexible et rentable</p><p><strong>ADENTA&nbsp;VEST CB</strong> est un matériau de revêtement à liant phosphate pour tous les métaux précieux et alliages de métaux non précieux dans la technologie des couronnes et des bridges</p><p><strong>ADENTA VEST CB</strong> peut être utilisé aussi bien pour la coulée rapide que pour le chauffage conventionnel (technique nocturne)</p><p><strong>ADENTA VEST CB</strong> offre une précision de montage élevée, même pour les ponts à grande portée avec des alliages de métaux non précieux</p><p>La dilatation correspondante peut être réglée pour chaque type d’alliage via la concentration du liquide <strong>ADENTATEC</strong> associé</p><ul><li><p>Rapport de Mélange: 100Gr ; 24-26 ML</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662ea7ed28927fea4e6974e9"
+      ],
+      "collectionsKeys": [
+        "revetement"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "662ea7cb28927fea4e6974e7",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 5.15,
+        "maxPrice": 5.15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "adentatec"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714333643609,
+      "updated_at": 1765240267059,
+      "id": "662ea7cb28927fea4e6974e8",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Sans-titre-1-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714333677541__58654__sans_titre_1_1_png",
+          "size": 67013,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714333677936__62435__PREVIEW__Sans-titre-1-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714333677989,
+          "updated_at": 1714333677989,
+          "id": "662ea7ed28927fea4e6974e9",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ADENTA VEST CB: REVÊTEMENT COURONNES ET BRIDGES 160GR - ADENTATEC",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 5.15,
+        "shipping": {},
+        "key": "",
+        "imageId": "662ea7ed28927fea4e6974e9",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714333643604,
+        "updated_at": 1765240267056,
+        "id": "662ea7cb28927fea4e6974e7",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Sans-titre-1-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714333677541__58654__sans_titre_1_1_png",
+          "size": 67013,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714333677936__62435__PREVIEW__Sans-titre-1-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714333677989,
+          "updated_at": 1714333677989,
+          "id": "662ea7ed28927fea4e6974e9",
+          "hidden": false
+        },
+        "formattedPrice": "5DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "revetement",
+          "name": "revêtement",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 35,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131367936,
+          "updated_at": 1747527109792,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be711171505cf2006de",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:49",
+          "formatted_created_at": "2023-05-03 16:29:27"
+        }
+      ],
+      "price": "5DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/662ea7cb28927fea4e6974e8-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:31:07",
+      "formatted_created_at": "2024-04-28 19:47:23"
+    },
+    {
+      "version": "1.0.0",
+      "title": "ADENTA VEST PA: REVÊTEMENT STELLITE 400GR - ADENTATEC",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 8.95,
+      "description": "<p><strong>ADENTA VEST PA</strong> </p><p>– Pour les alliages pour prothèses partielles </p><p>– Pour la coulée conventionnelle et rapide </p><p>– Surface propre et uniforme </p><p>– Haute précision d’ajustement </p><p>– Duplication silicone et gel </p><p>– Haute stabilité des bords </p><p>– Flexible et rentable</p><p><strong>ADENTA VEST PA</strong> est une poudre de revêtement liée au Phosphate pour les restaurations partielles de prothèses dentaires</p><p><strong>ADENTA VEST PA</strong> a une grande précision d’ajustement et des surfaces lisses</p><p>Il est possible d’utiliser <strong>ADENTA VEST PA</strong> pour la coulée rapide ainsi que pour le chauffage conventionnel (technique nocturne)</p><p>La dilatation adéquate peut être ajustée pour chaque type d’alliage en modifiant la concentration du liquide de mélange <strong>ADENTATEC</strong> approprié</p><ul><li><p>Rapport de Mélange: 100Gr ; 18-22ML</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662ea92928927fea4e6974ec"
+      ],
+      "collectionsKeys": [
+        "revetement"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "662ea8c928927fea4e6974ea",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 8.95,
+        "maxPrice": 8.95
+      },
+      "sideAdditionalAttributes": {
+        "mark": "adentatec"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714333897238,
+      "updated_at": 1765240267498,
+      "id": "662ea8c928927fea4e6974eb",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Sans-titre-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714333992831__84703__sans_titre_1_png",
+          "size": 67013,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714333993251__97563__PREVIEW__Sans-titre-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714333993280,
+          "updated_at": 1714333993280,
+          "id": "662ea92928927fea4e6974ec",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ADENTA VEST PA: REVÊTEMENT STELLITE 400GR - ADENTATEC",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 8.95,
+        "shipping": {},
+        "key": "",
+        "imageId": "662ea92928927fea4e6974ec",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714333897237,
+        "updated_at": 1765240267495,
+        "id": "662ea8c928927fea4e6974ea",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Sans-titre-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714333992831__84703__sans_titre_1_png",
+          "size": 67013,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714333993251__97563__PREVIEW__Sans-titre-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714333993280,
+          "updated_at": 1714333993280,
+          "id": "662ea92928927fea4e6974ec",
+          "hidden": false
+        },
+        "formattedPrice": "9DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "revetement",
+          "name": "revêtement",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 35,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131367936,
+          "updated_at": 1747527109792,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be711171505cf2006de",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:49",
+          "formatted_created_at": "2023-05-03 16:29:27"
+        }
+      ],
+      "price": "9DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/662ea8c928927fea4e6974eb-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:31:07",
+      "formatted_created_at": "2024-04-28 19:51:37"
+    },
+    {
+      "version": "1.0.0",
+      "title": "LIQUIDE DE MÉLANGE DE REVÊTEMENT 1L - ADENTATEC",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 39.5,
+      "description": "<p>ADENTATEC MIXL</p><p>LIQUIDE DE MÉLANGE DE REVÊTEMENT POUR BRIDGES ET STELLITES</p><p><strong>Adentatec Liquid 1l</strong>&nbsp;- liquide de mélange pour tables d'emballage ADENTA-Vest - CB et ADENTA-Vest - PA.  </p><p><strong>Plage de mélange :</strong>&nbsp;100 g : 24 - 26 ml </p><p><strong>Valeurs standards pour les concentrations requises</strong> :</p><ul><li><p>40 - 50% - céramique pressée</p></li><li><p>50 - 65% - alliage d'or</p></li><li><p>65 - 85% - alliages semi-précieux</p></li><li><p>85 - 100% - alliages précieux</p></li></ul><p> <strong>Description:</strong></p><ul><li><p>Adentatec Liquide - 1l</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663abbe128927fea4e69842c"
+      ],
+      "collectionsKeys": [
+        "revetement"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663abb1228927fea4e69842a",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 39.5,
+        "maxPrice": 39.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "adentatec"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715125010714,
+      "updated_at": 1765240410556,
+      "id": "663abb1228927fea4e69842b",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "smesvashha-technost-1l-adentatec.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715125217451__37659__smesvashha_technost_1l_adentatec_webp",
+          "size": 31482,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715125217880__99753__PREVIEW__smesvashha-technost-1l-adentatec.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715125217916,
+          "updated_at": 1715125217916,
+          "id": "663abbe128927fea4e69842c",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "LIQUIDE DE MÉLANGE DE REVÊTEMENT 1L - ADENTATEC",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 39.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "663abbe128927fea4e69842c",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715125010713,
+        "updated_at": 1765240410551,
+        "id": "663abb1228927fea4e69842a",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "smesvashha-technost-1l-adentatec.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715125217451__37659__smesvashha_technost_1l_adentatec_webp",
+          "size": 31482,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715125217880__99753__PREVIEW__smesvashha-technost-1l-adentatec.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715125217916,
+          "updated_at": 1715125217916,
+          "id": "663abbe128927fea4e69842c",
+          "hidden": false
+        },
+        "formattedPrice": "40DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "revetement",
+          "name": "revêtement",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 35,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131367936,
+          "updated_at": 1747527109792,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be711171505cf2006de",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:49",
+          "formatted_created_at": "2023-05-03 16:29:27"
+        }
+      ],
+      "price": "40DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663abb1228927fea4e69842b-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:33:30",
+      "formatted_created_at": "2024-05-07 23:36:50"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:44:48.286299"
+}

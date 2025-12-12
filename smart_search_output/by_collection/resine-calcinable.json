@@ -1,0 +1,2296 @@
+{
+  "collection": {
+    "key": "resine-calcinable",
+    "count": 8,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "resine-calcinable",
+      "name": "résine calcinable",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 3,
+      "parentId": "64528c2c11171505cf200727",
+      "created_at": 1683131463016,
+      "updated_at": 1747526719924,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c47e94d9e8083258192",
+      "parent": {
+        "name": "Les résines",
+        "key": "les-resines"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:19",
+      "formatted_created_at": "2023-05-03 16:31:03"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=resine-calcinable&tags_filters="
+  },
+  "products_count": 8,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "DURALAY LIQUIDE 60ML 2246",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 90,
+      "description": "<p>Composition: </p><p>2 oz. liquide seulement.</p><p>RESINE DURALAY pour inlays et prothèses conjointe. DURALAY est une résine calcinable rouge non rétractable. Temps de prise de la résine de 5mn environ.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "664922fcfb36134d99b73ce0",
+        "66492309fb36134d99b73ce1"
+      ],
+      "collectionsKeys": [
+        "resine-calcinable"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66492235fb36134d99b73cde",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 90,
+        "maxPrice": 90
+      },
+      "sideAdditionalAttributes": {
+        "mark": "reliance"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1716068917756,
+      "updated_at": 1765240564372,
+      "id": "66492235fb36134d99b73cdf",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "duralay-liquid-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716069116231__60966__duralay_liquid__jpg",
+          "size": 30842,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716069116355__10270__PREVIEW__duralay-liquid-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716069116393,
+          "updated_at": 1716069116393,
+          "id": "664922fcfb36134d99b73ce0",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "duralay-liquide-60ml.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716069129777__9057__duralay_liquide_60ml_jpg",
+          "size": 42272,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716069129900__53521__PREVIEW__duralay-liquide-60ml.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716069129930,
+          "updated_at": 1716069129930,
+          "id": "66492309fb36134d99b73ce1",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "DURALAY LIQUIDE 60ML 2246",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 90,
+        "shipping": {},
+        "key": "",
+        "imageId": "664922fcfb36134d99b73ce0",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1716068917753,
+        "updated_at": 1765240564368,
+        "id": "66492235fb36134d99b73cde",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "duralay-liquid-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716069116231__60966__duralay_liquid__jpg",
+          "size": 30842,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716069116355__10270__PREVIEW__duralay-liquid-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716069116393,
+          "updated_at": 1716069116393,
+          "id": "664922fcfb36134d99b73ce0",
+          "hidden": false
+        },
+        "formattedPrice": "90DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-calcinable",
+          "name": "résine calcinable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528c2c11171505cf200727",
+          "created_at": 1683131463016,
+          "updated_at": 1747526719924,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c47e94d9e8083258192",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "les-resines",
+            "name": "Les résines",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 22,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131436961,
+            "updated_at": 1747526719208,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2c11171505cf200727",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:19",
+            "formatted_created_at": "2023-05-03 16:30:36"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:19",
+          "formatted_created_at": "2023-05-03 16:31:03"
+        }
+      ],
+      "price": "90DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66492235fb36134d99b73cdf-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:36:04",
+      "formatted_created_at": "2024-05-18 21:48:37"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Duracryl (60g+55ml) - Résine Calcinable - New Stetic",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 125,
+      "description": "<p>Duracryl® est une résine Calcinable autopolymérisable destinée à la préparation directe ou indirecte d'éléments secondaires utilisés dans différents types de restaurations prothétiques. Elle offre également une sécurité de travail et une excellente adaptabilité. La composition de la résine acrylique autopolymérisable Duracryl (monomère et polymère) est utilisée pour la réalisation de modèles de couronnes, d'inlays, de contentions, de connecteurs, de crochets et de bridges.</p><table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p><strong>Contenu </strong></p></th><td colspan=\"1\" rowspan=\"1\"><p><em>60g+55ml</em></p></td></tr></tbody></table><p></p><p><strong>Avantages :</strong></p><p>– Sa texture de surface lisse en fait une résine de modelage optimale<br>– Bonne fluidité<br>– Manipulation parfaite pour la technique au pinceau<br>– Manipulation particulièrement aisée grâce à ses propriétés thixotropes<br>– Contraction extrêmement faible<br>– Idéal pour les dentistes et les laboratoires<br>– Temps de travail de 2 à 3 minutes<br>– Sans cadmium. Couleur rouge<br>– Grande stabilité, même en couches fines, ajustements de surface précis et surfaces lisses<br>– Ne laisse aucun résidu après cuisson</p><p><strong>Mode d'emploi :</strong><br>Techniques directes et indirectes<br><br>– Directe&nbsp;: La résine acrylique Duracryl® est utilisée au cabinet dentaire, directement sur le patient. Une attention particulière doit être portée à éviter tout contact avec la peau ou les muqueuses buccales. En cas de contact accidentel, le matériau doit être immédiatement retiré et la zone environnante doit être abondamment nettoyée à l'eau.<br><br>– Indirecte&nbsp;: La résine acrylique Duracryl® est utilisée au laboratoire dentaire, dans un modèle en plâtre.<br><br>Préparation du mélange<br>Le mélange est préparé dans un récipient adapté (récipient en verre, en porcelaine ou en silicone).<br><br>Préparation pour le revêtement ou le modelage de structures<br>Dans les deux cas, utilisez un pinceau pour prélever une petite quantité de polymère. Imbibez la pointe du pinceau de monomère, puis imprégnez-la de polymère. Vous obtiendrez ainsi une quantité minimale de polymère à déposer sur la structure ou la préparation du modèle. Répétez l'opération autant de fois que nécessaire jusqu'à obtenir la structure souhaitée. Une fois la pointe du pinceau introduite dans le polymère, la goutte qui se forme doit être légèrement humide et présenter une surface brillante. Il est recommandé de nettoyer le pinceau avec du monomère Duracryl Flow® pendant l'utilisation, si nécessaire, et après le travail.</p><p>Polymérisation<br>Polymérisation rapide&nbsp;: environ 4&nbsp;minutes. Ces temps peuvent varier en fonction de la température ambiante.<br><br>Contrôle de la surface du modèle<br>Une fois la résine polymérisée, la structure modelée doit être soigneusement retirée. Vérifiez, selon le cas, l'étanchéité marginale et la surface interne ou l'épaisseur.<br><br>Ajustement fin<br>– Si des ajustements sont nécessaires, repositionnez le modèle sur la structure et répétez la procédure pour une meilleure adaptation.<br>– Enfin, la structure acrylique doit être recouverte de matériaux réfractaires pour son élaboration par injection de porcelaine ou par coulée de métal.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6816aba6473d0da5e0f8b977",
+        "6816ac7f473d0da5e0f8b978"
+      ],
+      "collectionsKeys": [
+        "resine-calcinable",
+        "resines-acryliques"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6816a864473d0da5e0f8b967",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 125,
+        "maxPrice": 125
+      },
+      "sideAdditionalAttributes": {
+        "mark": "new-stetic"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1746315364963,
+      "updated_at": 1765241163142,
+      "id": "6816a864473d0da5e0f8b968",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Duracryl-USA.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746316196698__61344__duracryl_usa_jpg",
+          "size": 358456,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746316198088__35615__PREVIEW__Duracryl-USA.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746316198135,
+          "updated_at": 1746316198135,
+          "id": "6816aba6473d0da5e0f8b977"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "patrones-duracryl.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746316414600__90595__patrones_duracryl_png",
+          "size": 318120,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746316415758__98557__PREVIEW__patrones-duracryl.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746316415795,
+          "updated_at": 1746316415795,
+          "id": "6816ac7f473d0da5e0f8b978"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Duracryl (60g+55ml) - Résine Calcinable - New Stetic",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 125,
+        "shipping": {},
+        "key": "",
+        "imageId": "6816aba6473d0da5e0f8b977",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1746315364962,
+        "updated_at": 1765241163140,
+        "id": "6816a864473d0da5e0f8b967",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Duracryl-USA.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746316196698__61344__duracryl_usa_jpg",
+          "size": 358456,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746316198088__35615__PREVIEW__Duracryl-USA.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746316198135,
+          "updated_at": 1746316198135,
+          "id": "6816aba6473d0da5e0f8b977"
+        },
+        "formattedPrice": "125DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-calcinable",
+          "name": "résine calcinable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528c2c11171505cf200727",
+          "created_at": 1683131463016,
+          "updated_at": 1747526719924,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c47e94d9e8083258192",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "les-resines",
+            "name": "Les résines",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 22,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131436961,
+            "updated_at": 1747526719208,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2c11171505cf200727",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:19",
+            "formatted_created_at": "2023-05-03 16:30:36"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:19",
+          "formatted_created_at": "2023-05-03 16:31:03"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resines-acryliques",
+          "name": "résines acryliques",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 34,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131367776,
+          "updated_at": 1747527109561,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be7e94d9e8083258113",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:49",
+          "formatted_created_at": "2023-05-03 16:29:27"
+        }
+      ],
+      "price": "125DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6816a864473d0da5e0f8b968-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:03",
+      "formatted_created_at": "2025-05-03 23:36:04"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Nucleo Lay®, résine calcinable  autopolymérisable pour motifs direct",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 150,
+      "description": "<p>résine autopolymérisable pour motifs directs</p><p>Résine acrylique ultra fine de couleur rouge. Pour une utilisation en clinique et en laboratoire Applications: Créer des modèles pour les articles Guides incisifs Dossier de soudage Suggestion d'étalonnage et d'accessoires Avantage: Rétrécissement minimum et moulable.</p><p>L'étui Nucleo Lay comprend: 1 flacon avec résine 41 g 1 flacon avec monomère 40 ml 1 séparateur 15 ml 1 pinceau 10 poteaux en plastique 1 instructions</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65493577d5e0d8bebf195382"
+      ],
+      "collectionsKeys": [
+        "resine-calcinable"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65493542d5e0d8bebf195380",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 150,
+        "maxPrice": 150
+      },
+      "sideAdditionalAttributes": {
+        "mark": "mdc-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1699296578858,
+      "updated_at": 1765239457456,
+      "id": "65493542d5e0d8bebf195381",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "dfMoyxptiE.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699296631577__20455__dfmoyxptie_jpg",
+          "size": 11707,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699296631764__40848__PREVIEW__dfMoyxptiE.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699296631789,
+          "updated_at": 1699296631789,
+          "id": "65493577d5e0d8bebf195382",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Nucleo Lay®, résine calcinable  autopolymérisable pour motifs direct",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 150,
+        "shipping": {},
+        "key": "",
+        "imageId": "65493577d5e0d8bebf195382",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1699296578856,
+        "updated_at": 1765239457453,
+        "id": "65493542d5e0d8bebf195380",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "dfMoyxptiE.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699296631577__20455__dfmoyxptie_jpg",
+          "size": 11707,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699296631764__40848__PREVIEW__dfMoyxptiE.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699296631789,
+          "updated_at": 1699296631789,
+          "id": "65493577d5e0d8bebf195382",
+          "hidden": false
+        },
+        "formattedPrice": "150DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-calcinable",
+          "name": "résine calcinable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528c2c11171505cf200727",
+          "created_at": 1683131463016,
+          "updated_at": 1747526719924,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c47e94d9e8083258192",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "les-resines",
+            "name": "Les résines",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 22,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131436961,
+            "updated_at": 1747526719208,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2c11171505cf200727",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:19",
+            "formatted_created_at": "2023-05-03 16:30:36"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:19",
+          "formatted_created_at": "2023-05-03 16:31:03"
+        }
+      ],
+      "price": "150DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65493542d5e0d8bebf195381-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:17:37",
+      "formatted_created_at": "2023-11-06 18:49:38"
+    },
+    {
+      "version": "1.0.0",
+      "title": "DURALAY STANDARD PACKAGE - 65",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 180,
+      "description": "<p>DuraLay Inlay Pattern Resin prend environ 5 minutes et forme un motif dense, précis et non rétractable qui peut être ajusté, manipulé et investi sans crainte de rupture, de déchiquetage, de déformation ou de changement de température. Brûle à la même température que la cire, ne laissant aucun résidu.</p><p>Comprend : 2 oz de poudre (rouge), 2 oz de liquide, lubrifiant compte-gouttes</p><p>TEINTE : 65 (D3)</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65ea3e4a0e96d2f28c5ddd00"
+      ],
+      "collectionsKeys": [
+        "resine-calcinable"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65ea3e380e96d2f28c5ddcfe",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 180,
+        "maxPrice": 185
+      },
+      "sideAdditionalAttributes": {
+        "mark": "reliance"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1709850168254,
+      "updated_at": 1765239985659,
+      "id": "65ea3e380e96d2f28c5ddcff",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "duralay-standard-package-65.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1709850185596__81939__duralay_standard_package_65_jpg",
+          "size": 223435,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1709850186839__7870__PREVIEW__duralay-standard-package-65.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1709850186872,
+          "updated_at": 1709850186872,
+          "id": "65ea3e4a0e96d2f28c5ddd00",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "DURALAY STANDARD PACKAGE - 65",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 180,
+        "shipping": {},
+        "key": "",
+        "imageId": "65ea3e4a0e96d2f28c5ddd00",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1709850168252,
+        "updated_at": 1765239985655,
+        "id": "65ea3e380e96d2f28c5ddcfe",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "duralay-standard-package-65.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1709850185596__81939__duralay_standard_package_65_jpg",
+          "size": 223435,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1709850186839__7870__PREVIEW__duralay-standard-package-65.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1709850186872,
+          "updated_at": 1709850186872,
+          "id": "65ea3e4a0e96d2f28c5ddd00",
+          "hidden": false
+        },
+        "formattedPrice": "180DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-calcinable",
+          "name": "résine calcinable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528c2c11171505cf200727",
+          "created_at": 1683131463016,
+          "updated_at": 1747526719924,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c47e94d9e8083258192",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "les-resines",
+            "name": "Les résines",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 22,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131436961,
+            "updated_at": 1747526719208,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2c11171505cf200727",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:19",
+            "formatted_created_at": "2023-05-03 16:30:36"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:19",
+          "formatted_created_at": "2023-05-03 16:31:03"
+        }
+      ],
+      "price": "180DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65ea3e380e96d2f28c5ddcff-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:26:25",
+      "formatted_created_at": "2024-03-07 22:22:48"
+    },
+    {
+      "version": "1.0.0",
+      "title": "DURALAY STANDARD PACKAGE - 62",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 180,
+      "description": "<p>DuraLay Inlay Pattern Resin prend environ 5 minutes et forme un motif dense, précis et non rétractable qui peut être ajusté, manipulé et investi sans crainte de rupture, de déchiquetage, de déformation ou de changement de température. Brûle à la même température que la cire, ne laissant aucun résidu.</p><p>Comprend : 2 oz de poudre (rouge), 2 oz de liquide, lubrifiant compte-gouttes</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66048be14b33a11e0952eb4d"
+      ],
+      "collectionsKeys": [
+        "resine-calcinable"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66048bb04b33a11e0952eb4b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 180,
+        "maxPrice": 185
+      },
+      "sideAdditionalAttributes": {
+        "mark": "reliance"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1711573936193,
+      "updated_at": 1765240000867,
+      "id": "66048bb04b33a11e0952eb4c",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "duralay-standard-package-62.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711573983681__78306__duralay_standard_package_62_jpg",
+          "size": 231208,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711573985353__94362__PREVIEW__duralay-standard-package-62.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1711573985402,
+          "updated_at": 1711573985402,
+          "id": "66048be14b33a11e0952eb4d",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "DURALAY STANDARD PACKAGE - 62",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 180,
+        "shipping": {},
+        "key": "",
+        "imageId": "66048be14b33a11e0952eb4d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1711573936192,
+        "updated_at": 1765240000864,
+        "id": "66048bb04b33a11e0952eb4b",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "duralay-standard-package-62.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711573983681__78306__duralay_standard_package_62_jpg",
+          "size": 231208,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711573985353__94362__PREVIEW__duralay-standard-package-62.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1711573985402,
+          "updated_at": 1711573985402,
+          "id": "66048be14b33a11e0952eb4d",
+          "hidden": false
+        },
+        "formattedPrice": "180DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-calcinable",
+          "name": "résine calcinable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528c2c11171505cf200727",
+          "created_at": 1683131463016,
+          "updated_at": 1747526719924,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c47e94d9e8083258192",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "les-resines",
+            "name": "Les résines",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 22,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131436961,
+            "updated_at": 1747526719208,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2c11171505cf200727",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:19",
+            "formatted_created_at": "2023-05-03 16:30:36"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:19",
+          "formatted_created_at": "2023-05-03 16:31:03"
+        }
+      ],
+      "price": "180DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66048bb04b33a11e0952eb4c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:26:40",
+      "formatted_created_at": "2024-03-27 21:12:16"
+    },
+    {
+      "version": "1.0.0",
+      "title": "DURALAY Inlay Pattern Resin 2244",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 180,
+      "description": "<p>DuraLay Inlay Pattern Resin prend environ 5 minutes et forme un motif dense, précis et non rétractable qui peut être ajusté, manipulé et investi sans crainte de rupture, de déchiquetage, de déformation ou de changement de température. Brûle à la même température que la cire, ne laissant aucun résidu.</p><p>Comprend : 2 oz de poudre (rouge), 2 oz de liquide, lubrifiant compte-gouttes</p><p>Reliance #:&nbsp;<a href=\"https://www.sinclairdental.com/Fournitures/Mat-riaux-acryliques/Mat-riaux-pour-couronnes-et-ponts-provisoires/Duralay-Inlay-Pattern-Resin-Standard-Package/p/110re06#\" rel=\"noopener noreferrer nofollow\">2244</a></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6609e7c59617bed94af304ad"
+      ],
+      "collectionsKeys": [
+        "resine-calcinable"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6609e7979617bed94af304ab",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 180,
+        "maxPrice": 180
+      },
+      "sideAdditionalAttributes": {
+        "mark": "reliance"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1711925143612,
+      "updated_at": 1765240013113,
+      "id": "6609e7979617bed94af304ac",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "duralay-standard-package.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711925189257__60697__duralay_standard_package_jpg",
+          "size": 74636,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711925189740__69645__PREVIEW__duralay-standard-package.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1711925189785,
+          "updated_at": 1711925189785,
+          "id": "6609e7c59617bed94af304ad",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "DURALAY Inlay Pattern Resin 2244",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 180,
+        "shipping": {},
+        "key": "",
+        "imageId": "6609e7c59617bed94af304ad",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1711925143611,
+        "updated_at": 1765240013109,
+        "id": "6609e7979617bed94af304ab",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "duralay-standard-package.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711925189257__60697__duralay_standard_package_jpg",
+          "size": 74636,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711925189740__69645__PREVIEW__duralay-standard-package.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1711925189785,
+          "updated_at": 1711925189785,
+          "id": "6609e7c59617bed94af304ad",
+          "hidden": false
+        },
+        "formattedPrice": "180DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-calcinable",
+          "name": "résine calcinable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528c2c11171505cf200727",
+          "created_at": 1683131463016,
+          "updated_at": 1747526719924,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c47e94d9e8083258192",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "les-resines",
+            "name": "Les résines",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 22,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131436961,
+            "updated_at": 1747526719208,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2c11171505cf200727",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:19",
+            "formatted_created_at": "2023-05-03 16:30:36"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:19",
+          "formatted_created_at": "2023-05-03 16:31:03"
+        }
+      ],
+      "price": "180DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6609e7979617bed94af304ac-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:26:53",
+      "formatted_created_at": "2024-03-31 22:45:43"
+    },
+    {
+      "version": "1.0.0",
+      "title": "DURALAY COMB KIT : Résine Calcinable 2243",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 217,
+      "description": "<p>DuraLay Inlay Pattern Resin prend environ 5 minutes et forme un motif dense, précis et non rétractable qui peut être ajusté, manipulé et investi sans crainte de rupture, de déchiquetage, de déformation ou de changement de température. Brûle à la même température que la cire, ne laissant aucun résidu. Le kit comprend 3 brosses, compte-gouttes, 2 oz. poudre, 2 oz liquide, 2 plats et lubrifiant.</p><p><strong>Référence:</strong>&nbsp;<strong>2243</strong></p><p><strong>Composition:</strong> </p><p>3 pinceaux, </p><p>compte-gouttes, </p><p>2 oz. poudre, </p><p>2 oz liquide, </p><p>2 plats et lubrifiant.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6648f7c6fb36134d99b73ca6"
+      ],
+      "collectionsKeys": [
+        "resine-calcinable"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6648f705fb36134d99b73ca4",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 217,
+        "maxPrice": 217
+      },
+      "sideAdditionalAttributes": {
+        "mark": "reliance"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1716057861213,
+      "updated_at": 1765240557235,
+      "id": "6648f705fb36134d99b73ca5",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "duralay-comb-kit-resine-calcinable.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716058054332__72051__duralay_comb_kit_resine_calcinable_jpg",
+          "size": 56887,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716058054765__74536__PREVIEW__duralay-comb-kit-resine-calcinable.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716058054806,
+          "updated_at": 1716058054806,
+          "id": "6648f7c6fb36134d99b73ca6",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "DURALAY COMB KIT : Résine Calcinable 2243",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 217,
+        "shipping": {},
+        "key": "",
+        "imageId": "6648f7c6fb36134d99b73ca6",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1716057861212,
+        "updated_at": 1765240557232,
+        "id": "6648f705fb36134d99b73ca4",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "duralay-comb-kit-resine-calcinable.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716058054332__72051__duralay_comb_kit_resine_calcinable_jpg",
+          "size": 56887,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716058054765__74536__PREVIEW__duralay-comb-kit-resine-calcinable.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716058054806,
+          "updated_at": 1716058054806,
+          "id": "6648f7c6fb36134d99b73ca6",
+          "hidden": false
+        },
+        "formattedPrice": "217DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-calcinable",
+          "name": "résine calcinable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528c2c11171505cf200727",
+          "created_at": 1683131463016,
+          "updated_at": 1747526719924,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c47e94d9e8083258192",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "les-resines",
+            "name": "Les résines",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 22,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131436961,
+            "updated_at": 1747526719208,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2c11171505cf200727",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:19",
+            "formatted_created_at": "2023-05-03 16:30:36"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:19",
+          "formatted_created_at": "2023-05-03 16:31:03"
+        }
+      ],
+      "price": "217DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6648f705fb36134d99b73ca5-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:35:57",
+      "formatted_created_at": "2024-05-18 18:44:21"
+    },
+    {
+      "version": "1.0.0",
+      "title": "DURALAY II QUICK CURE LAB PATTERN RESIN 2150",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 314,
+      "description": "<p><strong>Composition:</strong></p><p>4 oz. poudre, </p><p>4 oz liquide, </p><p>lubrifiant et pipette</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66490ad1fb36134d99b73cc8",
+        "664909d0fb36134d99b73cc7"
+      ],
+      "collectionsKeys": [
+        "resine-calcinable"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6649095afb36134d99b73cc5",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 314,
+        "maxPrice": 314
+      },
+      "sideAdditionalAttributes": {
+        "mark": "reliance"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1716062554262,
+      "updated_at": 1765240560696,
+      "id": "6649095afb36134d99b73cc6",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "R20-0156.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716062929128__68868__r20_0156_jpg",
+          "size": 79405,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716062929549__37875__PREVIEW__R20-0156.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716062929610,
+          "updated_at": 1716062929610,
+          "id": "66490ad1fb36134d99b73cc8",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "duralay-ii-quick-cure-lab-package.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716062672206__96262__duralay_ii_quick_cure_lab_package_jpg",
+          "size": 61635,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716062672599__97918__PREVIEW__duralay-ii-quick-cure-lab-package.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716062672629,
+          "updated_at": 1716062672629,
+          "id": "664909d0fb36134d99b73cc7",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "DURALAY II QUICK CURE LAB PATTERN RESIN 2150",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 314,
+        "shipping": {},
+        "key": "",
+        "imageId": "66490ad1fb36134d99b73cc8",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1716062554259,
+        "updated_at": 1765240560693,
+        "id": "6649095afb36134d99b73cc5",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "R20-0156.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716062929128__68868__r20_0156_jpg",
+          "size": 79405,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716062929549__37875__PREVIEW__R20-0156.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716062929610,
+          "updated_at": 1716062929610,
+          "id": "66490ad1fb36134d99b73cc8",
+          "hidden": false
+        },
+        "formattedPrice": "314DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-calcinable",
+          "name": "résine calcinable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528c2c11171505cf200727",
+          "created_at": 1683131463016,
+          "updated_at": 1747526719924,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c47e94d9e8083258192",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "les-resines",
+            "name": "Les résines",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 22,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131436961,
+            "updated_at": 1747526719208,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2c11171505cf200727",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:19",
+            "formatted_created_at": "2023-05-03 16:30:36"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:19",
+          "formatted_created_at": "2023-05-03 16:31:03"
+        }
+      ],
+      "price": "314DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6649095afb36134d99b73cc6-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:36:00",
+      "formatted_created_at": "2024-05-18 20:02:34"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:36:51.928344"
+}

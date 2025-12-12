@@ -1,0 +1,3884 @@
+{
+  "collection": {
+    "key": "alginate",
+    "count": 16,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "alginate",
+      "name": "alginate",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 4,
+      "parentId": "64528b9a11171505cf200630",
+      "created_at": 1683131433606,
+      "updated_at": 1747526717475,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c29e94d9e8083258154",
+      "parent": {
+        "name": "Prothèses",
+        "key": "protheses"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:17",
+      "formatted_created_at": "2023-05-03 16:30:33"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=alginate&tags_filters="
+  },
+  "products_count": 16,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "RUBY ALGIN (450 GR) - RUBY DENT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<p><strong>Alginate chromatique Ruby Algin</strong></p><p>Il s'agit d'un matériau d'empreinte à base d'alginate chromatique économique utilisé pour des empreintes dentaires très détaillées et de haute précision.</p><p><strong>Caractéristiques:</strong></p><p>Phase chromatique : couleurs blanc/rose.</p><p>Facile à mélanger.</p><p>Assure une utilisation homogène et fluide.</p><p>Sans poussière.</p><p>Stabilité dimensionnelle à long terme.</p><p><strong>CONDITIONNEMENT:</strong></p><ul><li><p>450 grammes</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67b7af262ca0507f82d75800"
+      ],
+      "collectionsKeys": [
+        "alginate"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67b7ae7d2ca0507f82d757fd",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 15,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "incidental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1740091005227,
+      "updated_at": 1765240832803,
+      "id": "67b7ae7d2ca0507f82d757fe",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Untitled-design-3.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1740091174194__70838__untitled_design_3_webp",
+          "size": 11846,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1740091174289__73038__PREVIEW__Untitled-design-3.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1740091174319,
+          "updated_at": 1740091174319,
+          "id": "67b7af262ca0507f82d75800"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "RUBY ALGIN (450 GR) - RUBY DENT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "67b7af262ca0507f82d75800",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1740091005224,
+        "updated_at": 1765240832799,
+        "id": "67b7ae7d2ca0507f82d757fd",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Untitled-design-3.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1740091174194__70838__untitled_design_3_webp",
+          "size": 11846,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1740091174289__73038__PREVIEW__Untitled-design-3.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1740091174319,
+          "updated_at": 1740091174319,
+          "id": "67b7af262ca0507f82d75800"
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "alginate",
+          "name": "alginate",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131433606,
+          "updated_at": 1747526717475,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c29e94d9e8083258154",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:30:33"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67b7ae7d2ca0507f82d757fe-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:40:32",
+      "formatted_created_at": "2025-02-20 22:36:45"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Italgin chromatic alginate - BMS",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 16,
+      "description": "ITALGIN est un alginate à phases chromatiques pour empreintes de haute précision avec une élasticité élevée, sans plomb ni cadmium. Grâce à l’indication des couleurs, le travail de préparation de l’empreinte est considérablement simplifié, indépendamment des conditions (y comprises la température et la dureté de l’eau) et de l’endroit où vous travaillez.\nPoids Net Sachet: 450 gr",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67982ec0478ac8d44dfcd5aa",
+        "67982eff478ac8d44dfcd5ab"
+      ],
+      "collectionsKeys": [
+        "alginate"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67982e1c478ac8d44dfcd5a7",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 16,
+        "maxPrice": 20
+      },
+      "sideAdditionalAttributes": {
+        "mark": "bms-dental-"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738026524133,
+      "updated_at": 1765240744920,
+      "id": "67982e1c478ac8d44dfcd5a8",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "materials_italgin-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738026687315__32664__materials_italgin_1_png",
+          "size": 229825,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738026688319__31939__PREVIEW__materials_italgin-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738026688358,
+          "updated_at": 1738026688358,
+          "id": "67982ec0478ac8d44dfcd5aa"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "img12.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738026750495__40224__img12_png",
+          "size": 319371,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738026751477__99744__PREVIEW__img12.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738026751560,
+          "updated_at": 1738026751560,
+          "id": "67982eff478ac8d44dfcd5ab"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Italgin chromatic alginate - BMS",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 16,
+        "shipping": {},
+        "key": "",
+        "imageId": "67982ec0478ac8d44dfcd5aa",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738026524130,
+        "updated_at": 1765240744917,
+        "id": "67982e1c478ac8d44dfcd5a7",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "materials_italgin-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738026687315__32664__materials_italgin_1_png",
+          "size": 229825,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738026688319__31939__PREVIEW__materials_italgin-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738026688358,
+          "updated_at": 1738026688358,
+          "id": "67982ec0478ac8d44dfcd5aa"
+        },
+        "formattedPrice": "16DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "alginate",
+          "name": "alginate",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131433606,
+          "updated_at": 1747526717475,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c29e94d9e8083258154",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:30:33"
+        }
+      ],
+      "price": "16DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67982e1c478ac8d44dfcd5a8-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:04",
+      "formatted_created_at": "2025-01-28 01:08:44"
+    },
+    {
+      "version": "1.0.0",
+      "title": "BIO JEL ALGINATE TYPE2 454G - MDC DENTAL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 18,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p><span class=\"a-list-item\"><span>* Surface lisse et reproduction des détails élevés (0,050 mm)</span></span></p> <p><span class=\"a-list-item\"><span>* Bonnes propriétés physiques, fluidité et consistance.</span></span></p> <p><span class=\"a-list-item\"><span>* Très bonne résistance mécanique (9 kg/cm2), ne se déchire pas au retrait.</span></span></p> <p><span class=\"a-list-item\"><span>- Très bonne compatibilité avec le matériau de remplissage.</span></span></p> <p><strong><span class=\"a-list-item\">Contenu:</span></strong></p> <p><span class=\"a-list-item\"><span>Paquet de 454g.</span></span></p>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64553343524c69f6f1250155"
+      ],
+      "collectionsKeys": [
+        "alginate"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64553343524c69f6f1250156",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 18,
+        "maxPrice": 18
+      },
+      "sideAdditionalAttributes": {
+        "mark": "mdc-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683305283993,
+      "updated_at": 1765239137490,
+      "id": "64553343524c69f6f1250157",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "BioJel-Alginate.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305283871__24914__biojel_alginate_jpg",
+          "size": 29899,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305283940__23841__PREVIEW__BioJel-Alginate.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305283970,
+          "updated_at": 1683305283970,
+          "id": "64553343524c69f6f1250155",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "BIO JEL ALGINATE TYPE2 454G - MDC DENTAL",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 18,
+        "shipping": {},
+        "key": "",
+        "imageId": "64553343524c69f6f1250155",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683305283993,
+        "updated_at": 1765239137487,
+        "id": "64553343524c69f6f1250156",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "BioJel-Alginate.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305283871__24914__biojel_alginate_jpg",
+          "size": 29899,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305283940__23841__PREVIEW__BioJel-Alginate.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305283970,
+          "updated_at": 1683305283970,
+          "id": "64553343524c69f6f1250155",
+          "hidden": false
+        },
+        "formattedPrice": "18DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "alginate",
+          "name": "alginate",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131433606,
+          "updated_at": 1747526717475,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c29e94d9e8083258154",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:30:33"
+        }
+      ],
+      "price": "18DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64553343524c69f6f1250157-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:12:17",
+      "formatted_created_at": "2023-05-05 16:48:03"
+    },
+    {
+      "version": "1.0.0",
+      "title": "ALGINATE HYGEDENT ",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 18,
+      "description": "<p>Hygedent® Alginate de Hygedent USA est un matériau d'empreinte économique de haute qualité pour votre bureau. Il est facile à mélanger et prend des empreintes fiables et précises avec une élasticité élevée et une résistance à la déchirure améliorée. Choisissez parmi un ensemble régulier ou un ensemble rapide à changement de couleur chromatique pour obtenir l'alginate qui correspond le mieux à vos besoins.</p><p><strong>Les fonctionnalités incluent:</strong></p><p>-Stabilité dimensionnelle de 48 heures</p><p>-Durée de conservation de 3 ans</p><p>-Saveur agréable de menthe</p><p>-Élasticité élevée et résistance à la déchirure exceptionnelle</p><p>-Capable de capturer les détails fins</p><p>-Facile à mélanger</p><p>-Temps en bouche 1’30\"</p><p>-Temps de prise total: 3’00\"</p><p></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64553353524c69f6f125015b"
+      ],
+      "collectionsKeys": [
+        "alginate"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64553353524c69f6f125015c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 18,
+        "maxPrice": 20
+      },
+      "sideAdditionalAttributes": {
+        "mark": "hygedent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683305299180,
+      "updated_at": 1765239138377,
+      "id": "64553353524c69f6f125015d",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "hygedent.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305299041__17441__hygedent_jpg",
+          "size": 67528,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305299127__16829__PREVIEW__hygedent.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305299153,
+          "updated_at": 1683305299153,
+          "id": "64553353524c69f6f125015b",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ALGINATE HYGEDENT ",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 18,
+        "shipping": {},
+        "key": "",
+        "imageId": "64553353524c69f6f125015b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683305299179,
+        "updated_at": 1765239138375,
+        "id": "64553353524c69f6f125015c",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "hygedent.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305299041__17441__hygedent_jpg",
+          "size": 67528,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305299127__16829__PREVIEW__hygedent.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305299153,
+          "updated_at": 1683305299153,
+          "id": "64553353524c69f6f125015b",
+          "hidden": false
+        },
+        "formattedPrice": "18DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "alginate",
+          "name": "alginate",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131433606,
+          "updated_at": 1747526717475,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c29e94d9e8083258154",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:30:33"
+        }
+      ],
+      "price": "18DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64553353524c69f6f125015d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:12:18",
+      "formatted_created_at": "2023-05-05 16:48:19"
+    },
+    {
+      "version": "1.0.0",
+      "title": "ALGINATE HYGEMAX CLASS A",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 20,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                HYGEMAX CLASS A\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6455333e524c69f6f1250152"
+      ],
+      "collectionsKeys": [
+        "alginate"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6455333e524c69f6f1250153",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 20,
+        "maxPrice": 24
+      },
+      "sideAdditionalAttributes": {
+        "mark": "hygedent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683305278140,
+      "updated_at": 1765239137059,
+      "id": "6455333e524c69f6f1250154",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "Alginato-HYGEMAX-Hygedent-Inc-01.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305278006__15705__alginato_hygemax_hygedent_inc_01_jpg",
+          "size": 63924,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305278088__57975__PREVIEW__Alginato-HYGEMAX-Hygedent-Inc-01.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305278113,
+          "updated_at": 1683305278113,
+          "id": "6455333e524c69f6f1250152",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ALGINATE HYGEMAX CLASS A",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 20,
+        "shipping": {},
+        "key": "",
+        "imageId": "6455333e524c69f6f1250152",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683305278139,
+        "updated_at": 1765239137056,
+        "id": "6455333e524c69f6f1250153",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "Alginato-HYGEMAX-Hygedent-Inc-01.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305278006__15705__alginato_hygemax_hygedent_inc_01_jpg",
+          "size": 63924,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305278088__57975__PREVIEW__Alginato-HYGEMAX-Hygedent-Inc-01.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305278113,
+          "updated_at": 1683305278113,
+          "id": "6455333e524c69f6f1250152",
+          "hidden": false
+        },
+        "formattedPrice": "20DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "alginate",
+          "name": "alginate",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131433606,
+          "updated_at": 1747526717475,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c29e94d9e8083258154",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:30:33"
+        }
+      ],
+      "price": "20DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6455333e524c69f6f1250154-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:12:17",
+      "formatted_created_at": "2023-05-05 16:47:58"
+    },
+    {
+      "version": "1.0.0",
+      "title": "ALFINA REGULAR SET (450GR) - PREVEST DenPro",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 20,
+      "description": "-Matériau d’empreinte d’alginate\n\n-Nouvelle formule avancée sans plomb et sans poussière de particules d’alginate ultrafines avec une affinité pour l’eau en poudre considérablement améliorée.\nLes indications\nImpressions pour :\nRestaurations telles que les inlays, les couronnes, les ponts, les prothèses dentaires et les applications orthodontiques\nModèles d’étude\nS’opposer aux détentions\nAvantages du produit\nTrès bonne affinité poudre-eau\nSans poussière et sans plomb\nTrès élastique avec une excellente mémoire élastique\nPlus facile et plus rapide à mélanger sans bulles ni incohérences\nMeilleur goût sans salivation excessive, ce qui est agréable pour le patient et l’utilisateur\nPropriétés thixotropes idéales pour qu’il s’écoule facilement sous une légère pression sans causer de bâillonnement\nExcellente adhérence aux matériaux hydrocolloïdes",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67a69fb4be5b132a0b3b172d"
+      ],
+      "collectionsKeys": [
+        "alginate"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67a69edebe5b132a0b3b172a",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 20,
+        "maxPrice": 100
+      },
+      "sideAdditionalAttributes": {
+        "mark": "prevest-denpro"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738972894444,
+      "updated_at": 1765240799395,
+      "id": "67a69edebe5b132a0b3b172b",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "alfina.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738973107099__71600__alfina_jpg",
+          "size": 193446,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738973108047__59552__PREVIEW__alfina.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738973108090,
+          "updated_at": 1738973108090,
+          "id": "67a69fb4be5b132a0b3b172d"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ALFINA REGULAR SET (450GR) - PREVEST DenPro",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 20,
+        "shipping": {},
+        "key": "",
+        "imageId": "67a69fb4be5b132a0b3b172d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738972894442,
+        "updated_at": 1765240799391,
+        "id": "67a69edebe5b132a0b3b172a",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "alfina.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738973107099__71600__alfina_jpg",
+          "size": 193446,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738973108047__59552__PREVIEW__alfina.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738973108090,
+          "updated_at": 1738973108090,
+          "id": "67a69fb4be5b132a0b3b172d"
+        },
+        "formattedPrice": "20DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "alginate",
+          "name": "alginate",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131433606,
+          "updated_at": 1747526717475,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c29e94d9e8083258154",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:30:33"
+        }
+      ],
+      "price": "20DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67a69edebe5b132a0b3b172b-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:59",
+      "formatted_created_at": "2025-02-08 00:01:34"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Algingum (500 Gr) Alginate menthe - Prime Dental",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 22,
+      "description": "<p>Matériau d'empreinte à base d'alginate.<br>Sans poussière.<br>Empreinte précise.<br>Économique.<br>Couleur vert pistache au parfum de menthe.</p><table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p>Powder</p></th><th colspan=\"1\" rowspan=\"1\"><p>Water</p></th></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>2 scoops</p></td><td colspan=\"1\" rowspan=\"1\"><p>1 measure</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>18 gm</p></td><td colspan=\"1\" rowspan=\"1\"><p>36 ml</p></td></tr></tbody></table><table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p>Stage</p></th><th colspan=\"1\" rowspan=\"1\"><p>Total Timing*</p></th></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Start of mix</p></td><td colspan=\"1\" rowspan=\"1\"><p>0 sec</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>End of the mix</p></td><td colspan=\"1\" rowspan=\"1\"><p>40 secs</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Load of tray</p></td><td colspan=\"1\" rowspan=\"1\"><p>60 secs</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Tray in mouth</p></td><td colspan=\"1\" rowspan=\"1\"><p>60 secs</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Final set</p></td><td colspan=\"1\" rowspan=\"1\"><p>2 mins-Total</p></td></tr></tbody></table><p></p><p>* Tous les temps sont enregistrés dès le début du mélange.<br>L'eau et la température ambiante doivent être à 25 °C.<br>La chaleur favoriserait la prise, tandis que le froid la retarderait.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67f06fdfb5c19e04ee4d36eb"
+      ],
+      "collectionsKeys": [
+        "alginate"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67f06f17b5c19e04ee4d36e8",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 22,
+        "maxPrice": 22
+      },
+      "sideAdditionalAttributes": {
+        "mark": "prime-dental-products-pvt-ltd"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743810327972,
+      "updated_at": 1765240997253,
+      "id": "67f06f17b5c19e04ee4d36e9",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "product (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743810525768__38038__product__1__jpg",
+          "size": 77163,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743810526955__90613__PREVIEW__product (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743810527310,
+          "updated_at": 1743810527310,
+          "id": "67f06fdfb5c19e04ee4d36eb"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Algingum (500 Gr) Alginate menthe - Prime Dental",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 22,
+        "shipping": {},
+        "key": "",
+        "imageId": "67f06fdfb5c19e04ee4d36eb",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743810327915,
+        "updated_at": 1765240997250,
+        "id": "67f06f17b5c19e04ee4d36e8",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "product (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743810525768__38038__product__1__jpg",
+          "size": 77163,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743810526955__90613__PREVIEW__product (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743810527310,
+          "updated_at": 1743810527310,
+          "id": "67f06fdfb5c19e04ee4d36eb"
+        },
+        "formattedPrice": "22DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "alginate",
+          "name": "alginate",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131433606,
+          "updated_at": 1747526717475,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c29e94d9e8083258154",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:30:33"
+        }
+      ],
+      "price": "22DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67f06f17b5c19e04ee4d36e9-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:17",
+      "formatted_created_at": "2025-04-04 23:45:27"
+    },
+    {
+      "version": "1.0.0",
+      "title": "ALGINATE CLASS A ALGINMAJOR - MAJOR",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 22.98,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p><span class=\"VIiyi\" lang=\"fr\"><span class=\"JLqJ4b ChMk0b\" data-language-for-alternatives=\"fr\" data-language-to-translate-into=\"en\" data-phrase-index=\"0\">Alginate de haute précision pour les empreintes dentaires.</span><span class=\"JLqJ4b\" data-language-for-alternatives=\"fr\" data-language-to-translate-into=\"en\" data-phrase-index=\"1\"> </span><span class=\"JLqJ4b ChMk0b\" data-language-for-alternatives=\"fr\" data-language-to-translate-into=\"en\" data-phrase-index=\"2\">Grâce à la technologie MAP (emballage sous atmosphère modifiée), la durée de conservation du produit est de 6 ans.</span><span class=\"JLqJ4b\" data-language-for-alternatives=\"fr\" data-language-to-translate-into=\"en\" data-phrase-index=\"3\"> </span><span class=\"JLqJ4b ChMk0b\" data-language-for-alternatives=\"fr\" data-language-to-translate-into=\"en\" data-phrase-index=\"4\">L'excellente stabilité dimensionnelle permet la coulée des empreintes après 5 jours (si correctement stockées dans des conteneurs scellés).</span></span></p> <p><span class=\"VIiyi\" lang=\"fr\"><span class=\"JLqJ4b ChMk0b\" data-language-for-alternatives=\"fr\" data-language-to-translate-into=\"en\" data-phrase-index=\"4\"><strong>CARACTÉRISTIQUES:</strong><br><br>     Arôme: Orange.<br>     Couleur orange.<br>     Élasticité et résistance à la déchirure supérieures.<br>     Formule hypoallergénique stabilisée.<br>     Débit élevé et mélange facile.<br>     Excellente biocompatibilité.<br>     Poudre sans poussière pour un travail sûr et une facilité de nettoyage.<br>     Excellente compatibilité avec le gypse.<br>     Très haute résistance à la compression et récupération après déformation.<br><br><strong>Manipulation:</strong><br><br>Temps de mélange: 35 \"<br><br>Temps de travail: 1 '20 \"<br><br>Temps de prise minimum en bouche: 40 \"<br>Temps de prise initiale: 1 '20 \"<br>Temps de prise total: 2'00 \"</span></span></p>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6455335f524c69f6f1250161"
+      ],
+      "collectionsKeys": [
+        "alginate"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6455335f524c69f6f1250162",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 22.98,
+        "maxPrice": 24
+      },
+      "sideAdditionalAttributes": {
+        "mark": "major"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683305311154,
+      "updated_at": 1765239139274,
+      "id": "6455335f524c69f6f1250163",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "algimajor.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305310941__7577__algimajor_jpg",
+          "size": 28180,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305311010__18456__PREVIEW__algimajor.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305311128,
+          "updated_at": 1683305311128,
+          "id": "6455335f524c69f6f1250161",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ALGINATE CLASS A ALGINMAJOR - MAJOR",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 22.98,
+        "shipping": {},
+        "key": "",
+        "imageId": "6455335f524c69f6f1250161",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683305311153,
+        "updated_at": 1765239139270,
+        "id": "6455335f524c69f6f1250162",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "algimajor.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305310941__7577__algimajor_jpg",
+          "size": 28180,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305311010__18456__PREVIEW__algimajor.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305311128,
+          "updated_at": 1683305311128,
+          "id": "6455335f524c69f6f1250161",
+          "hidden": false
+        },
+        "formattedPrice": "23DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "alginate",
+          "name": "alginate",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131433606,
+          "updated_at": 1747526717475,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c29e94d9e8083258154",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:30:33"
+        }
+      ],
+      "price": "23DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6455335f524c69f6f1250163-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:12:19",
+      "formatted_created_at": "2023-05-05 16:48:31"
+    },
+    {
+      "version": "1.0.0",
+      "title": "ALGINATE SILICONNE AVEC CHLOREXIDINE MAX PRINT CYAN -MDC",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 25,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p><strong>Caractéristiques:</strong></p> <p><span>* Poudre extra fine</span><br><span>* Parfum cerise</span><br><span>* Stabilité dimensionnelle</span><br><span>* Sans poussière</span><br><span>* Emballé dans un sac métallique trilaminé pour assurer la stabilité du matériau</span></p> <p><span><strong><span class=\"goog-text-highlight\">Applications:</span></strong><br><span class=\"goog-text-highlight\">* Empreintes pour prothèse amovible, squelette complet et prosthodontie</span><br><span class=\"goog-text-highlight\">* Empreintes des tissus mous de la cavité buccale et des zones environnantes</span></span></p> <p><strong>Avantages:</strong><br><span>* Contient de la chlorhexidine, un antiseptique qui élimine la contamination croisée</span><br><span>* Thixotrope, ne coule pas et a plus de consistance</span><br><span>* Texture lisse</span><br><span>* Reproduction élevée des détails</span><br><span>* Excellente résistance, flexibilité et élasticité, ne se déchire pas lorsqu'il est retiré</span><br><span>* Reproduction des détails 0,025 mm</span></p> <p><strong>Contenu:</strong></p> <p><span>Paquet de 454g</span></p>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6455331e524c69f6f1250141"
+      ],
+      "collectionsKeys": [
+        "alginate"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6455331e524c69f6f1250142",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 25,
+        "maxPrice": 25
+      },
+      "sideAdditionalAttributes": {
+        "mark": "mdc-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683305246322,
+      "updated_at": 1765239134821,
+      "id": "6455331e524c69f6f1250143",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "cyan.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305246207__36543__cyan_jpg",
+          "size": 41951,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305246275__1344__PREVIEW__cyan.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305246299,
+          "updated_at": 1683305246299,
+          "id": "6455331e524c69f6f1250141",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ALGINATE SILICONNE AVEC CHLOREXIDINE MAX PRINT CYAN -MDC",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 25,
+        "shipping": {},
+        "key": "",
+        "imageId": "6455331e524c69f6f1250141",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683305246322,
+        "updated_at": 1765239134818,
+        "id": "6455331e524c69f6f1250142",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "cyan.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305246207__36543__cyan_jpg",
+          "size": 41951,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305246275__1344__PREVIEW__cyan.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305246299,
+          "updated_at": 1683305246299,
+          "id": "6455331e524c69f6f1250141",
+          "hidden": false
+        },
+        "formattedPrice": "25DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "alginate",
+          "name": "alginate",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131433606,
+          "updated_at": 1747526717475,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c29e94d9e8083258154",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:30:33"
+        }
+      ],
+      "price": "25DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6455331e524c69f6f1250143-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:12:14",
+      "formatted_created_at": "2023-05-05 16:47:26"
+    },
+    {
+      "version": "1.0.0",
+      "title": "IQ green (Alginate classe A prise rapide) - LASCOD",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 25,
+      "description": "<p><strong>IQ green</strong></p><p><strong>Alginate classe A prise rapide</strong></p><ul><li><p>Thixotrpique</p></li><li><p>Temps de prise en bouche: 60 secondes</p></li><li><p>Haute définition des détails: 50 microns</p></li></ul><p><span style=\"color: rgb(17, 17, 17)\">Alginate à prise rapide pour les empreintes élastiques ,peut être utilisé pour la préparation les modèles d'étude,des prothèses amovibles, fixes et mobile</span><br><span style=\"color: rgb(17, 17, 17)\">- IQ ne nécessite aucun traitement spécifique avant utilisation</span><br><span style=\"color: rgb(17, 17, 17)\">- Le temps de prise est court ce qui réduit l'inconfort du patient</span><br><span style=\"color: rgb(17, 17, 17)\">- Une haute élasticité et résistance à la déchirure confèrent une impression avec une définition parfaite des détails et la préparation de modèles précis qui améliorent la valeur de la prothèse</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e59ffd578468c75f6ba365"
+      ],
+      "collectionsKeys": [
+        "alginate"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e59f8c578468c75f6ba362",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 25,
+        "maxPrice": 25
+      },
+      "sideAdditionalAttributes": {
+        "mark": "lascod"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743101836069,
+      "updated_at": 1765240945585,
+      "id": "67e59f8c578468c75f6ba363",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "IQ-green.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743101949303__36995__iq_green_jpg",
+          "size": 56835,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743101949503__44362__PREVIEW__IQ-green.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743101949639,
+          "updated_at": 1743101949639,
+          "id": "67e59ffd578468c75f6ba365"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "IQ green (Alginate classe A prise rapide) - LASCOD",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 25,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e59ffd578468c75f6ba365",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743101836065,
+        "updated_at": 1765240945582,
+        "id": "67e59f8c578468c75f6ba362",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "IQ-green.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743101949303__36995__iq_green_jpg",
+          "size": 56835,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743101949503__44362__PREVIEW__IQ-green.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743101949639,
+          "updated_at": 1743101949639,
+          "id": "67e59ffd578468c75f6ba365"
+        },
+        "formattedPrice": "25DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "alginate",
+          "name": "alginate",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131433606,
+          "updated_at": 1747526717475,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c29e94d9e8083258154",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:30:33"
+        }
+      ],
+      "price": "25DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e59f8c578468c75f6ba363-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:25",
+      "formatted_created_at": "2025-03-27 18:57:16"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Algikrom - DENTAL LINE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 25,
+      "description": "<p>Algikrom est un alginate cromatique; réglage régulier. ALGINATE CHROMATIC ALGIKROM A PRISE NORMAL</p><p><strong>Propriétés physiques:</strong></p><ul><li><p>Matériau d'empreinte en alginate chromatique sans poussière.</p></li><li><p>Type I - réglage normal.</p></li><li><p>Arôme cerise</p></li><li><p>Mélange facile</p></li><li><p>Grande élasticité</p></li><li><p>Bonne dureté finale</p></li><li><p>Consistance homogène</p></li><li><p>Sans plomb ni cadmium</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68f6c95d7e15de2ea78c2fa4"
+      ],
+      "collectionsKeys": [
+        "alginate"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68f6c8437e15de2ea78c2fa1",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 25,
+        "maxPrice": 25
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dental-line-"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1761003587201,
+      "updated_at": 1765241294200,
+      "id": "68f6c8437e15de2ea78c2fa2",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "algikrom.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1761003869727__95450__algikrom_jpg",
+          "size": 28196,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1761003869819__44776__PREVIEW__algikrom.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1761003869855,
+          "updated_at": 1761003869855,
+          "id": "68f6c95d7e15de2ea78c2fa4"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Algikrom - DENTAL LINE",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 25,
+        "shipping": {},
+        "key": "",
+        "imageId": "68f6c95d7e15de2ea78c2fa4",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1761003587199,
+        "updated_at": 1765241294197,
+        "id": "68f6c8437e15de2ea78c2fa1",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "algikrom.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1761003869727__95450__algikrom_jpg",
+          "size": 28196,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1761003869819__44776__PREVIEW__algikrom.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1761003869855,
+          "updated_at": 1761003869855,
+          "id": "68f6c95d7e15de2ea78c2fa4"
+        },
+        "formattedPrice": "25DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "alginate",
+          "name": "alginate",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131433606,
+          "updated_at": 1747526717475,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c29e94d9e8083258154",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:30:33"
+        }
+      ],
+      "price": "25DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68f6c8437e15de2ea78c2fa2-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:48:14",
+      "formatted_created_at": "2025-10-20 23:39:47"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Alginate ALGINMAX CHROMATIQUE 453G",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 26,
+      "description": "<p>Alginate chromatique pour empreintes de précision.</p><p>Avec changement de teintes durant les phases de travail.</p><p>Grâce à l’excellente stabilité dimensionnelle, le modèle peut-être coulé même après 5 jours (si il est conservé proprement dans un récipient fermé hermétiquement).</p><p>ALGINMAX dépasse les standards demandés par les normes ISO 1563.</p><p>CARACTERISTIQUES :</p><p>●&nbsp;&nbsp;&nbsp;&nbsp; Indication chromatique des phases de travail pour un emploi facile et précis, sans égard à la température et à la dureté de l'eau.</p><p>●&nbsp;&nbsp;&nbsp;&nbsp; Formule hypoallergénique stabilisée.</p><p>●&nbsp;&nbsp;&nbsp;&nbsp; Prise immédiate pour un travail rapide et confortable du patient.</p><p>●&nbsp;&nbsp;&nbsp;&nbsp; Exempt de cadmium et de plomb.</p><p>●&nbsp;&nbsp;&nbsp;&nbsp; Excellente biocompatibilité.</p><p>●&nbsp;&nbsp;&nbsp;&nbsp; Exempt de poussière pour un emploi hygiénique et sûr.</p><p>●&nbsp;&nbsp;&nbsp;&nbsp; Temps d'imbibition rapide afin d'obtenir un mélange consistant et plastique, facile à spatuler.</p><p>●&nbsp;&nbsp;&nbsp;&nbsp; Très bonne compatibilité avec les plâtres.</p><p>●&nbsp;&nbsp;&nbsp;&nbsp; Haute résistance à la compression et au déchirement, qui dépassent les standards ISO.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6556c379e9f0004075aff2a3"
+      ],
+      "collectionsKeys": [
+        "alginate"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6556c32ee9f0004075aff2a1",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 26,
+        "maxPrice": 26
+      },
+      "sideAdditionalAttributes": {
+        "mark": "major"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700184878491,
+      "updated_at": 1765239519352,
+      "id": "6556c32ee9f0004075aff2a2",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "alg-400-600x600.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700184952415__69409__alg_400_600x600_png",
+          "size": 340227,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700184953327__97361__PREVIEW__alg-400-600x600.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700184953355,
+          "updated_at": 1700184953355,
+          "id": "6556c379e9f0004075aff2a3",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Alginate ALGINMAX CHROMATIQUE 453G",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 26,
+        "shipping": {},
+        "key": "",
+        "imageId": "6556c379e9f0004075aff2a3",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700184878490,
+        "updated_at": 1765239519348,
+        "id": "6556c32ee9f0004075aff2a1",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "alg-400-600x600.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700184952415__69409__alg_400_600x600_png",
+          "size": 340227,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700184953327__97361__PREVIEW__alg-400-600x600.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700184953355,
+          "updated_at": 1700184953355,
+          "id": "6556c379e9f0004075aff2a3",
+          "hidden": false
+        },
+        "formattedPrice": "26DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "alginate",
+          "name": "alginate",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131433606,
+          "updated_at": 1747526717475,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c29e94d9e8083258154",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:30:33"
+        }
+      ],
+      "price": "26DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6556c32ee9f0004075aff2a2-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:39",
+      "formatted_created_at": "2023-11-17 01:34:38"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Millenium HQ 450 gr (Alginate haute précision Classe A) - LASCOD",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 30,
+      "description": "<p><strong>Millenium : Alginate haute précision Classe A</strong></p><p><strong>Spécification</strong></p><ul><li style=\"color: rgb(13, 44, 108)\"><p>Format: 450 g&nbsp;</p></li><li style=\"color: rgb(13, 44, 108)\"><p>Temps de travail (23 °C - inclus le temps de mélange): 1 min 45 s</p></li><li style=\"color: rgb(13, 44, 108)\"><p>Temps minimum en bouche (37 °C): 30 s</p></li><li style=\"color: rgb(13, 44, 108)\"><p>Reproduction des détails (µm): 15</p></li><li style=\"color: rgb(13, 44, 108)\"><p>Retour après déformation (%): 96,2</p></li><li style=\"color: rgb(13, 44, 108)\"><p>Stabilité dimensionnelle: 168 h</p></li><li style=\"color: rgb(13, 44, 108)\"><p>Saveur: fraise</p></li><li style=\"color: rgb(13, 44, 108)\"><p>Couleur: rose</p></li><li><p>Thixotrophique</p></li></ul><p><span style=\"color: rgb(17, 17, 17)\">Alginate à prise rapide pour les empreintes élastiques classé comme un produit hydrocolloïde irréversible, mais il présente des caractéristiques similaires à celles des produits appartenant aux catégories supérieures.</span><br><span style=\"color: rgb(17, 17, 17)\">- Peut être utilisé pour la préparation de pour la préparation les modèles d'étude,des prothèses amovibles, fixes et mobile, les prothèses temporaires, les Empreintes de position</span><br><span style=\"color: rgb(17, 17, 17)\">- Temps de prise en bouche extra-rapide</span><br><span style=\"color: rgb(17, 17, 17)\">- Haute précision : 15 microns</span><br><span style=\"color: rgb(17, 17, 17)\">- Longue stabilité dimensionnelle (168 heures)</span><br><span style=\"color: rgb(17, 17, 17)\">- Facile à mélanger</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e889840722a2efdbb6e33a"
+      ],
+      "collectionsKeys": [
+        "alginate"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e886c5a43f189b49dd4832",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 30,
+        "maxPrice": 30
+      },
+      "sideAdditionalAttributes": {
+        "mark": "lascod"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743292101534,
+      "updated_at": 1765240956052,
+      "id": "67e886c5a43f189b49dd4833",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "LASMIL_D_W.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743292803919__1008__lasmil_d_w_jpg",
+          "size": 235259,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743292804457__72208__PREVIEW__LASMIL_D_W.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743292804564,
+          "updated_at": 1743292804564,
+          "id": "67e889840722a2efdbb6e33a"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Millenium HQ 450 gr (Alginate haute précision Classe A) - LASCOD",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 30,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e889840722a2efdbb6e33a",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743292101237,
+        "updated_at": 1765240956050,
+        "id": "67e886c5a43f189b49dd4832",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "LASMIL_D_W.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743292803919__1008__lasmil_d_w_jpg",
+          "size": 235259,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743292804457__72208__PREVIEW__LASMIL_D_W.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743292804564,
+          "updated_at": 1743292804564,
+          "id": "67e889840722a2efdbb6e33a"
+        },
+        "formattedPrice": "30DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "alginate",
+          "name": "alginate",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131433606,
+          "updated_at": 1747526717475,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c29e94d9e8083258154",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:30:33"
+        }
+      ],
+      "price": "30DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e886c5a43f189b49dd4833-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:36",
+      "formatted_created_at": "2025-03-29 23:48:21"
+    },
+    {
+      "version": "1.0.0",
+      "title": "ALGINATE REGULAR CLIPALGIN (453 gr) - VANNINI",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 30.8,
+      "description": "<p><strong>Description:</strong></p><p>CLIPalgin est un alginate pour des empreintes dentaires extrêmement précises et élastiques et pour des empreintes compactes et très détaillées. CLIP est un alginatum élastique exempt de poussière pour : prothèses, appareils orthodontiques, modèles d'étude et empreintes dentaires de routine en général. Pas de matériaux toxiques et une extraction facile sans déformation.</p><p><strong>Caractéristiques de l’Alginate Bleu smart:</strong></p><p>* Mélange : 30”</p><p>* Temps de travail : 1’10”</p><p>* Réglage de l'heure. 2’10”</p><p>* La permanence est la cavité buccale : 1’</p><p>* Elastic Recovery : 99%</p><p>* Déformation à la compression (ISO 1563) : 1,6 MPa</p><p>* Durcissement final (ISO 1563) : 11,5%</p><p>* Couleur : Vert</p><p>* Arôme : Menthe</p><p>* Consistance extra-fine</p><p>* Contenu : 1 sachet de 453 gr</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65d52ea90e96d2f28c5dc425"
+      ],
+      "collectionsKeys": [
+        "alginate"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65d52e930e96d2f28c5dc423",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 30.8,
+        "maxPrice": 30.8
+      },
+      "sideAdditionalAttributes": {
+        "mark": "vannini"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708469907353,
+      "updated_at": 1765239967352,
+      "id": "65d52e930e96d2f28c5dc424",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-935263fa-11b3-4675-a1cb-dee930bf8a78.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708469929118__15948__pimage_935263fa_11b3_4675_a1cb_dee930bf8a78_jpeg",
+          "size": 79779,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708469929534__46554__PREVIEW__pImage-935263fa-11b3-4675-a1cb-dee930bf8a78.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708469929577,
+          "updated_at": 1708469929577,
+          "id": "65d52ea90e96d2f28c5dc425",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ALGINATE REGULAR CLIPALGIN (453 gr) - VANNINI",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 30.8,
+        "shipping": {},
+        "key": "",
+        "imageId": "65d52ea90e96d2f28c5dc425",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708469907351,
+        "updated_at": 1765239967348,
+        "id": "65d52e930e96d2f28c5dc423",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-935263fa-11b3-4675-a1cb-dee930bf8a78.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708469929118__15948__pimage_935263fa_11b3_4675_a1cb_dee930bf8a78_jpeg",
+          "size": 79779,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708469929534__46554__PREVIEW__pImage-935263fa-11b3-4675-a1cb-dee930bf8a78.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708469929577,
+          "updated_at": 1708469929577,
+          "id": "65d52ea90e96d2f28c5dc425",
+          "hidden": false
+        },
+        "formattedPrice": "31DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "alginate",
+          "name": "alginate",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131433606,
+          "updated_at": 1747526717475,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c29e94d9e8083258154",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:30:33"
+        }
+      ],
+      "price": "31DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65d52e930e96d2f28c5dc424-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:26:07",
+      "formatted_created_at": "2024-02-20 22:58:27"
+    },
+    {
+      "version": "1.0.0",
+      "title": "CAVEX CA37: ALGINATE REGULAR POUR EMPREINTE (500 G)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 33,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p> L'alginate CA37 Superior Pink de Cavex est un alginate de haute précision de type 1, classe B, sans plomb, adapté à une utilisation générale en médecine dentaire. </p> <p>Cet alginate offre de grands détails d'impression car il reproduit des détails jusqu'à 50 microns.</p> <p> CA37 Normal est compatible avec tous les types de surfaces en plâtre.</p> <p> L'alginate supérieur CA 37 est un alginate sans poussière, sans cadmium et sans plomb qui absorbe rapidement l'eau.</p> <p>  Caractéristiques de l'Alginate CA37 Normal Set :</p> <p> CA37 Alginate ordinaire de type I, classe B (usage général).</p> <p> Réglage normal (1 minute et demie).</p> <p> Couleur rose et arôme de menthe.</p> <p> Absorbe rapidement l'eau.</p> <p> Reproduction de détails d'au moins 50 µm.</p> <p> Solide, élastique et homogène.</p> <p> Compatible avec tous les types de plâtre, surface lisse du plâtre</p> <p> Fabriqué selon les normes ISO 1563, ADA 18 et BS 4269.</p> <p> Contenu : 1 paquet de 500 grammes.\n            </p></div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645538d3524c69f6f1250404"
+      ],
+      "collectionsKeys": [
+        "alginate"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645538d3524c69f6f1250405",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 6,
+        "scrapeWebsitesCount": 6,
+        "minPrice": 33,
+        "maxPrice": 35
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cavex"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683306707315,
+      "updated_at": 1765239346122,
+      "id": "645538d3524c69f6f1250406",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "CAVEXCA37.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306707061__21459__cavexca37_jpg",
+          "size": 64885,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306707256__84822__PREVIEW__CAVEXCA37.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306707290,
+          "updated_at": 1683306707290,
+          "id": "645538d3524c69f6f1250404",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CAVEX CA37: ALGINATE REGULAR POUR EMPREINTE (500 G)",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 33,
+        "shipping": {},
+        "key": "",
+        "imageId": "645538d3524c69f6f1250404",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683306707314,
+        "updated_at": 1765239346119,
+        "id": "645538d3524c69f6f1250405",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "CAVEXCA37.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306707061__21459__cavexca37_jpg",
+          "size": 64885,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306707256__84822__PREVIEW__CAVEXCA37.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306707290,
+          "updated_at": 1683306707290,
+          "id": "645538d3524c69f6f1250404",
+          "hidden": false
+        },
+        "formattedPrice": "33DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "alginate",
+          "name": "alginate",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131433606,
+          "updated_at": 1747526717475,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c29e94d9e8083258154",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:30:33"
+        }
+      ],
+      "price": "33DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645538d3524c69f6f1250406-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:15:46",
+      "formatted_created_at": "2023-05-05 17:11:47"
+    },
+    {
+      "version": "1.0.0",
+      "title": "CAVEX CREAM ALGINATE CLASS A",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 45.5,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p>* Composition douce et crémeuse pour un mélange facile.</p> <p>* Reproduction des détails jusqu'à 5 μm</p> <p>* Peut être scannée</p> <p>* Couleur violette</p> <p>* Goût frais de chewing-gum</p> <p><strong>Conditionnement : </strong></p> <p>Sachet de 500 grammes.</p>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64553738524c69f6f1250346"
+      ],
+      "collectionsKeys": [
+        "alginate"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64553738524c69f6f1250347",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 4,
+        "scrapeWebsitesCount": 4,
+        "minPrice": 45.5,
+        "maxPrice": 46.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cavex"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683306296549,
+      "updated_at": 1765239204967,
+      "id": "64553738524c69f6f1250348",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "cavexcream.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306296447__5761__cavexcream_jpg",
+          "size": 60794,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306296501__98597__PREVIEW__cavexcream.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306296521,
+          "updated_at": 1683306296521,
+          "id": "64553738524c69f6f1250346",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CAVEX CREAM ALGINATE CLASS A",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 45.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "64553738524c69f6f1250346",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683306296548,
+        "updated_at": 1765239204963,
+        "id": "64553738524c69f6f1250347",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "cavexcream.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306296447__5761__cavexcream_jpg",
+          "size": 60794,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306296501__98597__PREVIEW__cavexcream.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306296521,
+          "updated_at": 1683306296521,
+          "id": "64553738524c69f6f1250346",
+          "hidden": false
+        },
+        "formattedPrice": "46DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "alginate",
+          "name": "alginate",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131433606,
+          "updated_at": 1747526717475,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c29e94d9e8083258154",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:17",
+          "formatted_created_at": "2023-05-03 16:30:33"
+        }
+      ],
+      "price": "46DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64553738524c69f6f1250348-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:13:24",
+      "formatted_created_at": "2023-05-05 17:04:56"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:34:22.053056"
+}

@@ -1,0 +1,201 @@
+{
+  "collection": {
+    "key": "thermomtre",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "thermomtre",
+      "name": "thermomètre",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 8,
+      "parentId": "64528b8911171505cf200604",
+      "created_at": 1684450533536,
+      "updated_at": 1747527117787,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "6466ace53ee7f0d9deb11c5e",
+      "parent": {
+        "name": "Médical et Paramédical",
+        "key": "medical-et-paramedical"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:57",
+      "formatted_created_at": "2023-05-18 22:55:33"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=thermomtre&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "INFRARED THERMOMETER WT-2",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 99,
+      "description": "<p><strong>DESIGN ERGONOMIQUE:</strong></p><ul><li><p>Conception confortable, réduisant la fatigue des mains.</p></li></ul><p><strong>AFFICHEUR DE BATTERIE SEGMENTÉ: </strong></p><ul><li><p>L'écran affiche automatiquement un avertissement lorsque la batterie est faible.</p></li></ul><p><strong>STRUCTURE ET COMPOSITION DU PRODUIT: </strong></p><ul><li><p>Il est principalement composé de capteurs infrarouges, de circuits imprimés, de composants d'affichage et de boîtier.</p></li></ul><p><strong>GRAND ÉCRAN HD:&nbsp;</strong></p><ul><li><p>Les écrans haute résolution offrent une clarté améliorée.</p></li><li><p>Plus les lunettes sont grandes (ou le rapport hauteur / largeur), plus vous pourrez voir de pixels.</p></li></ul><p><strong>PRÉCIS:</strong></p><ul><li><p>Fournit une lecture précise et précise clinique rapide avec un temps de mesure inférieur à 1 seconde.</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "661c60609617bed94af309b7"
+      ],
+      "collectionsKeys": [
+        "thermomtre"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "661c5ff49617bed94af309b5",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 99,
+        "maxPrice": 99
+      },
+      "sideAdditionalAttributes": {
+        "mark": "woodpecker"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713135604325,
+      "updated_at": 1765240037026,
+      "id": "661c5ff49617bed94af309b6",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "infrared-wt-2.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713135712382__59004__infrared_wt_2_jpg",
+          "size": 51964,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713135712790__47404__PREVIEW__infrared-wt-2.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713135712823,
+          "updated_at": 1713135712823,
+          "id": "661c60609617bed94af309b7",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "INFRARED THERMOMETER WT-2",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 99,
+        "shipping": {},
+        "key": "",
+        "imageId": "661c60609617bed94af309b7",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713135604323,
+        "updated_at": 1765240037024,
+        "id": "661c5ff49617bed94af309b5",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "infrared-wt-2.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713135712382__59004__infrared_wt_2_jpg",
+          "size": 51964,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713135712790__47404__PREVIEW__infrared-wt-2.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713135712823,
+          "updated_at": 1713135712823,
+          "id": "661c60609617bed94af309b7",
+          "hidden": false
+        },
+        "formattedPrice": "99DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "thermomtre",
+          "name": "thermomètre",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 8,
+          "parentId": "64528b8911171505cf200604",
+          "created_at": 1684450533536,
+          "updated_at": 1747527117787,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "6466ace53ee7f0d9deb11c5e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "medical-et-paramedical",
+            "name": "Médical et Paramédical",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": null,
+            "created_at": 1683131273949,
+            "updated_at": 1747527116022,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8911171505cf200604",
+            "parent": null,
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:56",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:57",
+          "formatted_created_at": "2023-05-18 22:55:33"
+        }
+      ],
+      "price": "99DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/661c5ff49617bed94af309b6-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:27:17",
+      "formatted_created_at": "2024-04-14 23:00:04"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:43:59.846670"
+}

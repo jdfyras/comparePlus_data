@@ -1,0 +1,520 @@
+{
+  "collection": {
+    "key": "sealant",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "sealant",
+      "name": "sealant",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 2,
+      "parentId": "64528b9a11171505cf20062f",
+      "created_at": 1683131429623,
+      "updated_at": 1747526715972,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c25e94d9e808325814a",
+      "parent": {
+        "name": "Pédodontie prévention",
+        "key": "pedodontie-prevention"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:15",
+      "formatted_created_at": "2023-05-03 16:30:29"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=sealant&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "CVI CHARGE COMPOSITE FUSION I-SEAL (2*3G) - PREVEST DENPRO",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 50,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p class=\"s-head\">– Fusion I-Seal est un ciment ionomère de verre léger pour le revêtement, l’étanchéité des fissures étendues et les petites lésions.<br>– 2X3g seringue + 10x embouts applicateurs.</p>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645537f2524c69f6f12503a0"
+      ],
+      "collectionsKeys": [
+        "sealant"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645537f2524c69f6f12503a1",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 50,
+        "maxPrice": 50
+      },
+      "sideAdditionalAttributes": {
+        "mark": "prevest-denpro"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683306482450,
+      "updated_at": 1765239331317,
+      "id": "645537f2524c69f6f12503a2",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "FUSIION I SEAL.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306482336__61344__fusiion_i_seal_jpg",
+          "size": 39572,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306482403__2908__PREVIEW__FUSIION I SEAL.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306482423,
+          "updated_at": 1683306482423,
+          "id": "645537f2524c69f6f12503a0",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CVI CHARGE COMPOSITE FUSION I-SEAL (2*3G) - PREVEST DENPRO",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 50,
+        "shipping": {},
+        "key": "",
+        "imageId": "645537f2524c69f6f12503a0",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683306482450,
+        "updated_at": 1765239331314,
+        "id": "645537f2524c69f6f12503a1",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "FUSIION I SEAL.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306482336__61344__fusiion_i_seal_jpg",
+          "size": 39572,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306482403__2908__PREVIEW__FUSIION I SEAL.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306482423,
+          "updated_at": 1683306482423,
+          "id": "645537f2524c69f6f12503a0",
+          "hidden": false
+        },
+        "formattedPrice": "50DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "sealant",
+          "name": "sealant",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528b9a11171505cf20062f",
+          "created_at": 1683131429623,
+          "updated_at": 1747526715972,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c25e94d9e808325814a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pedodontie-prevention",
+            "name": "Pédodontie prévention",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290151,
+            "updated_at": 1747526715765,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf20062f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:15",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:15",
+          "formatted_created_at": "2023-05-03 16:30:29"
+        }
+      ],
+      "price": "50DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645537f2524c69f6f12503a2-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:15:31",
+      "formatted_created_at": "2023-05-05 17:08:02"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Seal it (2 Seringue x 1.2ml) - Spident",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 60,
+      "description": "<p>Seal It est un matériau dentaire photopolymérisé conçu pour sceller les puits et les fissures des dents. Il possède d'excellentes caractéristiques d'adhérence, de faible retrait de polymérisation et de résistance à l'abrasion. </p><p><strong>Contenu: </strong>2 Seringue x 1.2ml avec embouts jetables.</p><p><strong>Indications d'utilisation:</strong></p><ul><li><p>Prévention des caries par scellement des fissures.</p></li></ul><p style=\"text-align: left\"><strong>Caractéristiques du matériau:</strong></p><ul><li><p>Fluidité optimale,</p></li><li><p>Faible rétraction du polymère,</p></li><li><p>Excellent ajustement des bords,</p></li><li><p>Libération prolongée de fluorure,</p></li><li><p>Couleur: blanc,</p></li><li><p>Haut degré d'adhésion à l'émail (plus de 15 MPa).</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68d1ebdc6f9542fe223ad2a2"
+      ],
+      "collectionsKeys": [
+        "sealant"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68d1eb5d6f9542fe223ad297",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 60,
+        "maxPrice": 60
+      },
+      "sideAdditionalAttributes": {
+        "mark": "spident"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1758587741836,
+      "updated_at": 1765241246985,
+      "id": "68d1eb5d6f9542fe223ad298",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "c93ae2_2eb49b500c7f4ab59b263c9afe497a88~mv2.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1758587868357__1420__c93ae2_2eb49b500c7f4ab59b263c9afe497a88_mv2_webp",
+          "size": 19080,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1758587868496__25513__PREVIEW__c93ae2_2eb49b500c7f4ab59b263c9afe497a88~mv2.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1758587868518,
+          "updated_at": 1758587868518,
+          "id": "68d1ebdc6f9542fe223ad2a2"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Seal it (2 Seringue x 1.2ml) - Spident",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 60,
+        "shipping": {},
+        "key": "",
+        "imageId": "68d1ebdc6f9542fe223ad2a2",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1758587741834,
+        "updated_at": 1765241246979,
+        "id": "68d1eb5d6f9542fe223ad297",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "c93ae2_2eb49b500c7f4ab59b263c9afe497a88~mv2.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1758587868357__1420__c93ae2_2eb49b500c7f4ab59b263c9afe497a88_mv2_webp",
+          "size": 19080,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1758587868496__25513__PREVIEW__c93ae2_2eb49b500c7f4ab59b263c9afe497a88~mv2.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1758587868518,
+          "updated_at": 1758587868518,
+          "id": "68d1ebdc6f9542fe223ad2a2"
+        },
+        "formattedPrice": "60DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "sealant",
+          "name": "sealant",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528b9a11171505cf20062f",
+          "created_at": 1683131429623,
+          "updated_at": 1747526715972,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c25e94d9e808325814a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "pedodontie-prevention",
+            "name": "Pédodontie prévention",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290151,
+            "updated_at": 1747526715765,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf20062f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:15",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:15",
+          "formatted_created_at": "2023-05-03 16:30:29"
+        }
+      ],
+      "price": "60DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68d1eb5d6f9542fe223ad298-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:47:26",
+      "formatted_created_at": "2025-09-23 00:35:41"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:35:56.821355"
+}

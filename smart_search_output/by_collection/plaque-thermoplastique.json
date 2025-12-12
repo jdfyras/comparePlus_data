@@ -1,0 +1,1602 @@
+{
+  "collection": {
+    "key": "plaque-thermoplastique",
+    "count": 8,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "plaque-thermoplastique",
+      "name": "PLAQUES DE THERMOFORMAGE",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 26,
+      "parentId": "64528b8ae94d9e808325803b",
+      "created_at": 1683131366400,
+      "updated_at": 1764242207774,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be6e94d9e808325810f",
+      "parent": {
+        "name": "produits et consommables labo",
+        "key": "produits-et-consommables-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-11-27 11:16:47",
+      "formatted_created_at": "2023-05-03 16:29:26"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=plaque-thermoplastique&tags_filters="
+  },
+  "products_count": 8,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "CAVEX INDIVIDUAL TRAYS: 1 PLAQUE BASE (GRIS)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 4.3,
+      "description": "<p>CAVEX BL006</p><p>Unité : <strong>1 Plaque</strong></p><p><strong>CARACTÉRISTIQUES ET AVANTAGES:</strong></p><ul><li><p>Après un léger chauffage, la plaque peut être modelée dans la forme requise</p></li><li><p>Technique simple</p></li><li><p>Plateau solide et indéformable</p></li><li><p>Pas de distorsion à la température de la bouche</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663e8781fb36134d99b73600"
+      ],
+      "collectionsKeys": [
+        "plaque-thermoplastique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663e85abfb36134d99b735fd",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 4.3,
+        "maxPrice": 4.3
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cavex"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715373483284,
+      "updated_at": 1765240448132,
+      "id": "663e85abfb36134d99b735fe",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "cavex-individual-tray-gris_1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715373953410__7759__cavex_individual_tray_gris_1_jpg",
+          "size": 21325,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715373953532__42773__PREVIEW__cavex-individual-tray-gris_1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715373953565,
+          "updated_at": 1715373953565,
+          "id": "663e8781fb36134d99b73600",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CAVEX INDIVIDUAL TRAYS: 1 PLAQUE BASE (GRIS)",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 4.3,
+        "shipping": {},
+        "key": "",
+        "imageId": "663e8781fb36134d99b73600",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715373483277,
+        "updated_at": 1765240448129,
+        "id": "663e85abfb36134d99b735fd",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "cavex-individual-tray-gris_1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715373953410__7759__cavex_individual_tray_gris_1_jpg",
+          "size": 21325,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715373953532__42773__PREVIEW__cavex-individual-tray-gris_1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715373953565,
+          "updated_at": 1715373953565,
+          "id": "663e8781fb36134d99b73600",
+          "hidden": false
+        },
+        "formattedPrice": "4DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "plaque-thermoplastique",
+          "name": "PLAQUES DE THERMOFORMAGE",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 26,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131366400,
+          "updated_at": 1764242207774,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be6e94d9e808325810f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-11-27 11:16:47",
+          "formatted_created_at": "2023-05-03 16:29:26"
+        }
+      ],
+      "price": "4DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663e85abfb36134d99b735fe-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:34:08",
+      "formatted_created_at": "2024-05-10 20:38:03"
+    },
+    {
+      "version": "1.0.0",
+      "title": "5 PLAQUES DE THERMOFORMAGE 5387 - FGM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 32.55,
+      "description": "<p>FGM 5387</p><p><strong>5 Pièces</strong></p><p><strong>Plaques de thermoformage carrés ou rondes indiquées pour la préparation de gouttières dentaires personnalisées par formage sous vide.</strong></p><p>&nbsp;<strong>AVANTAGES:</strong></p><ul><li><p><strong>Polymère thermoformé:</strong> Fidélité dans la reproduction des arcades</p></li><li><p><strong>Excellente translucidité:</strong> esthétique lors de l’utilisation</p></li><li><p><strong>Polyvalence:</strong> disponible en formats carrés et ronds</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663d54d8fb36134d99b73574"
+      ],
+      "collectionsKeys": [
+        "plaque-thermoplastique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663d5462fb36134d99b73572",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 32.55,
+        "maxPrice": 32.55
+      },
+      "sideAdditionalAttributes": {
+        "mark": "fgm"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715295330135,
+      "updated_at": 1765240439807,
+      "id": "663d5462fb36134d99b73573",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "FG5387-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715295447801__78088__fg5387_1_jpg",
+          "size": 11088,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715295447995__68060__PREVIEW__FG5387-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715295448035,
+          "updated_at": 1715295448035,
+          "id": "663d54d8fb36134d99b73574",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "5 PLAQUES DE THERMOFORMAGE 5387 - FGM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 32.55,
+        "shipping": {},
+        "key": "",
+        "imageId": "663d54d8fb36134d99b73574",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715295330134,
+        "updated_at": 1765240439804,
+        "id": "663d5462fb36134d99b73572",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "FG5387-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715295447801__78088__fg5387_1_jpg",
+          "size": 11088,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715295447995__68060__PREVIEW__FG5387-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715295448035,
+          "updated_at": 1715295448035,
+          "id": "663d54d8fb36134d99b73574",
+          "hidden": false
+        },
+        "formattedPrice": "33DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "plaque-thermoplastique",
+          "name": "PLAQUES DE THERMOFORMAGE",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 26,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131366400,
+          "updated_at": 1764242207774,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be6e94d9e808325810f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-11-27 11:16:47",
+          "formatted_created_at": "2023-05-03 16:29:26"
+        }
+      ],
+      "price": "33DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663d5462fb36134d99b73573-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:33:59",
+      "formatted_created_at": "2024-05-09 22:55:30"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Polissoir de plaques thermoformées - NTI",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 45,
+      "description": "<table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Matériau abrasif</p></td><td colspan=\"1\" rowspan=\"1\"><p>Plastique</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Tige</p></td><td colspan=\"1\" rowspan=\"1\"><p>HP ø 2,35 mm</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Grain</p></td><td colspan=\"1\" rowspan=\"1\"><p>003</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Application</p></td><td colspan=\"1\" rowspan=\"1\"><p>Résines acryliques</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Diamètre</p></td><td colspan=\"1\" rowspan=\"1\"><p>250</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Conditionnement</p></td><td colspan=\"1\" rowspan=\"1\"><p>6 pièces</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Traitement de</p></td><td colspan=\"1\" rowspan=\"1\"><p>Technique du thermoformage</p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68990371f75387c43dab41d9"
+      ],
+      "collectionsKeys": [
+        "finition-et-polissage",
+        "plaque-thermoplastique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "689902d8f75387c43dab41d4",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 45,
+        "maxPrice": 45
+      },
+      "sideAdditionalAttributes": {
+        "mark": "nti"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1754858200991,
+      "updated_at": 1765241219374,
+      "id": "689902d8f75387c43dab41d5",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "prothese-a-partir-de-plaques-thermoformees.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754858353408__98477__prothese_a_partir_de_plaques_thermoformees_jpg",
+          "size": 45914,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754858353532__80887__PREVIEW__prothese-a-partir-de-plaques-thermoformees.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754858353567,
+          "updated_at": 1754858353567,
+          "id": "68990371f75387c43dab41d9"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Polissoir de plaques thermoformées - NTI",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 45,
+        "shipping": {},
+        "key": "",
+        "imageId": "68990371f75387c43dab41d9",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1754858200990,
+        "updated_at": 1765241219371,
+        "id": "689902d8f75387c43dab41d4",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "prothese-a-partir-de-plaques-thermoformees.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754858353408__98477__prothese_a_partir_de_plaques_thermoformees_jpg",
+          "size": 45914,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754858353532__80887__PREVIEW__prothese-a-partir-de-plaques-thermoformees.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754858353567,
+          "updated_at": 1754858353567,
+          "id": "68990371f75387c43dab41d9"
+        },
+        "formattedPrice": "45DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "finition-et-polissage",
+          "name": "finition et polissage",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8b11171505cf200607",
+          "created_at": 1683131371560,
+          "updated_at": 1747527115345,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bebe94d9e808325811e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers-articles-labo-prothese",
+            "name": "divers articles labo prothèse",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131275065,
+            "updated_at": 1747527115024,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8b11171505cf200607",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:55",
+            "formatted_created_at": "2023-05-03 16:27:55"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:55",
+          "formatted_created_at": "2023-05-03 16:29:31"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "plaque-thermoplastique",
+          "name": "PLAQUES DE THERMOFORMAGE",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 26,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131366400,
+          "updated_at": 1764242207774,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be6e94d9e808325810f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-11-27 11:16:47",
+          "formatted_created_at": "2023-05-03 16:29:26"
+        }
+      ],
+      "price": "45DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/689902d8f75387c43dab41d5-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:59",
+      "formatted_created_at": "2025-08-10 20:36:40"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Copyplast : Feuilles viscoélastiques (10 unités) - SCHEU-DENTAL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 60,
+      "description": "<p><span style=\"color: rgb(102, 102, 102)\">Matière visco-plastique, ne colle pas à l'acrylique, opaque.</span><br><span style=\"color: rgb(102, 102, 102)\">- Moules de duplication, attelles de blanchiment, masques de transfert de supports, coiffes, moules pour couronnes et bridges temporaires</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e33f79578468c75f6b7dc8"
+      ],
+      "collectionsKeys": [
+        "plaque-thermoplastique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e33d4f578468c75f6b7dc4",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 60,
+        "maxPrice": 60
+      },
+      "sideAdditionalAttributes": {
+        "mark": "scheu-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742945615518,
+      "updated_at": 1765240939480,
+      "id": "67e33d4f578468c75f6b7dc5",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "csm_4390647_COPYPLAST_Kartonage_3169_3175_3177_3179_3181_b942bc9f2c.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742946168880__84073__csm_4390647_copyplast_kartonage_3169_3175_3177_3179_3181_b942bc9f2c_jpg",
+          "size": 78382,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742946169164__16351__PREVIEW__csm_4390647_COPYPLAST_Kartonage_3169_3175_3177_3179_3181_b942bc9f2c.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742946169211,
+          "updated_at": 1742946169211,
+          "id": "67e33f79578468c75f6b7dc8"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Copyplast : Feuilles viscoélastiques (10 unités) - SCHEU-DENTAL",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 60,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e33f79578468c75f6b7dc8",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742945615506,
+        "updated_at": 1765240939476,
+        "id": "67e33d4f578468c75f6b7dc4",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "csm_4390647_COPYPLAST_Kartonage_3169_3175_3177_3179_3181_b942bc9f2c.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742946168880__84073__csm_4390647_copyplast_kartonage_3169_3175_3177_3179_3181_b942bc9f2c_jpg",
+          "size": 78382,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742946169164__16351__PREVIEW__csm_4390647_COPYPLAST_Kartonage_3169_3175_3177_3179_3181_b942bc9f2c.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742946169211,
+          "updated_at": 1742946169211,
+          "id": "67e33f79578468c75f6b7dc8"
+        },
+        "formattedPrice": "60DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "plaque-thermoplastique",
+          "name": "PLAQUES DE THERMOFORMAGE",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 26,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131366400,
+          "updated_at": 1764242207774,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be6e94d9e808325810f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-11-27 11:16:47",
+          "formatted_created_at": "2023-05-03 16:29:26"
+        }
+      ],
+      "price": "60DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e33d4f578468c75f6b7dc5-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:19",
+      "formatted_created_at": "2025-03-25 23:33:35"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Copyplast - Plaque pour blanchiment (100 St/pcs) - Scheu Dental",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 450,
+      "description": "<p><span>Matériau visco-plastique, ne colle pas à l'acrylique, opaque.</span></p><p><span style=\"color: rgb(34, 56, 78)\"><strong>Application</strong></span></p><p><span>Moules de duplication, gouttières de blanchiment, masques de transfert de brackets, moules pour couronnes et bridges provisoires, mainteneur d'espace</span></p><p><span style=\"color: #1A237E\"><strong>Conditionnement:</strong> </span><span><strong>100 St/pcs</strong></span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e492fd578468c75f6b908e"
+      ],
+      "collectionsKeys": [
+        "plaque-thermoplastique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e4923b578468c75f6b908b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 450,
+        "maxPrice": 450
+      },
+      "sideAdditionalAttributes": {
+        "mark": "scheu-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743032891622,
+      "updated_at": 1765240942096,
+      "id": "67e4923b578468c75f6b908c",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "plaque-clear-aligner-copyplast.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743033084751__48931__plaque_clear_aligner_copyplast_jpg",
+          "size": 32730,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743033085112__39114__PREVIEW__plaque-clear-aligner-copyplast.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743033085233,
+          "updated_at": 1743033085233,
+          "id": "67e492fd578468c75f6b908e"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Copyplast - Plaque pour blanchiment (100 St/pcs) - Scheu Dental",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 450,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e492fd578468c75f6b908e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743032891620,
+        "updated_at": 1765240942092,
+        "id": "67e4923b578468c75f6b908b",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "plaque-clear-aligner-copyplast.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743033084751__48931__plaque_clear_aligner_copyplast_jpg",
+          "size": 32730,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743033085112__39114__PREVIEW__plaque-clear-aligner-copyplast.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743033085233,
+          "updated_at": 1743033085233,
+          "id": "67e492fd578468c75f6b908e"
+        },
+        "formattedPrice": "450DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "plaque-thermoplastique",
+          "name": "PLAQUES DE THERMOFORMAGE",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 26,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131366400,
+          "updated_at": 1764242207774,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be6e94d9e808325810f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-11-27 11:16:47",
+          "formatted_created_at": "2023-05-03 16:29:26"
+        }
+      ],
+      "price": "450DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e4923b578468c75f6b908c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:22",
+      "formatted_created_at": "2025-03-26 23:48:11"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Duran Transparent - Plaque Clear Aligner - Scheu Dental",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 665,
+      "description": "<p><strong>Epaisseur :</strong> 0.75 mm</p><p style=\"text-align: left\"><strong>Diamètre :</strong> 125 mm</p><p style=\"text-align: left\">La boîte de <strong>100 plaques</strong></p><p><span>Matériau transparent dur-élastique, adhère à DURASPLINT® et DURASPLINT® LC.&nbsp;Appliquer l'apprêt LC avant d'utiliser DURASPLINT® LC.&nbsp;Aucun pré-séchage requis.</span></p><p><span style=\"color: rgb(34, 56, 78)\"><strong>Application</strong></span></p><p><span>Attelles Miniplast, gouttières occlusales, gouttières provisoires et de fluorisation, gabarits radiographiques, appareils anti-ronflement, partie antérieure renforcée de protège-dents, couronnes et bridges provisoires.</span></p><p><span>Conditionnement: 100St/pcs</span></p><p><span style=\"color: rgb(28, 33, 41)\">Duran Transparent&nbsp;&nbsp;0.75 d'épaisseur et 125 de diamètre.</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e9adac455095dd62c17b6b"
+      ],
+      "collectionsKeys": [
+        "plaque-thermoplastique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e9abef455095dd62c17b68",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 665,
+        "maxPrice": 665
+      },
+      "sideAdditionalAttributes": {
+        "mark": "scheu-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743367151859,
+      "updated_at": 1765240959541,
+      "id": "67e9abef455095dd62c17b69",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "plaque-clear-aligner-duran.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743367596252__86006__plaque_clear_aligner_duran_jpg",
+          "size": 42904,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743367596642__19047__PREVIEW__plaque-clear-aligner-duran.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743367596746,
+          "updated_at": 1743367596746,
+          "id": "67e9adac455095dd62c17b6b"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Duran Transparent - Plaque Clear Aligner - Scheu Dental",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 665,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e9adac455095dd62c17b6b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743367151854,
+        "updated_at": 1765240959539,
+        "id": "67e9abef455095dd62c17b68",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "plaque-clear-aligner-duran.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743367596252__86006__plaque_clear_aligner_duran_jpg",
+          "size": 42904,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743367596642__19047__PREVIEW__plaque-clear-aligner-duran.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743367596746,
+          "updated_at": 1743367596746,
+          "id": "67e9adac455095dd62c17b6b"
+        },
+        "formattedPrice": "665DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "plaque-thermoplastique",
+          "name": "PLAQUES DE THERMOFORMAGE",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 26,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131366400,
+          "updated_at": 1764242207774,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be6e94d9e808325810f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-11-27 11:16:47",
+          "formatted_created_at": "2023-05-03 16:29:26"
+        }
+      ],
+      "price": "665DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e9abef455095dd62c17b69-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:39",
+      "formatted_created_at": "2025-03-30 20:39:11"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Plaque CA® Clear Aligner (100pcs) CA Folie Hard - Scheu Dental",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 750,
+      "description": "<p><span style=\"color: rgb(115, 115, 145)\">Matériau de haute qualité, transparent et dur-élastique pour un alignement dentaire en douceur avec des gouttières esthétiques dans le système CA®.&nbsp;Matière avec étiquetage original CA®</span></p><p><span style=\"color: rgb(115, 115, 145)\">Conditionnement: 100pcs</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e49e49578468c75f6ba2f5"
+      ],
+      "collectionsKeys": [
+        "plaque-thermoplastique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e49da8578468c75f6ba2f2",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 750,
+        "maxPrice": 750
+      },
+      "sideAdditionalAttributes": {
+        "mark": "scheu-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743035816226,
+      "updated_at": 1765240943403,
+      "id": "67e49da8578468c75f6ba2f3",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "plaque-clear-aligner-ca-folie-hard.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743035977197__21620__plaque_clear_aligner_ca_folie_hard_jpg",
+          "size": 50145,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743035977475__25295__PREVIEW__plaque-clear-aligner-ca-folie-hard.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743035977562,
+          "updated_at": 1743035977562,
+          "id": "67e49e49578468c75f6ba2f5"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Plaque CA® Clear Aligner (100pcs) CA Folie Hard - Scheu Dental",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 750,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e49e49578468c75f6ba2f5",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743035816218,
+        "updated_at": 1765240943400,
+        "id": "67e49da8578468c75f6ba2f2",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "plaque-clear-aligner-ca-folie-hard.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743035977197__21620__plaque_clear_aligner_ca_folie_hard_jpg",
+          "size": 50145,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743035977475__25295__PREVIEW__plaque-clear-aligner-ca-folie-hard.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743035977562,
+          "updated_at": 1743035977562,
+          "id": "67e49e49578468c75f6ba2f5"
+        },
+        "formattedPrice": "750DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "plaque-thermoplastique",
+          "name": "PLAQUES DE THERMOFORMAGE",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 26,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131366400,
+          "updated_at": 1764242207774,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be6e94d9e808325810f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-11-27 11:16:47",
+          "formatted_created_at": "2023-05-03 16:29:26"
+        }
+      ],
+      "price": "750DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e49da8578468c75f6ba2f3-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:23",
+      "formatted_created_at": "2025-03-27 00:36:56"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Plaque CA® Pro+ Clear Aligner (100pcs) - Scheu-Dental",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1800,
+      "description": "<p>Matériau d'alignement à trois couches avec noyau en élastomère flexible dans une double coque dur-élastique capable de maintenir un niveau de force constant avec une perte de puissance minimale. La couche d'élastomère flexible assure une élasticité et une résistance à la rupture élevées, tout en réduisant la force initiale et en augmentant le confort du patient.</p><p>Avec film isolant intégré.</p><p>Conditionnement: 100pcs&nbsp;</p><p><span style=\"color: rgb(17, 17, 17)\">Scheu-Dental CA - plaques thermoformables, medium, ø 125 x 0,625 mm - 100 pièces (0) dures pour la correction en douceur des malpositions dentaires avec des gouttières esthétiques selon le système Clear Aligner. En copolyester PETG (polyéthylène téréphtalate glycolisé). Préséchage et emballage hermétique séparé pour une utilisation immédiate. Dispositifs médicaux de classe I. Clair transparent</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e4a18b578468c75f6ba2fd"
+      ],
+      "collectionsKeys": [
+        "plaque-thermoplastique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e4a02d578468c75f6ba2fa",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1800,
+        "maxPrice": 1800
+      },
+      "sideAdditionalAttributes": {
+        "mark": "scheu-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743036461555,
+      "updated_at": 1765240944279,
+      "id": "67e4a02d578468c75f6ba2fb",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "csm_4394277_CA_Pro__Kartonage_3646_60effa9782.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743036810789__80151__csm_4394277_ca_pro__kartonage_3646_60effa9782_jpg",
+          "size": 29016,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743036811148__68113__PREVIEW__csm_4394277_CA_Pro__Kartonage_3646_60effa9782.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743036811207,
+          "updated_at": 1743036811207,
+          "id": "67e4a18b578468c75f6ba2fd"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Plaque CA® Pro+ Clear Aligner (100pcs) - Scheu-Dental",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1800,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e4a18b578468c75f6ba2fd",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743036461553,
+        "updated_at": 1765240944276,
+        "id": "67e4a02d578468c75f6ba2fa",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "csm_4394277_CA_Pro__Kartonage_3646_60effa9782.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743036810789__80151__csm_4394277_ca_pro__kartonage_3646_60effa9782_jpg",
+          "size": 29016,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743036811148__68113__PREVIEW__csm_4394277_CA_Pro__Kartonage_3646_60effa9782.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743036811207,
+          "updated_at": 1743036811207,
+          "id": "67e4a18b578468c75f6ba2fd"
+        },
+        "formattedPrice": "1 800DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "plaque-thermoplastique",
+          "name": "PLAQUES DE THERMOFORMAGE",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 26,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131366400,
+          "updated_at": 1764242207774,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be6e94d9e808325810f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-11-27 11:16:47",
+          "formatted_created_at": "2023-05-03 16:29:26"
+        }
+      ],
+      "price": "1 800DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e4a02d578468c75f6ba2fb-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:24",
+      "formatted_created_at": "2025-03-27 00:47:41"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:45:34.835756"
+}

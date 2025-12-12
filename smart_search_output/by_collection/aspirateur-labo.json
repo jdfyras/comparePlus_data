@@ -1,0 +1,800 @@
+{
+  "collection": {
+    "key": "aspirateur-labo",
+    "count": 4,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "aspirateur-labo",
+      "name": "ASPIRATEUR LABO",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 2,
+      "parentId": "64528b8a11171505cf200605",
+      "created_at": 1714337751447,
+      "updated_at": 1747527009807,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "662eb7d728927fea4e697514",
+      "parent": {
+        "name": "équipement labo",
+        "key": "equipement-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:09",
+      "formatted_created_at": "2024-04-28 20:55:51"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=aspirateur-labo&tags_filters="
+  },
+  "products_count": 4,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "ASPIRATEUR POUR SABLEUSE - EUROCEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 993.95,
+      "description": "<p>EUROCEM ECS1</p><ul><li><p><strong>Input voltage:</strong> 230 V ac 50 / 60 Hz</p></li><li><p><strong>Power:</strong> 1000 W</p></li><li><p><strong>Overall dimensions (Cm): </strong>41Ø x 57H</p></li><li><p><strong>Weight:</strong> 8 Kg</p></li></ul><p>&nbsp;For sanders.</p><p>Small dimensions for an easy positioning inside the dental laboratory.</p><p>Special filtering system for extra fine sands.</p><p>High power by-pass Motor.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662eb6bc28927fea4e69750d"
+      ],
+      "collectionsKeys": [
+        "aspirateur-labo"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "662eb64528927fea4e69750b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 993.95,
+        "maxPrice": 993.95
+      },
+      "sideAdditionalAttributes": {
+        "mark": "eurocem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714337349018,
+      "updated_at": 1765240270621,
+      "id": "662eb64528927fea4e69750c",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "EUECS1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714337468466__85257__euecs1_jpg",
+          "size": 11157,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714337468675__37622__PREVIEW__EUECS1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714337468709,
+          "updated_at": 1714337468709,
+          "id": "662eb6bc28927fea4e69750d",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ASPIRATEUR POUR SABLEUSE - EUROCEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 993.95,
+        "shipping": {},
+        "key": "",
+        "imageId": "662eb6bc28927fea4e69750d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714337349017,
+        "updated_at": 1765240270618,
+        "id": "662eb64528927fea4e69750b",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "EUECS1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714337468466__85257__euecs1_jpg",
+          "size": 11157,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714337468675__37622__PREVIEW__EUECS1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714337468709,
+          "updated_at": 1714337468709,
+          "id": "662eb6bc28927fea4e69750d",
+          "hidden": false
+        },
+        "formattedPrice": "994DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "aspirateur-labo",
+          "name": "ASPIRATEUR LABO",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1714337751447,
+          "updated_at": 1747527009807,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "662eb7d728927fea4e697514",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:09",
+          "formatted_created_at": "2024-04-28 20:55:51"
+        }
+      ],
+      "price": "994DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/662eb64528927fea4e69750c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:31:10",
+      "formatted_created_at": "2024-04-28 20:49:09"
+    },
+    {
+      "version": "1.0.0",
+      "title": "R-411 Dental Laboratory Vacuum Cleaner",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 5500,
+      "description": "<p><strong>Aspirateur de laboratoire dentaire R-411</strong></p><p><strong>L'aspirateur R-411</strong> est spécialement conçu pour être utilisé avec les fraiseuses CAO/FAO. Il dispose de commandes intuitives et d'une connexion facile.</p><p><strong>Avantages :</strong></p><ul><li><p>Aspiration puissante</p></li><li><p>Faible niveau de bruit</p></li><li><p>filtration 2,5-5 microns</p></li><li><p>Nettoyage automatique du filtre à air</p></li><li><p>possibilité d'utilisation à long terme</p></li><li><p>dispose de 9 vitesses de rotation</p></li><li><p>Marche/arrêt automatique</p></li></ul><p><strong>Spécifications techniques :</strong></p><ul><li><p>Démarrage automatique : oui</p></li><li><p>Niveau sonore : pas plus de 65 dB</p></li><li><p>Alimentation : 220 V, 50/60 Hz</p></li><li><p>Nombre de niveaux de puissance : 9</p></li><li><p>Dimensions : 435 x 410 x 600 mm</p></li><li><p>Poids : 29 kg</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "681d4dfdc33492342207ffba"
+      ],
+      "collectionsKeys": [
+        "aspirateur-labo"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "681d4c44c33492342207ff84",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 5500,
+        "maxPrice": 5500
+      },
+      "sideAdditionalAttributes": {
+        "mark": "chine"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1746750532843,
+      "updated_at": 1765241184901,
+      "id": "681d4c44c33492342207ff85",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "155111_6913.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746750973158__71348__155111_6913_webp",
+          "size": 51250,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746750973450__89691__PREVIEW__155111_6913.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746750973482,
+          "updated_at": 1746750973482,
+          "id": "681d4dfdc33492342207ffba"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "R-411 Dental Laboratory Vacuum Cleaner",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 5500,
+        "shipping": {},
+        "key": "",
+        "imageId": "681d4dfdc33492342207ffba",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1746750532842,
+        "updated_at": 1765241184898,
+        "id": "681d4c44c33492342207ff84",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "155111_6913.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746750973158__71348__155111_6913_webp",
+          "size": 51250,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746750973450__89691__PREVIEW__155111_6913.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746750973482,
+          "updated_at": 1746750973482,
+          "id": "681d4dfdc33492342207ffba"
+        },
+        "formattedPrice": "5 500DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "aspirateur-labo",
+          "name": "ASPIRATEUR LABO",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1714337751447,
+          "updated_at": 1747527009807,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "662eb7d728927fea4e697514",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:09",
+          "formatted_created_at": "2024-04-28 20:55:51"
+        }
+      ],
+      "price": "5 500DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/681d4c44c33492342207ff85-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:24",
+      "formatted_created_at": "2025-05-09 00:28:52"
+    },
+    {
+      "version": "1.0.0",
+      "title": "SILENT compactCAM, 220 V - RENFERT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 7500,
+      "description": "<p><strong>SILENT compactCAM</strong></p><p><strong>Aspiration compacte et sans sac Aspiration pour unités FAO , 220 V</strong></p><p>à poussière conçue pour être utilisée avec des unités FAO dentaires compactes.</p><ul><li><p>Communication bidirectionnelle entre l'aspiration et l'unité FAO grâce à l’interface API.</p></li><li><p>Faibles bruits de fonctionnement de 55 dB (A) max.</p></li><li><p>Durée de service 3x plus longue par rapport aux moteurs à collecteur classiques (1000 heures de service garanties).</p></li></ul><table style=\"min-width: 100px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Fréquence réseau admissible</p></td><td colspan=\"1\" rowspan=\"1\"><p>50 - 60 Hz</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Poids (à vide)</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p>13,2 kg</p></td><td colspan=\"1\" rowspan=\"1\"><p>29,1 lbs</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Dimensions (l x h x p)</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p>245 x 440 x 500 mm</p></td><td colspan=\"1\" rowspan=\"1\"><p>9.6 x 17.3 x 19.7\"</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Puissance absorbée</p></td><td colspan=\"1\" rowspan=\"1\"><p>460 W</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Tension nominale</p></td><td colspan=\"1\" rowspan=\"1\"><p>220 V</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Débit volumique (max.)</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p>2 500 l/min</p></td><td colspan=\"1\" rowspan=\"1\"><p>1,47 ft³/s</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Dépression max.</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p>219 hPa</p></td><td colspan=\"1\" rowspan=\"1\"><p>3,2 psi</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Technique de moteur</p></td><td colspan=\"1\" rowspan=\"1\"><p>Collecteur</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Technique de filtration</p></td><td colspan=\"1\" rowspan=\"1\"><p>Sans sac</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Qualité du filtre</p></td><td colspan=\"1\" rowspan=\"1\"><p>Classe M selon EN 60335-2-69</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr></tbody></table><table style=\"min-width: 100px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Interface CFAO</p></td><td colspan=\"1\" rowspan=\"1\"><p>Prise RJ 45</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Nombre de canaux d‘aspiration</p></td><td colspan=\"1\" rowspan=\"1\"><p>1</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Pression acoustique (LpA) (pour débit volumique max.)</p></td><td colspan=\"1\" rowspan=\"1\"><p>55 dB(A)</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Ø tubulure d’aspiration intérieur</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p>35 mm</p></td><td colspan=\"1\" rowspan=\"1\"><p>1,38 \"</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Ø tubulure d’aspiration extérieur</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p>40 mm</p></td><td colspan=\"1\" rowspan=\"1\"><p>1,57 \"</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Capacité du collecteur de poussière</p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p>2,6 l</p></td><td colspan=\"1\" rowspan=\"1\"><p>0,57 gal</p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e9cf2f90d19c2847725cdb"
+      ],
+      "collectionsKeys": [
+        "aspirateur-labo"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e9ce5290d19c2847725cd8",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 7500,
+        "maxPrice": 7500
+      },
+      "sideAdditionalAttributes": {
+        "mark": "renfert"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743375954989,
+      "updated_at": 1765240961798,
+      "id": "67e9ce5290d19c2847725cd9",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "silent-compactcam.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743376173875__26328__silent_compactcam_jpg",
+          "size": 293976,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743376174916__55794__PREVIEW__silent-compactcam.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743376175320,
+          "updated_at": 1743376175320,
+          "id": "67e9cf2f90d19c2847725cdb"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SILENT compactCAM, 220 V - RENFERT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 7500,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e9cf2f90d19c2847725cdb",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743375954980,
+        "updated_at": 1765240961795,
+        "id": "67e9ce5290d19c2847725cd8",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "silent-compactcam.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743376173875__26328__silent_compactcam_jpg",
+          "size": 293976,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743376174916__55794__PREVIEW__silent-compactcam.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743376175320,
+          "updated_at": 1743376175320,
+          "id": "67e9cf2f90d19c2847725cdb"
+        },
+        "formattedPrice": "7 500DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "aspirateur-labo",
+          "name": "ASPIRATEUR LABO",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1714337751447,
+          "updated_at": 1747527009807,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "662eb7d728927fea4e697514",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:09",
+          "formatted_created_at": "2024-04-28 20:55:51"
+        }
+      ],
+      "price": "7 500DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e9ce5290d19c2847725cd9-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:41",
+      "formatted_created_at": "2025-03-30 23:05:54"
+    },
+    {
+      "version": "1.0.0",
+      "title": "SILENT powerCAM TC, 220-240 V - RENFERT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 9000,
+      "description": "Aspiration pour unités FAO TC, 220-240 V\nAspiration FAO puissante et économique avec moteur à collecteur, convient particulièrement pour les installations FAO moyennes à grandes.\n\nPuissance d’aspiration constamment élevée grâce au nettoyage automatique du filtre.\nFiabilité de la production assurée par la technologie de moteur innovante (durée de vie 3x plus longue que les moteurs à collecteur classiques).\nPuissance d’aspiration élevée allant jusqu’à 3980 l/min.\n              \nTension de secteur admissible \t220 - 240 V\nFréquence réseau admissible\t50 - 60 Hz \nPoids\t\t22 kg\t48,5 lbs\nDimensions (l x h x p)\t\t275 x 535 x 540 mm\t10,8 x 21,1 x 21,3 \"\nPuissance absorbée \t850 W \nDébit volumique (max.) \t\t3 980 l/min\t2,34 ft³/s\nDépression max.\t\t281 hPa\t4,1 psi\nTechnique de moteur\tCollecteur\nTechnique de filtration\tSans sac \nQualité du filtre \tClasse M selon EN 60335-2-69 \nInterface CFAO \tPrise RJ 45 \nFusible sur entrée secteur \t2 A(T) \nNombre de canaux d‘aspiration \t1\t\t\nPression acoustique (LpA) \t54,3 dB(A)\nØ tubulure d’aspiration intérieur \t\t42 mm\t1,65 \"\nØ tubulure d’aspiration extérieur \t\t47 mm\t1,85 \"\n                      ",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67afe40a52c576ab2a5ed559",
+        "67afe41a52c576ab2a5ed55a"
+      ],
+      "collectionsKeys": [
+        "aspirateur-labo"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67afe33052c576ab2a5ed556",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 9000,
+        "maxPrice": 9000
+      },
+      "sideAdditionalAttributes": {
+        "mark": "renfert"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1739580208489,
+      "updated_at": 1765240821857,
+      "id": "67afe33052c576ab2a5ed557",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "MS85LzgvNC8yMjQ4OTEtMy1nZXItSU5UL2M3YTZlNzIwNTlkMC0yOTM4eDAwMF9BTUJJLVdFQl8wMDEuanBn-2000x2000-1235-1031-0x0-0-1-MediaElement_Zoom-xlarge.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739580424916__4813__ms85lzgvnc8ymjq4otetmy1nzxitsu5ul2m3ytzlnziwntlkmc0yotm4edawmf9btujjlvdfql8wmdeuanbn_2000x2000_1235_1031_0x0_0_1_mediaelement_zoom_xlarge_webp",
+          "size": 516118,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739580426595__344__PREVIEW__MS85LzgvNC8yMjQ4OTEtMy1nZXItSU5UL2M3YTZlNzIwNTlkMC0yOTM4eDAwMF9BTUJJLVdFQl8wMDEuanBn-2000x2000-1235-1031-0x0-0-1-MediaElement_Zoom-xlarge.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1739580426648,
+          "updated_at": 1739580426648,
+          "id": "67afe40a52c576ab2a5ed559"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "MC8wLzAvNS8yMjUwMDAtMS1nZXItSU5ULzM1YjBhMzNlZGUyYy0yOTM4WFhYWF9DQVRfMDAxLmpwZw==-2000x2000-1000-1000-0x0-0-1-ProductIntro-xlarge.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739580442415__11145__mc8wlzavns8ymjuwmdatms1nzxitsu5ulzm1yjbhmznlzguyyy0yotm4wfhywf9dqvrfmdaxlmpwzw___2000x2000_1000_1000_0x0_0_1_productintro_xlarge_webp",
+          "size": 80488,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739580442712__70635__PREVIEW__MC8wLzAvNS8yMjUwMDAtMS1nZXItSU5ULzM1YjBhMzNlZGUyYy0yOTM4WFhYWF9DQVRfMDAxLmpwZw==-2000x2000-1000-1000-0x0-0-1-ProductIntro-xlarge.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1739580442769,
+          "updated_at": 1739580442769,
+          "id": "67afe41a52c576ab2a5ed55a"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SILENT powerCAM TC, 220-240 V - RENFERT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 9000,
+        "shipping": {},
+        "key": "",
+        "imageId": "67afe40a52c576ab2a5ed559",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1739580208486,
+        "updated_at": 1765240821854,
+        "id": "67afe33052c576ab2a5ed556",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "MS85LzgvNC8yMjQ4OTEtMy1nZXItSU5UL2M3YTZlNzIwNTlkMC0yOTM4eDAwMF9BTUJJLVdFQl8wMDEuanBn-2000x2000-1235-1031-0x0-0-1-MediaElement_Zoom-xlarge.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739580424916__4813__ms85lzgvnc8ymjq4otetmy1nzxitsu5ul2m3ytzlnziwntlkmc0yotm4edawmf9btujjlvdfql8wmdeuanbn_2000x2000_1235_1031_0x0_0_1_mediaelement_zoom_xlarge_webp",
+          "size": 516118,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739580426595__344__PREVIEW__MS85LzgvNC8yMjQ4OTEtMy1nZXItSU5UL2M3YTZlNzIwNTlkMC0yOTM4eDAwMF9BTUJJLVdFQl8wMDEuanBn-2000x2000-1235-1031-0x0-0-1-MediaElement_Zoom-xlarge.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1739580426648,
+          "updated_at": 1739580426648,
+          "id": "67afe40a52c576ab2a5ed559"
+        },
+        "formattedPrice": "9 000DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "aspirateur-labo",
+          "name": "ASPIRATEUR LABO",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1714337751447,
+          "updated_at": 1747527009807,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "662eb7d728927fea4e697514",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:09",
+          "formatted_created_at": "2024-04-28 20:55:51"
+        }
+      ],
+      "price": "9 000DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67afe33052c576ab2a5ed557-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:40:21",
+      "formatted_created_at": "2025-02-15 00:43:28"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:44:54.112550"
+}

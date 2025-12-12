@@ -1,0 +1,699 @@
+{
+  "collection": {
+    "key": "amalgamateur",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "amalgamateur",
+      "name": "Amalgamateur",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 42,
+      "parentId": "64528b87e94d9e8083258032",
+      "created_at": 1683131283551,
+      "updated_at": 1747526602669,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528b93e94d9e8083258054",
+      "parent": {
+        "name": "Equipement",
+        "key": "equipement"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:03:22",
+      "formatted_created_at": "2023-05-03 16:28:03"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=amalgamateur&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "AMALGAMATEUR M4000 - Nordiska Dental",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 520,
+      "description": "<ul><li><p><strong>Facile à utiliser:</strong>&nbsp;Convient à tous les types de matériaux dentaires en capsules.</p></li><li><p><strong>Couvercle transparent de protection:</strong>&nbsp;Réduit le bruit lors du mélange à grande vitesse, Couvre le bras et la capsule et lors de l’ouverture du couvercle, le mélange s’arrête immédiatement.</p></li><li><p><strong>Affichage LED:</strong>&nbsp;précis et clairs.</p></li><li><p><strong>Mélangeur multi-usage:</strong>&nbsp;Convient à tous les types de matériaux dentaires en capsules.</p></li><li><p><strong>Bras en fibre de carbone renforcés avec un design universel:</strong>&nbsp;Plus durables que les bras en métal et permettent de mélanger tous les types de matériaux dentaires encapsulés.</p></li><li><p><strong>Absorbeurs de vibrations:</strong>&nbsp;Le mélangeur fonctionnera silencieusement et avec un minimum de vibrations, des avantages qui assurent la stabilité et maintiennent le mélangeur en place.</p></li><li><p><strong>Vitesse efficace:</strong>&nbsp;De 0 à 4 200 tr/min immédiatement.</p></li><li><p><strong>Mélange complet:</strong>&nbsp;Mélangeur universel pour amalgames, verres ionomères et autres matériaux dentaires prédosés en capsules et seringues.</p></li><li><p><strong>Pavé tactile et mémoire:</strong>&nbsp;Réglage facile et programmable avec 10 temps de mélange préenregistrés.</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "661c567d9617bed94af309af"
+      ],
+      "collectionsKeys": [
+        "amalgamateur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "661c56409617bed94af309ad",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 520,
+        "maxPrice": 520
+      },
+      "sideAdditionalAttributes": {
+        "mark": "nordiska-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713133120197,
+      "updated_at": 1765240036161,
+      "id": "661c56409617bed94af309ae",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "FIBRUR-AMALGAME.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713133181186__15531__fibrur_amalgame_jpg",
+          "size": 56725,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713133181432__87789__PREVIEW__FIBRUR-AMALGAME.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713133181469,
+          "updated_at": 1713133181469,
+          "id": "661c567d9617bed94af309af",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "AMALGAMATEUR M4000 - Nordiska Dental",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 520,
+        "shipping": {},
+        "key": "",
+        "imageId": "661c567d9617bed94af309af",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713133120194,
+        "updated_at": 1765240036159,
+        "id": "661c56409617bed94af309ad",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "FIBRUR-AMALGAME.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713133181186__15531__fibrur_amalgame_jpg",
+          "size": 56725,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713133181432__87789__PREVIEW__FIBRUR-AMALGAME.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713133181469,
+          "updated_at": 1713133181469,
+          "id": "661c567d9617bed94af309af",
+          "hidden": false
+        },
+        "formattedPrice": "520DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "amalgamateur",
+          "name": "Amalgamateur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 42,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1683131283551,
+          "updated_at": 1747526602669,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b93e94d9e8083258054",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:28:03"
+        }
+      ],
+      "price": "520DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/661c56409617bed94af309ae-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:27:16",
+      "formatted_created_at": "2024-04-14 22:18:40"
+    },
+    {
+      "version": "1.0.0",
+      "title": "AMALGAMATEUR DB-338 - COXO",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 550,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p>L’amalgamateur COXO® DB-338 est un vibreur universel à haute vitesse, contrôlé par microprocesseur pour garantir un mélange précis et consistant. En vous offrant le choix de l’amplitude d’oscillations, de la fréquence et du temps de mélange, le COXO® DB-338 produit un mélange parfaitement homogène, d’une consistance idéale pour des amalgames de grande qualité. Par mesure de sécurité, le COXO® DB-338 est désactivé lorsque le capot d’accès est ouvert.</p> <p><strong>Caractéristiques :</strong></p> <p>- Alimentation : AC 220 ± 22V, 50/60Hz </p> <p>- Puissance : 200W</p> <p>- Fusible : 2A</p> <p>- Vitesse de mixage : 4500 tours/min</p> <p>- Temps de fonctionnement programmable de 1 à 99sec</p> <p>- Dimensions : 31 x 29 x 20cm </p> <p>- Poids : 4.3 kg </p> <p>- Bruit : moins de 65db </p> <p>- Classe Ⅱ, type B </p>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645536a5524c69f6f1250300"
+      ],
+      "collectionsKeys": [
+        "amalgamateur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645536a5524c69f6f1250301",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 550,
+        "maxPrice": 600
+      },
+      "sideAdditionalAttributes": {
+        "mark": "coxo"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683306149292,
+      "updated_at": 1765239195418,
+      "id": "645536a5524c69f6f1250302",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "AMLGAMATOR DB338.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306149165__48628__amlgamator_db338_jpg",
+          "size": 30164,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306149231__92024__PREVIEW__AMLGAMATOR DB338.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306149264,
+          "updated_at": 1683306149264,
+          "id": "645536a5524c69f6f1250300",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "AMALGAMATEUR DB-338 - COXO",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 550,
+        "shipping": {},
+        "key": "",
+        "imageId": "645536a5524c69f6f1250300",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683306149291,
+        "updated_at": 1765239195415,
+        "id": "645536a5524c69f6f1250301",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "AMLGAMATOR DB338.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306149165__48628__amlgamator_db338_jpg",
+          "size": 30164,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306149231__92024__PREVIEW__AMLGAMATOR DB338.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306149264,
+          "updated_at": 1683306149264,
+          "id": "645536a5524c69f6f1250300",
+          "hidden": false
+        },
+        "formattedPrice": "550DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "amalgamateur",
+          "name": "Amalgamateur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 42,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1683131283551,
+          "updated_at": 1747526602669,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b93e94d9e8083258054",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:28:03"
+        }
+      ],
+      "price": "550DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645536a5524c69f6f1250302-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:13:15",
+      "formatted_created_at": "2023-05-05 17:02:29"
+    },
+    {
+      "version": "1.0.0",
+      "title": "ZoneRay® G8 Vibreur Amalgame-CVI ",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 750,
+      "description": "<p>Amalgamateur dentaire numérique haute vitesse ZoneRay® G8, mélangeur de capsules d'amalgame-cvi.</p><p>Fonction d'affichage numérique LCD&nbsp;, le temps peut être ajusté arbitrairement.</p><p>La vitesse peut être ajustée.</p><p>Les paramètres de temps et de vitesse de mélange ont une fonction d'auto-mémoire.</p><p><strong>Description&nbsp;:<br></strong><br>Amalgamateur HL-AH(G8)<br>Spécifications&nbsp;:<br>1) Vitesses variables&nbsp;: 2&nbsp;800&nbsp;tr/min à 5&nbsp;000&nbsp;tr/min<br>2) Minuterie&nbsp;: 3 à 180&nbsp;s<br>3) Alimentation&nbsp;: 110&nbsp;V CA, 60&nbsp;Hz ou 220&nbsp;V, 50&nbsp;Hz<br>4) Puissance du moteur&nbsp;: 40&nbsp;W<br>5) Bruit&nbsp;: ≤&nbsp;65&nbsp;dB(A)<br>6) Poids total (g)&nbsp;: 2&nbsp;600<br>7) Dimensions (mm)&nbsp;: 255&nbsp;x&nbsp;215&nbsp;x&nbsp;185</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67fb15d3ac200f2ce10ad18f",
+        "67fb14c9ac200f2ce10ad18d"
+      ],
+      "collectionsKeys": [
+        "amalgamateur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67fb1216ac200f2ce10ad18a",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 750,
+        "maxPrice": 750
+      },
+      "sideAdditionalAttributes": {
+        "mark": "zoneray"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1744507414695,
+      "updated_at": 1765241035425,
+      "id": "67fb1216ac200f2ce10ad18b",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "G8 (5).jpg.crdownload",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744508371525__93098__g8__5__jpg_crdownload",
+          "size": 16841,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744508371647__26521__PREVIEW__G8 (5).jpg.crdownload",
+          "type": "application/octet-stream",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744508371699,
+          "updated_at": 1744508371699,
+          "id": "67fb15d3ac200f2ce10ad18f"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "35962317.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744508104674__82109__35962317_jpg",
+          "size": 69986,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744508105058__59963__PREVIEW__35962317.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744508105105,
+          "updated_at": 1744508105105,
+          "id": "67fb14c9ac200f2ce10ad18d"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ZoneRay® G8 Vibreur Amalgame-CVI ",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 750,
+        "shipping": {},
+        "key": "",
+        "imageId": "67fb15d3ac200f2ce10ad18f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1744507414692,
+        "updated_at": 1765241035423,
+        "id": "67fb1216ac200f2ce10ad18a",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "G8 (5).jpg.crdownload",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744508371525__93098__g8__5__jpg_crdownload",
+          "size": 16841,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744508371647__26521__PREVIEW__G8 (5).jpg.crdownload",
+          "type": "application/octet-stream",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744508371699,
+          "updated_at": 1744508371699,
+          "id": "67fb15d3ac200f2ce10ad18f"
+        },
+        "formattedPrice": "750DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "amalgamateur",
+          "name": "Amalgamateur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 42,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1683131283551,
+          "updated_at": 1747526602669,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b93e94d9e8083258054",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:28:03"
+        }
+      ],
+      "price": "750DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67fb1216ac200f2ce10ad18b-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:55",
+      "formatted_created_at": "2025-04-13 01:23:34"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:34:51.292817"
+}

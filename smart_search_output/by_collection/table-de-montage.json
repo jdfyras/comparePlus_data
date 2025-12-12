@@ -1,0 +1,299 @@
+{
+  "collection": {
+    "key": "table-de-montage",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "table-de-montage",
+      "name": "Table de montage",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 3,
+      "parentId": "64528b8d11171505cf20060d",
+      "created_at": 1683131375024,
+      "updated_at": 1747526602510,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528befe94d9e8083258128",
+      "parent": {
+        "name": "Articulateur",
+        "key": "articulateur"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:03:22",
+      "formatted_created_at": "2023-05-03 16:29:35"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=table-de-montage&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "TABLE DE MONTAGE 10° - FAG DENTAIRE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 200,
+      "description": "<p>FAG DENTAIRE QM1500M</p><p>Se monte sur les articulateurs QUICK MASTER.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66426f71fb36134d99b738b3",
+        "66426f59fb36134d99b738b2"
+      ],
+      "collectionsKeys": [
+        "table-de-montage"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66426f10fb36134d99b738b0",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 200,
+        "maxPrice": 200
+      },
+      "sideAdditionalAttributes": {
+        "mark": "fag-dentaire"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715629840594,
+      "updated_at": 1765240498269,
+      "id": "66426f10fb36134d99b738b1",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "table-de-montage-10 (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715629937235__5940__table_de_montage_10__1__jpg",
+          "size": 25828,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715629937363__88418__PREVIEW__table-de-montage-10 (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715629937388,
+          "updated_at": 1715629937388,
+          "id": "66426f71fb36134d99b738b3",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "table-de-montage-10.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715629913326__82264__table_de_montage_10_jpg",
+          "size": 26218,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715629913553__12710__PREVIEW__table-de-montage-10.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715629913590,
+          "updated_at": 1715629913590,
+          "id": "66426f59fb36134d99b738b2",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "TABLE DE MONTAGE 10° - FAG DENTAIRE",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 200,
+        "shipping": {},
+        "key": "",
+        "imageId": "66426f71fb36134d99b738b3",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715629840586,
+        "updated_at": 1765240498265,
+        "id": "66426f10fb36134d99b738b0",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "table-de-montage-10 (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715629937235__5940__table_de_montage_10__1__jpg",
+          "size": 25828,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715629937363__88418__PREVIEW__table-de-montage-10 (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715629937388,
+          "updated_at": 1715629937388,
+          "id": "66426f71fb36134d99b738b3",
+          "hidden": false
+        },
+        "formattedPrice": "200DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "table-de-montage",
+          "name": "Table de montage",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b8d11171505cf20060d",
+          "created_at": 1683131375024,
+          "updated_at": 1747526602510,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528befe94d9e8083258128",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "articulateur",
+            "name": "Articulateur",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 7,
+            "parentId": "64528b87e94d9e8083258032",
+            "created_at": 1683131277185,
+            "updated_at": 1747526602503,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8d11171505cf20060d",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "equipement",
+              "name": "Equipement",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271197,
+              "updated_at": 1747526602412,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258032",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:03:22",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:57"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:29:35"
+        }
+      ],
+      "price": "200DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66426f10fb36134d99b738b1-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:34:58",
+      "formatted_created_at": "2024-05-13 19:50:40"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:46:02.442332"
+}

@@ -1,0 +1,777 @@
+{
+  "collection": {
+    "key": "pistolet-melangeur",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "pistolet-melangeur",
+      "name": "pistolet mélangeur",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 12,
+      "parentId": "64528b9a11171505cf200630",
+      "created_at": 1683131434934,
+      "updated_at": 1747526718477,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c2a11171505cf200722",
+      "parent": {
+        "name": "Prothèses",
+        "key": "protheses"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:18",
+      "formatted_created_at": "2023-05-03 16:30:34"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=pistolet-melangeur&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "PISTOLET SILICONE - LASCOD",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 100,
+      "description": "<p><span style=\"color: rgb(102, 102, 102)\">Pistolet mélangeur universel pour système de cartouches de 50 ml</span></p><p><span style=\"color: #0D47A1\"><strong>1:1</strong></span></p><p><span style=\"color: #0D47A1\"><strong>1:10</strong></span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e48f30578468c75f6b9086"
+      ],
+      "collectionsKeys": [
+        "pistolet-melangeur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e48ea3578468c75f6b9083",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 100,
+        "maxPrice": 100
+      },
+      "sideAdditionalAttributes": {
+        "mark": "lascod"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743031971923,
+      "updated_at": 1765240941226,
+      "id": "67e48ea3578468c75f6b9084",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Pistolet-silicone.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743032112408__33600__pistolet_silicone_jpg",
+          "size": 35660,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743032112602__46535__PREVIEW__Pistolet-silicone.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743032112705,
+          "updated_at": 1743032112705,
+          "id": "67e48f30578468c75f6b9086"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PISTOLET SILICONE - LASCOD",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 100,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e48f30578468c75f6b9086",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743031971920,
+        "updated_at": 1765240941223,
+        "id": "67e48ea3578468c75f6b9083",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Pistolet-silicone.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743032112408__33600__pistolet_silicone_jpg",
+          "size": 35660,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743032112602__46535__PREVIEW__Pistolet-silicone.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743032112705,
+          "updated_at": 1743032112705,
+          "id": "67e48f30578468c75f6b9086"
+        },
+        "formattedPrice": "100DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pistolet-melangeur",
+          "name": "pistolet mélangeur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 12,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131434934,
+          "updated_at": 1747526718477,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2a11171505cf200722",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:30:34"
+        }
+      ],
+      "price": "100DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e48ea3578468c75f6b9084-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:21",
+      "formatted_created_at": "2025-03-26 23:32:51"
+    },
+    {
+      "version": "1.0.0",
+      "title": "PISTOLET MELANGEUR - COTISEN",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 120,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                PISTOLET MELANGEUR \n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64551ede524c69f6f124f771"
+      ],
+      "collectionsKeys": [
+        "pistolet-melangeur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64551ede524c69f6f124f772",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 120,
+        "maxPrice": 120
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cotisen"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683300062354,
+      "updated_at": 1765238975657,
+      "id": "64551ede524c69f6f124f773",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "51fgUykSYNL._AC_SX679_.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683300062203__63967__51fguyksynl__ac_sx679__jpg",
+          "size": 70182,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683300062289__81292__PREVIEW__51fgUykSYNL._AC_SX679_.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683300062326,
+          "updated_at": 1683300062326,
+          "id": "64551ede524c69f6f124f771",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PISTOLET MELANGEUR - COTISEN",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 120,
+        "shipping": {},
+        "key": "",
+        "imageId": "64551ede524c69f6f124f771",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683300062353,
+        "updated_at": 1765238975654,
+        "id": "64551ede524c69f6f124f772",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "51fgUykSYNL._AC_SX679_.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683300062203__63967__51fguyksynl__ac_sx679__jpg",
+          "size": 70182,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683300062289__81292__PREVIEW__51fgUykSYNL._AC_SX679_.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683300062326,
+          "updated_at": 1683300062326,
+          "id": "64551ede524c69f6f124f771",
+          "hidden": false
+        },
+        "formattedPrice": "120DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pistolet-melangeur",
+          "name": "pistolet mélangeur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 12,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131434934,
+          "updated_at": 1747526718477,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2a11171505cf200722",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:30:34"
+        }
+      ],
+      "price": "120DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64551ede524c69f6f124f773-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:09:35",
+      "formatted_created_at": "2023-05-05 15:21:02"
+    },
+    {
+      "version": "1.0.0",
+      "title": "PISTOLET DISTRIBUTEUR POUR SILICONE - MDC",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 175,
+      "description": "<p>Pistolet de distribution de silicone de marque MDC</p><ul><li><p>Pistolet doseur de silicone.</p></li><li><p><strong>Convient aux cartouches de silicone de 50 ml</strong></p></li><li><p>Distributeur manuel </p></li><li><p>Plastique haute résistance, léger et durable.</p></li><li><p>Utilisation d'un entraînement par tige de poussée, effort plastique lisse, très adapté au fonctionnement manuel standard.</p></li><li><p>Matériau : plastique ABS.</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67fd84a1ac200f2ce10ad35f",
+        "67fd83d7ac200f2ce10ad35d"
+      ],
+      "collectionsKeys": [
+        "pistolet-melangeur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67fd8338ac200f2ce10ad359",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 175,
+        "maxPrice": 175
+      },
+      "sideAdditionalAttributes": {
+        "mark": "mdc-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1744667449001,
+      "updated_at": 1765241055759,
+      "id": "67fd8339ac200f2ce10ad35a",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Pistola-dispensadora-de-bisacryl-mdc.-Deposito-Dental-Dentalmmex.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744667808983__25062__pistola_dispensadora_de_bisacryl_mdc__deposito_dental_dentalmmex_jpg",
+          "size": 14576,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744667809105__69379__PREVIEW__Pistola-dispensadora-de-bisacryl-mdc.-Deposito-Dental-Dentalmmex.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744667809139,
+          "updated_at": 1744667809139,
+          "id": "67fd84a1ac200f2ce10ad35f"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Pistola-de-silicon-edge-mdc.-Deposito-Dentalmex.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744667607635__2972__pistola_de_silicon_edge_mdc__deposito_dentalmex_jpg",
+          "size": 13776,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744667607790__38205__PREVIEW__Pistola-de-silicon-edge-mdc.-Deposito-Dentalmex.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744667607886,
+          "updated_at": 1744667607886,
+          "id": "67fd83d7ac200f2ce10ad35d"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PISTOLET DISTRIBUTEUR POUR SILICONE - MDC",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 175,
+        "shipping": {},
+        "key": "",
+        "imageId": "67fd84a1ac200f2ce10ad35f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1744667448996,
+        "updated_at": 1765241055756,
+        "id": "67fd8338ac200f2ce10ad359",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Pistola-dispensadora-de-bisacryl-mdc.-Deposito-Dental-Dentalmmex.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744667808983__25062__pistola_dispensadora_de_bisacryl_mdc__deposito_dental_dentalmmex_jpg",
+          "size": 14576,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744667809105__69379__PREVIEW__Pistola-dispensadora-de-bisacryl-mdc.-Deposito-Dental-Dentalmmex.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744667809139,
+          "updated_at": 1744667809139,
+          "id": "67fd84a1ac200f2ce10ad35f"
+        },
+        "formattedPrice": "175DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pistolet-melangeur",
+          "name": "pistolet mélangeur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 12,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131434934,
+          "updated_at": 1747526718477,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2a11171505cf200722",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:30:34"
+        }
+      ],
+      "price": "175DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67fd8339ac200f2ce10ad35a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:44:15",
+      "formatted_created_at": "2025-04-14 21:50:49"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:32:13.462650"
+}

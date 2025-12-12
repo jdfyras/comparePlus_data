@@ -1,0 +1,759 @@
+{
+  "collection": {
+    "key": "laser-polyvalent",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "laser-polyvalent",
+      "name": "Laser polyvalent",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 1,
+      "parentId": "64528b8e11171505cf200610",
+      "created_at": 1683131375909,
+      "updated_at": 1747526602563,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bef11171505cf2006f5",
+      "parent": {
+        "name": "Laser dentaire",
+        "key": "laser-dentaire"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:03:22",
+      "formatted_created_at": "2023-05-03 16:29:35"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=laser-polyvalent&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Pluser Erbium laser - Doctor smile",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 130000,
+      "description": "<p><strong>PLUSIEUR TRAITEMENTS UN SEUL PLUSER</strong></p><p>Pluser est l’appareil médical à très haut contenu technologique qui change le cabinet dentaire classique, en le projetant dans l’avenir. Dire “Pluser” signifie offrir à ses patients moins de douleur, des opérations plus rapides, plus de professionnalisme, une polyvalence intelligente et une innovation continue dans le traitement des tissus durs et mous, la chirurgie osseuse et la dermatologie (tiers moyen inférieur).</p><p><strong>TISSUS DURS</strong></p><ul><li><p>Élimination des caries</p></li><li><p>Préparation de la cavité Classe I-V</p></li><li><p>Durcissement dentaire</p></li><li><p>Élimination de composite</p></li><li><p>Étanchéité des rainures</p></li><li><p>Désensibilisation</p></li></ul><p><strong>TISSUS MOUS</strong></p><ul><li><p>Intervention chirurgicale</p></li><li><p>Frénectomie</p></li><li><p>Découverte implant</p></li><li><p>Perimplantitis</p></li><li><p>Remodelage des tissus</p></li><li><p>Dépigmentation</p></li></ul><p><strong>CHIRURGIE OSSEUSE</strong></p><ul><li><p>Split Crest</p></li><li><p>Élévation du sinus</p></li><li><p>Préparation du site implant</p></li><li><p>Allongement clinique de la Couronne</p></li><li><p>Apicectomie</p></li><li><p>Greffe osseuse</p></li></ul><p><strong>DERMATOLOGIE*</strong></p><ul><li><p>Chirurgie dermatologique du visage</p></li><li><p>Dépigmentation de la peau du visage</p></li><li><p>Biostimulation</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "665e138209d254be07832266"
+      ],
+      "collectionsKeys": [
+        "laser-polyvalent"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "665e132309d254be07832264",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 130000,
+        "maxPrice": 130000
+      },
+      "sideAdditionalAttributes": {
+        "mark": "doctor-smile"
+      },
+      "youtubeVideo": "https://youtu.be/FAqAJwJgm3Q",
+      "specificationsData": [],
+      "created_at": 1717441315322,
+      "updated_at": 1765240645655,
+      "id": "665e132309d254be07832265",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pluser-erbium-laser-doctor-smile.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717441410026__76515__pluser_erbium_laser_doctor_smile_jpg",
+          "size": 41858,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717441410402__29260__PREVIEW__pluser-erbium-laser-doctor-smile.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717441410477,
+          "updated_at": 1717441410477,
+          "id": "665e138209d254be07832266"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Pluser Erbium laser - Doctor smile",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 130000,
+        "shipping": {},
+        "key": "",
+        "imageId": "665e138209d254be07832266",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1717441315318,
+        "updated_at": 1765240645653,
+        "id": "665e132309d254be07832264",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pluser-erbium-laser-doctor-smile.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717441410026__76515__pluser_erbium_laser_doctor_smile_jpg",
+          "size": 41858,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717441410402__29260__PREVIEW__pluser-erbium-laser-doctor-smile.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717441410477,
+          "updated_at": 1717441410477,
+          "id": "665e138209d254be07832266"
+        },
+        "formattedPrice": "130 000DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "laser-polyvalent",
+          "name": "Laser polyvalent",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8e11171505cf200610",
+          "created_at": 1683131375909,
+          "updated_at": 1747526602563,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bef11171505cf2006f5",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "laser-dentaire",
+            "name": "Laser dentaire",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "64528b87e94d9e8083258032",
+            "created_at": 1683131278225,
+            "updated_at": 1747526602547,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8e11171505cf200610",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "equipement",
+              "name": "Equipement",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271197,
+              "updated_at": 1747526602412,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258032",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:03:22",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:58"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:29:35"
+        }
+      ],
+      "price": "130 000DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/665e132309d254be07832265-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:37:25",
+      "formatted_created_at": "2024-06-03 19:01:55"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Pluser Kombi - Doctor Smile",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 150000,
+      "description": "<p>Pluser est le laser qui fait évoluer le cabinet dentaire en le projetant dans le futur. Synonyme de traitements rapides, de polyvalence et d’innovation dans le traitement&nbsp;des tissus durs et mous,&nbsp;la chirurgie osseuse*&nbsp;et&nbsp;chirurgie dermatologique*.</p><p>La source laser de Pluser est conçue pour émettre deux types d’impulsions différentes:&nbsp;<strong>gaussienne</strong>&nbsp;et&nbsp;<strong>carrée</strong>. L’impulsion gaussienne est le mode d’émission idéal pour les applications en dentisterie, car elle garantit une protection totale des tissus et une tolérance maximale du patient: la distribution de l’énergie est progressive, ce qui élimine le stress et la douleur. L’onde carrée, en revanche, est plutôt utilisée pour les applications chirurgicales des tissus mous et de la dermatologie, car elle est capable de libérer progressivement une plus grande quantité de chaleur qui permet la coagulation et la stimulation des parties les plus internes du derme.</p><p><strong>SOINS CONSERVATEURS&nbsp; TISSUS DURS</strong></p><ul><li><p>Élimination des caries</p></li><li><p>Préparation de la cavité I/V</p></li><li><p>Mordançage</p></li><li><p>Retrait des composites</p></li><li><p>Scellement des puits</p></li><li><p>Désensibilisation</p></li><li><p>Dépose des facettes et des couronnes</p></li></ul><p><strong>TISSUS MOUS</strong></p><ul><li><p>2eme temps chirugical implantaire</p></li><li><p>Chirurgie</p></li><li><p>Frénectomie</p></li><li><p>Dégagement implant</p></li><li><p>Périimplantite</p></li><li><p>Aménagement du tissu</p></li><li><p>Dépigmentation</p></li></ul><p><strong>CHIRURGIE OSSEUSE</strong></p><ul><li><p>Split crest</p></li><li><p>Élévation du plancher sinusien</p></li><li><p>Allongement de couronne clinique</p></li><li><p>Résection apicale</p></li><li><p>Greffe osseuse</p></li></ul><p><strong>THÉRAPIE</strong></p><ul><li><p>Fotobiomodulación</p></li><li><p>Terapia de dolor</p></li><li><p>Periimplantitis</p></li><li><p>Periodontitis</p></li><li><p>Hemostasia</p></li></ul><p><strong>DERMATOLOGIE*</strong></p><ul><li><p>Resurfacing</p></li><li><p>Chirurgie dermatologique</p></li><li><p>Dépigmentation de la peau</p></li><li><p>Biorégénération de la peau</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "665e15cc09d254be07832269"
+      ],
+      "collectionsKeys": [
+        "laser-polyvalent"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "665e140209d254be07832267",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 150000,
+        "maxPrice": 150000
+      },
+      "sideAdditionalAttributes": {
+        "mark": "doctor-smile"
+      },
+      "youtubeVideo": "https://youtu.be/FAqAJwJgm3Q",
+      "specificationsData": [],
+      "created_at": 1717441538887,
+      "updated_at": 1765240646086,
+      "id": "665e140209d254be07832268",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pluser-kombi-doctor-smile.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717441995261__61456__pluser_kombi_doctor_smile_jpg",
+          "size": 170328,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717441996322__336__PREVIEW__pluser-kombi-doctor-smile.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717441996377,
+          "updated_at": 1717441996377,
+          "id": "665e15cc09d254be07832269"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Pluser Kombi - Doctor Smile",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 150000,
+        "shipping": {},
+        "key": "",
+        "imageId": "665e15cc09d254be07832269",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1717441538885,
+        "updated_at": 1765240646084,
+        "id": "665e140209d254be07832267",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pluser-kombi-doctor-smile.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717441995261__61456__pluser_kombi_doctor_smile_jpg",
+          "size": 170328,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717441996322__336__PREVIEW__pluser-kombi-doctor-smile.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717441996377,
+          "updated_at": 1717441996377,
+          "id": "665e15cc09d254be07832269"
+        },
+        "formattedPrice": "150 000DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "laser-polyvalent",
+          "name": "Laser polyvalent",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8e11171505cf200610",
+          "created_at": 1683131375909,
+          "updated_at": 1747526602563,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bef11171505cf2006f5",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "laser-dentaire",
+            "name": "Laser dentaire",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "64528b87e94d9e8083258032",
+            "created_at": 1683131278225,
+            "updated_at": 1747526602547,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8e11171505cf200610",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "equipement",
+              "name": "Equipement",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271197,
+              "updated_at": 1747526602412,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258032",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:03:22",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:58"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:29:35"
+        }
+      ],
+      "price": "150 000DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/665e140209d254be07832268-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:37:26",
+      "formatted_created_at": "2024-06-03 19:05:38"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Laser Waterlase iplus - Biolase",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 165000,
+      "description": "<p><strong>Laser Waterlase iplus</strong></p><p><strong>Le laser tous tissus le plus vendu et le plus avancé du marché</strong></p><ul><li><p>Utilise la technologie hydrocinétique</p></li><li><p>Enlève les tissus durs et mous avec des gouttelettes d'eau alimentées par la puissance d'un laser</p></li><li><p>Pas de chaleur ni de vibrations produites</p></li><li><p>Complètement sécuritaire</p></li><li><p>Jugé sécuritaire en 1998 pour une utilisation chez les adultes et les enfants</p></li></ul><p><span style=\"color: rgb(17, 17, 17)\">WaterlaseiPlus est le laser tout tissu le plus vendu et le plus avancé du marché. Ce système laser dentaire minimalement invasif présente des capacités étendues et améliorées telles que les protocoles REPAIR pour offrir à vos patients la meilleure expérience possible et donner à votre pratique une opportunité de croissance.</span><br><span style=\"color: rgb(17, 17, 17)\">Waterlase offre jusqu'à 10 W de puissance, des dizaines de préréglages procéduraux et une interface facile à utiliser pour simplifier le fonctionnement de cet outil clinique polyvalent.</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e49fb7578468c75f6ba2f9"
+      ],
+      "collectionsKeys": [
+        "laser-polyvalent"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e49f2f578468c75f6ba2f6",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 165000,
+        "maxPrice": 165000
+      },
+      "sideAdditionalAttributes": {
+        "mark": "biolase"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743036207280,
+      "updated_at": 1765240943838,
+      "id": "67e49f2f578468c75f6ba2f7",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "laser-waterlase-iplus.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743036343452__50876__laser_waterlase_iplus_jpg",
+          "size": 47538,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743036343616__8272__PREVIEW__laser-waterlase-iplus.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743036343652,
+          "updated_at": 1743036343652,
+          "id": "67e49fb7578468c75f6ba2f9"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Laser Waterlase iplus - Biolase",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 165000,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e49fb7578468c75f6ba2f9",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743036207277,
+        "updated_at": 1765240943835,
+        "id": "67e49f2f578468c75f6ba2f6",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "laser-waterlase-iplus.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743036343452__50876__laser_waterlase_iplus_jpg",
+          "size": 47538,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743036343616__8272__PREVIEW__laser-waterlase-iplus.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743036343652,
+          "updated_at": 1743036343652,
+          "id": "67e49fb7578468c75f6ba2f9"
+        },
+        "formattedPrice": "165 000DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "laser-polyvalent",
+          "name": "Laser polyvalent",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8e11171505cf200610",
+          "created_at": 1683131375909,
+          "updated_at": 1747526602563,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bef11171505cf2006f5",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "laser-dentaire",
+            "name": "Laser dentaire",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "64528b87e94d9e8083258032",
+            "created_at": 1683131278225,
+            "updated_at": 1747526602547,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8e11171505cf200610",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "equipement",
+              "name": "Equipement",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271197,
+              "updated_at": 1747526602412,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258032",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:03:22",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:58"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:29:35"
+        }
+      ],
+      "price": "165 000DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e49f2f578468c75f6ba2f7-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:23",
+      "formatted_created_at": "2025-03-27 00:43:27"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:46:35.336790"
+}

@@ -1,0 +1,759 @@
+{
+  "collection": {
+    "key": "solvant-canalaire",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "solvant-canalaire",
+      "name": "solvant canalaire",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 10,
+      "parentId": "64528b99e94d9e8083258064",
+      "created_at": 1683131385571,
+      "updated_at": 1747526712860,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bf911171505cf20070d",
+      "parent": {
+        "name": "Endodontie",
+        "key": "endodontie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:12",
+      "formatted_created_at": "2023-05-03 16:29:45"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=solvant-canalaire&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Eposolv 15 Ml - PREVEST DenPro",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 20.3,
+      "description": "<p>Eposolv est un solvant pour les scellants époxy et autres résines lors du retraitement endodontique. Eposolv aide au ramollissement des obturations de type résine phénolique.</p><p><strong>Avantages :</strong> du produit EpoSolv ne provoque pas de salivation excessive s'il entre en contact avec la muqueuse. Il a une faible volatilité en raison de la présence de formamide.&nbsp;</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65d3bcfe0e96d2f28c5dc36a"
+      ],
+      "collectionsKeys": [
+        "solvant-canalaire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65d3bcc50e96d2f28c5dc368",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 20.3,
+        "maxPrice": 40
+      },
+      "sideAdditionalAttributes": {
+        "mark": "prevest-denpro"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708375237392,
+      "updated_at": 1765239951087,
+      "id": "65d3bcc50e96d2f28c5dc369",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-509ed566-25eb-465b-87fa-6f679795969a.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708375293947__92293__pimage_509ed566_25eb_465b_87fa_6f679795969a_webp",
+          "size": 271570,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708375294582__42371__PREVIEW__pImage-509ed566-25eb-465b-87fa-6f679795969a.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708375294643,
+          "updated_at": 1708375294643,
+          "id": "65d3bcfe0e96d2f28c5dc36a",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Eposolv 15 Ml - PREVEST DenPro",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 20.3,
+        "shipping": {},
+        "key": "",
+        "imageId": "65d3bcfe0e96d2f28c5dc36a",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708375237366,
+        "updated_at": 1765239951083,
+        "id": "65d3bcc50e96d2f28c5dc368",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-509ed566-25eb-465b-87fa-6f679795969a.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708375293947__92293__pimage_509ed566_25eb_465b_87fa_6f679795969a_webp",
+          "size": 271570,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708375294582__42371__PREVIEW__pImage-509ed566-25eb-465b-87fa-6f679795969a.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708375294643,
+          "updated_at": 1708375294643,
+          "id": "65d3bcfe0e96d2f28c5dc36a",
+          "hidden": false
+        },
+        "formattedPrice": "20DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "solvant-canalaire",
+          "name": "solvant canalaire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 10,
+          "parentId": "64528b99e94d9e8083258064",
+          "created_at": 1683131385571,
+          "updated_at": 1747526712860,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf911171505cf20070d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "endodontie",
+            "name": "Endodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131289602,
+            "updated_at": 1747526666866,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b99e94d9e8083258064",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:26",
+            "formatted_created_at": "2023-05-03 16:28:09"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:12",
+          "formatted_created_at": "2023-05-03 16:29:45"
+        }
+      ],
+      "price": "20DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65d3bcc50e96d2f28c5dc369-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:51",
+      "formatted_created_at": "2024-02-19 20:40:37"
+    },
+    {
+      "version": "1.0.0",
+      "title": "RC Solve (15 ML) Huile d'orange - Prime Dental",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 32,
+      "description": "<p><strong>Présentation&nbsp;:</strong></p><p><br>Adoucit les points Gutte Percha.<br>Adoucit le ciment à l'oxyde de zinc.<br>Pénétration contrôlée pour éviter toute perturbation du joint apical.<br>Ne retarde pas la prise du composite.</p><p><br><strong>Informations produit&nbsp;:</strong></p><p><br>Le liquide RC Solve est un dérivé de l'huile d'orange indiqué pour dissoudre le ciment à base de gutta-percha et d'oxyde de zinc. Il n'irrite pas les tissus mous ni les zones périapicales. De plus, il offre un agréable parfum d'orange et une évaporation lente.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67f0729db5c19e04ee4d36f0"
+      ],
+      "collectionsKeys": [
+        "solvant-canalaire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67f0715eb5c19e04ee4d36ed",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 32,
+        "maxPrice": 32
+      },
+      "sideAdditionalAttributes": {
+        "mark": "prime-dental-products-pvt-ltd"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743810910208,
+      "updated_at": 1765240997682,
+      "id": "67f0715eb5c19e04ee4d36ee",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "rc-solve.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743811228867__94506__rc_solve_webp",
+          "size": 12374,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743811229074__21755__PREVIEW__rc-solve.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743811229159,
+          "updated_at": 1743811229159,
+          "id": "67f0729db5c19e04ee4d36f0"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "RC Solve (15 ML) Huile d'orange - Prime Dental",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 32,
+        "shipping": {},
+        "key": "",
+        "imageId": "67f0729db5c19e04ee4d36f0",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743810910189,
+        "updated_at": 1765240997679,
+        "id": "67f0715eb5c19e04ee4d36ed",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "rc-solve.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743811228867__94506__rc_solve_webp",
+          "size": 12374,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743811229074__21755__PREVIEW__rc-solve.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743811229159,
+          "updated_at": 1743811229159,
+          "id": "67f0729db5c19e04ee4d36f0"
+        },
+        "formattedPrice": "32DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "solvant-canalaire",
+          "name": "solvant canalaire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 10,
+          "parentId": "64528b99e94d9e8083258064",
+          "created_at": 1683131385571,
+          "updated_at": 1747526712860,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf911171505cf20070d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "endodontie",
+            "name": "Endodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131289602,
+            "updated_at": 1747526666866,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b99e94d9e8083258064",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:26",
+            "formatted_created_at": "2023-05-03 16:28:09"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:12",
+          "formatted_created_at": "2023-05-03 16:29:45"
+        }
+      ],
+      "price": "32DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67f0715eb5c19e04ee4d36ee-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:17",
+      "formatted_created_at": "2025-04-04 23:55:10"
+    },
+    {
+      "version": "1.0.0",
+      "title": "DESOBTURATEUR POUR EUGENATES (15ML) - PD DENTAL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 61,
+      "description": "<div class=\"woocommerce et-dynamic-content-woo et-dynamic-content-woo--product_description\"><p>Eugenate desobturator<br>\nSolvant à base d’huile essentielle d’orange pour l’élimination des matériaux endodontiques<br>\nCONTENU ET EMBALLAGE<br>\nBouteille de 15 ml. DESCRIPTION<br>\nLorsqu’un retraitement endodontique est nécessaire, l’Eugenate désobturateur est un solvant à base d’huile d’orange pure utilisé pour le ramollissement puis l’élimination mécanique des ciments à base d’eugénol (eugénate) ou des pointes de gutta-percha. Le ramollissement des matériaux d’obturation permet de les retirer plus facilement, notamment lorsque la dureté et l’emplacement des matériaux d’obturation sont critiques.</p>\n<p>Comme seules quelques gouttes de solvant sont nécessaires, une distribution précise peut être obtenue en utilisant un produit de dosage goutte par goutte, tel que les PD pipettes en plastique 0,3ml ou 1ml. Lisez les articles scientifiques sur l’eugenate Desobturator dans la section Publication pour découvrir une utilisation sûre et efficace de l’Eugenate en application sur l’oxyde de zinc eugénol, l’hydroxyde de calcium et les matériaux d’obturation à base de résine.</p>\n</div></div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67a5263ebe5b132a0b3b15c6"
+      ],
+      "collectionsKeys": [
+        "solvant-canalaire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67a524e3be5b132a0b3b15c2",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 61,
+        "maxPrice": 65.75
+      },
+      "sideAdditionalAttributes": {
+        "mark": "pd-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738876131011,
+      "updated_at": 1765240782803,
+      "id": "67a524e3be5b132a0b3b15c3",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "DESOBTURATOR.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738876478195__90327__desobturator_png",
+          "size": 44717,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738876478329__61872__PREVIEW__DESOBTURATOR.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738876478378,
+          "updated_at": 1738876478378,
+          "id": "67a5263ebe5b132a0b3b15c6"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "DESOBTURATEUR POUR EUGENATES (15ML) - PD DENTAL",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 61,
+        "shipping": {},
+        "key": "",
+        "imageId": "67a5263ebe5b132a0b3b15c6",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738876131009,
+        "updated_at": 1765240782800,
+        "id": "67a524e3be5b132a0b3b15c2",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "DESOBTURATOR.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738876478195__90327__desobturator_png",
+          "size": 44717,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738876478329__61872__PREVIEW__DESOBTURATOR.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738876478378,
+          "updated_at": 1738876478378,
+          "id": "67a5263ebe5b132a0b3b15c6"
+        },
+        "formattedPrice": "61DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "solvant-canalaire",
+          "name": "solvant canalaire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 10,
+          "parentId": "64528b99e94d9e8083258064",
+          "created_at": 1683131385571,
+          "updated_at": 1747526712860,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf911171505cf20070d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "endodontie",
+            "name": "Endodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131289602,
+            "updated_at": 1747526666866,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b99e94d9e8083258064",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:26",
+            "formatted_created_at": "2023-05-03 16:28:09"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:12",
+          "formatted_created_at": "2023-05-03 16:29:45"
+        }
+      ],
+      "price": "61DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67a524e3be5b132a0b3b15c3-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:42",
+      "formatted_created_at": "2025-02-06 21:08:51"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:42:59.669841"
+}

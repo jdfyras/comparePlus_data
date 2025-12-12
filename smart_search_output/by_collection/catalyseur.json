@@ -1,0 +1,1367 @@
+{
+  "collection": {
+    "key": "catalyseur",
+    "count": 5,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "catalyseur",
+      "name": "Catalyseur",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 3,
+      "parentId": "64528c2a11171505cf200721",
+      "created_at": 1683131462072,
+      "updated_at": 1747526718262,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c4611171505cf20075a",
+      "parent": {
+        "name": "silicone type C de condensation",
+        "key": "silicone-type-c-de-condensation"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:18",
+      "formatted_created_at": "2023-05-03 16:31:02"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=catalyseur&tags_filters="
+  },
+  "products_count": 5,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Enersyl Catalyseur - LASCOD",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 25,
+      "description": "<p><strong>Enersyl</strong></p><h3><strong>Catalyseur&nbsp;</strong></h3><p>Catalyseur universel pour le silicone de condensation</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e301b9578468c75f6b7d6c"
+      ],
+      "collectionsKeys": [
+        "catalyseur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e30154578468c75f6b7d69",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 25,
+        "maxPrice": 25
+      },
+      "sideAdditionalAttributes": {
+        "mark": "lascod"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742930260713,
+      "updated_at": 1765240931664,
+      "id": "67e30154578468c75f6b7d6a",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Enersyl (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742930360764__85038__enersyl__1__jpg",
+          "size": 43958,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742930361108__29152__PREVIEW__Enersyl (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742930361229,
+          "updated_at": 1742930361229,
+          "id": "67e301b9578468c75f6b7d6c"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Enersyl Catalyseur - LASCOD",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 25,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e301b9578468c75f6b7d6c",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742930260711,
+        "updated_at": 1765240931661,
+        "id": "67e30154578468c75f6b7d69",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Enersyl (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742930360764__85038__enersyl__1__jpg",
+          "size": 43958,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742930361108__29152__PREVIEW__Enersyl (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742930361229,
+          "updated_at": 1742930361229,
+          "id": "67e301b9578468c75f6b7d6c"
+        },
+        "formattedPrice": "25DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "catalyseur",
+          "name": "Catalyseur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528c2a11171505cf200721",
+          "created_at": 1683131462072,
+          "updated_at": 1747526718262,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4611171505cf20075a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "silicone-type-c-de-condensation",
+            "name": "silicone type C de condensation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131434543,
+            "updated_at": 1747526717998,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2a11171505cf200721",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:30:34"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:31:02"
+        }
+      ],
+      "price": "25DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e30154578468c75f6b7d6a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:11",
+      "formatted_created_at": "2025-03-25 19:17:40"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Activator Gel Catalyst - DENTAL LINE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 28,
+      "description": "Gel catalyseur activateur",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68f6c79f7e15de2ea78c2fa0"
+      ],
+      "collectionsKeys": [
+        "catalyseur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68f6c7237e15de2ea78c2f9d",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 28,
+        "maxPrice": 28
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dental-line-"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1761003299267,
+      "updated_at": 1765241293772,
+      "id": "68f6c7237e15de2ea78c2f9e",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "activator-catalyst-gel.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1761003422901__10479__activator_catalyst_gel_jpg",
+          "size": 19445,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1761003422982__60472__PREVIEW__activator-catalyst-gel.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1761003423030,
+          "updated_at": 1761003423030,
+          "id": "68f6c79f7e15de2ea78c2fa0"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Activator Gel Catalyst - DENTAL LINE",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 28,
+        "shipping": {},
+        "key": "",
+        "imageId": "68f6c79f7e15de2ea78c2fa0",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1761003299266,
+        "updated_at": 1765241293769,
+        "id": "68f6c7237e15de2ea78c2f9d",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "activator-catalyst-gel.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1761003422901__10479__activator_catalyst_gel_jpg",
+          "size": 19445,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1761003422982__60472__PREVIEW__activator-catalyst-gel.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1761003423030,
+          "updated_at": 1761003423030,
+          "id": "68f6c79f7e15de2ea78c2fa0"
+        },
+        "formattedPrice": "28DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "catalyseur",
+          "name": "Catalyseur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528c2a11171505cf200721",
+          "created_at": 1683131462072,
+          "updated_at": 1747526718262,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4611171505cf20075a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "silicone-type-c-de-condensation",
+            "name": "silicone type C de condensation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131434543,
+            "updated_at": 1747526717998,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2a11171505cf200721",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:30:34"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:31:02"
+        }
+      ],
+      "price": "28DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68f6c7237e15de2ea78c2f9e-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:48:13",
+      "formatted_created_at": "2025-10-20 23:34:59"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Catalyst Gel (60 ml) - BMS",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 30,
+      "description": "Catalyst gel pour Silibest + Sililight + Sililab\nTube de 60 ml",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6799642610f6f190a7eec786"
+      ],
+      "collectionsKeys": [
+        "catalyseur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6799638910f6f190a7eec783",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 30,
+        "maxPrice": 30
+      },
+      "sideAdditionalAttributes": {
+        "mark": "bms-dental-"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738105737944,
+      "updated_at": 1765240747973,
+      "id": "6799638910f6f190a7eec784",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "materials_catalyst-gel-2.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738105893444__87705__materials_catalyst_gel_2_png",
+          "size": 128238,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738105894080__86639__PREVIEW__materials_catalyst-gel-2.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738105894145,
+          "updated_at": 1738105894145,
+          "id": "6799642610f6f190a7eec786"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Catalyst Gel (60 ml) - BMS",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 30,
+        "shipping": {},
+        "key": "",
+        "imageId": "6799642610f6f190a7eec786",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738105737941,
+        "updated_at": 1765240747969,
+        "id": "6799638910f6f190a7eec783",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "materials_catalyst-gel-2.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738105893444__87705__materials_catalyst_gel_2_png",
+          "size": 128238,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738105894080__86639__PREVIEW__materials_catalyst-gel-2.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738105894145,
+          "updated_at": 1738105894145,
+          "id": "6799642610f6f190a7eec786"
+        },
+        "formattedPrice": "30DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "catalyseur",
+          "name": "Catalyseur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528c2a11171505cf200721",
+          "created_at": 1683131462072,
+          "updated_at": 1747526718262,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4611171505cf20075a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "silicone-type-c-de-condensation",
+            "name": "silicone type C de condensation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131434543,
+            "updated_at": 1747526717998,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2a11171505cf200721",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:30:34"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:31:02"
+        }
+      ],
+      "price": "30DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6799638910f6f190a7eec784-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:07",
+      "formatted_created_at": "2025-01-28 23:08:57"
+    },
+    {
+      "version": "1.0.0",
+      "title": "PROTESIL CATALYSEUR",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 32,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                Protesil gel catalysateur est un gel de dosage simple et mélangé, conçu spécialement pour la ligne de silicones de condensation Protesil.\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64553230524c69f6f12500a8"
+      ],
+      "collectionsKeys": [
+        "catalyseur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64553230524c69f6f12500a9",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 32,
+        "maxPrice": 35
+      },
+      "sideAdditionalAttributes": {
+        "mark": "vannini"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683305008439,
+      "updated_at": 1765239119303,
+      "id": "64553230524c69f6f12500aa",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "catalyseur.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305008317__51902__catalyseur_jpg",
+          "size": 31766,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305008383__12763__PREVIEW__catalyseur.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305008406,
+          "updated_at": 1683305008406,
+          "id": "64553230524c69f6f12500a8",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PROTESIL CATALYSEUR",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 32,
+        "shipping": {},
+        "key": "",
+        "imageId": "64553230524c69f6f12500a8",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683305008439,
+        "updated_at": 1765239119300,
+        "id": "64553230524c69f6f12500a9",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "catalyseur.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305008317__51902__catalyseur_jpg",
+          "size": 31766,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305008383__12763__PREVIEW__catalyseur.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305008406,
+          "updated_at": 1683305008406,
+          "id": "64553230524c69f6f12500a8",
+          "hidden": false
+        },
+        "formattedPrice": "32DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "catalyseur",
+          "name": "Catalyseur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528c2a11171505cf200721",
+          "created_at": 1683131462072,
+          "updated_at": 1747526718262,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4611171505cf20075a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "silicone-type-c-de-condensation",
+            "name": "silicone type C de condensation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131434543,
+            "updated_at": 1747526717998,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2a11171505cf200721",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:30:34"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:31:02"
+        }
+      ],
+      "price": "32DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64553230524c69f6f12500aa-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:11:59",
+      "formatted_created_at": "2023-05-05 16:43:28"
+    },
+    {
+      "version": "1.0.0",
+      "title": "CATALYSEUR ORMACTIVATOR - MAJOR",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 37.35,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                Catalyseur gel pour silicones reticulant par condensation.\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6455373e524c69f6f1250349"
+      ],
+      "collectionsKeys": [
+        "catalyseur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6455373e524c69f6f125034a",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 37.35,
+        "maxPrice": 37.35
+      },
+      "sideAdditionalAttributes": {
+        "mark": "major"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683306302586,
+      "updated_at": 1765239205434,
+      "id": "6455373e524c69f6f125034b",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "activator.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306302413__1362__activator_jpg",
+          "size": 26615,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306302528__42169__PREVIEW__activator.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306302562,
+          "updated_at": 1683306302562,
+          "id": "6455373e524c69f6f1250349",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CATALYSEUR ORMACTIVATOR - MAJOR",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 37.35,
+        "shipping": {},
+        "key": "",
+        "imageId": "6455373e524c69f6f1250349",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683306302585,
+        "updated_at": 1765239205431,
+        "id": "6455373e524c69f6f125034a",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "activator.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306302413__1362__activator_jpg",
+          "size": 26615,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306302528__42169__PREVIEW__activator.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306302562,
+          "updated_at": 1683306302562,
+          "id": "6455373e524c69f6f1250349",
+          "hidden": false
+        },
+        "formattedPrice": "37DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "catalyseur",
+          "name": "Catalyseur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528c2a11171505cf200721",
+          "created_at": 1683131462072,
+          "updated_at": 1747526718262,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4611171505cf20075a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "silicone-type-c-de-condensation",
+            "name": "silicone type C de condensation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "64528b9a11171505cf200630",
+            "created_at": 1683131434543,
+            "updated_at": 1747526717998,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2a11171505cf200721",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "protheses",
+              "name": "Prothèses",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290500,
+              "updated_at": 1747526717129,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9a11171505cf200630",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:17",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:30:34"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:31:02"
+        }
+      ],
+      "price": "37DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6455373e524c69f6f125034b-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:13:25",
+      "formatted_created_at": "2023-05-05 17:05:02"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:34:12.049428"
+}

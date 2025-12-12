@@ -1,0 +1,1602 @@
+{
+  "collection": {
+    "key": "bain-de-bouche",
+    "count": 6,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "bain-de-bouche",
+      "name": "Bain de bouche",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 4,
+      "parentId": "64528b9ae94d9e8083258065",
+      "created_at": 1683131431415,
+      "updated_at": 1747526716724,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c27e94d9e808325814f",
+      "parent": {
+        "name": "Prophylaxie Polissage",
+        "key": "prophylaxie-polissage"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:16",
+      "formatted_created_at": "2023-05-03 16:30:31"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=bain-de-bouche&tags_filters="
+  },
+  "products_count": 6,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "KLOREX FORT 1 LITRE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 17.6,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p>KLOREX FORT - Pack Professionnel</p><p> </p><p> 2 Principes actifs : Chlorhexdine 0.12 % et CPC 0.05%</p><p> Synergie bactéricide à large spectre</p><p> Le rinçage avant les soins avec 10 ml de KLOREX FORT pendant 30 secondes procure à votre patient une asepsie parfaite, un goût agréable et une haleine fraîche. </p><p> Usage professionnel pour 500 patients. </p><p>\n            </p></div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64552484524c69f6f124fa27"
+      ],
+      "collectionsKeys": [
+        "bain-de-bouche",
+        "chlorhexidine"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64552484524c69f6f124fa28",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 17.6,
+        "maxPrice": 25
+      },
+      "sideAdditionalAttributes": {
+        "mark": "stoderma-laboratoire"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683301508619,
+      "updated_at": 1765239074490,
+      "id": "64552484524c69f6f124fa29",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "klorex1litre.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301508416__62932__klorex1litre_png",
+          "size": 471207,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301508550__27750__PREVIEW__klorex1litre.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683301508590,
+          "updated_at": 1683301508590,
+          "id": "64552484524c69f6f124fa27",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "KLOREX FORT 1 LITRE",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 17.6,
+        "shipping": {},
+        "key": "",
+        "imageId": "64552484524c69f6f124fa27",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683301508619,
+        "updated_at": 1765239074486,
+        "id": "64552484524c69f6f124fa28",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "klorex1litre.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301508416__62932__klorex1litre_png",
+          "size": 471207,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301508550__27750__PREVIEW__klorex1litre.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683301508590,
+          "updated_at": 1683301508590,
+          "id": "64552484524c69f6f124fa27",
+          "hidden": false
+        },
+        "formattedPrice": "18DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bain-de-bouche",
+          "name": "Bain de bouche",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431415,
+          "updated_at": 1747526716724,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e808325814f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "chlorhexidine",
+          "name": "Chlorhexidine",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 8,
+          "parentId": "64528b8911171505cf200603",
+          "created_at": 1683131343965,
+          "updated_at": 1747526946183,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bcfe94d9e80832580ce",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "hygiene-et-desinfection",
+            "name": "Hygiène et désinfection",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 17,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273573,
+            "updated_at": 1747526944858,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8911171505cf200603",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:09:04",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:09:06",
+          "formatted_created_at": "2023-05-03 16:29:03"
+        }
+      ],
+      "price": "18DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64552484524c69f6f124fa29-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:11:14",
+      "formatted_created_at": "2023-05-05 15:45:08"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Chlorexidine 2% Bain de bouche 250 ML - STODERMA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 20,
+      "description": "<p>Chlorexidine 2% Bain de bouche 250 ML</p><p><span style=\"color: rgb(84, 93, 126)\">Dans le traitement endodontique (traitement des racines dentaires), la solution à 2% est utilisée pour hydrater, nettoyer et désinfecter le canal radiculaire, éliminant les tissus mous et durs résiduels.</span><span>&nbsp;</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68d473cf6f9542fe223af73f",
+        "67b508bf2ca0507f82d73206"
+      ],
+      "collectionsKeys": [
+        "bain-de-bouche"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67b5085e2ca0507f82d73203",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 20,
+        "maxPrice": 25
+      },
+      "sideAdditionalAttributes": {
+        "mark": "stoderma-laboratoire"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1739917406933,
+      "updated_at": 1765240827113,
+      "id": "67b5085e2ca0507f82d73204",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Brochure STODERMA 2024-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1758753743032__18978__brochure_stoderma_2024_1_png",
+          "size": 98926,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1758753743312__51084__PREVIEW__Brochure STODERMA 2024-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1758753743338,
+          "updated_at": 1758753743338,
+          "id": "68d473cf6f9542fe223af73f"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "pImage-d64a178f-9bf5-47fd-9ad8-6bf2badaa0af.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739917503517__61421__pimage_d64a178f_9bf5_47fd_9ad8_6bf2badaa0af_jpg",
+          "size": 42260,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739917503856__7364__PREVIEW__pImage-d64a178f-9bf5-47fd-9ad8-6bf2badaa0af.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1739917503951,
+          "updated_at": 1739917503951,
+          "id": "67b508bf2ca0507f82d73206"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Chlorexidine 2% Bain de bouche 250 ML - STODERMA",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 20,
+        "shipping": {},
+        "key": "",
+        "imageId": "68d473cf6f9542fe223af73f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1739917406918,
+        "updated_at": 1765240827110,
+        "id": "67b5085e2ca0507f82d73203",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Brochure STODERMA 2024-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1758753743032__18978__brochure_stoderma_2024_1_png",
+          "size": 98926,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1758753743312__51084__PREVIEW__Brochure STODERMA 2024-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1758753743338,
+          "updated_at": 1758753743338,
+          "id": "68d473cf6f9542fe223af73f"
+        },
+        "formattedPrice": "20DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bain-de-bouche",
+          "name": "Bain de bouche",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431415,
+          "updated_at": 1747526716724,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e808325814f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "20DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67b5085e2ca0507f82d73204-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:40:27",
+      "formatted_created_at": "2025-02-18 22:23:26"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Bain de bouche GUMIX Expert 0.20",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 20.5,
+      "description": "<p>1. Propriétés</p><p>Chlorhexidine 0.20% : Antiseptique à large spectre, action antibactérienne puissante contre la plaque dentaire et les agents pathogènes buccaux.</p><p>Acide hyaluronique : Favorise la cicatrisation des tissus gingivaux, hydratation et régénération cellulaire.</p><p>Clou de girofle : Action analgésique et anti-inflammatoire naturelle, soulage les douleurs gingivales.</p><p>Aloe vera : Apaisant, cicatrisant et hydratant, il calme les muqueuses irritées</p><p>Une pompe offerte pour l achat de 2 litres</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "688c9bd1817bca87a62db721"
+      ],
+      "collectionsKeys": [
+        "bain-de-bouche"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "688c9af0817bca87a62db71e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 20.5,
+        "maxPrice": 20.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "tunisie"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1754045168109,
+      "updated_at": 1765241198301,
+      "id": "688c9af0817bca87a62db71f",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "IMG-20250609-WA0003.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754045393468__89023__img_20250609_wa0003_jpg",
+          "size": 36472,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754045393687__85139__PREVIEW__IMG-20250609-WA0003.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754045393728,
+          "updated_at": 1754045393728,
+          "id": "688c9bd1817bca87a62db721"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Bain de bouche GUMIX Expert 0.20",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 20.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "688c9bd1817bca87a62db721",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1754045168108,
+        "updated_at": 1765241198297,
+        "id": "688c9af0817bca87a62db71e",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "IMG-20250609-WA0003.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754045393468__89023__img_20250609_wa0003_jpg",
+          "size": 36472,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754045393687__85139__PREVIEW__IMG-20250609-WA0003.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754045393728,
+          "updated_at": 1754045393728,
+          "id": "688c9bd1817bca87a62db721"
+        },
+        "formattedPrice": "21DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bain-de-bouche",
+          "name": "Bain de bouche",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431415,
+          "updated_at": 1747526716724,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e808325814f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "21DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/688c9af0817bca87a62db71f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:38",
+      "formatted_created_at": "2025-08-01 10:46:08"
+    },
+    {
+      "version": "1.0.0",
+      "title": "KLOREX FORT 5 LITRE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 53,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p>KLOREX FORT - Pack Professionnel</p><p> </p><p> 2 Principes actifs : Chlorhexdine 0.12 % et CPC 0.05%</p><p> Synergie bactéricide à large spectre</p><p> Le rinçage avant les soins avec 10 ml de KLOREX FORT pendant 30 secondes procure à votre patient une asepsie parfaite, un goût agréable et une haleine fraîche. </p><p> Usage professionnel pour 500 patients. </p><p>\n            </p></div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64551abe524c69f6f124f561"
+      ],
+      "collectionsKeys": [
+        "bain-de-bouche"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64551abe524c69f6f124f562",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 53,
+        "maxPrice": 53
+      },
+      "sideAdditionalAttributes": {
+        "mark": "stoderma-laboratoire"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683299006336,
+      "updated_at": 1765238905425,
+      "id": "64551abe524c69f6f124f563",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "76994602_413990582866117_4826491703860920320_n.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299006190__32792__76994602_413990582866117_4826491703860920320_n_jpg",
+          "size": 120172,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299006261__11160__PREVIEW__76994602_413990582866117_4826491703860920320_n.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683299006313,
+          "updated_at": 1683299006313,
+          "id": "64551abe524c69f6f124f561",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "KLOREX FORT 5 LITRE",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 53,
+        "shipping": {},
+        "key": "",
+        "imageId": "64551abe524c69f6f124f561",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683299006335,
+        "updated_at": 1765238905421,
+        "id": "64551abe524c69f6f124f562",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "76994602_413990582866117_4826491703860920320_n.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299006190__32792__76994602_413990582866117_4826491703860920320_n_jpg",
+          "size": 120172,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299006261__11160__PREVIEW__76994602_413990582866117_4826491703860920320_n.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683299006313,
+          "updated_at": 1683299006313,
+          "id": "64551abe524c69f6f124f561",
+          "hidden": false
+        },
+        "formattedPrice": "53DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bain-de-bouche",
+          "name": "Bain de bouche",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431415,
+          "updated_at": 1747526716724,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e808325814f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "53DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64551abe524c69f6f124f563-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:08:25",
+      "formatted_created_at": "2023-05-05 15:03:26"
+    },
+    {
+      "version": "1.0.0",
+      "title": "GINGISEPT 5 LITRES - STODERMA ",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 69,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p>Gingisept (CHX 0,12%, ENOXOLONE,ACIDE HYALURONIQUE)</p><p>   -Protège la gencive ; </p><p> -Apaise l'inflammation ; </p><p>  -Accélère la cicatrisation et la regénération tissulaire. </p><p>\n            </p></div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64551a98524c69f6f124f54e"
+      ],
+      "collectionsKeys": [
+        "bain-de-bouche"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64551a98524c69f6f124f54f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 69,
+        "maxPrice": 69
+      },
+      "sideAdditionalAttributes": {
+        "mark": "stoderma-laboratoire"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683298968396,
+      "updated_at": 1765238903174,
+      "id": "64551a98524c69f6f124f550",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "zzzzsssssdddzzddd.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298968268__26735__zzzzsssssdddzzddd_jpg",
+          "size": 26912,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298968336__5858__PREVIEW__zzzzsssssdddzzddd.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683298968371,
+          "updated_at": 1683298968371,
+          "id": "64551a98524c69f6f124f54e",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "GINGISEPT 5 LITRES - STODERMA ",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 69,
+        "shipping": {},
+        "key": "",
+        "imageId": "64551a98524c69f6f124f54e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683298968395,
+        "updated_at": 1765238903169,
+        "id": "64551a98524c69f6f124f54f",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "zzzzsssssdddzzddd.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298968268__26735__zzzzsssssdddzzddd_jpg",
+          "size": 26912,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298968336__5858__PREVIEW__zzzzsssssdddzzddd.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683298968371,
+          "updated_at": 1683298968371,
+          "id": "64551a98524c69f6f124f54e",
+          "hidden": false
+        },
+        "formattedPrice": "69DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bain-de-bouche",
+          "name": "Bain de bouche",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431415,
+          "updated_at": 1747526716724,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e808325814f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "69DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64551a98524c69f6f124f550-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:08:23",
+      "formatted_created_at": "2023-05-05 15:02:48"
+    },
+    {
+      "version": "1.0.0",
+      "title": "PAROSEPT 5 LITRE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 69,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p>PAROSEPT est la solution idéale pour le contrôle et l’élimination des microorganismes présents dans la cavité buccale et pharyngé, adaptée aux différents besoins et indications en stomatologie. Aussi, elle offre un soulagement immédiat et protège, notamment dans les cas d’inflammations telles que la gingivite ou la parodontite, les implants, après extraction ainsi que dans les cas de pharyngite et d’amygdalite.<br><br>Pourquoi la gamme PAROSEPT est-elle différente des autres produits à base de chlorhexidine 0.20% ?<br><br>La gamme PAROSEPT est une innovation pour deux raisons:<br><br><strong>Composition :</strong></p> <p><br>La gamme des produits PAROSEPT contient, en plus de la chlorhexidine 0,20%, de l'enoxolne qui appartient à la famille des anti-inflammatoires non stéroïdiens.<br>L'enoxolne permet de lutter contre les douleurs de la gencive, qu'elles soient liées à une maladie gingivale ou à des plaies causées par les soins et les actes en stomatologie.</p> <p><strong>La présentation :</strong></p> <p><br>La gamme des produits PAROSEPT est une gamme complète adaptée aux différentes indications en stomatologie:<br><br>• Le PAROSEPT bain de bouche, solution prête à l'emploi, permet d'atteindre la cavité buccale et pharyngée dans sa totalité.<br>• Le PAROSEPTspray, est la solution idéale pour le contrôle local des sites précis de la cavité buccale et pharyngée.</p>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64551b6e524c69f6f124f5c1"
+      ],
+      "collectionsKeys": [
+        "bain-de-bouche"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64551b6e524c69f6f124f5c2",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 69,
+        "maxPrice": 69
+      },
+      "sideAdditionalAttributes": {
+        "mark": "stoderma-laboratoire"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683299182907,
+      "updated_at": 1765238917613,
+      "id": "64551b6e524c69f6f124f5c3",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "parosept.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299182712__74909__parosept_jpg",
+          "size": 31821,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299182858__81291__PREVIEW__parosept.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683299182882,
+          "updated_at": 1683299182882,
+          "id": "64551b6e524c69f6f124f5c1",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PAROSEPT 5 LITRE",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 69,
+        "shipping": {},
+        "key": "",
+        "imageId": "64551b6e524c69f6f124f5c1",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683299182906,
+        "updated_at": 1765238917609,
+        "id": "64551b6e524c69f6f124f5c2",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "parosept.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299182712__74909__parosept_jpg",
+          "size": 31821,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299182858__81291__PREVIEW__parosept.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683299182882,
+          "updated_at": 1683299182882,
+          "id": "64551b6e524c69f6f124f5c1",
+          "hidden": false
+        },
+        "formattedPrice": "69DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bain-de-bouche",
+          "name": "Bain de bouche",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b9ae94d9e8083258065",
+          "created_at": 1683131431415,
+          "updated_at": 1747526716724,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c27e94d9e808325814f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "prophylaxie-polissage",
+            "name": "Prophylaxie Polissage",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290332,
+            "updated_at": 1747526716364,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9ae94d9e8083258065",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:16",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:16",
+          "formatted_created_at": "2023-05-03 16:30:31"
+        }
+      ],
+      "price": "69DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64551b6e524c69f6f124f5c3-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:08:37",
+      "formatted_created_at": "2023-05-05 15:06:22"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:30:30.567657"
+}

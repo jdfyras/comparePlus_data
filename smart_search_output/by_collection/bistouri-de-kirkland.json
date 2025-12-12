@@ -1,0 +1,1320 @@
+{
+  "collection": {
+    "key": "bistouri-de-kirkland",
+    "count": 6,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "bistouri-de-kirkland",
+      "name": "bistouri de kirkland",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 7,
+      "parentId": "64528b8811171505cf2005ff",
+      "created_at": 1683131291166,
+      "updated_at": 1747526766797,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528b9b11171505cf200632",
+      "parent": {
+        "name": "Instrumentation",
+        "key": "instrumentation"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:06:06",
+      "formatted_created_at": "2023-05-03 16:28:11"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=bistouri-de-kirkland&tags_filters="
+  },
+  "products_count": 6,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Couteau KIRKLAND 16K (AD051-2) - MEDEA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 23.369,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                FABRIQUE EN TUNISIE\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64552fe4524c69f6f124ff89"
+      ],
+      "collectionsKeys": [
+        "bistouri-de-kirkland"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64552fe4524c69f6f124ff8a",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 23.369,
+        "maxPrice": 25.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medea"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683304420905,
+      "updated_at": 1765239403110,
+      "id": "64552fe4524c69f6f124ff8b",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "051.2-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304420793__3841__051_2_min_jpg",
+          "size": 23918,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304420856__597__PREVIEW__051.2-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683304420879,
+          "updated_at": 1683304420879,
+          "id": "64552fe4524c69f6f124ff89",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Couteau KIRKLAND 16K (AD051-2) - MEDEA",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 23.369,
+        "shipping": {},
+        "key": "",
+        "imageId": "64552fe4524c69f6f124ff89",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683304420904,
+        "updated_at": 1765239403106,
+        "id": "64552fe4524c69f6f124ff8a",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "051.2-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304420793__3841__051_2_min_jpg",
+          "size": 23918,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304420856__597__PREVIEW__051.2-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683304420879,
+          "updated_at": 1683304420879,
+          "id": "64552fe4524c69f6f124ff89",
+          "hidden": false
+        },
+        "formattedPrice": "23DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bistouri-de-kirkland",
+          "name": "bistouri de kirkland",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 7,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131291166,
+          "updated_at": 1747526766797,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b9b11171505cf200632",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:06",
+          "formatted_created_at": "2023-05-03 16:28:11"
+        }
+      ],
+      "price": "23DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64552fe4524c69f6f124ff8b-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:16:43",
+      "formatted_created_at": "2023-05-05 16:33:40"
+    },
+    {
+      "version": "1.0.0",
+      "title": "COUTEAU KIRKLAND 15K (AD051-1) - MEDEA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 23.4,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                FABRIQUE EN TUNISIE\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645530d8524c69f6f124fffb"
+      ],
+      "collectionsKeys": [
+        "bistouri-de-kirkland"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645530d8524c69f6f124fffc",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 23.4,
+        "maxPrice": 25.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medea"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683304664996,
+      "updated_at": 1765239418728,
+      "id": "645530d8524c69f6f124fffd",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "051-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304664354__7380__051_min_jpg",
+          "size": 23684,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304664954__37852__PREVIEW__051-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683304664973,
+          "updated_at": 1683304664973,
+          "id": "645530d8524c69f6f124fffb",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "COUTEAU KIRKLAND 15K (AD051-1) - MEDEA",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 23.4,
+        "shipping": {},
+        "key": "",
+        "imageId": "645530d8524c69f6f124fffb",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683304664995,
+        "updated_at": 1765239418724,
+        "id": "645530d8524c69f6f124fffc",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "051-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304664354__7380__051_min_jpg",
+          "size": 23684,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304664954__37852__PREVIEW__051-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683304664973,
+          "updated_at": 1683304664973,
+          "id": "645530d8524c69f6f124fffb",
+          "hidden": false
+        },
+        "formattedPrice": "23DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bistouri-de-kirkland",
+          "name": "bistouri de kirkland",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 7,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131291166,
+          "updated_at": 1747526766797,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b9b11171505cf200632",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:06",
+          "formatted_created_at": "2023-05-03 16:28:11"
+        }
+      ],
+      "price": "23DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645530d8524c69f6f124fffd-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:16:58",
+      "formatted_created_at": "2023-05-05 16:37:44"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Couteau KIRKLAND 15 / 16K (AD052-3D) - MEDEA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 30,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                FABRIQUE EN TUNISIE\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64552fea524c69f6f124ff8c"
+      ],
+      "collectionsKeys": [
+        "bistouri-de-kirkland"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64552fea524c69f6f124ff8d",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 30,
+        "maxPrice": 33
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medea"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683304426720,
+      "updated_at": 1765239403562,
+      "id": "64552fea524c69f6f124ff8e",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "0523D-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304426558__93376__0523d_min_jpg",
+          "size": 24610,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304426664__64584__PREVIEW__0523D-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683304426684,
+          "updated_at": 1683304426684,
+          "id": "64552fea524c69f6f124ff8c",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Couteau KIRKLAND 15 / 16K (AD052-3D) - MEDEA",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 30,
+        "shipping": {},
+        "key": "",
+        "imageId": "64552fea524c69f6f124ff8c",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683304426719,
+        "updated_at": 1765239403560,
+        "id": "64552fea524c69f6f124ff8d",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "0523D-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304426558__93376__0523d_min_jpg",
+          "size": 24610,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304426664__64584__PREVIEW__0523D-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683304426684,
+          "updated_at": 1683304426684,
+          "id": "64552fea524c69f6f124ff8c",
+          "hidden": false
+        },
+        "formattedPrice": "30DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bistouri-de-kirkland",
+          "name": "bistouri de kirkland",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 7,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131291166,
+          "updated_at": 1747526766797,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b9b11171505cf200632",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:06",
+          "formatted_created_at": "2023-05-03 16:28:11"
+        }
+      ],
+      "price": "30DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64552fea524c69f6f124ff8e-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:16:43",
+      "formatted_created_at": "2023-05-05 16:33:46"
+    },
+    {
+      "version": "1.0.0",
+      "title": "COUTEAU KIRKLAND N°15 DROIT 645/2 - MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 31.7,
+      "description": "<p>MEDESY 645/2</p><p>Pour de longues incisions en biseau dans les poches gingivales et parodontales.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6628282785c225b6f0b02a52"
+      ],
+      "collectionsKeys": [
+        "bistouri-de-kirkland"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "662827d985c225b6f0b02a50",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 31.7,
+        "maxPrice": 31.7
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713907673829,
+      "updated_at": 1765240180551,
+      "id": "662827d985c225b6f0b02a51",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "COUTEAU-KIRKLAND-N.15-DROIT.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713907751261__70378__couteau_kirkland_n_15_droit_png",
+          "size": 12691,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713907751346__98607__PREVIEW__COUTEAU-KIRKLAND-N.15-DROIT.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713907751380,
+          "updated_at": 1713907751380,
+          "id": "6628282785c225b6f0b02a52",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "COUTEAU KIRKLAND N°15 DROIT 645/2 - MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 31.7,
+        "shipping": {},
+        "key": "",
+        "imageId": "6628282785c225b6f0b02a52",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713907673826,
+        "updated_at": 1765240180549,
+        "id": "662827d985c225b6f0b02a50",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "COUTEAU-KIRKLAND-N.15-DROIT.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713907751261__70378__couteau_kirkland_n_15_droit_png",
+          "size": 12691,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713907751346__98607__PREVIEW__COUTEAU-KIRKLAND-N.15-DROIT.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713907751380,
+          "updated_at": 1713907751380,
+          "id": "6628282785c225b6f0b02a52",
+          "hidden": false
+        },
+        "formattedPrice": "32DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bistouri-de-kirkland",
+          "name": "bistouri de kirkland",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 7,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131291166,
+          "updated_at": 1747526766797,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b9b11171505cf200632",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:06",
+          "formatted_created_at": "2023-05-03 16:28:11"
+        }
+      ],
+      "price": "32DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/662827d985c225b6f0b02a51-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:29:40",
+      "formatted_created_at": "2024-04-23 21:27:53"
+    },
+    {
+      "version": "1.0.0",
+      "title": "COUTEAU KIRKLAND N°16 GAUCHE 645/1 - MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 31.7,
+      "description": "<p>MEDESY 645/1</p><p>Pour de longues incisions en biseau dans les poches gingivales et parodontales.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6628289385c225b6f0b02a55"
+      ],
+      "collectionsKeys": [
+        "bistouri-de-kirkland"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6628285c85c225b6f0b02a53",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 31.7,
+        "maxPrice": 31.7
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713907804040,
+      "updated_at": 1765240180983,
+      "id": "6628285c85c225b6f0b02a54",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "COUTEAU-KIRKLAND-N.16-GAUCHE.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713907858951__64836__couteau_kirkland_n_16_gauche_png",
+          "size": 12618,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713907859051__82243__PREVIEW__COUTEAU-KIRKLAND-N.16-GAUCHE.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713907859089,
+          "updated_at": 1713907859089,
+          "id": "6628289385c225b6f0b02a55",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "COUTEAU KIRKLAND N°16 GAUCHE 645/1 - MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 31.7,
+        "shipping": {},
+        "key": "",
+        "imageId": "6628289385c225b6f0b02a55",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713907804039,
+        "updated_at": 1765240180980,
+        "id": "6628285c85c225b6f0b02a53",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "COUTEAU-KIRKLAND-N.16-GAUCHE.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713907858951__64836__couteau_kirkland_n_16_gauche_png",
+          "size": 12618,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713907859051__82243__PREVIEW__COUTEAU-KIRKLAND-N.16-GAUCHE.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713907859089,
+          "updated_at": 1713907859089,
+          "id": "6628289385c225b6f0b02a55",
+          "hidden": false
+        },
+        "formattedPrice": "32DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bistouri-de-kirkland",
+          "name": "bistouri de kirkland",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 7,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131291166,
+          "updated_at": 1747526766797,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b9b11171505cf200632",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:06",
+          "formatted_created_at": "2023-05-03 16:28:11"
+        }
+      ],
+      "price": "32DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6628285c85c225b6f0b02a54-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:29:40",
+      "formatted_created_at": "2024-04-23 21:30:04"
+    },
+    {
+      "version": "1.0.0",
+      "title": "BISTOURI KIRKLAND LS981 - CARL MARTIN",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 140,
+      "description": "<p>CARL MARTIN LS981</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662ebc2028927fea4e69751e"
+      ],
+      "collectionsKeys": [
+        "bistouri-de-kirkland"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "662ebbd628927fea4e69751c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 140,
+        "maxPrice": 140
+      },
+      "sideAdditionalAttributes": {
+        "mark": "carl-martin"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714338774124,
+      "updated_at": 1765240271520,
+      "id": "662ebbd628927fea4e69751d",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "CXNMQOCJXM1252020143531_Carl-Martin-Periodantal-Kesici-Kirkland-LS981.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714338848321__13801__cxnmqocjxm1252020143531_carl_martin_periodantal_kesici_kirkland_ls981_png",
+          "size": 43229,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714338848598__44029__PREVIEW__CXNMQOCJXM1252020143531_Carl-Martin-Periodantal-Kesici-Kirkland-LS981.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714338848635,
+          "updated_at": 1714338848635,
+          "id": "662ebc2028927fea4e69751e",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "BISTOURI KIRKLAND LS981 - CARL MARTIN",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 140,
+        "shipping": {},
+        "key": "",
+        "imageId": "662ebc2028927fea4e69751e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714338774122,
+        "updated_at": 1765240271517,
+        "id": "662ebbd628927fea4e69751c",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "CXNMQOCJXM1252020143531_Carl-Martin-Periodantal-Kesici-Kirkland-LS981.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714338848321__13801__cxnmqocjxm1252020143531_carl_martin_periodantal_kesici_kirkland_ls981_png",
+          "size": 43229,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714338848598__44029__PREVIEW__CXNMQOCJXM1252020143531_Carl-Martin-Periodantal-Kesici-Kirkland-LS981.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714338848635,
+          "updated_at": 1714338848635,
+          "id": "662ebc2028927fea4e69751e",
+          "hidden": false
+        },
+        "formattedPrice": "140DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bistouri-de-kirkland",
+          "name": "bistouri de kirkland",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 7,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131291166,
+          "updated_at": 1747526766797,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b9b11171505cf200632",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:06",
+          "formatted_created_at": "2023-05-03 16:28:11"
+        }
+      ],
+      "price": "140DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/662ebbd628927fea4e69751d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:31:11",
+      "formatted_created_at": "2024-04-28 21:12:54"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:36:23.539471"
+}

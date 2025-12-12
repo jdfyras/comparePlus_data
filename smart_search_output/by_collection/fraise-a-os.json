@@ -1,0 +1,912 @@
+{
+  "collection": {
+    "key": "fraise-a-os",
+    "count": 4,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "fraise-a-os",
+      "name": "fraise à os",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 3,
+      "parentId": "64528b88e94d9e8083258035",
+      "created_at": 1683131308272,
+      "updated_at": 1747526823443,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bace94d9e8083258089",
+      "parent": {
+        "name": "Fraises",
+        "key": "fraises"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:07:03",
+      "formatted_created_at": "2023-05-03 16:28:28"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=fraise-a-os&tags_filters="
+  },
+  "products_count": 4,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "FRAISE BOULE À OS CARBURE CB141 - D+Z",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 13,
+      "description": "<p>Fraises chirurgicales en carbure de tungstène avec pointe sphérique et coupe osseuse hélicoïdale pour contre-angle et pièce à main droite.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66355e9e28927fea4e6979bb",
+        "656932d2802f54681933fc89"
+      ],
+      "collectionsKeys": [
+        "fraise-a-os"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "656932c3802f54681933fc87",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 13,
+        "maxPrice": 14.3
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dz"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1701393091823,
+      "updated_at": 1765239775964,
+      "id": "656932c3802f54681933fc88",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "000007665_01.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714773662432__95536__000007665_01_jpg",
+          "size": 13388,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714773662548__63356__PREVIEW__000007665_01.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714773662588,
+          "updated_at": 1714773662588,
+          "id": "66355e9e28927fea4e6979bb",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "4368457.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701393106071__26336__4368457_jpg",
+          "size": 39758,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701393106327__46303__PREVIEW__4368457.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1701393106421,
+          "updated_at": 1701393106421,
+          "id": "656932d2802f54681933fc89",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "FRAISE BOULE À OS CARBURE CB141 - D+Z",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 13,
+        "shipping": {},
+        "key": "",
+        "imageId": "66355e9e28927fea4e6979bb",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1701393091822,
+        "updated_at": 1765239775961,
+        "id": "656932c3802f54681933fc87",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "000007665_01.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714773662432__95536__000007665_01_jpg",
+          "size": 13388,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714773662548__63356__PREVIEW__000007665_01.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714773662588,
+          "updated_at": 1714773662588,
+          "id": "66355e9e28927fea4e6979bb",
+          "hidden": false
+        },
+        "formattedPrice": "13DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "fraise-a-os",
+          "name": "fraise à os",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b88e94d9e8083258035",
+          "created_at": 1683131308272,
+          "updated_at": 1747526823443,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bace94d9e8083258089",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "fraises",
+            "name": "Fraises",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 10,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272326,
+            "updated_at": 1747526822878,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258035",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:03",
+          "formatted_created_at": "2023-05-03 16:28:28"
+        }
+      ],
+      "price": "13DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/656932c3802f54681933fc88-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:22:55",
+      "formatted_created_at": "2023-12-01 01:11:31"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Fraise à os (ø 023) - NTI",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 26,
+      "description": "<p><strong>Fraise à os</strong></p><p><strong>Référence</strong><span style=\"color: rgb(85, 85, 85)\"> </span><span style=\"color: rgb(82, 82, 82)\">H141-023-HP</span></p><table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Matériau abrasif</p></td><td colspan=\"1\" rowspan=\"1\"><p>Carbure de tungstène</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Tige</p></td><td colspan=\"1\" rowspan=\"1\"><p>HP ø 2,35 mm</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Forme</p></td><td colspan=\"1\" rowspan=\"1\"><p>Allport</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Application</p></td><td colspan=\"1\" rowspan=\"1\"><p>Chirurgie maxillaire</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Diamètre</p></td><td colspan=\"1\" rowspan=\"1\"><p>023</p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "681006973bf4c87c26ed8768"
+      ],
+      "collectionsKeys": [
+        "fraise-a-os"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "681005ea3bf4c87c26ed875b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 26,
+        "maxPrice": 26
+      },
+      "sideAdditionalAttributes": {
+        "mark": "nti"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745880554031,
+      "updated_at": 1765241130487,
+      "id": "681005ea3bf4c87c26ed875c",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "fraise-a-os.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745880727010__35084__fraise_a_os_jpg",
+          "size": 17414,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745880727249__80889__PREVIEW__fraise-a-os.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745880727340,
+          "updated_at": 1745880727340,
+          "id": "681006973bf4c87c26ed8768"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Fraise à os (ø 023) - NTI",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 26,
+        "shipping": {},
+        "key": "",
+        "imageId": "681006973bf4c87c26ed8768",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745880554023,
+        "updated_at": 1765241130480,
+        "id": "681005ea3bf4c87c26ed875b",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "fraise-a-os.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745880727010__35084__fraise_a_os_jpg",
+          "size": 17414,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745880727249__80889__PREVIEW__fraise-a-os.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745880727340,
+          "updated_at": 1745880727340,
+          "id": "681006973bf4c87c26ed8768"
+        },
+        "formattedPrice": "26DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "fraise-a-os",
+          "name": "fraise à os",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b88e94d9e8083258035",
+          "created_at": 1683131308272,
+          "updated_at": 1747526823443,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bace94d9e8083258089",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "fraises",
+            "name": "Fraises",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 10,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272326,
+            "updated_at": 1747526822878,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258035",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:03",
+          "formatted_created_at": "2023-05-03 16:28:28"
+        }
+      ],
+      "price": "26DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/681005ea3bf4c87c26ed875c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:30",
+      "formatted_created_at": "2025-04-28 22:49:14"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Fraise à os Allport - NTI",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 52,
+      "description": "<table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Matériau abrasif</p></td><td colspan=\"1\" rowspan=\"1\"><p>Carbure de tungstène, revêtement spécial</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Tige</p></td><td colspan=\"1\" rowspan=\"1\"><p>CA ø 2,35 mm long</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Forme</p></td><td colspan=\"1\" rowspan=\"1\"><p>Allport</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Application</p></td><td colspan=\"1\" rowspan=\"1\"><p>Chirurgie maxillaire</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Diamètre</p></td><td colspan=\"1\" rowspan=\"1\"><p>023</p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6809583af788da1a22a70a7c"
+      ],
+      "collectionsKeys": [
+        "fraise-a-os"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "680957caf788da1a22a70a6b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 52,
+        "maxPrice": 52
+      },
+      "sideAdditionalAttributes": {
+        "mark": "nti"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745442762768,
+      "updated_at": 1765241113234,
+      "id": "680957caf788da1a22a70a6c",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "fraise-a-os-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745442874772__70314__fraise_a_os__jpg",
+          "size": 17958,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745442874887__6438__PREVIEW__fraise-a-os-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745442874913,
+          "updated_at": 1745442874913,
+          "id": "6809583af788da1a22a70a7c"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Fraise à os Allport - NTI",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 52,
+        "shipping": {},
+        "key": "",
+        "imageId": "6809583af788da1a22a70a7c",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745442762723,
+        "updated_at": 1765241113230,
+        "id": "680957caf788da1a22a70a6b",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "fraise-a-os-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745442874772__70314__fraise_a_os__jpg",
+          "size": 17958,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745442874887__6438__PREVIEW__fraise-a-os-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745442874913,
+          "updated_at": 1745442874913,
+          "id": "6809583af788da1a22a70a7c"
+        },
+        "formattedPrice": "52DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "fraise-a-os",
+          "name": "fraise à os",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b88e94d9e8083258035",
+          "created_at": 1683131308272,
+          "updated_at": 1747526823443,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bace94d9e8083258089",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "fraises",
+            "name": "Fraises",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 10,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272326,
+            "updated_at": 1747526822878,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258035",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:03",
+          "formatted_created_at": "2023-05-03 16:28:28"
+        }
+      ],
+      "price": "52DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/680957caf788da1a22a70a6c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:13",
+      "formatted_created_at": "2025-04-23 21:12:42"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Fraise à os 162 - NTI",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 65,
+      "description": "<p><span style=\"color: rgb(102, 102, 102)\">Application : Chirurgie maxillaire</span><br><span style=\"color: rgb(102, 102, 102)\">- Diamètre : 016</span><br><span style=\"color: rgb(102, 102, 102)\">- Tige : FGXL ø 1,6 mm</span><br><span style=\"color: rgb(102, 102, 102)\">- Matériau abrasif : Carbure de tungstène</span></p><p><strong>Référence</strong><span style=\"color: rgb(85, 85, 85)\"> </span><span style=\"color: rgb(82, 82, 82)\">H162-016-FGXL</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67fb228cac200f2ce10ad1a8"
+      ],
+      "collectionsKeys": [
+        "fraise-a-os"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67fb223bac200f2ce10ad1a5",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 65,
+        "maxPrice": 65
+      },
+      "sideAdditionalAttributes": {
+        "mark": "nti"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1744511548000,
+      "updated_at": 1765241037162,
+      "id": "67fb223cac200f2ce10ad1a6",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Fraise-a-os-162.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744511627677__33812__fraise_a_os_162_jpg",
+          "size": 12806,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744511627944__37251__PREVIEW__Fraise-a-os-162.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744511628051,
+          "updated_at": 1744511628051,
+          "id": "67fb228cac200f2ce10ad1a8"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Fraise à os 162 - NTI",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 65,
+        "shipping": {},
+        "key": "",
+        "imageId": "67fb228cac200f2ce10ad1a8",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1744511547996,
+        "updated_at": 1765241037160,
+        "id": "67fb223bac200f2ce10ad1a5",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Fraise-a-os-162.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744511627677__33812__fraise_a_os_162_jpg",
+          "size": 12806,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744511627944__37251__PREVIEW__Fraise-a-os-162.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744511628051,
+          "updated_at": 1744511628051,
+          "id": "67fb228cac200f2ce10ad1a8"
+        },
+        "formattedPrice": "65DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "fraise-a-os",
+          "name": "fraise à os",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b88e94d9e8083258035",
+          "created_at": 1683131308272,
+          "updated_at": 1747526823443,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bace94d9e8083258089",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "fraises",
+            "name": "Fraises",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 10,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272326,
+            "updated_at": 1747526822878,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258035",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:03",
+          "formatted_created_at": "2023-05-03 16:28:28"
+        }
+      ],
+      "price": "65DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67fb223cac200f2ce10ad1a6-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:57",
+      "formatted_created_at": "2025-04-13 02:32:28"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:40:32.355581"
+}

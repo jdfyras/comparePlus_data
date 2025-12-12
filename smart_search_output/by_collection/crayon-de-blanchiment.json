@@ -1,0 +1,627 @@
+{
+  "collection": {
+    "key": "crayon-de-blanchiment",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "crayon-de-blanchiment",
+      "name": "crayon de blanchiment",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 4,
+      "parentId": "64528c2fe94d9e8083258164",
+      "created_at": 1683131463904,
+      "updated_at": 1747526763650,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c4711171505cf20075f",
+      "parent": {
+        "name": "Blanchiment",
+        "key": "blanchiment"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:06:03",
+      "formatted_created_at": "2023-05-03 16:31:03"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=crayon-de-blanchiment&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "KIT DE BLANCHIMENT Beyond OSMO (Seringue + Stylo)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 160,
+      "description": "<p>Ce kit de blanchiment des dents à 6 % de peroxyde d’hydrogène (H2O2) est conçu pour fournir des résultats professionnels en seulement 36 minutes.</p><p style=\"text-align: left\">Ce kit comprend une formule de gel sûre et avancée qui peut être utilisée en cabinet sans protection gingivale.</p><h5>Description</h5><ul><li><p>Un traitement typique consiste en trois cycles consécutifs de 12 minutes en tandem avec une légère accélération.</p></li><li><p>La seringue à double corps à 6 % de ce kit comprend suffisamment de gel pour trois cycles au fauteuil.</p></li><li><p>Les patients peuvent emporter le stylo chez eux et utiliser pour atténuer les taches et le noircissement tout en ajoutant une finition riche et brillante aux dents.</p></li></ul><h5>Indications</h5><ul><li><p>Gel à 6 % H2O2 spécialement formulé pour d’excellents résultats accélérés</p></li><li><p>La formule douce du gel ne nécessite pas de protection gingivale</p></li><li><p>L’embout mélangeur statique permet une application du gel en une seule étape</p></li><li><p>Des résultats brillants en seulement 36 minutes</p></li><li><p>Garanti pour fournir des résultats brillants et blancs sans sensibilité</p></li><li><p>Comprend un stylo blanchissant facile à utiliser pour l’entretien à domicile.</p></li></ul><h5>Contenu du kit</h5><ul><li><p>1 Seringue à double corps Osmo Gel (2,6 g / 2,2 ml)</p></li><li><p>1 stylo de blanchiment des dents Osmo (3,2 g )</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67d6eeae7cd7132252d414f6"
+      ],
+      "collectionsKeys": [
+        "blanchiment-sur-fauteuil",
+        "blanchiment-ambulatoire",
+        "crayon-de-blanchiment"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67d6edfa7cd7132252d414f3",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 160,
+        "maxPrice": 160
+      },
+      "sideAdditionalAttributes": {
+        "mark": "beyond"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742138874722,
+      "updated_at": 1765240875920,
+      "id": "67d6edfa7cd7132252d414f4",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "osmo.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742139054110__7129__osmo_jpg",
+          "size": 63470,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742139054444__81197__PREVIEW__osmo.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742139054483,
+          "updated_at": 1742139054483,
+          "id": "67d6eeae7cd7132252d414f6"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "KIT DE BLANCHIMENT Beyond OSMO (Seringue + Stylo)",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 160,
+        "shipping": {},
+        "key": "",
+        "imageId": "67d6eeae7cd7132252d414f6",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742138874718,
+        "updated_at": 1765240875916,
+        "id": "67d6edfa7cd7132252d414f3",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "osmo.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742139054110__7129__osmo_jpg",
+          "size": 63470,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742139054444__81197__PREVIEW__osmo.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742139054483,
+          "updated_at": 1742139054483,
+          "id": "67d6eeae7cd7132252d414f6"
+        },
+        "formattedPrice": "160DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "blanchiment-sur-fauteuil",
+          "name": "blanchiment sur fauteuil",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c2fe94d9e8083258164",
+          "created_at": 1683131463197,
+          "updated_at": 1747526763055,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4711171505cf20075d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "blanchiment",
+            "name": "Blanchiment",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b9ae94d9e8083258066",
+            "created_at": 1683131439535,
+            "updated_at": 1747526762887,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2fe94d9e8083258164",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "esthetique",
+              "name": "Esthétique",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 5,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290668,
+              "updated_at": 1747526762741,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9ae94d9e8083258066",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:06:02",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:02",
+            "formatted_created_at": "2023-05-03 16:30:39"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:03",
+          "formatted_created_at": "2023-05-03 16:31:03"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "blanchiment-ambulatoire",
+          "name": "blanchiment ambulatoire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528c2fe94d9e8083258164",
+          "created_at": 1683131463367,
+          "updated_at": 1747526763237,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c47e94d9e8083258193",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "blanchiment",
+            "name": "Blanchiment",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b9ae94d9e8083258066",
+            "created_at": 1683131439535,
+            "updated_at": 1747526762887,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2fe94d9e8083258164",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "esthetique",
+              "name": "Esthétique",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 5,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290668,
+              "updated_at": 1747526762741,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9ae94d9e8083258066",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:06:02",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:02",
+            "formatted_created_at": "2023-05-03 16:30:39"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:03",
+          "formatted_created_at": "2023-05-03 16:31:03"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "crayon-de-blanchiment",
+          "name": "crayon de blanchiment",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528c2fe94d9e8083258164",
+          "created_at": 1683131463904,
+          "updated_at": 1747526763650,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4711171505cf20075f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "blanchiment",
+            "name": "Blanchiment",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b9ae94d9e8083258066",
+            "created_at": 1683131439535,
+            "updated_at": 1747526762887,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c2fe94d9e8083258164",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "esthetique",
+              "name": "Esthétique",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 5,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131290668,
+              "updated_at": 1747526762741,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9ae94d9e8083258066",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:06:02",
+              "formatted_created_at": "2023-05-03 16:28:10"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:02",
+            "formatted_created_at": "2023-05-03 16:30:39"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:03",
+          "formatted_created_at": "2023-05-03 16:31:03"
+        }
+      ],
+      "price": "160DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67d6edfa7cd7132252d414f4-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:41:15",
+      "formatted_created_at": "2025-03-16 15:27:54"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:47:27.045212"
+}

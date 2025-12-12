@@ -1,0 +1,615 @@
+{
+  "collection": {
+    "key": "ceramique-feldspathique",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "ceramique-feldspathique",
+      "name": "céramique ",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 13,
+      "parentId": "64528b8ae94d9e808325803b",
+      "created_at": 1683131364172,
+      "updated_at": 1747527061678,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be411171505cf2006d3",
+      "parent": {
+        "name": "produits et consommables labo",
+        "key": "produits-et-consommables-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:01",
+      "formatted_created_at": "2023-05-03 16:29:24"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=ceramique-feldspathique&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "CERAMCO 3 OPAQUE DENTINE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 100,
+      "description": "<p>Les céramiques Ceramco 3 peuvent être utilisées pour toutes les prothèses céramo-métalliques fixes unitaires et à unités multiples utilisant les alliages conventionnels à céramique à haute fusion avec ou sans argent comportant un CET compris entre 13,9 et 15,1 x 10-6 K-1 (25-600 °C).</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65ecc3ff43294333c5e216d0"
+      ],
+      "collectionsKeys": [
+        "ceramique-feldspathique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65ecc34443294333c5e216ce",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 100,
+        "maxPrice": 100
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dentsply-sirona"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1710015300068,
+      "updated_at": 1765239990847,
+      "id": "65ecc34443294333c5e216cf",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "ceramco-3-opaque-dentine.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1710015487280__72747__ceramco_3_opaque_dentine_jpg",
+          "size": 60876,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1710015487723__12641__PREVIEW__ceramco-3-opaque-dentine.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1710015487788,
+          "updated_at": 1710015487788,
+          "id": "65ecc3ff43294333c5e216d0",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CERAMCO 3 OPAQUE DENTINE",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 100,
+        "shipping": {},
+        "key": "",
+        "imageId": "65ecc3ff43294333c5e216d0",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1710015300065,
+        "updated_at": 1765239990845,
+        "id": "65ecc34443294333c5e216ce",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "ceramco-3-opaque-dentine.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1710015487280__72747__ceramco_3_opaque_dentine_jpg",
+          "size": 60876,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1710015487723__12641__PREVIEW__ceramco-3-opaque-dentine.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1710015487788,
+          "updated_at": 1710015487788,
+          "id": "65ecc3ff43294333c5e216d0",
+          "hidden": false
+        },
+        "formattedPrice": "100DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "ceramique-feldspathique",
+          "name": "céramique ",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131364172,
+          "updated_at": 1747527061678,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be411171505cf2006d3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:01",
+          "formatted_created_at": "2023-05-03 16:29:24"
+        }
+      ],
+      "price": "100DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65ecc34443294333c5e216cf-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:26:30",
+      "formatted_created_at": "2024-03-09 20:15:00"
+    },
+    {
+      "version": "1.0.0",
+      "title": "CERAMCO 3 NATURAL ENAMEL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 100,
+      "description": "<p><span style=\"color: rgb(102, 102, 102)\">Céramique pour prothèses céramo-métalliques fixes utilisant les alliages conventionnels à céramique à haute fusion avec ou sans argent.</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67d62e637cd7132252d405e6"
+      ],
+      "collectionsKeys": [
+        "ceramique-feldspathique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67d62dea7cd7132252d4044d",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 100,
+        "maxPrice": 100
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dentsply-sirona"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742089706109,
+      "updated_at": 1765240871580,
+      "id": "67d62dea7cd7132252d4044e",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "ceramco-3-natural-enamel.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742089826986__39162__ceramco_3_natural_enamel_jpg",
+          "size": 52352,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742089827198__78007__PREVIEW__ceramco-3-natural-enamel.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742089827244,
+          "updated_at": 1742089827244,
+          "id": "67d62e637cd7132252d405e6"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CERAMCO 3 NATURAL ENAMEL",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 100,
+        "shipping": {},
+        "key": "",
+        "imageId": "67d62e637cd7132252d405e6",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742089706108,
+        "updated_at": 1765240871577,
+        "id": "67d62dea7cd7132252d4044d",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "ceramco-3-natural-enamel.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742089826986__39162__ceramco_3_natural_enamel_jpg",
+          "size": 52352,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742089827198__78007__PREVIEW__ceramco-3-natural-enamel.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742089827244,
+          "updated_at": 1742089827244,
+          "id": "67d62e637cd7132252d405e6"
+        },
+        "formattedPrice": "100DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "ceramique-feldspathique",
+          "name": "céramique ",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131364172,
+          "updated_at": 1747527061678,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be411171505cf2006d3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:01",
+          "formatted_created_at": "2023-05-03 16:29:24"
+        }
+      ],
+      "price": "100DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67d62dea7cd7132252d4044e-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:41:11",
+      "formatted_created_at": "2025-03-16 01:48:26"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Dentine Ceramco (28,4 Gr)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 100,
+      "description": "<p><span style=\"color: rgb(102, 102, 102)\">Ceramco 3 est une céramique céramo-métal éprouvée depuis 40 ans.</span><br><span style=\"color: rgb(102, 102, 102)\">De manipulation aisée, elle reste très stable au fil des cuissons, grâce à la leucite qu'elle contient, qui augmente le Coefficient d'Expansion Thermique de la céramique. Elle vous donnera des restaurations très esthétiques et naturelles.</span><br><span style=\"color: rgb(102, 102, 102)\">Elle est indiquée pour les prothèses céramo-métalliques fixes, unitaires ou multiples, utilisant les alliages conventionnels à céramique haute fusion avec ou sans argent, ayant un Coefficient d'Expansion Thermique compris entre 13,9 et 15,1 x 10-6K-1 (25-600°C).</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67d6305a7cd7132252d40e3d",
+        "67d630357cd7132252d40d82"
+      ],
+      "collectionsKeys": [
+        "ceramique-feldspathique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67d62fce7cd7132252d40c1c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 100,
+        "maxPrice": 100
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dentsply-sirona"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742090190646,
+      "updated_at": 1765240872020,
+      "id": "67d62fce7cd7132252d40c1d",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "-dentine-ceramco- (2).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742090330072__23832___dentine_ceramco___2__jpg",
+          "size": 56019,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742090330293__29972__PREVIEW__-dentine-ceramco- (2).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742090330400,
+          "updated_at": 1742090330400,
+          "id": "67d6305a7cd7132252d40e3d"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "-dentine-ceramco- (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742090293054__38091___dentine_ceramco___1__jpg",
+          "size": 29145,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742090293201__63702__PREVIEW__-dentine-ceramco- (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742090293254,
+          "updated_at": 1742090293254,
+          "id": "67d630357cd7132252d40d82"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Dentine Ceramco (28,4 Gr)",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 100,
+        "shipping": {},
+        "key": "",
+        "imageId": "67d6305a7cd7132252d40e3d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742090190636,
+        "updated_at": 1765240872017,
+        "id": "67d62fce7cd7132252d40c1c",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "-dentine-ceramco- (2).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742090330072__23832___dentine_ceramco___2__jpg",
+          "size": 56019,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742090330293__29972__PREVIEW__-dentine-ceramco- (2).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742090330400,
+          "updated_at": 1742090330400,
+          "id": "67d6305a7cd7132252d40e3d"
+        },
+        "formattedPrice": "100DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "ceramique-feldspathique",
+          "name": "céramique ",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131364172,
+          "updated_at": 1747527061678,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be411171505cf2006d3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:01",
+          "formatted_created_at": "2023-05-03 16:29:24"
+        }
+      ],
+      "price": "100DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67d62fce7cd7132252d40c1d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:41:12",
+      "formatted_created_at": "2025-03-16 01:56:30"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:43:38.655870"
+}

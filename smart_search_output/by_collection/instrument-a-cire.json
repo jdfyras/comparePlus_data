@@ -1,0 +1,1183 @@
+{
+  "collection": {
+    "key": "instrument-a-cire",
+    "count": 5,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "instrument-a-cire",
+      "name": "instrument à cire",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 6,
+      "parentId": "64528b8a11171505cf200606",
+      "created_at": 1683131369821,
+      "updated_at": 1747527112768,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be9e94d9e8083258119",
+      "parent": {
+        "name": "instrumentations labo",
+        "key": "instrumentations-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:52",
+      "formatted_created_at": "2023-05-03 16:29:29"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=instrument-a-cire&tags_filters="
+  },
+  "products_count": 5,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "INSTRUMENT PK THOMAS N°1 (134-125-1) - TOWNE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 10.6,
+      "description": "<p>INSTRUMENT PK THOMAS N°1 POIGNÉES SOLIDES RONDES (PRISE) DE KNUULED&nbsp; TO134-125-1</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655fd1a0e9f0004075aff8c5"
+      ],
+      "collectionsKeys": [
+        "instrument-a-sculpter",
+        "instrument-a-cire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655fd131e9f0004075aff8c3",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 10.6,
+        "maxPrice": 18
+      },
+      "sideAdditionalAttributes": {
+        "mark": "towne"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700778289746,
+      "updated_at": 1765239675089,
+      "id": "655fd131e9f0004075aff8c4",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "INSTRUMENT-PK-THOMAS-NÂ°1-POIGNEES-SOLIDES-RONDES-PRISE-DE-KNUULED-600.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700778400798__25302__instrument_pk_thomas_n__1_poignees_solides_rondes_prise_de_knuuled_600_jpg",
+          "size": 14120,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700778400893__14666__PREVIEW__INSTRUMENT-PK-THOMAS-N1-POIGNEES-SOLIDES-RONDES-PRISE-DE-KNUULED-600.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700778400932,
+          "updated_at": 1700778400932,
+          "id": "655fd1a0e9f0004075aff8c5",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "INSTRUMENT PK THOMAS N°1 (134-125-1) - TOWNE",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 10.6,
+        "shipping": {},
+        "key": "",
+        "imageId": "655fd1a0e9f0004075aff8c5",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700778289743,
+        "updated_at": 1765239675086,
+        "id": "655fd131e9f0004075aff8c3",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "INSTRUMENT-PK-THOMAS-NÂ°1-POIGNEES-SOLIDES-RONDES-PRISE-DE-KNUULED-600.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700778400798__25302__instrument_pk_thomas_n__1_poignees_solides_rondes_prise_de_knuuled_600_jpg",
+          "size": 14120,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700778400893__14666__PREVIEW__INSTRUMENT-PK-THOMAS-N1-POIGNEES-SOLIDES-RONDES-PRISE-DE-KNUULED-600.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700778400932,
+          "updated_at": 1700778400932,
+          "id": "655fd1a0e9f0004075aff8c5",
+          "hidden": false
+        },
+        "formattedPrice": "11DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "instrument-a-sculpter",
+          "name": "instrument à sculpter",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 31,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131300255,
+          "updated_at": 1747526769105,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528ba4e94d9e8083258073",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:09",
+          "formatted_created_at": "2023-05-03 16:28:20"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "instrument-a-cire",
+          "name": "instrument à cire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b8a11171505cf200606",
+          "created_at": 1683131369821,
+          "updated_at": 1747527112768,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be9e94d9e8083258119",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentations-labo",
+            "name": "instrumentations labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274672,
+            "updated_at": 1747527111331,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200606",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:51",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:52",
+          "formatted_created_at": "2023-05-03 16:29:29"
+        }
+      ],
+      "price": "11DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655fd131e9f0004075aff8c4-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:21:15",
+      "formatted_created_at": "2023-11-23 22:24:49"
+    },
+    {
+      "version": "1.0.0",
+      "title": "INSTRUMENT À MODELER LA CIRE 1063AW5 – Carl Martin",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 29.7,
+      "description": "<p>CARL MARTIN 1063AW5</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663a7d1228927fea4e6983d2"
+      ],
+      "collectionsKeys": [
+        "instrument-a-cire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663a7cc928927fea4e6983d0",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 29.7,
+        "maxPrice": 29.7
+      },
+      "sideAdditionalAttributes": {
+        "mark": "carl-martin"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715109066038,
+      "updated_at": 1765240403087,
+      "id": "663a7cca28927fea4e6983d1",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Nouveau-projet-3.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715109138262__17933__nouveau_projet_3_png",
+          "size": 2885,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715109138364__36567__PREVIEW__Nouveau-projet-3.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715109138402,
+          "updated_at": 1715109138402,
+          "id": "663a7d1228927fea4e6983d2",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "INSTRUMENT À MODELER LA CIRE 1063AW5 – Carl Martin",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 29.7,
+        "shipping": {},
+        "key": "",
+        "imageId": "663a7d1228927fea4e6983d2",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715109065998,
+        "updated_at": 1765240403084,
+        "id": "663a7cc928927fea4e6983d0",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Nouveau-projet-3.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715109138262__17933__nouveau_projet_3_png",
+          "size": 2885,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715109138364__36567__PREVIEW__Nouveau-projet-3.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715109138402,
+          "updated_at": 1715109138402,
+          "id": "663a7d1228927fea4e6983d2",
+          "hidden": false
+        },
+        "formattedPrice": "30DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "instrument-a-cire",
+          "name": "instrument à cire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b8a11171505cf200606",
+          "created_at": 1683131369821,
+          "updated_at": 1747527112768,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be9e94d9e8083258119",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentations-labo",
+            "name": "instrumentations labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274672,
+            "updated_at": 1747527111331,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200606",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:51",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:52",
+          "formatted_created_at": "2023-05-03 16:29:29"
+        }
+      ],
+      "price": "30DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663a7cca28927fea4e6983d1-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:33:23",
+      "formatted_created_at": "2024-05-07 19:11:06"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Instrument De Modelage De Cire Gritman (610) - MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 35,
+      "description": "<p>Instrument De Modelage De Cire Gritman (610)</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67df36c32b23508384b539d0"
+      ],
+      "collectionsKeys": [
+        "instrument-a-cire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67df365b2b23508384b539cd",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 35,
+        "maxPrice": 35
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742681691626,
+      "updated_at": 1765240895436,
+      "id": "67df365b2b23508384b539ce",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "gritman.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742681795536__56777__gritman_png",
+          "size": 10869,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742681795640__99958__PREVIEW__gritman.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742681795669,
+          "updated_at": 1742681795669,
+          "id": "67df36c32b23508384b539d0"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Instrument De Modelage De Cire Gritman (610) - MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 35,
+        "shipping": {},
+        "key": "",
+        "imageId": "67df36c32b23508384b539d0",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742681691594,
+        "updated_at": 1765240895433,
+        "id": "67df365b2b23508384b539cd",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "gritman.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742681795536__56777__gritman_png",
+          "size": 10869,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742681795640__99958__PREVIEW__gritman.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742681795669,
+          "updated_at": 1742681795669,
+          "id": "67df36c32b23508384b539d0"
+        },
+        "formattedPrice": "35DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "instrument-a-cire",
+          "name": "instrument à cire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b8a11171505cf200606",
+          "created_at": 1683131369821,
+          "updated_at": 1747527112768,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be9e94d9e8083258119",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentations-labo",
+            "name": "instrumentations labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274672,
+            "updated_at": 1747527111331,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200606",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:51",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:52",
+          "formatted_created_at": "2023-05-03 16:29:29"
+        }
+      ],
+      "price": "35DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67df365b2b23508384b539ce-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:41:35",
+      "formatted_created_at": "2025-03-22 22:14:51"
+    },
+    {
+      "version": "1.0.0",
+      "title": "INSTRUMENT À CIRE PK THOMAS 10635 – Carl Martin",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 37.35,
+      "description": "<p>CARL MARTIN 10635</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663a79f128927fea4e6983c9"
+      ],
+      "collectionsKeys": [
+        "instrument-a-cire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663a799328927fea4e6983c2",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 37.35,
+        "maxPrice": 37.35
+      },
+      "sideAdditionalAttributes": {
+        "mark": "carl-martin"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715108243510,
+      "updated_at": 1765240402208,
+      "id": "663a799328927fea4e6983c3",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "CM10635.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715108337541__5437__cm10635_jpg",
+          "size": 4338,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715108337663__81171__PREVIEW__CM10635.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715108337698,
+          "updated_at": 1715108337698,
+          "id": "663a79f128927fea4e6983c9",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "INSTRUMENT À CIRE PK THOMAS 10635 – Carl Martin",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 37.35,
+        "shipping": {},
+        "key": "",
+        "imageId": "663a79f128927fea4e6983c9",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715108243505,
+        "updated_at": 1765240402206,
+        "id": "663a799328927fea4e6983c2",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "CM10635.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715108337541__5437__cm10635_jpg",
+          "size": 4338,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715108337663__81171__PREVIEW__CM10635.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715108337698,
+          "updated_at": 1715108337698,
+          "id": "663a79f128927fea4e6983c9",
+          "hidden": false
+        },
+        "formattedPrice": "37DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "instrument-a-cire",
+          "name": "instrument à cire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b8a11171505cf200606",
+          "created_at": 1683131369821,
+          "updated_at": 1747527112768,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be9e94d9e8083258119",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentations-labo",
+            "name": "instrumentations labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274672,
+            "updated_at": 1747527111331,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200606",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:51",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:52",
+          "formatted_created_at": "2023-05-03 16:29:29"
+        }
+      ],
+      "price": "37DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663a799328927fea4e6983c3-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:33:22",
+      "formatted_created_at": "2024-05-07 18:57:23"
+    },
+    {
+      "version": "1.0.0",
+      "title": "SET DE 5 INSTRUMENTS P.K THOMAS À MODELER TOWNE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 62.25,
+      "description": "<p><strong>SET DE 5 INSTRUMENTS P.K THOMAS À MODELER – TOWNE</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65625449e9f0004075affad4"
+      ],
+      "collectionsKeys": [
+        "instrument-a-sculpter",
+        "instrument-a-cire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65625436e9f0004075affad2",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 62.25,
+        "maxPrice": 80
+      },
+      "sideAdditionalAttributes": {
+        "mark": "towne"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700942902560,
+      "updated_at": 1765239724516,
+      "id": "65625436e9f0004075affad3",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "TO134-110.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700942921141__5826__to134_110_jpg",
+          "size": 90798,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700942921448__25719__PREVIEW__TO134-110.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700942921475,
+          "updated_at": 1700942921475,
+          "id": "65625449e9f0004075affad4",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SET DE 5 INSTRUMENTS P.K THOMAS À MODELER TOWNE",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 62.25,
+        "shipping": {},
+        "key": "",
+        "imageId": "65625449e9f0004075affad4",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700942902559,
+        "updated_at": 1765239724511,
+        "id": "65625436e9f0004075affad2",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "TO134-110.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700942921141__5826__to134_110_jpg",
+          "size": 90798,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700942921448__25719__PREVIEW__TO134-110.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700942921475,
+          "updated_at": 1700942921475,
+          "id": "65625449e9f0004075affad4",
+          "hidden": false
+        },
+        "formattedPrice": "62DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "instrument-a-sculpter",
+          "name": "instrument à sculpter",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 31,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131300255,
+          "updated_at": 1747526769105,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528ba4e94d9e8083258073",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:09",
+          "formatted_created_at": "2023-05-03 16:28:20"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "instrument-a-cire",
+          "name": "instrument à cire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b8a11171505cf200606",
+          "created_at": 1683131369821,
+          "updated_at": 1747527112768,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be9e94d9e8083258119",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentations-labo",
+            "name": "instrumentations labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274672,
+            "updated_at": 1747527111331,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200606",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:51",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:52",
+          "formatted_created_at": "2023-05-03 16:29:29"
+        }
+      ],
+      "price": "62DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65625436e9f0004075affad3-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:22:04",
+      "formatted_created_at": "2023-11-25 20:08:22"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:39:12.622736"
+}

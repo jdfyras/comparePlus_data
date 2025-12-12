@@ -1,0 +1,795 @@
+{
+  "collection": {
+    "key": "lentulo",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "lentulo",
+      "name": "Bourre-Pâte et Lentulo",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 14,
+      "parentId": "64528b99e94d9e8083258064",
+      "created_at": 1683131391222,
+      "updated_at": 1747526713708,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bff11171505cf20070f",
+      "parent": {
+        "name": "Endodontie",
+        "key": "endodontie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:13",
+      "formatted_created_at": "2023-05-03 16:29:51"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=lentulo&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "PASTE CARRIERS : LENTULO STAINLESS STEEL PL DE 4",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 17.5,
+      "description": "<p>PASTE CARRIERS : LENTULO STAINLESS STEEL  PL DE 4</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6561230de9f0004075aff972",
+        "65c575efd76811aad7e7cbaf"
+      ],
+      "collectionsKeys": [
+        "lentulo"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "656122fde9f0004075aff970",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 17.5,
+        "maxPrice": 17.92
+      },
+      "sideAdditionalAttributes": {
+        "mark": "d-perfect"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700864765482,
+      "updated_at": 1765239693641,
+      "id": "656122fde9f0004075aff971",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "PASTE-CARRIERS-LENTULO-STAINLESS-STEEL-L25MM-PL-DE-4-600.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700864781099__8667__paste_carriers_lentulo_stainless_steel_l25mm_pl_de_4_600_jpg",
+          "size": 24894,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700864781237__72690__PREVIEW__PASTE-CARRIERS-LENTULO-STAINLESS-STEEL-L25MM-PL-DE-4-600.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700864781267,
+          "updated_at": 1700864781267,
+          "id": "6561230de9f0004075aff972",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "2box-25-40-Dental-Paste-Carriers-25mm-Engine-Use-Files-Dental-Lentulo-Spiral-Dentist-Gates-Drills (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707439599241__83887__2box_25_40_dental_paste_carriers_25mm_engine_use_files_dental_lentulo_spiral_dentist_gates_drills__1__jpg",
+          "size": 61651,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707439599582__44747__PREVIEW__2box-25-40-Dental-Paste-Carriers-25mm-Engine-Use-Files-Dental-Lentulo-Spiral-Dentist-Gates-Drills (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1707439599609,
+          "updated_at": 1707439599609,
+          "id": "65c575efd76811aad7e7cbaf",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PASTE CARRIERS : LENTULO STAINLESS STEEL PL DE 4",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 17.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "6561230de9f0004075aff972",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700864765481,
+        "updated_at": 1765239693638,
+        "id": "656122fde9f0004075aff970",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "PASTE-CARRIERS-LENTULO-STAINLESS-STEEL-L25MM-PL-DE-4-600.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700864781099__8667__paste_carriers_lentulo_stainless_steel_l25mm_pl_de_4_600_jpg",
+          "size": 24894,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700864781237__72690__PREVIEW__PASTE-CARRIERS-LENTULO-STAINLESS-STEEL-L25MM-PL-DE-4-600.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700864781267,
+          "updated_at": 1700864781267,
+          "id": "6561230de9f0004075aff972",
+          "hidden": false
+        },
+        "formattedPrice": "18DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lentulo",
+          "name": "Bourre-Pâte et Lentulo",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 14,
+          "parentId": "64528b99e94d9e8083258064",
+          "created_at": 1683131391222,
+          "updated_at": 1747526713708,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bff11171505cf20070f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "endodontie",
+            "name": "Endodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131289602,
+            "updated_at": 1747526666866,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b99e94d9e8083258064",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:26",
+            "formatted_created_at": "2023-05-03 16:28:09"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:13",
+          "formatted_created_at": "2023-05-03 16:29:51"
+        }
+      ],
+      "price": "18DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/656122fde9f0004075aff971-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:21:33",
+      "formatted_created_at": "2023-11-24 22:26:05"
+    },
+    {
+      "version": "1.0.0",
+      "title": "LENTULO N°25 - KENDO ",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 28,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p><span>Spirale pour prendre des médicaments et/ou sceller des ciments dans le canal.</span><br><strong>Caractéristiques principaux:</strong><br><span>- Spirale en acier inoxydable indiquée pour la prise de médicaments et/ou de ciment dans les canaux radiculaires.</span><br><span>Paquet de 4 unités.</span></p>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6455320f524c69f6f1250099",
+        "67ae8a62f0e166aa124b1951"
+      ],
+      "collectionsKeys": [
+        "lentulo"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6455320f524c69f6f125009a",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 28,
+        "maxPrice": 28
+      },
+      "sideAdditionalAttributes": {
+        "mark": "vdw"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683304975926,
+      "updated_at": 1765239117053,
+      "id": "6455320f524c69f6f125009b",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "Webp.net-compress-image (18).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304975812__35483__webp_net_compress_image__18__jpg",
+          "size": 14120,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304975865__62347__PREVIEW__Webp.net-compress-image (18).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683304975885,
+          "updated_at": 1683304975885,
+          "id": "6455320f524c69f6f1250099",
+          "hidden": false
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "lentulo-vdw.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739491937904__53710__lentulo_vdw_jpg",
+          "size": 10339,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739491937997__51799__PREVIEW__lentulo-vdw.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1739491938087,
+          "updated_at": 1739491938087,
+          "id": "67ae8a62f0e166aa124b1951"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "LENTULO N°25 - KENDO ",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 28,
+        "shipping": {},
+        "key": "",
+        "imageId": "6455320f524c69f6f1250099",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683304975924,
+        "updated_at": 1765239117050,
+        "id": "6455320f524c69f6f125009a",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "Webp.net-compress-image (18).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304975812__35483__webp_net_compress_image__18__jpg",
+          "size": 14120,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683304975865__62347__PREVIEW__Webp.net-compress-image (18).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683304975885,
+          "updated_at": 1683304975885,
+          "id": "6455320f524c69f6f1250099",
+          "hidden": false
+        },
+        "formattedPrice": "28DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lentulo",
+          "name": "Bourre-Pâte et Lentulo",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 14,
+          "parentId": "64528b99e94d9e8083258064",
+          "created_at": 1683131391222,
+          "updated_at": 1747526713708,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bff11171505cf20070f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "endodontie",
+            "name": "Endodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131289602,
+            "updated_at": 1747526666866,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b99e94d9e8083258064",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:26",
+            "formatted_created_at": "2023-05-03 16:28:09"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:13",
+          "formatted_created_at": "2023-05-03 16:29:51"
+        }
+      ],
+      "price": "28DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6455320f524c69f6f125009b-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:11:57",
+      "formatted_created_at": "2023-05-05 16:42:55"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Bourre-pâte NTI",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 45,
+      "description": "<p><strong>Bourre pâte NTI</strong></p><p>Les bourre-pâte permettent de répartir de la pâte d'obturation semi-fluide, des ciments de scellement dans le canal jusqu’à l’apex ou d'appliquer de l’hydroxyde de calcium comme médication temporaire<br>- Différents bourre-pâte standard sont disponibles : bourre-pâte Lentulo et bourre-pâte à ressort<br>- Ø ISO 25, 30, 35, 40<br>- Longueurs: 21, 25, 29 mm</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "680575bb9a290f812f0fc51f"
+      ],
+      "collectionsKeys": [
+        "lentulo"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6805753b9a290f812f0fc51c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 45,
+        "maxPrice": 45
+      },
+      "sideAdditionalAttributes": {
+        "mark": "nti"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745188155332,
+      "updated_at": 1765241090617,
+      "id": "6805753b9a290f812f0fc51d",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "bourre-pate-nti.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745188282981__86295__bourre_pate_nti_jpg",
+          "size": 10650,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745188283387__280__PREVIEW__bourre-pate-nti.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745188283476,
+          "updated_at": 1745188283476,
+          "id": "680575bb9a290f812f0fc51f"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Bourre-pâte NTI",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 45,
+        "shipping": {},
+        "key": "",
+        "imageId": "680575bb9a290f812f0fc51f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745188155329,
+        "updated_at": 1765241090614,
+        "id": "6805753b9a290f812f0fc51c",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "bourre-pate-nti.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745188282981__86295__bourre_pate_nti_jpg",
+          "size": 10650,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745188283387__280__PREVIEW__bourre-pate-nti.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745188283476,
+          "updated_at": 1745188283476,
+          "id": "680575bb9a290f812f0fc51f"
+        },
+        "formattedPrice": "45DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lentulo",
+          "name": "Bourre-Pâte et Lentulo",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 14,
+          "parentId": "64528b99e94d9e8083258064",
+          "created_at": 1683131391222,
+          "updated_at": 1747526713708,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bff11171505cf20070f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "endodontie",
+            "name": "Endodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131289602,
+            "updated_at": 1747526666866,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b99e94d9e8083258064",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:26",
+            "formatted_created_at": "2023-05-03 16:28:09"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:13",
+          "formatted_created_at": "2023-05-03 16:29:51"
+        }
+      ],
+      "price": "45DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6805753b9a290f812f0fc51d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:44:50",
+      "formatted_created_at": "2025-04-20 22:29:15"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:34:10.193927"
+}

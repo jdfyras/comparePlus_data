@@ -1,0 +1,227 @@
+{
+  "collection": {
+    "key": "fronde-a-induction",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "fronde-a-induction",
+      "name": "Fronde à induction",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 29,
+      "parentId": "64528b8a11171505cf200605",
+      "created_at": 1683131359516,
+      "updated_at": 1747527056743,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bdfe94d9e80832580fb",
+      "parent": {
+        "name": "équipement labo",
+        "key": "equipement-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:56",
+      "formatted_created_at": "2023-05-03 16:29:19"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=fronde-a-induction&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "FRONDE ÉLECTRIQUE (2500W) ECK 80 - EUROCEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 29777.65,
+      "description": "<ul><li><p>Tension d'entrée : 230 V ac 50/60 Hz.  </p></li><li><p>Puissance : 2500 W.  </p></li><li><p>Dimensions totales : 60(L) x 51(P) x 91(H) cm.  </p></li><li><p>Poids : 83 kg.</p></li></ul><p><strong>DESCRIPTION</strong></p><p>de contrôler la fusion elle-même afin de ne pas surchauffer n'importe quel type d'alliage, qu'il soit de mauvaise qualité ou précieux. La coulée du métal dans le cylindre est créée par la force centrifuge et le mouvement de rotation du bras avant la fusion est automatique, rapide et clair. Le bras est doté d'un contrepoids à positions fixes. Il utilise quatre cylindres Degussa (1X, 3X, 6X, 9X) mais il est possible d'utiliser n'importe quel type de cylindre, même ceux à libre expansion à expansion libre. La machine n'a pas besoin d'être connectée à l'hydro-réseau car elle est dotée d'un système de réduction forcée de la température en circuit fermé. Lorsque vous installez la machine, n'oubliez pas de remplir le réservoir avec de l'eau distillée. (15 litres).</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663974e828927fea4e698045"
+      ],
+      "collectionsKeys": [
+        "fronde-a-induction"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6639739028927fea4e698039",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 29777.65,
+        "maxPrice": 29777.65
+      },
+      "sideAdditionalAttributes": {
+        "mark": "eurocem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715041168356,
+      "updated_at": 1765240400894,
+      "id": "6639739028927fea4e69803a",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "EUECK80.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715041512349__2628__eueck80_jpg",
+          "size": 7331,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715041512437__68988__PREVIEW__EUECK80.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715041512476,
+          "updated_at": 1715041512476,
+          "id": "663974e828927fea4e698045",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "FRONDE ÉLECTRIQUE (2500W) ECK 80 - EUROCEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 29777.65,
+        "shipping": {},
+        "key": "",
+        "imageId": "663974e828927fea4e698045",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715041168355,
+        "updated_at": 1765240400892,
+        "id": "6639739028927fea4e698039",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "EUECK80.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715041512349__2628__eueck80_jpg",
+          "size": 7331,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715041512437__68988__PREVIEW__EUECK80.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715041512476,
+          "updated_at": 1715041512476,
+          "id": "663974e828927fea4e698045",
+          "hidden": false
+        },
+        "formattedPrice": "29 778DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "fronde-a-induction",
+          "name": "Fronde à induction",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 29,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131359516,
+          "updated_at": 1747527056743,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdfe94d9e80832580fb",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:56",
+          "formatted_created_at": "2023-05-03 16:29:19"
+        }
+      ],
+      "price": "29 778DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6639739028927fea4e69803a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:33:20",
+      "formatted_created_at": "2024-05-07 00:19:28"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:45:17.648283"
+}

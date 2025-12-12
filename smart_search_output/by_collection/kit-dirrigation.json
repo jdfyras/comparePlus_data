@@ -1,0 +1,735 @@
+{
+  "collection": {
+    "key": "kit-dirrigation",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "kit-dirrigation",
+      "name": "kit d'irrigation",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 17,
+      "parentId": "64528b88e94d9e8083258036",
+      "created_at": 1683131314961,
+      "updated_at": 1747526830912,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bb2e94d9e808325809b",
+      "parent": {
+        "name": "Implantologie",
+        "key": "implantologie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:07:10",
+      "formatted_created_at": "2023-05-03 16:28:34"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=kit-dirrigation&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Kit d'irrigation universel pour moteur d'implant",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 25,
+      "description": "<p><strong>Compatible avec moteur implants NSK&nbsp;</strong></p><p><strong>COXO</strong></p><p><strong>WOODPECKER</strong></p><p><strong>DTE</strong></p><p><strong>Piezo mectron</strong></p><p><strong>.....</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "678e9ecf99ce22ba5e4427f9",
+        "678e9eeb99ce22ba5e4427fa",
+        "6567bb03802f54681933fb92"
+      ],
+      "collectionsKeys": [
+        "kit-dirrigation"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6567bae5802f54681933fb90",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 4,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 25,
+        "maxPrice": 150
+      },
+      "sideAdditionalAttributes": {
+        "mark": "juneland"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1701296869098,
+      "updated_at": 1765239769742,
+      "id": "6567bae5802f54681933fb91",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "universal.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737400015072__35956__universal_jpg",
+          "size": 69341,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737400015466__34526__PREVIEW__universal.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1737400015506,
+          "updated_at": 1737400015506,
+          "id": "678e9ecf99ce22ba5e4427f9"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "UNIVERSEL1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737400043005__71397__universel1_png",
+          "size": 10243,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737400043131__9095__PREVIEW__UNIVERSEL1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1737400043199,
+          "updated_at": 1737400043199,
+          "id": "678e9eeb99ce22ba5e4427fa"
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "IMG-20221101-WA0000.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701296899251__58340__img_20221101_wa0000_jpg",
+          "size": 88320,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701296899626__45067__PREVIEW__IMG-20221101-WA0000.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1701296899715,
+          "updated_at": 1701296899715,
+          "id": "6567bb03802f54681933fb92",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Kit d'irrigation universel pour moteur d'implant",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 25,
+        "shipping": {},
+        "key": "",
+        "imageId": "678e9ecf99ce22ba5e4427f9",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1701296869097,
+        "updated_at": 1765239769739,
+        "id": "6567bae5802f54681933fb90",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "universal.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737400015072__35956__universal_jpg",
+          "size": 69341,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737400015466__34526__PREVIEW__universal.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1737400015506,
+          "updated_at": 1737400015506,
+          "id": "678e9ecf99ce22ba5e4427f9"
+        },
+        "formattedPrice": "25DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "kit-dirrigation",
+          "name": "kit d'irrigation",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 17,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131314961,
+          "updated_at": 1747526830912,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb2e94d9e808325809b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:10",
+          "formatted_created_at": "2023-05-03 16:28:34"
+        }
+      ],
+      "price": "25DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6567bae5802f54681933fb91-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:22:49",
+      "formatted_created_at": "2023-11-29 22:27:49"
+    },
+    {
+      "version": "1.0.0",
+      "title": "KIT D'IRRIGATION CHIRURGIE ADAPTABLE BIEN AIR",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 35,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                KIT D'IRRIGATION CHIRURGIE ADAPTABLE BIEN AIR\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "678ea0d199ce22ba5e442800",
+        "678ea0e699ce22ba5e442801"
+      ],
+      "collectionsKeys": [
+        "kit-dirrigation"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64551ad1524c69f6f124f56c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 35,
+        "maxPrice": 35
+      },
+      "sideAdditionalAttributes": {
+        "mark": "juneland"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683299025253,
+      "updated_at": 1765238906752,
+      "id": "64551ad1524c69f6f124f56d",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "bien air.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737400529086__35464__bien_air_jpg",
+          "size": 74157,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737400529459__99495__PREVIEW__bien air.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1737400529550,
+          "updated_at": 1737400529550,
+          "id": "678ea0d199ce22ba5e442800"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "bien air 1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737400549830__96941__bien_air_1_jpg",
+          "size": 40250,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737400549985__80419__PREVIEW__bien air 1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1737400550033,
+          "updated_at": 1737400550033,
+          "id": "678ea0e699ce22ba5e442801"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "KIT D'IRRIGATION CHIRURGIE ADAPTABLE BIEN AIR",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 35,
+        "shipping": {},
+        "key": "",
+        "imageId": "678ea0d199ce22ba5e442800",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683299025252,
+        "updated_at": 1765238906748,
+        "id": "64551ad1524c69f6f124f56c",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "bien air.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737400529086__35464__bien_air_jpg",
+          "size": 74157,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737400529459__99495__PREVIEW__bien air.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1737400529550,
+          "updated_at": 1737400529550,
+          "id": "678ea0d199ce22ba5e442800"
+        },
+        "formattedPrice": "35DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "kit-dirrigation",
+          "name": "kit d'irrigation",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 17,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131314961,
+          "updated_at": 1747526830912,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb2e94d9e808325809b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:10",
+          "formatted_created_at": "2023-05-03 16:28:34"
+        }
+      ],
+      "price": "35DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64551ad1524c69f6f124f56d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:08:26",
+      "formatted_created_at": "2023-05-05 15:03:45"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Ligne d'irrigation autoclavable - Atria",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 85,
+      "description": "<p><span style=\"color: rgb(102, 102, 102)\">Ligne d'irrigation autoclavable a usage multiple&nbsp;</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e8a15aa3b397fe4c73fd75"
+      ],
+      "collectionsKeys": [
+        "kit-dirrigation"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e8a0bfa3b397fe4c73fd71",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 85,
+        "maxPrice": 85
+      },
+      "sideAdditionalAttributes": {
+        "mark": "atria"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743298751744,
+      "updated_at": 1765240957799,
+      "id": "67e8a0bfa3b397fe4c73fd72",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "ligne-d-irrigation-autoclavable-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743298905847__47940__ligne_d_irrigation_autoclavable__jpg",
+          "size": 16561,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743298905994__24672__PREVIEW__ligne-d-irrigation-autoclavable-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743298906075,
+          "updated_at": 1743298906075,
+          "id": "67e8a15aa3b397fe4c73fd75"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Ligne d'irrigation autoclavable - Atria",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 85,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e8a15aa3b397fe4c73fd75",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743298751738,
+        "updated_at": 1765240957795,
+        "id": "67e8a0bfa3b397fe4c73fd71",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "ligne-d-irrigation-autoclavable-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743298905847__47940__ligne_d_irrigation_autoclavable__jpg",
+          "size": 16561,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743298905994__24672__PREVIEW__ligne-d-irrigation-autoclavable-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743298906075,
+          "updated_at": 1743298906075,
+          "id": "67e8a15aa3b397fe4c73fd75"
+        },
+        "formattedPrice": "85DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "kit-dirrigation",
+          "name": "kit d'irrigation",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 17,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131314961,
+          "updated_at": 1747526830912,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb2e94d9e808325809b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:10",
+          "formatted_created_at": "2023-05-03 16:28:34"
+        }
+      ],
+      "price": "85DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e8a0bfa3b397fe4c73fd72-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:37",
+      "formatted_created_at": "2025-03-30 01:39:11"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:30:36.492126"
+}

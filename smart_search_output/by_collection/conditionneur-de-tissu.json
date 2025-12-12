@@ -1,0 +1,538 @@
+{
+  "collection": {
+    "key": "conditionneur-de-tissu",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "conditionneur-de-tissu",
+      "name": "conditionneur de tissu",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 29,
+      "parentId": "64528b9a11171505cf200630",
+      "created_at": 1683131438151,
+      "updated_at": 1747526760545,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c2ee94d9e8083258160",
+      "parent": {
+        "name": "Prothèses",
+        "key": "protheses"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:06:00",
+      "formatted_created_at": "2023-05-03 16:30:38"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=conditionneur-de-tissu&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "SOFTY RAPIDE KIT COMPLET - MDC Dental",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 170,
+      "description": "<p>Résine molle pour rebasage à moyen terme et empreintes fonctionnelles.</p><p>Copolymère de méthacrylate de méthyle, SOFTY®, disponible en deux kits différents et présentations individuelles. Applications : Rebasages directs et indirects Conditionneur tissulaire Caractéristiques : Bases résilientes pour prothèses complètes et partielles Teinte transparente Avantages : Application facile en clinique et en laboratoire Longue durée jusqu'à 24 mois en thermopolymérisation Durée jusqu'à 6 mois en autopolymérisation Contenu du kit Autopolymérisation : Flacon de copolymère 80 g 1 flacon de monomère 40 ml 1 manuel d'instructions</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67d58f6f7cd7132252d40255"
+      ],
+      "collectionsKeys": [
+        "conditionneur-de-tissu"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67d58e047cd7132252d40251",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 170,
+        "maxPrice": 170
+      },
+      "sideAdditionalAttributes": {
+        "mark": "mdc-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742048772110,
+      "updated_at": 1765240871147,
+      "id": "67d58e047cd7132252d40252",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "120-0040_1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742049134588__75986__120_0040_1_jpg",
+          "size": 93052,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742049135115__43174__PREVIEW__120-0040_1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742049135145,
+          "updated_at": 1742049135145,
+          "id": "67d58f6f7cd7132252d40255"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SOFTY RAPIDE KIT COMPLET - MDC Dental",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 170,
+        "shipping": {},
+        "key": "",
+        "imageId": "67d58f6f7cd7132252d40255",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742048772106,
+        "updated_at": 1765240871144,
+        "id": "67d58e047cd7132252d40251",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "120-0040_1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742049134588__75986__120_0040_1_jpg",
+          "size": 93052,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742049135115__43174__PREVIEW__120-0040_1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742049135145,
+          "updated_at": 1742049135145,
+          "id": "67d58f6f7cd7132252d40255"
+        },
+        "formattedPrice": "170DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "conditionneur-de-tissu",
+          "name": "conditionneur de tissu",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 29,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131438151,
+          "updated_at": 1747526760545,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2ee94d9e8083258160",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:00",
+          "formatted_created_at": "2023-05-03 16:30:38"
+        }
+      ],
+      "price": "170DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67d58e047cd7132252d40252-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:41:11",
+      "formatted_created_at": "2025-03-15 14:26:12"
+    },
+    {
+      "version": "1.0.0",
+      "title": "DuraConditioner PACKAGE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 350,
+      "description": "<p>DuraConditioner est un conditionneur de tissus et un matériau d'empreinte fonctionnelle qui traite et tonifie les tissus irrités. Génère une impression fonctionnelle. </p><p>Le pack&nbsp; &nbsp;comprend : 4 oz. poudre, 4 oz liquide, mesure et mélange tasse. </p><p>Sélectionnez la couleur.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6605e5aa5dc4aa1e56fa2fd7",
+        "6605e5b85dc4aa1e56fa2fd8"
+      ],
+      "collectionsKeys": [
+        "conditionneur-de-tissu"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6605e4e95dc4aa1e56fa2fd5",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 350,
+        "maxPrice": 350
+      },
+      "sideAdditionalAttributes": {
+        "mark": "reliance"
+      },
+      "youtubeVideo": "",
+      "specificationsData": [],
+      "created_at": 1711662313167,
+      "updated_at": 1765240004381,
+      "id": "6605e4e95dc4aa1e56fa2fd6",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "dura-conditioner-package.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711662505622__75272__dura_conditioner_package_jpg",
+          "size": 56389,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711662505972__13052__PREVIEW__dura-conditioner-package.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1711662506025,
+          "updated_at": 1711662506025,
+          "id": "6605e5aa5dc4aa1e56fa2fd7",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "dura-conditioner-package (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711662517595__97913__dura_conditioner_package__1__jpg",
+          "size": 611933,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711662520258__65005__PREVIEW__dura-conditioner-package (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1711662520312,
+          "updated_at": 1711662520312,
+          "id": "6605e5b85dc4aa1e56fa2fd8",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "DuraConditioner PACKAGE",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 350,
+        "shipping": {},
+        "key": "",
+        "imageId": "6605e5aa5dc4aa1e56fa2fd7",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1711662313166,
+        "updated_at": 1765240004378,
+        "id": "6605e4e95dc4aa1e56fa2fd5",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "dura-conditioner-package.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711662505622__75272__dura_conditioner_package_jpg",
+          "size": 56389,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1711662505972__13052__PREVIEW__dura-conditioner-package.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1711662506025,
+          "updated_at": 1711662506025,
+          "id": "6605e5aa5dc4aa1e56fa2fd7",
+          "hidden": false
+        },
+        "formattedPrice": "350DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "conditionneur-de-tissu",
+          "name": "conditionneur de tissu",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 29,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131438151,
+          "updated_at": 1747526760545,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2ee94d9e8083258160",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:00",
+          "formatted_created_at": "2023-05-03 16:30:38"
+        }
+      ],
+      "price": "350DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6605e4e95dc4aa1e56fa2fd6-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:26:44",
+      "formatted_created_at": "2024-03-28 21:45:13"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:43:46.184052"
+}

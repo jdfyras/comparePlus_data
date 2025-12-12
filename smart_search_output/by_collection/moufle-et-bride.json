@@ -1,0 +1,412 @@
+{
+  "collection": {
+    "key": "moufle-et-bride",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "moufle-et-bride",
+      "name": "moufle et bride",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 34,
+      "parentId": "64528b8a11171505cf200605",
+      "created_at": 1683131360413,
+      "updated_at": 1747527057541,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be011171505cf2006c8",
+      "parent": {
+        "name": "équipement labo",
+        "key": "equipement-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:57",
+      "formatted_created_at": "2023-05-03 16:29:20"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=moufle-et-bride&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "MOUFLE 4 PARTS - EUROCEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 561,
+      "description": "<p>EUROCEM</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663c1c71fb36134d99b7342d"
+      ],
+      "collectionsKeys": [
+        "moufle-et-bride"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663c1c42fb36134d99b7342b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 561,
+        "maxPrice": 561
+      },
+      "sideAdditionalAttributes": {
+        "mark": "eurocem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715215426344,
+      "updated_at": 1765240424429,
+      "id": "663c1c42fb36134d99b7342c",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "EUMUFFLE.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715215472978__87490__eumuffle_jpg",
+          "size": 7362,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715215473119__89946__PREVIEW__EUMUFFLE.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715215473152,
+          "updated_at": 1715215473152,
+          "id": "663c1c71fb36134d99b7342d",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "MOUFLE 4 PARTS - EUROCEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 561,
+        "shipping": {},
+        "key": "",
+        "imageId": "663c1c71fb36134d99b7342d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715215426342,
+        "updated_at": 1765240424426,
+        "id": "663c1c42fb36134d99b7342b",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "EUMUFFLE.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715215472978__87490__eumuffle_jpg",
+          "size": 7362,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715215473119__89946__PREVIEW__EUMUFFLE.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715215473152,
+          "updated_at": 1715215473152,
+          "id": "663c1c71fb36134d99b7342d",
+          "hidden": false
+        },
+        "formattedPrice": "561DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "moufle-et-bride",
+          "name": "moufle et bride",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 34,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131360413,
+          "updated_at": 1747527057541,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be011171505cf2006c8",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:57",
+          "formatted_created_at": "2023-05-03 16:29:20"
+        }
+      ],
+      "price": "561DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663c1c42fb36134d99b7342c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:33:44",
+      "formatted_created_at": "2024-05-09 00:43:46"
+    },
+    {
+      "version": "1.0.0",
+      "title": "MOUFLE AUTBLOCK - EUROCEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 561,
+      "description": "<p>EUROCEM</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663c1da8fb36134d99b73430"
+      ],
+      "collectionsKeys": [
+        "moufle-et-bride"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663c1d76fb36134d99b7342e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 561,
+        "maxPrice": 561
+      },
+      "sideAdditionalAttributes": {
+        "mark": "eurocem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715215734058,
+      "updated_at": 1765240424865,
+      "id": "663c1d76fb36134d99b7342f",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "EUMFAM.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715215784598__94343__eumfam_jpg",
+          "size": 11892,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715215784688__29178__PREVIEW__EUMFAM.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715215784721,
+          "updated_at": 1715215784721,
+          "id": "663c1da8fb36134d99b73430",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "MOUFLE AUTBLOCK - EUROCEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 561,
+        "shipping": {},
+        "key": "",
+        "imageId": "663c1da8fb36134d99b73430",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715215734056,
+        "updated_at": 1765240424862,
+        "id": "663c1d76fb36134d99b7342e",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "EUMFAM.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715215784598__94343__eumfam_jpg",
+          "size": 11892,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715215784688__29178__PREVIEW__EUMFAM.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715215784721,
+          "updated_at": 1715215784721,
+          "id": "663c1da8fb36134d99b73430",
+          "hidden": false
+        },
+        "formattedPrice": "561DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "moufle-et-bride",
+          "name": "moufle et bride",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 34,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131360413,
+          "updated_at": 1747527057541,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be011171505cf2006c8",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:57",
+          "formatted_created_at": "2023-05-03 16:29:20"
+        }
+      ],
+      "price": "561DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663c1d76fb36134d99b7342f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:33:44",
+      "formatted_created_at": "2024-05-09 00:48:54"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:45:32.813574"
+}

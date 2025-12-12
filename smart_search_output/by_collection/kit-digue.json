@@ -1,0 +1,1215 @@
+{
+  "collection": {
+    "key": "kit-digue",
+    "count": 5,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "kit-digue",
+      "name": "kit digue",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 32,
+      "parentId": "64528b8811171505cf2005ff",
+      "created_at": 1683131300431,
+      "updated_at": 1747526769233,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528ba411171505cf20063e",
+      "parent": {
+        "name": "Instrumentation",
+        "key": "instrumentation"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:06:09",
+      "formatted_created_at": "2023-05-03 16:28:20"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=kit-digue&tags_filters="
+  },
+  "products_count": 5,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "COFFRET A DIGUE EASY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 225.005,
+      "description": "<p>Le kit contenant 1 cadre à digue 152 mm + 1 set de crampons System&nbsp; + 1 pince à perforer + 1 pince à crampons.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66623e186b9b046941c5f799"
+      ],
+      "collectionsKeys": [
+        "kit-digue"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66623db46b9b046941c5f797",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 225.005,
+        "maxPrice": 250
+      },
+      "sideAdditionalAttributes": {
+        "mark": "easy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1717714356532,
+      "updated_at": 1765240681112,
+      "id": "66623db46b9b046941c5f798",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "KIT DE DIGUE-500x500.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717714456796__70013__kit_de_digue_500x500_jpg",
+          "size": 39107,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717714456939__32713__PREVIEW__KIT DE DIGUE-500x500.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717714456980,
+          "updated_at": 1717714456980,
+          "id": "66623e186b9b046941c5f799"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "COFFRET A DIGUE EASY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 225.005,
+        "shipping": {},
+        "key": "",
+        "imageId": "66623e186b9b046941c5f799",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1717714356530,
+        "updated_at": 1765240681109,
+        "id": "66623db46b9b046941c5f797",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "KIT DE DIGUE-500x500.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717714456796__70013__kit_de_digue_500x500_jpg",
+          "size": 39107,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717714456939__32713__PREVIEW__KIT DE DIGUE-500x500.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717714456980,
+          "updated_at": 1717714456980,
+          "id": "66623e186b9b046941c5f799"
+        },
+        "formattedPrice": "225DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "kit-digue",
+          "name": "kit digue",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 32,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131300431,
+          "updated_at": 1747526769233,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528ba411171505cf20063e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:09",
+          "formatted_created_at": "2023-05-03 16:28:20"
+        }
+      ],
+      "price": "225DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66623db46b9b046941c5f798-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:38:01",
+      "formatted_created_at": "2024-06-06 22:52:36"
+    },
+    {
+      "version": "1.0.0",
+      "title": "KIT DE DIGUE - MEDEA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 255,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                KIT DE DIGUE - MEDEA\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64552512524c69f6f124fa69"
+      ],
+      "collectionsKeys": [
+        "kit-digue"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64552512524c69f6f124fa6a",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 255,
+        "maxPrice": 300
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medea"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683301650938,
+      "updated_at": 1765239083537,
+      "id": "64552512524c69f6f124fa6b",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "KITDIGE.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301650772__29122__kitdige_jpg",
+          "size": 111744,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301650889__34325__PREVIEW__KITDIGE.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683301650913,
+          "updated_at": 1683301650913,
+          "id": "64552512524c69f6f124fa69",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "KIT DE DIGUE - MEDEA",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 255,
+        "shipping": {},
+        "key": "",
+        "imageId": "64552512524c69f6f124fa69",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683301650937,
+        "updated_at": 1765239083535,
+        "id": "64552512524c69f6f124fa6a",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "KITDIGE.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301650772__29122__kitdige_jpg",
+          "size": 111744,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301650889__34325__PREVIEW__KITDIGE.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683301650913,
+          "updated_at": 1683301650913,
+          "id": "64552512524c69f6f124fa69",
+          "hidden": false
+        },
+        "formattedPrice": "255DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "kit-digue",
+          "name": "kit digue",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 32,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131300431,
+          "updated_at": 1747526769233,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528ba411171505cf20063e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:09",
+          "formatted_created_at": "2023-05-03 16:28:20"
+        }
+      ],
+      "price": "255DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64552512524c69f6f124fa6b-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:11:23",
+      "formatted_created_at": "2023-05-05 15:47:30"
+    },
+    {
+      "version": "1.0.0",
+      "title": "kit digue complet",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 300,
+      "description": "<p>kit digue complet</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655e9a50e9f0004075aff822"
+      ],
+      "collectionsKeys": [
+        "kit-digue"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655e9a3ce9f0004075aff820",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 300,
+        "maxPrice": 300
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700698684910,
+      "updated_at": 1765239658906,
+      "id": "655e9a3ce9f0004075aff821",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "277623202_685875489317702_6149843368342221225_n.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700698704090__57293__277623202_685875489317702_6149843368342221225_n_jpg",
+          "size": 9053,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700698704199__83960__PREVIEW__277623202_685875489317702_6149843368342221225_n.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700698704234,
+          "updated_at": 1700698704234,
+          "id": "655e9a50e9f0004075aff822",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "kit digue complet",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 300,
+        "shipping": {},
+        "key": "",
+        "imageId": "655e9a50e9f0004075aff822",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700698684909,
+        "updated_at": 1765239658900,
+        "id": "655e9a3ce9f0004075aff820",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "277623202_685875489317702_6149843368342221225_n.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700698704090__57293__277623202_685875489317702_6149843368342221225_n_jpg",
+          "size": 9053,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700698704199__83960__PREVIEW__277623202_685875489317702_6149843368342221225_n.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700698704234,
+          "updated_at": 1700698704234,
+          "id": "655e9a50e9f0004075aff822",
+          "hidden": false
+        },
+        "formattedPrice": "300DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "kit-digue",
+          "name": "kit digue",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 32,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131300431,
+          "updated_at": 1747526769233,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528ba411171505cf20063e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:09",
+          "formatted_created_at": "2023-05-03 16:28:20"
+        }
+      ],
+      "price": "300DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655e9a3ce9f0004075aff821-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:20:58",
+      "formatted_created_at": "2023-11-23 00:18:04"
+    },
+    {
+      "version": "1.0.0",
+      "title": "KIT DE DIGUE AVEC CASSETTE ET SUPPORT DE CLAMPS (KD280) - MEDEA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 445,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p>Kit contenant:</p> <p>* Pince brewer 17.5cm;</p> <p>* Poinçon AINSWORT 17cm;</p> <p>* Cadre de Digue 1;</p> <p>* Jeu de CLAMPS (12 Piéces);</p> <p>* Cassette de stérilisation.</p>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645524ff524c69f6f124fa60"
+      ],
+      "collectionsKeys": [
+        "pack-instruments-avec-cassette",
+        "kit-digue"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645524ff524c69f6f124fa61",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 445,
+        "maxPrice": 480
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medea"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683301631586,
+      "updated_at": 1765239082180,
+      "id": "645524ff524c69f6f124fa62",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "rsz_1kit_digue_medea-min-min-logo (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301631451__19596__rsz_1kit_digue_medea_min_min_logo__1__jpg",
+          "size": 58362,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301631521__5768__PREVIEW__rsz_1kit_digue_medea-min-min-logo (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683301631561,
+          "updated_at": 1683301631561,
+          "id": "645524ff524c69f6f124fa60",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "KIT DE DIGUE AVEC CASSETTE ET SUPPORT DE CLAMPS (KD280) - MEDEA",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 445,
+        "shipping": {},
+        "key": "",
+        "imageId": "645524ff524c69f6f124fa60",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683301631586,
+        "updated_at": 1765239082177,
+        "id": "645524ff524c69f6f124fa61",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "rsz_1kit_digue_medea-min-min-logo (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301631451__19596__rsz_1kit_digue_medea_min_min_logo__1__jpg",
+          "size": 58362,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301631521__5768__PREVIEW__rsz_1kit_digue_medea-min-min-logo (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683301631561,
+          "updated_at": 1683301631561,
+          "id": "645524ff524c69f6f124fa60",
+          "hidden": false
+        },
+        "formattedPrice": "445DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pack-instruments-avec-cassette",
+          "name": "pack instruments avec cassette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 37,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131301280,
+          "updated_at": 1747526770362,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528ba5e94d9e8083258076",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:10",
+          "formatted_created_at": "2023-05-03 16:28:21"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "kit-digue",
+          "name": "kit digue",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 32,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131300431,
+          "updated_at": 1747526769233,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528ba411171505cf20063e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:09",
+          "formatted_created_at": "2023-05-03 16:28:20"
+        }
+      ],
+      "price": "445DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645524ff524c69f6f124fa62-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:11:22",
+      "formatted_created_at": "2023-05-05 15:47:11"
+    },
+    {
+      "version": "1.0.0",
+      "title": "KIT DE DIGUE 1675/10 - MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 950,
+      "description": "<p>MEDESY 1675/10</p><p>Kit pratique composé d’une cassette de stérilisation GAMMAFIX et combinant différents instruments conçus pour un traitement ou une technique dentaire spécifique.</p><p><strong><u>Les composants du Kit</u></strong></p><p>–&nbsp;<strong>MED5550:</strong>&nbsp;Pince Perforateur à Digue Ivory 5550 </p><p>–&nbsp;<strong>MED5551:</strong>&nbsp;Pince pour crochet 170mm </p><p>–&nbsp;<strong>MED5552:</strong>&nbsp;Cadre Pour digue 140mm </p><p>–&nbsp;<strong>MED5553:</strong>&nbsp;Cadre Pour digue 110mm </p><p>–&nbsp;<strong>MED5554:</strong>&nbsp;Cadre Pour digue 90mm </p><p>–&nbsp;<strong>MED5595/0:</strong>&nbsp;Clamp pour digue N°0 </p><p>–&nbsp;<strong>MED5595/3:</strong>&nbsp;Clamp pour digue N°3 </p><p>–&nbsp;<strong>MED5595/4:</strong>&nbsp;Clamp pour digue N°4 </p><p>–<strong>&nbsp;MED5595/12A:</strong>&nbsp;Clamp pour digue N°12A </p><p>–&nbsp;<strong>MED5595/13A:</strong>&nbsp;Clamp pour digue N°13A </p><p>–&nbsp;<strong>MED5595/27:</strong>&nbsp;Clamp pour digue N°27 </p><p>–&nbsp;<strong>MED5595/29:</strong>&nbsp;Clamp pour digue N°29 </p><p>–&nbsp;<strong>MED5595/210:</strong>&nbsp;Clamp pour digue N°210 </p><p>–&nbsp;<strong>MED5595/212:</strong>&nbsp;Clamp pour digue N°212 </p><p>–&nbsp;<strong>MED5595/W8A:</strong>&nbsp;Clamp pour digue N°W8A </p><p>–&nbsp;<strong>MED5605:</strong>&nbsp;Porte clamp pour digue </p><p>–&nbsp;<strong>MED5610/M-V:</strong>&nbsp;Feuille de digue vert </p><p>–&nbsp;<strong>MED981/20:</strong>&nbsp;Boite GAMMAFIX type Cinc</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662842fe85c225b6f0b02a80"
+      ],
+      "collectionsKeys": [
+        "kit-digue"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6628422c85c225b6f0b02a7e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 950,
+        "maxPrice": 1207.6
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713914412509,
+      "updated_at": 1765240186177,
+      "id": "6628422c85c225b6f0b02a7f",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "KIT-BARRAGE-EN-CAOUTCHOUC.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713914621951__37493__kit_barrage_en_caoutchouc_png",
+          "size": 159624,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713914622559__60445__PREVIEW__KIT-BARRAGE-EN-CAOUTCHOUC.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713914622589,
+          "updated_at": 1713914622589,
+          "id": "662842fe85c225b6f0b02a80",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "KIT DE DIGUE 1675/10 - MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 950,
+        "shipping": {},
+        "key": "",
+        "imageId": "662842fe85c225b6f0b02a80",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713914412507,
+        "updated_at": 1765240186173,
+        "id": "6628422c85c225b6f0b02a7e",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "KIT-BARRAGE-EN-CAOUTCHOUC.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713914621951__37493__kit_barrage_en_caoutchouc_png",
+          "size": 159624,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713914622559__60445__PREVIEW__KIT-BARRAGE-EN-CAOUTCHOUC.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713914622589,
+          "updated_at": 1713914622589,
+          "id": "662842fe85c225b6f0b02a80",
+          "hidden": false
+        },
+        "formattedPrice": "950DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "kit-digue",
+          "name": "kit digue",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 32,
+          "parentId": "64528b8811171505cf2005ff",
+          "created_at": 1683131300431,
+          "updated_at": 1747526769233,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528ba411171505cf20063e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "instrumentation",
+            "name": "Instrumentation",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 9,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272156,
+            "updated_at": 1747526766076,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf2005ff",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:06:06",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:09",
+          "formatted_created_at": "2023-05-03 16:28:20"
+        }
+      ],
+      "price": "950DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6628422c85c225b6f0b02a7f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:29:46",
+      "formatted_created_at": "2024-04-23 23:20:12"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:33:27.508283"
+}

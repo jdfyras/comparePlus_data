@@ -1,0 +1,4550 @@
+{
+  "collection": {
+    "key": "tenon",
+    "count": 18,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "tenon",
+      "name": "tenon",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 25,
+      "parentId": "64528b9811171505cf20062e",
+      "created_at": 1683131381642,
+      "updated_at": 1747526666630,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bf5e94d9e808325813b",
+      "parent": {
+        "name": "Restauration",
+        "key": "restauration"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:04:26",
+      "formatted_created_at": "2023-05-03 16:29:41"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=tenon&tags_filters="
+  },
+  "products_count": 18,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "25 Tenons calcinables D 1.2 L 13.5 mm",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 23,
+      "description": "<p><strong>Tenons calcinables</strong></p><p><strong>Diamètre 1.2 mm</strong></p><p><strong>Longueur 13.5 mm</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65555b22e9f0004075aff1be"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65555ad5e9f0004075aff1bc",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 23,
+        "maxPrice": 23
+      },
+      "sideAdditionalAttributes": {
+        "mark": "trust"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700092629671,
+      "updated_at": 1765239497996,
+      "id": "65555ad5e9f0004075aff1bd",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.2L10.5.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700092704850__3276__1_2l10_5_jpg",
+          "size": 532380,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700092706930__66521__PREVIEW__1.2L10.5.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700092706970,
+          "updated_at": 1700092706970,
+          "id": "65555b22e9f0004075aff1be",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "25 Tenons calcinables D 1.2 L 13.5 mm",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 23,
+        "shipping": {},
+        "key": "",
+        "imageId": "65555b22e9f0004075aff1be",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700092629670,
+        "updated_at": 1765239497992,
+        "id": "65555ad5e9f0004075aff1bc",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.2L10.5.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700092704850__3276__1_2l10_5_jpg",
+          "size": 532380,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700092706930__66521__PREVIEW__1.2L10.5.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700092706970,
+          "updated_at": 1700092706970,
+          "id": "65555b22e9f0004075aff1be",
+          "hidden": false
+        },
+        "formattedPrice": "23DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "23DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65555ad5e9f0004075aff1bd-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:17",
+      "formatted_created_at": "2023-11-15 23:57:09"
+    },
+    {
+      "version": "1.0.0",
+      "title": "25 Tenons calcinables D 1.2 l 10.5 mm",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 23,
+      "description": "<p><strong>Tenon calcinable</strong></p><p><strong>Diamètre 1.2 mm</strong></p><p><strong>Longueur 10.5 mm</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65555b22e9f0004075aff1be"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65555b9fe9f0004075aff1bf",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 23,
+        "maxPrice": 23
+      },
+      "sideAdditionalAttributes": {
+        "mark": "trust"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700092831876,
+      "updated_at": 1765239498430,
+      "id": "65555b9fe9f0004075aff1c0",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.2L10.5.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700092704850__3276__1_2l10_5_jpg",
+          "size": 532380,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700092706930__66521__PREVIEW__1.2L10.5.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700092706970,
+          "updated_at": 1700092706970,
+          "id": "65555b22e9f0004075aff1be",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "25 Tenons calcinables D 1.2 l 10.5 mm",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 23,
+        "shipping": {},
+        "key": "",
+        "imageId": "65555b22e9f0004075aff1be",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700092831851,
+        "updated_at": 1765239498427,
+        "id": "65555b9fe9f0004075aff1bf",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.2L10.5.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700092704850__3276__1_2l10_5_jpg",
+          "size": 532380,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700092706930__66521__PREVIEW__1.2L10.5.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700092706970,
+          "updated_at": 1700092706970,
+          "id": "65555b22e9f0004075aff1be",
+          "hidden": false
+        },
+        "formattedPrice": "23DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "23DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65555b9fe9f0004075aff1c0-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:18",
+      "formatted_created_at": "2023-11-16 00:00:31"
+    },
+    {
+      "version": "1.0.0",
+      "title": "25 Tenons calcinables D 1.2 L 20MM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 23,
+      "description": "<p><strong>20 Tenons calcinables</strong></p><p><strong>Diamètre 1.2 mm</strong></p><p><strong>Longueur 20 mm</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65555b22e9f0004075aff1be"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65555be2e9f0004075aff1c1",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 23,
+        "maxPrice": 23
+      },
+      "sideAdditionalAttributes": {
+        "mark": "trust"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700092898119,
+      "updated_at": 1765239498860,
+      "id": "65555be2e9f0004075aff1c2",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.2L10.5.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700092704850__3276__1_2l10_5_jpg",
+          "size": 532380,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700092706930__66521__PREVIEW__1.2L10.5.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700092706970,
+          "updated_at": 1700092706970,
+          "id": "65555b22e9f0004075aff1be",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "25 Tenons calcinables D 1.2 L 20MM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 23,
+        "shipping": {},
+        "key": "",
+        "imageId": "65555b22e9f0004075aff1be",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700092898118,
+        "updated_at": 1765239498857,
+        "id": "65555be2e9f0004075aff1c1",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.2L10.5.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700092704850__3276__1_2l10_5_jpg",
+          "size": 532380,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700092706930__66521__PREVIEW__1.2L10.5.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700092706970,
+          "updated_at": 1700092706970,
+          "id": "65555b22e9f0004075aff1be",
+          "hidden": false
+        },
+        "formattedPrice": "23DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "23DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65555be2e9f0004075aff1c2-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:18",
+      "formatted_created_at": "2023-11-16 00:01:38"
+    },
+    {
+      "version": "1.0.0",
+      "title": "25 Tenons calcinables D 1.4 l 20 mm",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 23,
+      "description": "<p><strong>20 Tenons calcinables</strong></p><p><strong>Diamètre 1.4 mm</strong></p><p><strong>Longueur 20 mm&nbsp;</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65555c69e9f0004075aff1c5"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65555c3ce9f0004075aff1c3",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 23,
+        "maxPrice": 23
+      },
+      "sideAdditionalAttributes": {
+        "mark": "trust"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700092988957,
+      "updated_at": 1765239499296,
+      "id": "65555c3ce9f0004075aff1c4",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.4L13.5.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093030475__37091__1_4l13_5_jpg",
+          "size": 838019,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093033479__60722__PREVIEW__1.4L13.5.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093033521,
+          "updated_at": 1700093033521,
+          "id": "65555c69e9f0004075aff1c5",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "25 Tenons calcinables D 1.4 l 20 mm",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 23,
+        "shipping": {},
+        "key": "",
+        "imageId": "65555c69e9f0004075aff1c5",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700092988956,
+        "updated_at": 1765239499292,
+        "id": "65555c3ce9f0004075aff1c3",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.4L13.5.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093030475__37091__1_4l13_5_jpg",
+          "size": 838019,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093033479__60722__PREVIEW__1.4L13.5.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093033521,
+          "updated_at": 1700093033521,
+          "id": "65555c69e9f0004075aff1c5",
+          "hidden": false
+        },
+        "formattedPrice": "23DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "23DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65555c3ce9f0004075aff1c4-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:19",
+      "formatted_created_at": "2023-11-16 00:03:08"
+    },
+    {
+      "version": "1.0.0",
+      "title": "25 Tenons calcinables D 1.4 l 10.5 mm",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 23,
+      "description": "<p><strong>20 Tenons calcinables</strong></p><p><strong>Diamètre 1.4 mm</strong></p><p><strong>Longueur 10.5 mm</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65555c69e9f0004075aff1c5"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65555c94e9f0004075aff1c6",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 23,
+        "maxPrice": 23
+      },
+      "sideAdditionalAttributes": {
+        "mark": "trust"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700093076501,
+      "updated_at": 1765239499727,
+      "id": "65555c94e9f0004075aff1c7",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.4L13.5.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093030475__37091__1_4l13_5_jpg",
+          "size": 838019,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093033479__60722__PREVIEW__1.4L13.5.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093033521,
+          "updated_at": 1700093033521,
+          "id": "65555c69e9f0004075aff1c5",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "25 Tenons calcinables D 1.4 l 10.5 mm",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 23,
+        "shipping": {},
+        "key": "",
+        "imageId": "65555c69e9f0004075aff1c5",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700093076500,
+        "updated_at": 1765239499724,
+        "id": "65555c94e9f0004075aff1c6",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.4L13.5.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093030475__37091__1_4l13_5_jpg",
+          "size": 838019,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093033479__60722__PREVIEW__1.4L13.5.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093033521,
+          "updated_at": 1700093033521,
+          "id": "65555c69e9f0004075aff1c5",
+          "hidden": false
+        },
+        "formattedPrice": "23DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "23DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65555c94e9f0004075aff1c7-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:19",
+      "formatted_created_at": "2023-11-16 00:04:36"
+    },
+    {
+      "version": "1.0.0",
+      "title": "25 Tenons calcinables D 1.4 l 13.5 mm",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 23,
+      "description": "<p><strong>20 Tenons calcinables</strong></p><p><strong>Diamètre 1.4 mm</strong></p><p><strong>Longueur 13.5 mm</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65555c69e9f0004075aff1c5"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65555cfae9f0004075aff1c8",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 23,
+        "maxPrice": 23
+      },
+      "sideAdditionalAttributes": {
+        "mark": "trust"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700093178113,
+      "updated_at": 1765239500157,
+      "id": "65555cfae9f0004075aff1c9",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.4L13.5.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093030475__37091__1_4l13_5_jpg",
+          "size": 838019,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093033479__60722__PREVIEW__1.4L13.5.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093033521,
+          "updated_at": 1700093033521,
+          "id": "65555c69e9f0004075aff1c5",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "25 Tenons calcinables D 1.4 l 13.5 mm",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 23,
+        "shipping": {},
+        "key": "",
+        "imageId": "65555c69e9f0004075aff1c5",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700093178112,
+        "updated_at": 1765239500154,
+        "id": "65555cfae9f0004075aff1c8",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.4L13.5.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093030475__37091__1_4l13_5_jpg",
+          "size": 838019,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093033479__60722__PREVIEW__1.4L13.5.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093033521,
+          "updated_at": 1700093033521,
+          "id": "65555c69e9f0004075aff1c5",
+          "hidden": false
+        },
+        "formattedPrice": "23DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "23DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65555cfae9f0004075aff1c9-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:20",
+      "formatted_created_at": "2023-11-16 00:06:18"
+    },
+    {
+      "version": "1.0.0",
+      "title": "25 Tenons calcinables D 1.6 l 10.5 mm",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 23,
+      "description": "<p><strong>20 Tenons calcinables</strong></p><p><strong>Diamètre 1.6 mm</strong></p><p><strong>Longueur 10.5 mm</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65555d76e9f0004075aff1cc"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65555d43e9f0004075aff1ca",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 23,
+        "maxPrice": 23
+      },
+      "sideAdditionalAttributes": {
+        "mark": "trust"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700093251526,
+      "updated_at": 1765239500592,
+      "id": "65555d43e9f0004075aff1cb",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.6L20.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093301011__93378__1_6l20_jpg",
+          "size": 606697,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093302926__80040__PREVIEW__1.6L20.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093302970,
+          "updated_at": 1700093302970,
+          "id": "65555d76e9f0004075aff1cc",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "25 Tenons calcinables D 1.6 l 10.5 mm",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 23,
+        "shipping": {},
+        "key": "",
+        "imageId": "65555d76e9f0004075aff1cc",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700093251525,
+        "updated_at": 1765239500589,
+        "id": "65555d43e9f0004075aff1ca",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.6L20.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093301011__93378__1_6l20_jpg",
+          "size": 606697,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093302926__80040__PREVIEW__1.6L20.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093302970,
+          "updated_at": 1700093302970,
+          "id": "65555d76e9f0004075aff1cc",
+          "hidden": false
+        },
+        "formattedPrice": "23DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "23DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65555d43e9f0004075aff1cb-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:20",
+      "formatted_created_at": "2023-11-16 00:07:31"
+    },
+    {
+      "version": "1.0.0",
+      "title": "25 Tenons calcinables D 1.6 l 13.5 mm",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 23,
+      "description": "<p><strong>20 Tenons calcinables</strong></p><p><strong>Diamètre 1.6 mm</strong></p><p><strong>Longueur 13.5 mm</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65555d76e9f0004075aff1cc"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65555da2e9f0004075aff1cd",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 23,
+        "maxPrice": 23
+      },
+      "sideAdditionalAttributes": {
+        "mark": "trust"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700093346122,
+      "updated_at": 1765239501020,
+      "id": "65555da2e9f0004075aff1ce",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.6L20.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093301011__93378__1_6l20_jpg",
+          "size": 606697,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093302926__80040__PREVIEW__1.6L20.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093302970,
+          "updated_at": 1700093302970,
+          "id": "65555d76e9f0004075aff1cc",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "25 Tenons calcinables D 1.6 l 13.5 mm",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 23,
+        "shipping": {},
+        "key": "",
+        "imageId": "65555d76e9f0004075aff1cc",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700093346120,
+        "updated_at": 1765239501018,
+        "id": "65555da2e9f0004075aff1cd",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.6L20.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093301011__93378__1_6l20_jpg",
+          "size": 606697,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093302926__80040__PREVIEW__1.6L20.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093302970,
+          "updated_at": 1700093302970,
+          "id": "65555d76e9f0004075aff1cc",
+          "hidden": false
+        },
+        "formattedPrice": "23DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "23DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65555da2e9f0004075aff1ce-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:21",
+      "formatted_created_at": "2023-11-16 00:09:06"
+    },
+    {
+      "version": "1.0.0",
+      "title": "25 Tenons calcinables D 1.6 L 20MM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 23,
+      "description": "<p><strong>20 Tenons calcinables</strong></p><p><strong>Diamètre 1.6 mm</strong></p><p><strong>Longueur 20 mm</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65555d76e9f0004075aff1cc"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65555dede9f0004075aff1cf",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 23,
+        "maxPrice": 23
+      },
+      "sideAdditionalAttributes": {
+        "mark": "trust"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700093421828,
+      "updated_at": 1765239501451,
+      "id": "65555dede9f0004075aff1d0",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.6L20.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093301011__93378__1_6l20_jpg",
+          "size": 606697,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093302926__80040__PREVIEW__1.6L20.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093302970,
+          "updated_at": 1700093302970,
+          "id": "65555d76e9f0004075aff1cc",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "25 Tenons calcinables D 1.6 L 20MM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 23,
+        "shipping": {},
+        "key": "",
+        "imageId": "65555d76e9f0004075aff1cc",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700093421799,
+        "updated_at": 1765239501447,
+        "id": "65555dede9f0004075aff1cf",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.6L20.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093301011__93378__1_6l20_jpg",
+          "size": 606697,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093302926__80040__PREVIEW__1.6L20.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093302970,
+          "updated_at": 1700093302970,
+          "id": "65555d76e9f0004075aff1cc",
+          "hidden": false
+        },
+        "formattedPrice": "23DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "23DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65555dede9f0004075aff1d0-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:21",
+      "formatted_created_at": "2023-11-16 00:10:21"
+    },
+    {
+      "version": "1.0.0",
+      "title": "25 Tenons calcinables D 1.7 l 10.5 mm",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 23,
+      "description": "<p><strong>20 Tenons calcinables</strong></p><p><strong>Diamètre 1.7 mm</strong></p><p><strong>Longueur 10.5 mm</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65555e6ce9f0004075aff1d3"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65555e39e9f0004075aff1d1",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 23,
+        "maxPrice": 23
+      },
+      "sideAdditionalAttributes": {
+        "mark": "trust"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700093497397,
+      "updated_at": 1765239501882,
+      "id": "65555e39e9f0004075aff1d2",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.7L13.5 FB Cover.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093546055__94970__1_7l13_5_fb_cover_jpg",
+          "size": 684632,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093548313__17361__PREVIEW__1.7L13.5 FB Cover.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093548414,
+          "updated_at": 1700093548414,
+          "id": "65555e6ce9f0004075aff1d3",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "25 Tenons calcinables D 1.7 l 10.5 mm",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 23,
+        "shipping": {},
+        "key": "",
+        "imageId": "65555e6ce9f0004075aff1d3",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700093497396,
+        "updated_at": 1765239501879,
+        "id": "65555e39e9f0004075aff1d1",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.7L13.5 FB Cover.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093546055__94970__1_7l13_5_fb_cover_jpg",
+          "size": 684632,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093548313__17361__PREVIEW__1.7L13.5 FB Cover.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093548414,
+          "updated_at": 1700093548414,
+          "id": "65555e6ce9f0004075aff1d3",
+          "hidden": false
+        },
+        "formattedPrice": "23DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "23DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65555e39e9f0004075aff1d2-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:21",
+      "formatted_created_at": "2023-11-16 00:11:37"
+    },
+    {
+      "version": "1.0.0",
+      "title": "25 Tenons calcinables D 1.7 l 13.5 mm",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 23,
+      "description": "<p><strong>20 Tenons calcinables</strong></p><p><strong>Diamètre 1.7 mm</strong></p><p><strong>Longueur 10.5 mm</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65555e6ce9f0004075aff1d3"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65555e99e9f0004075aff1d4",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 23,
+        "maxPrice": 23
+      },
+      "sideAdditionalAttributes": {
+        "mark": "trust"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700093593920,
+      "updated_at": 1765239502312,
+      "id": "65555e99e9f0004075aff1d5",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.7L13.5 FB Cover.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093546055__94970__1_7l13_5_fb_cover_jpg",
+          "size": 684632,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093548313__17361__PREVIEW__1.7L13.5 FB Cover.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093548414,
+          "updated_at": 1700093548414,
+          "id": "65555e6ce9f0004075aff1d3",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "25 Tenons calcinables D 1.7 l 13.5 mm",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 23,
+        "shipping": {},
+        "key": "",
+        "imageId": "65555e6ce9f0004075aff1d3",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700093593918,
+        "updated_at": 1765239502309,
+        "id": "65555e99e9f0004075aff1d4",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.7L13.5 FB Cover.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093546055__94970__1_7l13_5_fb_cover_jpg",
+          "size": 684632,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093548313__17361__PREVIEW__1.7L13.5 FB Cover.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093548414,
+          "updated_at": 1700093548414,
+          "id": "65555e6ce9f0004075aff1d3",
+          "hidden": false
+        },
+        "formattedPrice": "23DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "23DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65555e99e9f0004075aff1d5-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:22",
+      "formatted_created_at": "2023-11-16 00:13:13"
+    },
+    {
+      "version": "1.0.0",
+      "title": "25 Tenons calcinables D 1.7 L 20MM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 23,
+      "description": "<p><strong>20 Tenons calcinables</strong></p><p><strong>Diamètre 1.7 mm</strong></p><p><strong>Longueur 20 mm</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65555e6ce9f0004075aff1d3"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65555ee6e9f0004075aff1d6",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 23,
+        "maxPrice": 23
+      },
+      "sideAdditionalAttributes": {
+        "mark": "trust"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700093670966,
+      "updated_at": 1765239502743,
+      "id": "65555ee6e9f0004075aff1d7",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.7L13.5 FB Cover.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093546055__94970__1_7l13_5_fb_cover_jpg",
+          "size": 684632,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093548313__17361__PREVIEW__1.7L13.5 FB Cover.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093548414,
+          "updated_at": 1700093548414,
+          "id": "65555e6ce9f0004075aff1d3",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "25 Tenons calcinables D 1.7 L 20MM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 23,
+        "shipping": {},
+        "key": "",
+        "imageId": "65555e6ce9f0004075aff1d3",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700093670965,
+        "updated_at": 1765239502739,
+        "id": "65555ee6e9f0004075aff1d6",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1.7L13.5 FB Cover.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093546055__94970__1_7l13_5_fb_cover_jpg",
+          "size": 684632,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700093548313__17361__PREVIEW__1.7L13.5 FB Cover.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700093548414,
+          "updated_at": 1700093548414,
+          "id": "65555e6ce9f0004075aff1d3",
+          "hidden": false
+        },
+        "formattedPrice": "23DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "23DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65555ee6e9f0004075aff1d7-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:22",
+      "formatted_created_at": "2023-11-16 00:14:30"
+    },
+    {
+      "version": "1.0.0",
+      "title": "TENON FIBREE ASSORTIMENT - AAA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 25,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p>Φ010 5 pièces : Couleur noire</p><p> Φ012 5 pièces : Couleur jaune</p><p> Φ014 5 pièces : couleur rouge</p><p> Φ016 5 pièces : couleur bleue</p><p> Forets 4 pièces</p><p>  Le poste en résine haute intensité a un foret spécial pour faire une correspondance exacte avec le poste en résine.</p><p>\n            </p></div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6790272699ce22ba5e4448d0",
+        "679029d099ce22ba5e4448d4"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64551dac524c69f6f124f6e3",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 25,
+        "maxPrice": 40
+      },
+      "sideAdditionalAttributes": {
+        "mark": "chine"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683299756537,
+      "updated_at": 1765238955469,
+      "id": "64551dac524c69f6f124f6e4",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "POSTES-DE-FIBRA-KIT.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737500454323__74517__postes_de_fibra_kit_jpg",
+          "size": 106227,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737500454790__39547__PREVIEW__POSTES-DE-FIBRA-KIT.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1737500454845,
+          "updated_at": 1737500454845,
+          "id": "6790272699ce22ba5e4448d0"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "pImage-64eaa806-f7d8-46e5-9a0c-e9064c76ec19.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737501135817__45635__pimage_64eaa806_f7d8_46e5_9a0c_e9064c76ec19_jpg",
+          "size": 68466,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737501136198__46395__PREVIEW__pImage-64eaa806-f7d8-46e5-9a0c-e9064c76ec19.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1737501136236,
+          "updated_at": 1737501136236,
+          "id": "679029d099ce22ba5e4448d4"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "TENON FIBREE ASSORTIMENT - AAA",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 25,
+        "shipping": {},
+        "key": "",
+        "imageId": "6790272699ce22ba5e4448d0",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683299756536,
+        "updated_at": 1765238955466,
+        "id": "64551dac524c69f6f124f6e3",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "POSTES-DE-FIBRA-KIT.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737500454323__74517__postes_de_fibra_kit_jpg",
+          "size": 106227,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737500454790__39547__PREVIEW__POSTES-DE-FIBRA-KIT.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1737500454845,
+          "updated_at": 1737500454845,
+          "id": "6790272699ce22ba5e4448d0"
+        },
+        "formattedPrice": "25DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "25DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64551dac524c69f6f124f6e4-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:09:15",
+      "formatted_created_at": "2023-05-05 15:15:56"
+    },
+    {
+      "version": "1.0.0",
+      "title": "TENONS CALCINABLES ( 50 PCS )",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 38,
+      "description": "TENONS CALCINABLES ( 50 PCS )",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67b51dc92ca0507f82d73223"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67b51bc02ca0507f82d73220",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 38,
+        "maxPrice": 38
+      },
+      "sideAdditionalAttributes": {
+        "mark": "connectic-fsb-innovation"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1739922368639,
+      "updated_at": 1765240830161,
+      "id": "67b51bc02ca0507f82d73221",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "pImage-a8948512-aedf-48a4-bfea-791546d2bfed.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739922889091__81118__pimage_a8948512_aedf_48a4_bfea_791546d2bfed_png",
+          "size": 2201,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739922889171__67878__PREVIEW__pImage-a8948512-aedf-48a4-bfea-791546d2bfed.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1739922889208,
+          "updated_at": 1739922889208,
+          "id": "67b51dc92ca0507f82d73223"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "TENONS CALCINABLES ( 50 PCS )",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 38,
+        "shipping": {},
+        "key": "",
+        "imageId": "67b51dc92ca0507f82d73223",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1739922368637,
+        "updated_at": 1765240830158,
+        "id": "67b51bc02ca0507f82d73220",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "pImage-a8948512-aedf-48a4-bfea-791546d2bfed.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739922889091__81118__pimage_a8948512_aedf_48a4_bfea_791546d2bfed_png",
+          "size": 2201,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739922889171__67878__PREVIEW__pImage-a8948512-aedf-48a4-bfea-791546d2bfed.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1739922889208,
+          "updated_at": 1739922889208,
+          "id": "67b51dc92ca0507f82d73223"
+        },
+        "formattedPrice": "38DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "38DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67b51bc02ca0507f82d73221-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:40:30",
+      "formatted_created_at": "2025-02-18 23:46:08"
+    },
+    {
+      "version": "1.0.0",
+      "title": "ASSORTIMENT TENON FIBREE - DENCO",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 40,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                Tenon fibrée 18 unités (Diamètre: 1.2 ; 1.35 et 1.5)\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645535a9524c69f6f1250277"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645535a9524c69f6f1250278",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 40,
+        "maxPrice": 40
+      },
+      "sideAdditionalAttributes": {
+        "mark": "denco"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683305897721,
+      "updated_at": 1765239178745,
+      "id": "645535a9524c69f6f1250279",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "tenon denco.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305897575__56075__tenon_denco_jpg",
+          "size": 35852,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305897677__28018__PREVIEW__tenon denco.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305897696,
+          "updated_at": 1683305897696,
+          "id": "645535a9524c69f6f1250277",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ASSORTIMENT TENON FIBREE - DENCO",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 40,
+        "shipping": {},
+        "key": "",
+        "imageId": "645535a9524c69f6f1250277",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683305897720,
+        "updated_at": 1765239178741,
+        "id": "645535a9524c69f6f1250278",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "tenon denco.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305897575__56075__tenon_denco_jpg",
+          "size": 35852,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305897677__28018__PREVIEW__tenon denco.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305897696,
+          "updated_at": 1683305897696,
+          "id": "645535a9524c69f6f1250277",
+          "hidden": false
+        },
+        "formattedPrice": "40DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "40DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645535a9524c69f6f1250279-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:12:58",
+      "formatted_created_at": "2023-05-05 16:58:17"
+    },
+    {
+      "version": "1.0.0",
+      "title": "WHITEPOST DC: 5 TENONS EN FIBRE DE VERRE (SANS FORETS) - FGM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 49.9,
+      "description": "<p><strong>Tenons en fibre de verre et résine époxy composite de haute résistance mécanique, qui agit comme renforcement de canal sur la structure de la dent et favorise la rétention de la matière de base ou l’accumulation de réparation définitive en cas de restaurations indirectes</strong></p><p>&nbsp;<strong>CARACTÉRISTIQUES ET AVANTAGES:</strong></p><ul><li><p>Pivot intra-radiculaire en fibre de verre, directement liée à la nécessité de restaurer une dent traitée par endodontie afin de faciliter la rétention du matériau de restauration et de répartir les contraintes imposées à la dent</p></li><li><p>Il peut être utilisé avec des systèmes adhésifs à double polymérisation et photo-polymérisation en raison de sa grande capacité de transmission de la lumière</p></li><li><p>Surface pré-silanisée: rétention équivalente à celle des poteaux dentelés même sans macro-rétention (zones fragiles)</p></li><li><p>Module d’élasticité similaire à celui de la dentine et plus sûr que les piliers métalliques</p></li><li><p>Haute résistance à la rupture</p></li><li><p>Conception double conique: permet de réduire l’usure lors de la préparation des racines</p></li><li><p>Excellente transmission de la lumière</p></li><li><p>Très esthétique, pratiquement incolore et translucide</p></li><li><p>Radio-opaque, permettant un suivi par Rayons X</p></li><li><p>Disponible en 8 tailles</p></li><li><p>Foret à poteau blanc</p></li><li><p>pointe inactive</p></li><li><p>Grande capacité de coupe latérale</p></li><li><p>Durabilité élevée de la netteté</p></li><li><p>S’intègre parfaitement à la poste</p></li></ul><p>Dans le cas d’une dent avec une destruction coronale importante due à une carie, à un traumatisme ou à une restauration importante, il est recommandé de placer un pilier intra-radiculaire pour renforcer la partie coronale, minimisant ainsi la probabilité de fracture.</p><p>Ainsi, le pivot double conique s’adapte à une préparation à double conicité, offrant la stabilité nécessaire au système et se fixant à la racine avec une épaisseur de ciment moindre, ce qui favorise sa longévité à long terme.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662eda5728927fea4e697558"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "662ed9c928927fea4e697556",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 49.9,
+        "maxPrice": 63.85
+      },
+      "sideAdditionalAttributes": {
+        "mark": "fgm"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714346441763,
+      "updated_at": 1765240279010,
+      "id": "662ed9c928927fea4e697557",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "FG31.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714346583451__19353__fg31_jpg",
+          "size": 11118,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714346583572__29376__PREVIEW__FG31.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714346583603,
+          "updated_at": 1714346583603,
+          "id": "662eda5728927fea4e697558",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "WHITEPOST DC: 5 TENONS EN FIBRE DE VERRE (SANS FORETS) - FGM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 49.9,
+        "shipping": {},
+        "key": "",
+        "imageId": "662eda5728927fea4e697558",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714346441741,
+        "updated_at": 1765240279007,
+        "id": "662ed9c928927fea4e697556",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "FG31.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714346583451__19353__fg31_jpg",
+          "size": 11118,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714346583572__29376__PREVIEW__FG31.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714346583603,
+          "updated_at": 1714346583603,
+          "id": "662eda5728927fea4e697558",
+          "hidden": false
+        },
+        "formattedPrice": "50DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "50DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/662ed9c928927fea4e697557-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:31:19",
+      "formatted_created_at": "2024-04-28 23:20:41"
+    },
+    {
+      "version": "1.0.0",
+      "title": "200 tenons fibrés",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 85,
+      "description": "<p><strong>Fibre dentaire Post Verre Quartz</strong></p><p>Matériel: fibre<br>Emballage: 200 pcs / boîte<br>Type: type de taille assortie, type de taille unique</p><p><span style=\"color: rgb(0, 0, 0)\"><strong>Description:</strong></span><br><span style=\"color: rgb(0, 0, 0)\">200 Pcs Fibre Dentaire Post Verre Quartz Dents Réparatrices 1.0 1.2 1.4 1.6 1.8 Posts</span></p><p><span style=\"color: rgb(0, 0, 0)\"><strong>Matériau en verre</strong></span></p><p><span style=\"color: rgb(0, 0, 0)\">1.0mm * 25 pcs (Jaune)</span></p><p><span style=\"color: rgb(0, 0, 0)\">1.2mm * 25 pcs (Rouge)</span></p><p><span style=\"color: rgb(0, 0, 0)\">1.4mm * 25 pcs (Bleu)</span></p><p><span style=\"color: rgb(0, 0, 0)\">1.6mm * 25 pcs (Noir)</span></p><p><span style=\"color: rgb(0, 0, 0)\"><strong>Matériau quartz: (Clair)</strong></span></p><p><span style=\"color: rgb(0, 0, 0)\">1.2mm * 25 pcs (Jaune)</span></p><p><span style=\"color: rgb(0, 0, 0)\">1.4mm * 25 pcs (Rouge)</span></p><p><span style=\"color: rgb(0, 0, 0)\">1.6mm * 25 pcs (Bleu)</span></p><p><span style=\"color: rgb(0, 0, 0)\">1.8mm * 25 pcs (Noir)</span></p><p><span style=\"color: rgb(0, 0, 0)\"><strong>Fonctionnalités:</strong></span></p><p><span style=\"color: rgb(0, 0, 0)\">65% de fibres.</span></p><p><span style=\"color: rgb(0, 0, 0)\">Force de rétention améliorée.</span></p><p><span style=\"color: rgb(0, 0, 0)\">Les poteaux de fibres ne peuvent pas se corroder.</span></p><p><span style=\"color: rgb(0, 0, 0)\">Parce que la rigidité (module élastique) des poteaux de fibres est comme la structure de la dent, ils fonctionnent avec la dent plutôt que contre elle, en aidant à prévenir les fractures et autres problèmes.</span></p><p><span style=\"color: rgb(0, 0, 0)\">Pratique à utiliser.</span></p><p><span style=\"color: rgb(0, 0, 0)\">Pour un usage dentaire.</span></p><p><span style=\"color: rgb(0, 0, 0)\">Taille: Droit 1.2mm 1.4mm 1.6mm 1.8mm (chaque taille 25pcs)</span></p><p><span style=\"color: rgb(0, 0, 0)\">Filetage de vis 1.2mm 1.4mm 1.6mm 1.8mm (chaque taille 25pcs)</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "688c8541817bca87a62db662",
+        "688c8556817bca87a62db663",
+        "688c8579817bca87a62db664",
+        "688c85f7817bca87a62db66d"
+      ],
+      "collectionsKeys": [
+        "tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "688c8327817bca87a62db657",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 85,
+        "maxPrice": 85
+      },
+      "sideAdditionalAttributes": {
+        "mark": "chine"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1754039079959,
+      "updated_at": 1765241196141,
+      "id": "688c8327817bca87a62db658",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "20220414160420e20158d6eada47a2ae6e641276573d82.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754039617594__64715__20220414160420e20158d6eada47a2ae6e641276573d82_webp",
+          "size": 133082,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754039617904__51484__PREVIEW__20220414160420e20158d6eada47a2ae6e641276573d82.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754039617938,
+          "updated_at": 1754039617938,
+          "id": "688c8541817bca87a62db662"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "dental-fiber-post-glass-quartz02036002237.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754039637917__64640__dental_fiber_post_glass_quartz02036002237_webp",
+          "size": 94886,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754039638035__78445__PREVIEW__dental-fiber-post-glass-quartz02036002237.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754039638071,
+          "updated_at": 1754039638071,
+          "id": "688c8556817bca87a62db663"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "20220414160638e7c1af26a8d44e54b0af0acb17affd74.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754039673453__26644__20220414160638e7c1af26a8d44e54b0af0acb17affd74_webp",
+          "size": 81078,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754039673559__20324__PREVIEW__20220414160638e7c1af26a8d44e54b0af0acb17affd74.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754039673583,
+          "updated_at": 1754039673583,
+          "id": "688c8579817bca87a62db664"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "s-l1200.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754039787941__42889__s_l1200_jpg",
+          "size": 282926,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754039799306__44450__PREVIEW__s-l1200.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754039799334,
+          "updated_at": 1754039799334,
+          "id": "688c85f7817bca87a62db66d"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "200 tenons fibrés",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 85,
+        "shipping": {},
+        "key": "",
+        "imageId": "688c8541817bca87a62db662",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1754039079957,
+        "updated_at": 1765241196138,
+        "id": "688c8327817bca87a62db657",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "20220414160420e20158d6eada47a2ae6e641276573d82.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754039617594__64715__20220414160420e20158d6eada47a2ae6e641276573d82_webp",
+          "size": 133082,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754039617904__51484__PREVIEW__20220414160420e20158d6eada47a2ae6e641276573d82.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754039617938,
+          "updated_at": 1754039617938,
+          "id": "688c8541817bca87a62db662"
+        },
+        "formattedPrice": "85DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "85DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/688c8327817bca87a62db658-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:36",
+      "formatted_created_at": "2025-08-01 09:04:39"
+    },
+    {
+      "version": "1.0.0",
+      "title": "WHITEPOST DC: 5 TENONS EN FIBRE DE VERRE (AVEC FORETS)  - FGM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 88.7,
+      "description": "<p>Système de tenon intraradiculaire composite renforcé de fibre de verre, indiqué pour les dents traitées par endodontie.</p><p>Haute résistance mécanique</p><p>Double cône</p><p>Esthétique</p><p>Avantages</p><p>Conception à double effilage:</p><p>Meilleure adaptation au canal sans nécessiter une usure supplémentaire de la structure dentaire.</p><p>Esthétique et excellente translucidité:</p><p>Haute capacité esthétique et excellente conductivité lumineuse, favorisant la photopolymérisation du ciment.</p><p>Radiopacité:</p><p>Possibilité de diagnostic radiographique.</p><p>Perçage exclusif:</p><p>Spécifique pour chaque taille de tenon, ce qui permet une préparation de racine standardisée.</p><p>Haute sécurité:</p><p>Module d'élasticité similaire à celui de la dentine, ce qui réduit le risque de fracture radiculaire.</p><p>Version DC-E (Spéciale)(DC-E):</p><p>La version DC-E ( Spéciale) présente le même diamètre apical que sa version DC correspondante, mais sur le tiers cervical, elle présente un diamètre plus large qui en fait le meilleur choix pour les cas où la structure coronale restante est moins importante et pour les dents avec des canaux larges.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65614e0ee9f0004075affa11"
+      ],
+      "collectionsKeys": [
+        "tenon",
+        "foret-pour-tenon"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65614de1e9f0004075affa0f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 88.7,
+        "maxPrice": 88.7
+      },
+      "sideAdditionalAttributes": {
+        "mark": "fgm"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700875745421,
+      "updated_at": 1765239715651,
+      "id": "65614de1e9f0004075affa10",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Whitepost20DC-300x2141-1.png.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700875790095__72696__whitepost20dc_300x2141_1_png_jpg",
+          "size": 20717,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700875790194__41846__PREVIEW__Whitepost20DC-300x2141-1.png.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700875790237,
+          "updated_at": 1700875790237,
+          "id": "65614e0ee9f0004075affa11",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "WHITEPOST DC: 5 TENONS EN FIBRE DE VERRE (AVEC FORETS)  - FGM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 88.7,
+        "shipping": {},
+        "key": "",
+        "imageId": "65614e0ee9f0004075affa11",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700875745420,
+        "updated_at": 1765239715648,
+        "id": "65614de1e9f0004075affa0f",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Whitepost20DC-300x2141-1.png.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700875790095__72696__whitepost20dc_300x2141_1_png_jpg",
+          "size": 20717,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700875790194__41846__PREVIEW__Whitepost20DC-300x2141-1.png.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700875790237,
+          "updated_at": 1700875790237,
+          "id": "65614e0ee9f0004075affa11",
+          "hidden": false
+        },
+        "formattedPrice": "89DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tenon",
+          "name": "tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 25,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381642,
+          "updated_at": 1747526666630,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "foret-pour-tenon",
+          "name": "foret pour tenon",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 23,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131381335,
+          "updated_at": 1747526666520,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf5e94d9e808325813a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:41"
+        }
+      ],
+      "price": "89DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65614de1e9f0004075affa10-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:21:55",
+      "formatted_created_at": "2023-11-25 01:29:05"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:31:41.849750"
+}

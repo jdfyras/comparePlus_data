@@ -1,0 +1,299 @@
+{
+  "collection": {
+    "key": "support-fourchette",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "support-fourchette",
+      "name": "Support fourchette",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 1,
+      "parentId": "64528b8d11171505cf20060d",
+      "created_at": 1715630248713,
+      "updated_at": 1747526602507,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "664270a8fb36134d99b738b8",
+      "parent": {
+        "name": "Articulateur",
+        "key": "articulateur"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:03:22",
+      "formatted_created_at": "2024-05-13 19:57:28"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=support-fourchette&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "SUPPORT FOURCHETTE - FAG DENTAIRE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 90,
+      "description": "<p>FAG DENTAIRE AF700</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66427136fb36134d99b738bc",
+        "6642712bfb36134d99b738bb"
+      ],
+      "collectionsKeys": [
+        "support-fourchette"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "664270eafb36134d99b738b9",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 90,
+        "maxPrice": 90
+      },
+      "sideAdditionalAttributes": {
+        "mark": "fag-dentaire"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715630314199,
+      "updated_at": 1765240498714,
+      "id": "664270eafb36134d99b738ba",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "support-fourchette (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715630390742__34930__support_fourchette__1__jpg",
+          "size": 21760,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715630390872__72988__PREVIEW__support-fourchette (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715630390911,
+          "updated_at": 1715630390911,
+          "id": "66427136fb36134d99b738bc",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "support-fourchette.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715630378920__89945__support_fourchette_jpg",
+          "size": 19912,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715630379040__11010__PREVIEW__support-fourchette.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715630379083,
+          "updated_at": 1715630379083,
+          "id": "6642712bfb36134d99b738bb",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SUPPORT FOURCHETTE - FAG DENTAIRE",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 90,
+        "shipping": {},
+        "key": "",
+        "imageId": "66427136fb36134d99b738bc",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715630314198,
+        "updated_at": 1765240498711,
+        "id": "664270eafb36134d99b738b9",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "support-fourchette (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715630390742__34930__support_fourchette__1__jpg",
+          "size": 21760,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715630390872__72988__PREVIEW__support-fourchette (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715630390911,
+          "updated_at": 1715630390911,
+          "id": "66427136fb36134d99b738bc",
+          "hidden": false
+        },
+        "formattedPrice": "90DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "support-fourchette",
+          "name": "Support fourchette",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8d11171505cf20060d",
+          "created_at": 1715630248713,
+          "updated_at": 1747526602507,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "664270a8fb36134d99b738b8",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "articulateur",
+            "name": "Articulateur",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 7,
+            "parentId": "64528b87e94d9e8083258032",
+            "created_at": 1683131277185,
+            "updated_at": 1747526602503,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8d11171505cf20060d",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "equipement",
+              "name": "Equipement",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271197,
+              "updated_at": 1747526602412,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258032",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:03:22",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:57"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2024-05-13 19:57:28"
+        }
+      ],
+      "price": "90DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/664270eafb36134d99b738ba-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:34:58",
+      "formatted_created_at": "2024-05-13 19:58:34"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:46:04.260232"
+}

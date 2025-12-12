@@ -1,0 +1,681 @@
+{
+  "collection": {
+    "key": "kit-versah",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "kit-versah",
+      "name": "Ostéodensification",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 22,
+      "parentId": "64528b88e94d9e8083258036",
+      "created_at": 1683131315923,
+      "updated_at": 1747526832822,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bb3e94d9e808325809d",
+      "parent": {
+        "name": "Implantologie",
+        "key": "implantologie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:07:12",
+      "formatted_created_at": "2023-05-03 16:28:35"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=kit-versah&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Forets universels d'Ostéodensification",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 700,
+      "description": "<p><span><strong>Détails du produit</strong></span></p><p><span>2.0mm, 3.0mm, 4.0mm, 5.0mm.</span></p><p><span>2.3mm, 3.3mm, 4.3mm, 5.3mm.</span></p><p><span>2.5mm, 3.5mm, 4.5mm, 5.5mm.</span></p><p><span>Bouchon: L3, L5, L7, L9, L10, L11, L12, L13</span></p><p><span><strong>Le forfait comprend</strong></span></p><p><span>21 pièces/ensemble</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67cd85243bdbb3b034c97cef"
+      ],
+      "collectionsKeys": [
+        "kit-versah"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67cd83af3bdbb3b034c97cec",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 700,
+        "maxPrice": 700
+      },
+      "sideAdditionalAttributes": {
+        "mark": "chine"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1741521839795,
+      "updated_at": 1765240853335,
+      "id": "67cd83af3bdbb3b034c97ced",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "IMG-20250304-WA0004.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741522211244__18217__img_20250304_wa0004_jpg",
+          "size": 162412,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741522212016__23041__PREVIEW__IMG-20250304-WA0004.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741522212075,
+          "updated_at": 1741522212075,
+          "id": "67cd85243bdbb3b034c97cef"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Forets universels d'Ostéodensification",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 700,
+        "shipping": {},
+        "key": "",
+        "imageId": "67cd85243bdbb3b034c97cef",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1741521839792,
+        "updated_at": 1765240853332,
+        "id": "67cd83af3bdbb3b034c97cec",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "IMG-20250304-WA0004.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741522211244__18217__img_20250304_wa0004_jpg",
+          "size": 162412,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741522212016__23041__PREVIEW__IMG-20250304-WA0004.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741522212075,
+          "updated_at": 1741522212075,
+          "id": "67cd85243bdbb3b034c97cef"
+        },
+        "formattedPrice": "700DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "kit-versah",
+          "name": "Ostéodensification",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 22,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131315923,
+          "updated_at": 1747526832822,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb3e94d9e808325809d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:12",
+          "formatted_created_at": "2023-05-03 16:28:35"
+        }
+      ],
+      "price": "700DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67cd83af3bdbb3b034c97ced-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:40:53",
+      "formatted_created_at": "2025-03-09 12:03:59"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Kit d'ostéodensification",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1000,
+      "description": "<p>Kit d'ostéodensification:</p><p>-Expansion de crête de faible épaisseur&nbsp;</p><p>-Sinus lift par voie crestale&nbsp;</p><p>-Condensation de l'os pour une meilleure stabilité primaire</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67cd91e73bdbb3b034c97cfe"
+      ],
+      "collectionsKeys": [
+        "kit-versah"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67cd91923bdbb3b034c97cfb",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1000,
+        "maxPrice": 1000
+      },
+      "sideAdditionalAttributes": {
+        "mark": "chine"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1741525394004,
+      "updated_at": 1765240854628,
+      "id": "67cd91923bdbb3b034c97cfc",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "IMG-20250129-WA0003.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741525479235__79499__img_20250129_wa0003_jpg",
+          "size": 159030,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741525479623__93564__PREVIEW__IMG-20250129-WA0003.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741525479685,
+          "updated_at": 1741525479685,
+          "id": "67cd91e73bdbb3b034c97cfe"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Kit d'ostéodensification",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1000,
+        "shipping": {},
+        "key": "",
+        "imageId": "67cd91e73bdbb3b034c97cfe",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1741525394002,
+        "updated_at": 1765240854625,
+        "id": "67cd91923bdbb3b034c97cfb",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "IMG-20250129-WA0003.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741525479235__79499__img_20250129_wa0003_jpg",
+          "size": 159030,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741525479623__93564__PREVIEW__IMG-20250129-WA0003.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741525479685,
+          "updated_at": 1741525479685,
+          "id": "67cd91e73bdbb3b034c97cfe"
+        },
+        "formattedPrice": "1 000DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "kit-versah",
+          "name": "Ostéodensification",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 22,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131315923,
+          "updated_at": 1747526832822,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb3e94d9e808325809d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:12",
+          "formatted_created_at": "2023-05-03 16:28:35"
+        }
+      ],
+      "price": "1 000DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67cd91923bdbb3b034c97cfc-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:40:54",
+      "formatted_created_at": "2025-03-09 13:03:14"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Kit d'ostéodensification (9 forets) - Versah",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 4000,
+      "description": "<p>Une technique qui utilise des fraises qui tournent dans le sens inverse des aiguilles d’une montre et qui ne retire pas d‘os. Elle va au contraire pousser les cellules osseuses qui vont devenir plus dense autour du futur implant.</p><p>Cette densification de cellules osseuses va nous permettre d‘avoir une stabilite primaire qui va perdurer dans le temps et donc la pose plus rapide de la couronne.</p><p>L‘avantage de cette technique est egalement la possibilite de mettre des implants dans des cretes tres fines ou sans cette technique, il n‘aurait pas été possible de mettre un implant.</p><p>En effet, une expansion lente va se créer au fur et a mesure du changement des fraises de plus gros diametre et d‘une crete qui était au prealable de 3mm de largeur, nous allons arriver a 7mm.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67c8c9d53bdbb3b034c934a5"
+      ],
+      "collectionsKeys": [
+        "kit-versah"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67c8c7a83bdbb3b034c934a2",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 4000,
+        "maxPrice": 4000
+      },
+      "sideAdditionalAttributes": {
+        "mark": "versah"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1741211560712,
+      "updated_at": 1765240838957,
+      "id": "67c8c7a83bdbb3b034c934a3",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "versah.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741212114565__18747__versah_jpg",
+          "size": 560163,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741212117190__38418__PREVIEW__versah.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741212117261,
+          "updated_at": 1741212117261,
+          "id": "67c8c9d53bdbb3b034c934a5"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Kit d'ostéodensification (9 forets) - Versah",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 4000,
+        "shipping": {},
+        "key": "",
+        "imageId": "67c8c9d53bdbb3b034c934a5",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1741211560710,
+        "updated_at": 1765240838954,
+        "id": "67c8c7a83bdbb3b034c934a2",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "versah.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741212114565__18747__versah_jpg",
+          "size": 560163,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741212117190__38418__PREVIEW__versah.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741212117261,
+          "updated_at": 1741212117261,
+          "id": "67c8c9d53bdbb3b034c934a5"
+        },
+        "formattedPrice": "4 000DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "kit-versah",
+          "name": "Ostéodensification",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 22,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131315923,
+          "updated_at": 1747526832822,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb3e94d9e808325809d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:12",
+          "formatted_created_at": "2023-05-03 16:28:35"
+        }
+      ],
+      "price": "4 000DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67c8c7a83bdbb3b034c934a3-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:40:38",
+      "formatted_created_at": "2025-03-05 21:52:40"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:47:20.849401"
+}

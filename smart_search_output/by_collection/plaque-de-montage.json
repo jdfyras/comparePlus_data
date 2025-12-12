@@ -1,0 +1,777 @@
+{
+  "collection": {
+    "key": "plaque-de-montage",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "plaque-de-montage",
+      "name": "Plaque de montage",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 2,
+      "parentId": "64528b8d11171505cf20060d",
+      "created_at": 1683131374816,
+      "updated_at": 1747526602509,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bee11171505cf2006f2",
+      "parent": {
+        "name": "Articulateur",
+        "key": "articulateur"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:03:22",
+      "formatted_created_at": "2023-05-03 16:29:34"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=plaque-de-montage&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Plaque Pour Articulateur AD350 - MEDEA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 5,
+      "description": "<p><strong>Code: AD350</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6557cbfae9f0004075aff2f0"
+      ],
+      "collectionsKeys": [
+        "plaque-de-montage"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6557cbb3e9f0004075aff2ee",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 5,
+        "maxPrice": 113
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medea"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700252595793,
+      "updated_at": 1765239521988,
+      "id": "6557cbb3e9f0004075aff2ef",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "large_4N0A6737 (2) (10).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700252665596__42165__large_4n0a6737__2___10__jpg",
+          "size": 100609,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700252666093__27196__PREVIEW__large_4N0A6737 (2) (10).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700252666121,
+          "updated_at": 1700252666121,
+          "id": "6557cbfae9f0004075aff2f0",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Plaque Pour Articulateur AD350 - MEDEA",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 5,
+        "shipping": {},
+        "key": "",
+        "imageId": "6557cbfae9f0004075aff2f0",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700252595791,
+        "updated_at": 1765239521984,
+        "id": "6557cbb3e9f0004075aff2ee",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "large_4N0A6737 (2) (10).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700252665596__42165__large_4n0a6737__2___10__jpg",
+          "size": 100609,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700252666093__27196__PREVIEW__large_4N0A6737 (2) (10).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700252666121,
+          "updated_at": 1700252666121,
+          "id": "6557cbfae9f0004075aff2f0",
+          "hidden": false
+        },
+        "formattedPrice": "5DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "plaque-de-montage",
+          "name": "Plaque de montage",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528b8d11171505cf20060d",
+          "created_at": 1683131374816,
+          "updated_at": 1747526602509,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bee11171505cf2006f2",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "articulateur",
+            "name": "Articulateur",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 7,
+            "parentId": "64528b87e94d9e8083258032",
+            "created_at": 1683131277185,
+            "updated_at": 1747526602503,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8d11171505cf20060d",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "equipement",
+              "name": "Equipement",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271197,
+              "updated_at": 1747526602412,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258032",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:03:22",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:57"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:29:34"
+        }
+      ],
+      "price": "5DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6557cbb3e9f0004075aff2ef-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:41",
+      "formatted_created_at": "2023-11-17 20:23:15"
+    },
+    {
+      "version": "1.0.0",
+      "title": "BOITE DE 24 PLAQUES MAGNETIQUES - FAG DENTAIRE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 11.25,
+      "description": "<p>FAG DENTAIRE QM2010</p><p>Plaques plastiques et rondelles magnétiques.</p><p>Pour articulateur équipé du sytème SPLIT CAST.&nbsp;</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "664279d3fb36134d99b738c8",
+        "664279c7fb36134d99b738c7"
+      ],
+      "collectionsKeys": [
+        "plaque-de-montage"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6642793cfb36134d99b738c5",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 11.25,
+        "maxPrice": 11.25
+      },
+      "sideAdditionalAttributes": {
+        "mark": "fag-dentaire"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715632444156,
+      "updated_at": 1765240499165,
+      "id": "6642793cfb36134d99b738c6",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "boite-de-24-plaques-magnetiques (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715632595581__32934__boite_de_24_plaques_magnetiques__1__jpg",
+          "size": 45864,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715632595710__30270__PREVIEW__boite-de-24-plaques-magnetiques (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715632595751,
+          "updated_at": 1715632595751,
+          "id": "664279d3fb36134d99b738c8",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "boite-de-24-plaques-magnetiques.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715632583610__87351__boite_de_24_plaques_magnetiques_jpg",
+          "size": 27857,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715632583825__5580__PREVIEW__boite-de-24-plaques-magnetiques.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715632583888,
+          "updated_at": 1715632583888,
+          "id": "664279c7fb36134d99b738c7",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "BOITE DE 24 PLAQUES MAGNETIQUES - FAG DENTAIRE",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 11.25,
+        "shipping": {},
+        "key": "",
+        "imageId": "664279d3fb36134d99b738c8",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715632444155,
+        "updated_at": 1765240499162,
+        "id": "6642793cfb36134d99b738c5",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "boite-de-24-plaques-magnetiques (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715632595581__32934__boite_de_24_plaques_magnetiques__1__jpg",
+          "size": 45864,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715632595710__30270__PREVIEW__boite-de-24-plaques-magnetiques (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715632595751,
+          "updated_at": 1715632595751,
+          "id": "664279d3fb36134d99b738c8",
+          "hidden": false
+        },
+        "formattedPrice": "11DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "plaque-de-montage",
+          "name": "Plaque de montage",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528b8d11171505cf20060d",
+          "created_at": 1683131374816,
+          "updated_at": 1747526602509,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bee11171505cf2006f2",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "articulateur",
+            "name": "Articulateur",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 7,
+            "parentId": "64528b87e94d9e8083258032",
+            "created_at": 1683131277185,
+            "updated_at": 1747526602503,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8d11171505cf20060d",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "equipement",
+              "name": "Equipement",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271197,
+              "updated_at": 1747526602412,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258032",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:03:22",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:57"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:29:34"
+        }
+      ],
+      "price": "11DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6642793cfb36134d99b738c6-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:34:59",
+      "formatted_created_at": "2024-05-13 20:34:04"
+    },
+    {
+      "version": "1.0.0",
+      "title": "PLAQUES DE MONTAGE PLASTIQUES - FAG DENTAIRE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 12,
+      "description": "<p>FAG DENTAIRE QM1400</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66425ef8fb36134d99b73895"
+      ],
+      "collectionsKeys": [
+        "plaque-de-montage"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66425ed9fb36134d99b73893",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 12,
+        "maxPrice": 12
+      },
+      "sideAdditionalAttributes": {
+        "mark": "fag-dentaire"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715625689705,
+      "updated_at": 1765240495889,
+      "id": "66425ed9fb36134d99b73894",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "-paires-de-plaques-de-montage-plastiques.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715625720623__51073___paires_de_plaques_de_montage_plastiques_jpg",
+          "size": 23073,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715625720779__65331__PREVIEW__-paires-de-plaques-de-montage-plastiques.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715625720838,
+          "updated_at": 1715625720838,
+          "id": "66425ef8fb36134d99b73895",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PLAQUES DE MONTAGE PLASTIQUES - FAG DENTAIRE",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 12,
+        "shipping": {},
+        "key": "",
+        "imageId": "66425ef8fb36134d99b73895",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715625689703,
+        "updated_at": 1765240495887,
+        "id": "66425ed9fb36134d99b73893",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "-paires-de-plaques-de-montage-plastiques.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715625720623__51073___paires_de_plaques_de_montage_plastiques_jpg",
+          "size": 23073,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715625720779__65331__PREVIEW__-paires-de-plaques-de-montage-plastiques.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715625720838,
+          "updated_at": 1715625720838,
+          "id": "66425ef8fb36134d99b73895",
+          "hidden": false
+        },
+        "formattedPrice": "12DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "plaque-de-montage",
+          "name": "Plaque de montage",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528b8d11171505cf20060d",
+          "created_at": 1683131374816,
+          "updated_at": 1747526602509,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bee11171505cf2006f2",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "articulateur",
+            "name": "Articulateur",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 7,
+            "parentId": "64528b87e94d9e8083258032",
+            "created_at": 1683131277185,
+            "updated_at": 1747526602503,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8d11171505cf20060d",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "equipement",
+              "name": "Equipement",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271197,
+              "updated_at": 1747526602412,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258032",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:03:22",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:57"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:29:34"
+        }
+      ],
+      "price": "12DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66425ed9fb36134d99b73894-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:34:55",
+      "formatted_created_at": "2024-05-13 18:41:29"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:37:13.355558"
+}

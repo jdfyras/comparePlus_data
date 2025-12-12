@@ -1,0 +1,1311 @@
+{
+  "collection": {
+    "key": "ressort-orthodontique",
+    "count": 5,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "ressort-orthodontique",
+      "name": "ressort orthodontique",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 1,
+      "parentId": "64528bbae94d9e80832580ad",
+      "created_at": 1683131442690,
+      "updated_at": 1747526885461,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c32e94d9e808325816d",
+      "parent": {
+        "name": "ressort",
+        "key": "ressort"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:08:05",
+      "formatted_created_at": "2023-05-03 16:30:42"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=ressort-orthodontique&tags_filters="
+  },
+  "products_count": 5,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "5 tooth torque 016*022",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 25,
+      "description": " 5 tooth torque 016*022",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6557e1e3e9f0004075aff335"
+      ],
+      "collectionsKeys": [
+        "ressort-orthodontique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6557e1c9e9f0004075aff333",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 25,
+        "maxPrice": 25
+      },
+      "sideAdditionalAttributes": {
+        "mark": "azdent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700258249401,
+      "updated_at": 1765239525951,
+      "id": "6557e1c9e9f0004075aff334",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_419382696595558.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700258275694__40081__received_419382696595558_jpeg",
+          "size": 30090,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700258275813__97483__PREVIEW__received_419382696595558.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700258275840,
+          "updated_at": 1700258275840,
+          "id": "6557e1e3e9f0004075aff335",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "5 tooth torque 016*022",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 25,
+        "shipping": {},
+        "key": "",
+        "imageId": "6557e1e3e9f0004075aff335",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700258249399,
+        "updated_at": 1765239525948,
+        "id": "6557e1c9e9f0004075aff333",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_419382696595558.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700258275694__40081__received_419382696595558_jpeg",
+          "size": 30090,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700258275813__97483__PREVIEW__received_419382696595558.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700258275840,
+          "updated_at": 1700258275840,
+          "id": "6557e1e3e9f0004075aff335",
+          "hidden": false
+        },
+        "formattedPrice": "25DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "ressort-orthodontique",
+          "name": "ressort orthodontique",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bbae94d9e80832580ad",
+          "created_at": 1683131442690,
+          "updated_at": 1747526885461,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c32e94d9e808325816d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "ressort",
+            "name": "ressort",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 16,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131322140,
+            "updated_at": 1747526885133,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bbae94d9e80832580ad",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:05",
+            "formatted_created_at": "2023-05-03 16:28:42"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:05",
+          "formatted_created_at": "2023-05-03 16:30:42"
+        }
+      ],
+      "price": "25DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6557e1c9e9f0004075aff334-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:45",
+      "formatted_created_at": "2023-11-17 21:57:29"
+    },
+    {
+      "version": "1.0.0",
+      "title": "10 ni-ti close spring 12mm",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 30,
+      "description": "<p>10 ni-ti close spring 12mm</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6557d2a0e9f0004075aff303",
+        "6557d2b2e9f0004075aff304",
+        "6557d2bfe9f0004075aff305"
+      ],
+      "collectionsKeys": [
+        "ressort-orthodontique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6557d262e9f0004075aff301",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 30,
+        "maxPrice": 30
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700254306980,
+      "updated_at": 1765239522880,
+      "id": "6557d262e9f0004075aff302",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "niti.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700254368206__68959__niti_jpg",
+          "size": 4739,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700254368344__14808__PREVIEW__niti.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700254368408,
+          "updated_at": 1700254368408,
+          "id": "6557d2a0e9f0004075aff303",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "niti1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700254386610__68629__niti1_jpg",
+          "size": 4156,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700254386703__96254__PREVIEW__niti1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700254386743,
+          "updated_at": 1700254386743,
+          "id": "6557d2b2e9f0004075aff304",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "nitii.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700254398970__35680__nitii_jpg",
+          "size": 5888,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700254399051__31498__PREVIEW__nitii.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700254399085,
+          "updated_at": 1700254399085,
+          "id": "6557d2bfe9f0004075aff305",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "10 ni-ti close spring 12mm",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 30,
+        "shipping": {},
+        "key": "",
+        "imageId": "6557d2a0e9f0004075aff303",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700254306979,
+        "updated_at": 1765239522876,
+        "id": "6557d262e9f0004075aff301",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "niti.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700254368206__68959__niti_jpg",
+          "size": 4739,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700254368344__14808__PREVIEW__niti.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700254368408,
+          "updated_at": 1700254368408,
+          "id": "6557d2a0e9f0004075aff303",
+          "hidden": false
+        },
+        "formattedPrice": "30DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "ressort-orthodontique",
+          "name": "ressort orthodontique",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bbae94d9e80832580ad",
+          "created_at": 1683131442690,
+          "updated_at": 1747526885461,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c32e94d9e808325816d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "ressort",
+            "name": "ressort",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 16,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131322140,
+            "updated_at": 1747526885133,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bbae94d9e80832580ad",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:05",
+            "formatted_created_at": "2023-05-03 16:28:42"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:05",
+          "formatted_created_at": "2023-05-03 16:30:42"
+        }
+      ],
+      "price": "30DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6557d262e9f0004075aff302-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:42",
+      "formatted_created_at": "2023-11-17 20:51:46"
+    },
+    {
+      "version": "1.0.0",
+      "title": "10 ni-ti close spring 6mm",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 30,
+      "description": "<p>10 ni-ti close spring 6mm</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6557d2a0e9f0004075aff303",
+        "6557d2bfe9f0004075aff305",
+        "6557d2b2e9f0004075aff304"
+      ],
+      "collectionsKeys": [
+        "ressort-orthodontique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655bd18fe9f0004075aff61e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 30,
+        "maxPrice": 30
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": "",
+      "specificationsData": [],
+      "created_at": 1700516239566,
+      "updated_at": 1765239593741,
+      "id": "655bd18fe9f0004075aff61f",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "niti.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700254368206__68959__niti_jpg",
+          "size": 4739,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700254368344__14808__PREVIEW__niti.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700254368408,
+          "updated_at": 1700254368408,
+          "id": "6557d2a0e9f0004075aff303",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "nitii.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700254398970__35680__nitii_jpg",
+          "size": 5888,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700254399051__31498__PREVIEW__nitii.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700254399085,
+          "updated_at": 1700254399085,
+          "id": "6557d2bfe9f0004075aff305",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "niti1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700254386610__68629__niti1_jpg",
+          "size": 4156,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700254386703__96254__PREVIEW__niti1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700254386743,
+          "updated_at": 1700254386743,
+          "id": "6557d2b2e9f0004075aff304",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "10 ni-ti close spring 6mm",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 30,
+        "shipping": {},
+        "key": "",
+        "imageId": "6557d2a0e9f0004075aff303",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700516239565,
+        "updated_at": 1765239593732,
+        "id": "655bd18fe9f0004075aff61e",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "niti.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700254368206__68959__niti_jpg",
+          "size": 4739,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700254368344__14808__PREVIEW__niti.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700254368408,
+          "updated_at": 1700254368408,
+          "id": "6557d2a0e9f0004075aff303",
+          "hidden": false
+        },
+        "formattedPrice": "30DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "ressort-orthodontique",
+          "name": "ressort orthodontique",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bbae94d9e80832580ad",
+          "created_at": 1683131442690,
+          "updated_at": 1747526885461,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c32e94d9e808325816d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "ressort",
+            "name": "ressort",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 16,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131322140,
+            "updated_at": 1747526885133,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bbae94d9e80832580ad",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:05",
+            "formatted_created_at": "2023-05-03 16:28:42"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:05",
+          "formatted_created_at": "2023-05-03 16:30:42"
+        }
+      ],
+      "price": "30DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655bd18fe9f0004075aff61f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:53",
+      "formatted_created_at": "2023-11-20 21:37:19"
+    },
+    {
+      "version": "1.0.0",
+      "title": "10 ni-ti close spring 9mm",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 30,
+      "description": "<p>10 ni-ti close spring 9mm</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655bd352e9f0004075aff628"
+      ],
+      "collectionsKeys": [
+        "ressort-orthodontique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655bd341e9f0004075aff626",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 30,
+        "maxPrice": 30
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700516673965,
+      "updated_at": 1765239595060,
+      "id": "655bd341e9f0004075aff627",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "niti (2).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516689852__50181__niti__2__jpg",
+          "size": 4739,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516689972__12421__PREVIEW__niti (2).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700516690013,
+          "updated_at": 1700516690013,
+          "id": "655bd352e9f0004075aff628",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "10 ni-ti close spring 9mm",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 30,
+        "shipping": {},
+        "key": "",
+        "imageId": "655bd352e9f0004075aff628",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700516673964,
+        "updated_at": 1765239595057,
+        "id": "655bd341e9f0004075aff626",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "niti (2).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516689852__50181__niti__2__jpg",
+          "size": 4739,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516689972__12421__PREVIEW__niti (2).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700516690013,
+          "updated_at": 1700516690013,
+          "id": "655bd352e9f0004075aff628",
+          "hidden": false
+        },
+        "formattedPrice": "30DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "ressort-orthodontique",
+          "name": "ressort orthodontique",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bbae94d9e80832580ad",
+          "created_at": 1683131442690,
+          "updated_at": 1747526885461,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c32e94d9e808325816d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "ressort",
+            "name": "ressort",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 16,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131322140,
+            "updated_at": 1747526885133,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bbae94d9e80832580ad",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:05",
+            "formatted_created_at": "2023-05-03 16:28:42"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:05",
+          "formatted_created_at": "2023-05-03 16:30:42"
+        }
+      ],
+      "price": "30DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655bd341e9f0004075aff627-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:55",
+      "formatted_created_at": "2023-11-20 21:44:33"
+    },
+    {
+      "version": "1.0.0",
+      "title": "10 close Spring pour Mini-vis                  ",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 40,
+      "description": "<p><strong>Spécialement conçu pour être utilisé avec les minivis grâce à la forme de son oeillet à double diamètre.</strong></p>",
+      "tags": [
+        "ressort"
+      ],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65391539d1c70f527829dc85"
+      ],
+      "collectionsKeys": [
+        "ressort-orthodontique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65391587d1c70f527829dc86",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 40,
+        "maxPrice": 40
+      },
+      "sideAdditionalAttributes": {
+        "mark": "azdent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1698239731945,
+      "updated_at": 1765239434627,
+      "id": "653914f3d1c70f527829dc84",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "ressort ortho pour mini vis.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1698239801538__1916__ressort_ortho_pour_mini_vis_jpg",
+          "size": 9963,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1698239801634__89039__PREVIEW__ressort ortho pour mini vis.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1698239801673,
+          "updated_at": 1698239801673,
+          "id": "65391539d1c70f527829dc85",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "10 close Spring pour Mini-vis                  ",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 40,
+        "shipping": {},
+        "key": "",
+        "imageId": "65391539d1c70f527829dc85",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1698239879753,
+        "updated_at": 1765239434624,
+        "id": "65391587d1c70f527829dc86",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "ressort ortho pour mini vis.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1698239801538__1916__ressort_ortho_pour_mini_vis_jpg",
+          "size": 9963,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1698239801634__89039__PREVIEW__ressort ortho pour mini vis.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1698239801673,
+          "updated_at": 1698239801673,
+          "id": "65391539d1c70f527829dc85",
+          "hidden": false
+        },
+        "formattedPrice": "40DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "ressort-orthodontique",
+          "name": "ressort orthodontique",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bbae94d9e80832580ad",
+          "created_at": 1683131442690,
+          "updated_at": 1747526885461,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c32e94d9e808325816d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "ressort",
+            "name": "ressort",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 16,
+            "parentId": "64528b8811171505cf200601",
+            "created_at": 1683131322140,
+            "updated_at": 1747526885133,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bbae94d9e80832580ad",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "orthodontie",
+              "name": "Orthodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 13,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131272862,
+              "updated_at": 1747526882465,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b8811171505cf200601",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:08:02",
+              "formatted_created_at": "2023-05-03 16:27:52"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:05",
+            "formatted_created_at": "2023-05-03 16:28:42"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:05",
+          "formatted_created_at": "2023-05-03 16:30:42"
+        }
+      ],
+      "price": "40DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/653914f3d1c70f527829dc84-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:17:14",
+      "formatted_created_at": "2023-10-25 13:15:31"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:36:32.830777"
+}

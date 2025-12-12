@@ -1,0 +1,996 @@
+{
+  "collection": {
+    "key": "polymerisateurs",
+    "count": 4,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "polymerisateurs",
+      "name": "Polymérisateurs",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 3,
+      "parentId": "64528b8a11171505cf200605",
+      "created_at": 1683131355095,
+      "updated_at": 1747527010233,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bdbe94d9e80832580ee",
+      "parent": {
+        "name": "équipement labo",
+        "key": "equipement-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:10",
+      "formatted_created_at": "2023-05-03 16:29:15"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=polymerisateurs&tags_filters="
+  },
+  "products_count": 4,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "APPAREIL DE POLYMÉRISATION PHOTO EFP8 - EUROCEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 2894,
+      "description": "<p><strong>Standard Equipment:</strong></p><ul><li><p>Four 4 x 9 W PLS910 Lamps</p></li><li><p>Four 4 x 9 W PLS952 Lamps</p></li><li><p>One 150 W Halogen Lamp</p></li><li><p>Five Support Pins</p></li><li><p>One Perforated Plexiglas Plate</p></li><li><p><strong>Input voltage:</strong> 230 V ac 50 / 60 Hz</p></li></ul><ul><li><p><strong>Power:</strong> 320 W</p></li><li><p><strong>Overall dimensions (Cm):</strong> 22W x 28D x 25H</p></li><li><p><strong>Weight:</strong> 10 Kg</p></li></ul><p>&nbsp;Device which allows photopolymerization of all active photo materials available on the market. It is equipped with 8 fluorescent lamps and one 150W halogen lamp, arranged around a rotating plate, which emits UVA rays and white light (photopolymerization range 320/550 nm). It also has a cooling fan so it is possible to work for long periods of time without overheating the materials. During photopolymerization, the inside temperature does not exceed 50°C. Through an electronic microprocessor control it is possible to set a cycle either with or without the halogen lamp, to set photopolymerization time, to run or not run the final cooling cycle.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662eac6b28927fea4e6974f5"
+      ],
+      "collectionsKeys": [
+        "polymerisateurs",
+        "chambre-uv"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "662eabf928927fea4e6974f3",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 2894,
+        "maxPrice": 2894
+      },
+      "sideAdditionalAttributes": {
+        "mark": "eurocem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714334713146,
+      "updated_at": 1765240267936,
+      "id": "662eabf928927fea4e6974f4",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "EUEFP8.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714334827286__55738__euefp8_jpg",
+          "size": 9609,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714334827420__30747__PREVIEW__EUEFP8.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714334827469,
+          "updated_at": 1714334827469,
+          "id": "662eac6b28927fea4e6974f5",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "APPAREIL DE POLYMÉRISATION PHOTO EFP8 - EUROCEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 2894,
+        "shipping": {},
+        "key": "",
+        "imageId": "662eac6b28927fea4e6974f5",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714334713144,
+        "updated_at": 1765240267933,
+        "id": "662eabf928927fea4e6974f3",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "EUEFP8.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714334827286__55738__euefp8_jpg",
+          "size": 9609,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714334827420__30747__PREVIEW__EUEFP8.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714334827469,
+          "updated_at": 1714334827469,
+          "id": "662eac6b28927fea4e6974f5",
+          "hidden": false
+        },
+        "formattedPrice": "2 894DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "polymerisateurs",
+          "name": "Polymérisateurs",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131355095,
+          "updated_at": 1747527010233,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdbe94d9e80832580ee",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:10",
+          "formatted_created_at": "2023-05-03 16:29:15"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "chambre-uv",
+          "name": "chambre UV",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 21,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131358168,
+          "updated_at": 1747527055288,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdee94d9e80832580f7",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:55",
+          "formatted_created_at": "2023-05-03 16:29:18"
+        }
+      ],
+      "price": "2 894DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/662eabf928927fea4e6974f4-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:31:07",
+      "formatted_created_at": "2024-04-28 20:05:13"
+    },
+    {
+      "version": "1.0.0",
+      "title": "MINI 2000 - MAJOR",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 5226.1,
+      "description": "<p>APPAREIL POUR LA POLYMÉRISATION À CHAUD ET À FROID DE RÉSINE ET COMPOSITE</p><p>Thermo-presse universelle pour la Polymérisation à chaud et à froid de résines et composites</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662ead2128927fea4e6974fc"
+      ],
+      "collectionsKeys": [
+        "polymerisateurs"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "662eacc728927fea4e6974fa",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 5226.1,
+        "maxPrice": 5226.1
+      },
+      "sideAdditionalAttributes": {
+        "mark": "major"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714334919237,
+      "updated_at": 1765240268418,
+      "id": "662eacc728927fea4e6974fb",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Sans-titre-1 (1).png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714335009081__68765__sans_titre_1__1__png",
+          "size": 42509,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714335009352__25080__PREVIEW__Sans-titre-1 (1).png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714335009384,
+          "updated_at": 1714335009384,
+          "id": "662ead2128927fea4e6974fc",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "MINI 2000 - MAJOR",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 5226.1,
+        "shipping": {},
+        "key": "",
+        "imageId": "662ead2128927fea4e6974fc",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714334919233,
+        "updated_at": 1765240268412,
+        "id": "662eacc728927fea4e6974fa",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Sans-titre-1 (1).png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714335009081__68765__sans_titre_1__1__png",
+          "size": 42509,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714335009352__25080__PREVIEW__Sans-titre-1 (1).png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714335009384,
+          "updated_at": 1714335009384,
+          "id": "662ead2128927fea4e6974fc",
+          "hidden": false
+        },
+        "formattedPrice": "5 226DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "polymerisateurs",
+          "name": "Polymérisateurs",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131355095,
+          "updated_at": 1747527010233,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdbe94d9e80832580ee",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:10",
+          "formatted_created_at": "2023-05-03 16:29:15"
+        }
+      ],
+      "price": "5 226DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/662eacc728927fea4e6974fb-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:31:08",
+      "formatted_created_at": "2024-04-28 20:08:39"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Ackuretta CURIE - Unité de polymérisation pour l'impression 3D",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 6000,
+      "description": "<p><strong>CURIE - Unité de polymérisation pour l'impression 3D</strong></p><p><span style=\"color: rgb(85, 85, 85)\">CURIE est la station de séchage UV la plus rapide et la plus polyvalente d'Ackuretta pour la post-impression, spécialement développée pour les professionnels du dentaire ! </span></p><p><span style=\"color: rgb(85, 85, 85)\">Avec un design compact et facile à utiliser, une distribution de la lumière UV à 360° et un lecteur de carte SD très pratique, le CURIE est prêt pour le 'Plug &amp; Play' ! De plus, sa biocompatibilité, ses valeurs de polymérisation préchargées et son intégration dans notre flux de travail validé en font un choix idéal pour tous vos besoins de polymérisation, que ce soit en </span><span style=\"color: #B71C1C\"><strong><em>clinique dentaire ou en laboratoire. </em></strong></span><span style=\"color: rgb(85, 85, 85)\"><strong><em> </em></strong></span></p><p><span style=\"color: rgb(85, 85, 85)\">-Compact et efficace Conçu pour offrir un espace suffisant dans la chambre de polymérisation tout en conservant une esthétique minimaliste qui s'adapte à toutes les cliniques et tous les laboratoires dentaires  </span></p><p><span style=\"color: rgb(85, 85, 85)\">- Facile à utiliser Base de données préchargée des durées optimales de polymérisation, disponible en tournant un cadran et en appuyant sur un bouton  </span></p><p><span style=\"color: rgb(85, 85, 85)\">- Le four UV le plus intelligent Système intelligent de gestion de la lumière UV.  </span></p><p><span style=\"color: rgb(85, 85, 85)\">- Espace de chambre parfait Pour les cliniques et laboratoires dentaires avec des flux de travail rigoureux  </span></p><p><span style=\"color: rgb(85, 85, 85)\">- Lecteur de carte SD pratique Gardez vos paramètres de matériaux à jour avec les temps et températures de post-polymérisation  </span></p><p><span style=\"color: rgb(85, 85, 85)\">- Système de gestion de la chaleur Garantit un durcissement parfait et une longue durée de vie du produit  </span></p><p><span style=\"color: rgb(85, 85, 85)\">- Polyvalence améliorée lED à matrice mixte 365/385/405 nm pour une meilleure rigidité et une meilleure adaptation aux biomatériaux de classe II.  </span></p><p><span style=\"color: rgb(85, 85, 85)\">- distribution de la lumière UV à 360 Les LED UV sont positionnées de manière stratégique afin de fournir un durcissement constant pour une meilleure durabilité  </span></p><p><span style=\"color: rgb(85, 85, 85)\">- Convient aux biomatériaux Idéal pour les professionnels dentaires ayant des préoccupations en matière de biocompatibilité, CURIE prend soin de la sécurité de vos applications dentaires afin que vous puissiez vous concentrer sur vos patients.</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "681d508ac334923422080020",
+        "681d5078c33492342208001d"
+      ],
+      "collectionsKeys": [
+        "polymerisateurs",
+        "accessoires-imprimante-3d"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "681d4edec33492342207ffd9",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 6000,
+        "maxPrice": 6000
+      },
+      "sideAdditionalAttributes": {
+        "mark": "ackuretta"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1746751198399,
+      "updated_at": 1765241185332,
+      "id": "681d4edec33492342207ffda",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "124287-17808984.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746751626262__19278__124287_17808984_webp",
+          "size": 17066,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746751626332__37487__PREVIEW__124287-17808984.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746751626383,
+          "updated_at": 1746751626383,
+          "id": "681d508ac334923422080020"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "124287-17804782.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746751608448__96170__124287_17804782_webp",
+          "size": 42902,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746751608603__93427__PREVIEW__124287-17804782.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746751608633,
+          "updated_at": 1746751608633,
+          "id": "681d5078c33492342208001d"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Ackuretta CURIE - Unité de polymérisation pour l'impression 3D",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 6000,
+        "shipping": {},
+        "key": "",
+        "imageId": "681d508ac334923422080020",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1746751198398,
+        "updated_at": 1765241185329,
+        "id": "681d4edec33492342207ffd9",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "124287-17808984.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746751626262__19278__124287_17808984_webp",
+          "size": 17066,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1746751626332__37487__PREVIEW__124287-17808984.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1746751626383,
+          "updated_at": 1746751626383,
+          "id": "681d508ac334923422080020"
+        },
+        "formattedPrice": "6 000DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "polymerisateurs",
+          "name": "Polymérisateurs",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131355095,
+          "updated_at": 1747527010233,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdbe94d9e80832580ee",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:10",
+          "formatted_created_at": "2023-05-03 16:29:15"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "accessoires-imprimante-3d",
+          "name": "Accessoires Imprimante 3d",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1717537603520,
+          "updated_at": 1747527009474,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "665f8b43a174b1f51e782429",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:09",
+          "formatted_created_at": "2024-06-04 21:46:43"
+        }
+      ],
+      "price": "6 000DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/681d4edec33492342207ffda-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:25",
+      "formatted_created_at": "2025-05-09 00:39:58"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Tera Harz Cure (Machine de séchage à l'azote de 3éme génération) - Graphy",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 18000,
+      "description": "<p style=\"text-align: center\"><strong>Tera Harz Cure avec Générateur à Nitrogène</strong>&nbsp;</p><p style=\"text-align: center\">La Graphy THC (Tera Harz Cure) avec générateur à&nbsp;nitrogène est une machine de polymérisation (post-traitement), puissante avec une énergie&nbsp;UV élevée,&nbsp;afin &nbsp;d'atteindre un temps de durcissement rapide. Il est aussi&nbsp;possible d'ajuster la puissance UV (niveau 1 à niveau 5) et le temps de durcissement pour avoir une photopolymérisation parfaite.</p><p style=\"text-align: center\">C'est la seule machine&nbsp;qui propose des LED UV haute puissance disposées&nbsp;sur le dessus et sur les côtés de la chambre de durcissement dans le but d'avoir une polymérisation harmonieuse de la restauration.</p><p style=\"text-align: center\"><strong>(Machine nécessitant un compresseur 7 bars pour la génération de nitrogène)</strong>&nbsp;</p><p style=\"text-align: center\"><strong>Caractéristiques et Forces</strong></p><table style=\"min-width: 75px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><img src=\"https://www.machines-3d.com/images/Image/Image/Graphy/Tera%20cure%201.png?1701867657712\" alt=\"\" style=\"width: 150px; height: 150px;\"></td><td colspan=\"1\" rowspan=\"1\"><img src=\"https://www.machines-3d.com/images/Image/Image/Graphy/Tera%20cure%202.png?1701867403941?1701867665960\" alt=\"\" style=\"width: 150px; height: 150px;\"></td><td colspan=\"1\" rowspan=\"1\"><img src=\"https://www.machines-3d.com/images/Image/Image/Graphy/Tera%20cure%203.png?1701867426435?1701867671502\" alt=\"\" style=\"width: 150px; height: 150px;\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Peut enregistrer et utiliser 5 modes de durcissement.</p></td><td colspan=\"1\" rowspan=\"1\"><p>Peut contrôler 5 niveaux d'intensité UV en fonction du type d'objet imprimé en 3D.</p></td><td colspan=\"1\" rowspan=\"1\"><p>Polymérisation à 360 degrés par LED UV avec une uniformité de l'intensité lumineuse stabilisée grâce à un positionnement optimisé de la source lumineuse.</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><img src=\"https://www.machines-3d.com/images/Image/Image/Graphy/Tera%20cure%204.png?1701867572882\" alt=\"\" style=\"width: 150px; height: 150px;\"></td><td colspan=\"1\" rowspan=\"1\"><img src=\"https://www.machines-3d.com/images/Image/Image/Graphy/Tera%20cure%205.png?1701867601714?1701867615767\" alt=\"\" style=\"width: 150px; height: 150px;\"></td><td colspan=\"1\" rowspan=\"1\"><img src=\"https://www.machines-3d.com/images/Image/Image/Graphy/Tera%20cure%206.png?1701867646184\" alt=\"\" style=\"width: 150px; height: 150px;\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Système de refroidissement de sécurité .</p></td><td colspan=\"1\" rowspan=\"1\"><p>Plateau tournant automatique.</p></td><td colspan=\"1\" rowspan=\"1\"><p>Écran tactile de 7,9 pouces pour faciliter l'opération.</p></td></tr></tbody></table><p style=\"text-align: center\">&nbsp;&nbsp;</p><p style=\"text-align: center\"><strong>L'Interface Graphy&nbsp;Utilisateur (GUI) est affichée sur l'écran principal</strong></p><img src=\"https://www.machines-3d.com/images/imagecache/1200x649/jpg/Image_Graphy_Graphical%20User%20Interface.webp?1701873240435\" alt=\"\" style=\"width: 600px; height: 325px;\"><p style=\"text-align: center\">&nbsp;&nbsp;</p><p style=\"text-align: center\"><strong>Durcissement à l'azote</strong>&nbsp;</p><p style=\"text-align: center\">Grâce au générateur d'azote inclus, les matériaux de Graphy peuvent atteindre leurs propriétés mécaniques et leur couleur maximales, tout en prévenant l'absorption d'eau.</p><table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(0, 102, 204)\"><strong>Avantages du durcissement à l'azote</strong></span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(0, 102, 204)\"><strong>Autres caractéristiques</strong></span></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>&nbsp;</p><p>Le générateur d'azote inclus prévient le retrait après polymérisation.</p><p>&nbsp;</p><p>Il permet d'atteindre une conversion complète des monomères.</p><p>&nbsp;</p><p>Il garantit une résistance à la traction et à la flexion optimale, maximisant ainsi les propriétés du matériau.</p><p><br>&nbsp;</p></td><td colspan=\"1\" rowspan=\"1\"><p>&nbsp;</p><p>Intensité UV élevée et polymérisation&nbsp;maximale.</p><p>&nbsp;</p><p>Durcissement postérieur plus rapide, en seulement 1 à 10 minutes.</p><p>&nbsp;</p><p>Fonction de mémoire&nbsp;jusqu'à 5 modes différents.</p><p>&nbsp;</p><p>Fonction de diagnostic intégrée.</p><p>&nbsp;</p><p>Système de sécurité avec arrêt automatique.</p><p>&nbsp;</p><p>Uniformité de la polymérisation.</p><p>&nbsp;</p><p>Grand écran tactile de 7,9 pouces.</p></td></tr></tbody></table><p></p><p><span style=\"color: rgb(0, 102, 204)\"><strong>Caractéristiques Techniques :</strong></span></p><table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Taille&nbsp;</p></td><td colspan=\"1\" rowspan=\"1\"><p>275 x 310 x 300 mm</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Taille de chambre de polymérisation</p></td><td colspan=\"1\" rowspan=\"1\"><p>MAX. Ø180 x 65mm</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Poids&nbsp;</p></td><td colspan=\"1\" rowspan=\"1\"><p>8,7 kg (machine de séchage uniquement)</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Densité énergétique UV</p></td><td colspan=\"1\" rowspan=\"1\"><p>280,000mJ/㎠</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Irradiance des UV</p></td><td colspan=\"1\" rowspan=\"1\"><p>1,000mW/㎠</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Réglage de l'heure</p></td><td colspan=\"1\" rowspan=\"1\"><p>Temps réglable (5 s ~ 60 min, incréments de 1 min/5 s)</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Fonction&nbsp;</p></td><td colspan=\"1\" rowspan=\"1\"><p>Durcissement à l'azote</p><p>Possibilité de mémoriser 5 conditions de durcissement par matériau</p><p>Système de refroidissement sécurisé</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Consommation d'énergie</p></td><td colspan=\"1\" rowspan=\"1\"><p>300W</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Tension nominale</p></td><td colspan=\"1\" rowspan=\"1\"><p>100-240VAC, 50/60Hz</p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "689e41a5c9648c6a6640d782",
+        "689e41b4c9648c6a6640d783",
+        "689e41ddc9648c6a6640d784"
+      ],
+      "collectionsKeys": [
+        "polymerisateurs"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "689e4141c9648c6a6640d77f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 18000,
+        "maxPrice": 18000
+      },
+      "sideAdditionalAttributes": {
+        "mark": "graphy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1755201857767,
+      "updated_at": 1765241227588,
+      "id": "689e4141c9648c6a6640d780",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "tera-harz-cure (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1755201957132__71329__tera_harz_cure__1__jpg",
+          "size": 24707,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1755201957230__80372__PREVIEW__tera-harz-cure (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1755201957260,
+          "updated_at": 1755201957260,
+          "id": "689e41a5c9648c6a6640d782"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "tera-harz-cure.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1755201972208__18816__tera_harz_cure_jpg",
+          "size": 106231,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1755201972398__11147__PREVIEW__tera-harz-cure.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1755201972433,
+          "updated_at": 1755201972433,
+          "id": "689e41b4c9648c6a6640d783"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "thc.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1755202013850__56957__thc_webp",
+          "size": 16454,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1755202013933__78019__PREVIEW__thc.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1755202013969,
+          "updated_at": 1755202013969,
+          "id": "689e41ddc9648c6a6640d784"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Tera Harz Cure (Machine de séchage à l'azote de 3éme génération) - Graphy",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 18000,
+        "shipping": {},
+        "key": "",
+        "imageId": "689e41a5c9648c6a6640d782",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1755201857765,
+        "updated_at": 1765241227585,
+        "id": "689e4141c9648c6a6640d77f",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "tera-harz-cure (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1755201957132__71329__tera_harz_cure__1__jpg",
+          "size": 24707,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1755201957230__80372__PREVIEW__tera-harz-cure (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1755201957260,
+          "updated_at": 1755201957260,
+          "id": "689e41a5c9648c6a6640d782"
+        },
+        "formattedPrice": "18 000DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "polymerisateurs",
+          "name": "Polymérisateurs",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131355095,
+          "updated_at": 1747527010233,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdbe94d9e80832580ee",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:10",
+          "formatted_created_at": "2023-05-03 16:29:15"
+        }
+      ],
+      "price": "18 000DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/689e4141c9648c6a6640d780-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:47:07",
+      "formatted_created_at": "2025-08-14 20:04:17"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:44:50.203284"
+}

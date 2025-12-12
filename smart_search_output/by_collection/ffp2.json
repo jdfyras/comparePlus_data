@@ -1,0 +1,590 @@
+{
+  "collection": {
+    "key": "ffp2",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "ffp2",
+      "name": "FFP2",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 1,
+      "parentId": "64528c3811171505cf200747",
+      "created_at": 1683131470170,
+      "updated_at": 1747527004188,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c4ee94d9e8083258198",
+      "parent": {
+        "name": "Masque FFP",
+        "key": "masque-ffp"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:04",
+      "formatted_created_at": "2023-05-03 16:31:10"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=ffp2&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Face Mask FFP2 SZMDK SMK-02 White",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 2.5,
+      "description": "Three dimensional protective mask First layer 50g non woven fabric Second layer 50g hot air cotton The third layer of 5 0g meltblown cloth The fourth layer of 30g melt non woven fabric",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "679826d0478ac8d44dfcd59f",
+        "679826df478ac8d44dfcd5a0"
+      ],
+      "collectionsKeys": [
+        "ffp2"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "679825ea478ac8d44dfcd59c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 2.5,
+        "maxPrice": 2.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "szmdk"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738024426517,
+      "updated_at": 1765240744040,
+      "id": "679825ea478ac8d44dfcd59d",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "0003531_-ffp2-szmdk-smk-02-_550.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738024656257__88173__0003531__ffp2_szmdk_smk_02__550_jpeg",
+          "size": 31225,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738024656564__85023__PREVIEW__0003531_-ffp2-szmdk-smk-02-_550.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738024656654,
+          "updated_at": 1738024656654,
+          "id": "679826d0478ac8d44dfcd59f"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "0003533_-ffp2-szmdk-smk-02-_550.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738024669754__47063__0003533__ffp2_szmdk_smk_02__550_png",
+          "size": 413396,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738024671543__92205__PREVIEW__0003533_-ffp2-szmdk-smk-02-_550.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738024671676,
+          "updated_at": 1738024671676,
+          "id": "679826df478ac8d44dfcd5a0"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Face Mask FFP2 SZMDK SMK-02 White",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 2.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "679826d0478ac8d44dfcd59f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738024426513,
+        "updated_at": 1765240744037,
+        "id": "679825ea478ac8d44dfcd59c",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "0003531_-ffp2-szmdk-smk-02-_550.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738024656257__88173__0003531__ffp2_szmdk_smk_02__550_jpeg",
+          "size": 31225,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738024656564__85023__PREVIEW__0003531_-ffp2-szmdk-smk-02-_550.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738024656654,
+          "updated_at": 1738024656654,
+          "id": "679826d0478ac8d44dfcd59f"
+        },
+        "formattedPrice": "3DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "ffp2",
+          "name": "FFP2",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528c3811171505cf200747",
+          "created_at": 1683131470170,
+          "updated_at": 1747527004188,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4ee94d9e8083258198",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "masque-ffp",
+            "name": "Masque FFP",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "64528bd7e94d9e80832580e2",
+            "created_at": 1683131448290,
+            "updated_at": 1747527003927,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c3811171505cf200747",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "masque",
+              "name": "Masque",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 30,
+              "parentId": "64528b89e94d9e8083258039",
+              "created_at": 1683131351036,
+              "updated_at": 1747527003657,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528bd7e94d9e80832580e2",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "usage-unique",
+                "name": "Usage unique",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 18,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131273765,
+                "updated_at": 1747526948258,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b89e94d9e8083258039",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:09:08",
+                "formatted_created_at": "2023-05-03 16:27:53"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:03",
+              "formatted_created_at": "2023-05-03 16:29:11"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:03",
+            "formatted_created_at": "2023-05-03 16:30:48"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:04",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "3DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/679825ea478ac8d44dfcd59d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:04",
+      "formatted_created_at": "2025-01-28 00:33:46"
+    },
+    {
+      "version": "1.0.0",
+      "title": "MASQUE FFP2 KN95",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 22,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p>KN95</p>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6455236b524c69f6f124f99b"
+      ],
+      "collectionsKeys": [
+        "ffp2"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6455236b524c69f6f124f99c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 22,
+        "maxPrice": 25
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683301227563,
+      "updated_at": 1765239055692,
+      "id": "6455236b524c69f6f124f99d",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "msqkn95.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301227386__23036__msqkn95_jpg",
+          "size": 114119,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301227512__58805__PREVIEW__msqkn95.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683301227529,
+          "updated_at": 1683301227529,
+          "id": "6455236b524c69f6f124f99b",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "MASQUE FFP2 KN95",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 22,
+        "shipping": {},
+        "key": "",
+        "imageId": "6455236b524c69f6f124f99b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683301227562,
+        "updated_at": 1765239055690,
+        "id": "6455236b524c69f6f124f99c",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "msqkn95.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301227386__23036__msqkn95_jpg",
+          "size": 114119,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301227512__58805__PREVIEW__msqkn95.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683301227529,
+          "updated_at": 1683301227529,
+          "id": "6455236b524c69f6f124f99b",
+          "hidden": false
+        },
+        "formattedPrice": "22DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "ffp2",
+          "name": "FFP2",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528c3811171505cf200747",
+          "created_at": 1683131470170,
+          "updated_at": 1747527004188,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4ee94d9e8083258198",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "masque-ffp",
+            "name": "Masque FFP",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "64528bd7e94d9e80832580e2",
+            "created_at": 1683131448290,
+            "updated_at": 1747527003927,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c3811171505cf200747",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "masque",
+              "name": "Masque",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 30,
+              "parentId": "64528b89e94d9e8083258039",
+              "created_at": 1683131351036,
+              "updated_at": 1747527003657,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528bd7e94d9e80832580e2",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "usage-unique",
+                "name": "Usage unique",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 18,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131273765,
+                "updated_at": 1747526948258,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b89e94d9e8083258039",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:09:08",
+                "formatted_created_at": "2023-05-03 16:27:53"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:03",
+              "formatted_created_at": "2023-05-03 16:29:11"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:03",
+            "formatted_created_at": "2023-05-03 16:30:48"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:04",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "22DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6455236b524c69f6f124f99d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:10:55",
+      "formatted_created_at": "2023-05-05 15:40:27"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:32:51.882106"
+}

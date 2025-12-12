@@ -1,0 +1,789 @@
+{
+  "collection": {
+    "key": "elastique-de-separation",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "elastique-de-separation",
+      "name": "élastique de séparation",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 18,
+      "parentId": "64528b8811171505cf200601",
+      "created_at": 1683131322461,
+      "updated_at": 1747526886014,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bbae94d9e80832580ae",
+      "parent": {
+        "name": "Orthodontie",
+        "key": "orthodontie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:08:06",
+      "formatted_created_at": "2023-05-03 16:28:42"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=elastique-de-separation&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Elastics Separators Orthodontic",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 25,
+      "description": "<p><strong>1050 Elastics Separators Orthodontic</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "656121aee9f0004075aff96f"
+      ],
+      "collectionsKeys": [
+        "elastique-de-separation"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6561219fe9f0004075aff96d",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 25,
+        "maxPrice": 25
+      },
+      "sideAdditionalAttributes": {
+        "mark": "azdent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700864415141,
+      "updated_at": 1765239693198,
+      "id": "6561219fe9f0004075aff96e",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "s-l500.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700864430579__23887__s_l500_jpg",
+          "size": 44346,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700864430791__11714__PREVIEW__s-l500.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700864430816,
+          "updated_at": 1700864430816,
+          "id": "656121aee9f0004075aff96f",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Elastics Separators Orthodontic",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 25,
+        "shipping": {},
+        "key": "",
+        "imageId": "656121aee9f0004075aff96f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700864415140,
+        "updated_at": 1765239693195,
+        "id": "6561219fe9f0004075aff96d",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "s-l500.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700864430579__23887__s_l500_jpg",
+          "size": 44346,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700864430791__11714__PREVIEW__s-l500.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700864430816,
+          "updated_at": 1700864430816,
+          "id": "656121aee9f0004075aff96f",
+          "hidden": false
+        },
+        "formattedPrice": "25DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "elastique-de-separation",
+          "name": "élastique de séparation",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 18,
+          "parentId": "64528b8811171505cf200601",
+          "created_at": 1683131322461,
+          "updated_at": 1747526886014,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bbae94d9e80832580ae",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "orthodontie",
+            "name": "Orthodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272862,
+            "updated_at": 1747526882465,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf200601",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:06",
+          "formatted_created_at": "2023-05-03 16:28:42"
+        }
+      ],
+      "price": "25DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6561219fe9f0004075aff96e-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:21:33",
+      "formatted_created_at": "2023-11-24 22:20:15"
+    },
+    {
+      "version": "1.0.0",
+      "title": "700 Séparateurs en élastomère orthodontique en forme de S - WERDENTA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 25,
+      "description": "<p>Orthodontic elastomerics Separator S Shape</p><p><strong>CONDITIONNEMENT : </strong>700 anneaux par paquet</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68d9bcceca5ac914ac3630e6"
+      ],
+      "collectionsKeys": [
+        "elastique-de-separation"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68d9bbaaca5ac914ac3630e3",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 25,
+        "maxPrice": 25
+      },
+      "sideAdditionalAttributes": {
+        "mark": "werdenta"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1759099818772,
+      "updated_at": 1765241271640,
+      "id": "68d9bbaaca5ac914ac3630e4",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "separateur.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1759100109957__75099__separateur_jpg",
+          "size": 66874,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1759100110186__55236__PREVIEW__separateur.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1759100110225,
+          "updated_at": 1759100110225,
+          "id": "68d9bcceca5ac914ac3630e6"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "700 Séparateurs en élastomère orthodontique en forme de S - WERDENTA",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 25,
+        "shipping": {},
+        "key": "",
+        "imageId": "68d9bcceca5ac914ac3630e6",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1759099818771,
+        "updated_at": 1765241271637,
+        "id": "68d9bbaaca5ac914ac3630e3",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "separateur.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1759100109957__75099__separateur_jpg",
+          "size": 66874,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1759100110186__55236__PREVIEW__separateur.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1759100110225,
+          "updated_at": 1759100110225,
+          "id": "68d9bcceca5ac914ac3630e6"
+        },
+        "formattedPrice": "25DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "elastique-de-separation",
+          "name": "élastique de séparation",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 18,
+          "parentId": "64528b8811171505cf200601",
+          "created_at": 1683131322461,
+          "updated_at": 1747526886014,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bbae94d9e80832580ae",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "orthodontie",
+            "name": "Orthodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272862,
+            "updated_at": 1747526882465,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf200601",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:06",
+          "formatted_created_at": "2023-05-03 16:28:42"
+        }
+      ],
+      "price": "25DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68d9bbaaca5ac914ac3630e4-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:47:51",
+      "formatted_created_at": "2025-09-28 22:50:18"
+    },
+    {
+      "version": "1.0.0",
+      "title": "1040 Ligatures Sèparateurs - AmericanOrtho",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 85,
+      "description": "<p><span style=\"color: rgb(102, 102, 102)\">Matériau solide et durable utilisé pour les ligatures, combinant une résistance optimale avec une forte qualité de rebond</span><br><span style=\"color: rgb(102, 102, 102)\">- Soit 13 anneaux en X par emballage (1040 séparateurs)</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e5c0af578468c75f6ba391"
+      ],
+      "collectionsKeys": [
+        "elastique-de-separation",
+        "ligatures-lastiques"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e5c022578468c75f6ba38e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 85,
+        "maxPrice": 85
+      },
+      "sideAdditionalAttributes": {
+        "mark": "americanortho"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743110178902,
+      "updated_at": 1765240948626,
+      "id": "67e5c022578468c75f6ba38f",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "separateur.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743110318871__99383__separateur_jpg",
+          "size": 31693,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743110319659__98081__PREVIEW__separateur.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743110319823,
+          "updated_at": 1743110319823,
+          "id": "67e5c0af578468c75f6ba391"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "1040 Ligatures Sèparateurs - AmericanOrtho",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 85,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e5c0af578468c75f6ba391",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743110178850,
+        "updated_at": 1765240948623,
+        "id": "67e5c022578468c75f6ba38e",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "separateur.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743110318871__99383__separateur_jpg",
+          "size": 31693,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743110319659__98081__PREVIEW__separateur.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743110319823,
+          "updated_at": 1743110319823,
+          "id": "67e5c0af578468c75f6ba391"
+        },
+        "formattedPrice": "85DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "elastique-de-separation",
+          "name": "élastique de séparation",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 18,
+          "parentId": "64528b8811171505cf200601",
+          "created_at": 1683131322461,
+          "updated_at": 1747526886014,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bbae94d9e80832580ae",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "orthodontie",
+            "name": "Orthodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272862,
+            "updated_at": 1747526882465,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf200601",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:06",
+          "formatted_created_at": "2023-05-03 16:28:42"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "ligatures-lastiques",
+          "name": "ligatures élastiques",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 17,
+          "parentId": "64528b8811171505cf200601",
+          "created_at": 1700257239386,
+          "updated_at": 1747526885888,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "6557ddd7e9f0004075aff325",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "orthodontie",
+            "name": "Orthodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 13,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272862,
+            "updated_at": 1747526882465,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8811171505cf200601",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:02",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:08:05",
+          "formatted_created_at": "2023-11-17 21:40:39"
+        }
+      ],
+      "price": "85DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e5c022578468c75f6ba38f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:28",
+      "formatted_created_at": "2025-03-27 21:16:18"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:39:26.284977"
+}

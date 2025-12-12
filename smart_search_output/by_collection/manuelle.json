@@ -1,0 +1,3138 @@
+{
+  "collection": {
+    "key": "manuelle",
+    "count": 10,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "manuelle",
+      "name": "manuelle",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 0,
+      "parentId": "64528c43e94d9e8083258189",
+      "created_at": 1683131470992,
+      "updated_at": 1747526714252,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c4e11171505cf200765",
+      "parent": {
+        "name": "cône gutta percha",
+        "key": "cone-gutta-percha"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:14",
+      "formatted_created_at": "2023-05-03 16:31:10"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=manuelle&tags_filters="
+  },
+  "products_count": 10,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "GUTTA MANUELLE N°15 GRADUEE META BIOMED                  ",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 10.485,
+      "description": "<h3><strong>GUTTA MANUELLE N°15 GRADUEE</strong></h3><p>Marque&nbsp;<strong><a href=\"https://dentalstore.com.tn/marques/META%20BIOMED\" rel=\"noopener noreferrer nofollow\">META BIOMED</a></strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65393414d1c70f527829dc92"
+      ],
+      "collectionsKeys": [
+        "manuelle"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6539343ed1c70f527829dc93",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 10.485,
+        "maxPrice": 10.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "metabiomed"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1698247541762,
+      "updated_at": 1765239436366,
+      "id": "65393375d1c70f527829dc91",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "gutta.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1698247700355__14699__gutta_jpeg",
+          "size": 30163,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1698247700490__71977__PREVIEW__gutta.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1698247700539,
+          "updated_at": 1698247700539,
+          "id": "65393414d1c70f527829dc92",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "GUTTA MANUELLE N°15 GRADUEE META BIOMED                  ",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 10.485,
+        "shipping": {},
+        "key": "",
+        "imageId": "65393414d1c70f527829dc92",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1698247742926,
+        "updated_at": 1765239436363,
+        "id": "6539343ed1c70f527829dc93",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "gutta.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1698247700355__14699__gutta_jpeg",
+          "size": 30163,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1698247700490__71977__PREVIEW__gutta.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1698247700539,
+          "updated_at": 1698247700539,
+          "id": "65393414d1c70f527829dc92",
+          "hidden": false
+        },
+        "formattedPrice": "10DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "manuelle",
+          "name": "manuelle",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c43e94d9e8083258189",
+          "created_at": 1683131470992,
+          "updated_at": 1747526714252,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4e11171505cf200765",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "cone-gutta-percha",
+            "name": "cône gutta percha",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528c1e11171505cf200710",
+            "created_at": 1683131459810,
+            "updated_at": 1747526714138,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c43e94d9e8083258189",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "obturation-canalaire",
+              "name": "obturation canalaire",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 16,
+              "parentId": "64528b99e94d9e8083258064",
+              "created_at": 1683131422988,
+              "updated_at": 1747526714020,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528c1e11171505cf200710",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "endodontie",
+                "name": "Endodontie",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 1,
+                "parentId": "64528b87e94d9e8083258034",
+                "created_at": 1683131289602,
+                "updated_at": 1747526666866,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b99e94d9e8083258064",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": false,
+                  "key": "produits-et-consommables",
+                  "name": "Produits et consommables ",
+                  "imageId": "",
+                  "coverId": "",
+                  "desc": "",
+                  "order": 8,
+                  "parentId": "65d7a80f0e96d2f28c5dc574",
+                  "created_at": 1683131271974,
+                  "updated_at": 1747526664551,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "64528b87e94d9e8083258034",
+                  "parent": {
+                    "display": true,
+                    "version": "1.0.0",
+                    "starred": "",
+                    "key": "cabinet-dentaire",
+                    "name": "Cabinet Dentaire",
+                    "imageId": "68769e800a55019045987752",
+                    "coverId": "68769e800a55019045987752",
+                    "desc": "",
+                    "order": 0,
+                    "created_at": 1708632079987,
+                    "updated_at": 1752604319243,
+                    "parentId": null,
+                    "featured": null,
+                    "icon": null,
+                    "color": null,
+                    "id": "65d7a80f0e96d2f28c5dc574",
+                    "parent": null,
+                    "image": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "cover": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "formatted_updated_at": "2025-07-15 18:31:59",
+                    "formatted_created_at": "2024-02-22 20:01:19"
+                  },
+                  "image": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "cover": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "formatted_updated_at": "2025-05-18 00:04:24",
+                  "formatted_created_at": "2023-05-03 16:27:51"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:26",
+                "formatted_created_at": "2023-05-03 16:28:09"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:14",
+              "formatted_created_at": "2023-05-03 16:30:22"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:14",
+            "formatted_created_at": "2023-05-03 16:30:59"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:14",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "10DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65393375d1c70f527829dc91-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:17:16",
+      "formatted_created_at": "2023-10-25 15:25:41"
+    },
+    {
+      "version": "1.0.0",
+      "title": "GUTTA MANUELLE N°20 GRADUEE META BIOMED",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 10.485,
+      "description": "<p>GUTTA MANUELLE N°20 GRADUEE</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655a977ee9f0004075aff4b9"
+      ],
+      "collectionsKeys": [
+        "manuelle"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655a96e2e9f0004075aff4b7",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 10.485,
+        "maxPrice": 10.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "metabiomed"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700435682266,
+      "updated_at": 1765239570789,
+      "id": "655a96e2e9f0004075aff4b8",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20230223133050.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700435838555__84959__20230223133050_jpeg",
+          "size": 47670,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700435838724__84265__PREVIEW__20230223133050.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700435838754,
+          "updated_at": 1700435838754,
+          "id": "655a977ee9f0004075aff4b9",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "GUTTA MANUELLE N°20 GRADUEE META BIOMED",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 10.485,
+        "shipping": {},
+        "key": "",
+        "imageId": "655a977ee9f0004075aff4b9",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700435682265,
+        "updated_at": 1765239570787,
+        "id": "655a96e2e9f0004075aff4b7",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20230223133050.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700435838555__84959__20230223133050_jpeg",
+          "size": 47670,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700435838724__84265__PREVIEW__20230223133050.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700435838754,
+          "updated_at": 1700435838754,
+          "id": "655a977ee9f0004075aff4b9",
+          "hidden": false
+        },
+        "formattedPrice": "10DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "manuelle",
+          "name": "manuelle",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c43e94d9e8083258189",
+          "created_at": 1683131470992,
+          "updated_at": 1747526714252,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4e11171505cf200765",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "cone-gutta-percha",
+            "name": "cône gutta percha",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528c1e11171505cf200710",
+            "created_at": 1683131459810,
+            "updated_at": 1747526714138,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c43e94d9e8083258189",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "obturation-canalaire",
+              "name": "obturation canalaire",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 16,
+              "parentId": "64528b99e94d9e8083258064",
+              "created_at": 1683131422988,
+              "updated_at": 1747526714020,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528c1e11171505cf200710",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "endodontie",
+                "name": "Endodontie",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 1,
+                "parentId": "64528b87e94d9e8083258034",
+                "created_at": 1683131289602,
+                "updated_at": 1747526666866,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b99e94d9e8083258064",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": false,
+                  "key": "produits-et-consommables",
+                  "name": "Produits et consommables ",
+                  "imageId": "",
+                  "coverId": "",
+                  "desc": "",
+                  "order": 8,
+                  "parentId": "65d7a80f0e96d2f28c5dc574",
+                  "created_at": 1683131271974,
+                  "updated_at": 1747526664551,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "64528b87e94d9e8083258034",
+                  "parent": {
+                    "display": true,
+                    "version": "1.0.0",
+                    "starred": "",
+                    "key": "cabinet-dentaire",
+                    "name": "Cabinet Dentaire",
+                    "imageId": "68769e800a55019045987752",
+                    "coverId": "68769e800a55019045987752",
+                    "desc": "",
+                    "order": 0,
+                    "created_at": 1708632079987,
+                    "updated_at": 1752604319243,
+                    "parentId": null,
+                    "featured": null,
+                    "icon": null,
+                    "color": null,
+                    "id": "65d7a80f0e96d2f28c5dc574",
+                    "parent": null,
+                    "image": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "cover": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "formatted_updated_at": "2025-07-15 18:31:59",
+                    "formatted_created_at": "2024-02-22 20:01:19"
+                  },
+                  "image": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "cover": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "formatted_updated_at": "2025-05-18 00:04:24",
+                  "formatted_created_at": "2023-05-03 16:27:51"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:26",
+                "formatted_created_at": "2023-05-03 16:28:09"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:14",
+              "formatted_created_at": "2023-05-03 16:30:22"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:14",
+            "formatted_created_at": "2023-05-03 16:30:59"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:14",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "10DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655a96e2e9f0004075aff4b8-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:30",
+      "formatted_created_at": "2023-11-19 23:14:42"
+    },
+    {
+      "version": "1.0.0",
+      "title": "GUTTA MANUELLE N°25 GRADUEE META BIOMED",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 10.485,
+      "description": "<p>GUTTA MANUELLE N°25 GRADUEE</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655a986be9f0004075aff4bc"
+      ],
+      "collectionsKeys": [
+        "manuelle"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655a985ae9f0004075aff4ba",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 10.485,
+        "maxPrice": 10.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "metabiomed"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700436058065,
+      "updated_at": 1765239571241,
+      "id": "655a985ae9f0004075aff4bb",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20230228113955.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700436075674__43298__20230228113955_jpeg",
+          "size": 34512,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700436075963__59482__PREVIEW__20230228113955.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700436075987,
+          "updated_at": 1700436075987,
+          "id": "655a986be9f0004075aff4bc",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "GUTTA MANUELLE N°25 GRADUEE META BIOMED",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 10.485,
+        "shipping": {},
+        "key": "",
+        "imageId": "655a986be9f0004075aff4bc",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700436058064,
+        "updated_at": 1765239571238,
+        "id": "655a985ae9f0004075aff4ba",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20230228113955.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700436075674__43298__20230228113955_jpeg",
+          "size": 34512,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700436075963__59482__PREVIEW__20230228113955.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700436075987,
+          "updated_at": 1700436075987,
+          "id": "655a986be9f0004075aff4bc",
+          "hidden": false
+        },
+        "formattedPrice": "10DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "manuelle",
+          "name": "manuelle",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c43e94d9e8083258189",
+          "created_at": 1683131470992,
+          "updated_at": 1747526714252,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4e11171505cf200765",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "cone-gutta-percha",
+            "name": "cône gutta percha",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528c1e11171505cf200710",
+            "created_at": 1683131459810,
+            "updated_at": 1747526714138,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c43e94d9e8083258189",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "obturation-canalaire",
+              "name": "obturation canalaire",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 16,
+              "parentId": "64528b99e94d9e8083258064",
+              "created_at": 1683131422988,
+              "updated_at": 1747526714020,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528c1e11171505cf200710",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "endodontie",
+                "name": "Endodontie",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 1,
+                "parentId": "64528b87e94d9e8083258034",
+                "created_at": 1683131289602,
+                "updated_at": 1747526666866,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b99e94d9e8083258064",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": false,
+                  "key": "produits-et-consommables",
+                  "name": "Produits et consommables ",
+                  "imageId": "",
+                  "coverId": "",
+                  "desc": "",
+                  "order": 8,
+                  "parentId": "65d7a80f0e96d2f28c5dc574",
+                  "created_at": 1683131271974,
+                  "updated_at": 1747526664551,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "64528b87e94d9e8083258034",
+                  "parent": {
+                    "display": true,
+                    "version": "1.0.0",
+                    "starred": "",
+                    "key": "cabinet-dentaire",
+                    "name": "Cabinet Dentaire",
+                    "imageId": "68769e800a55019045987752",
+                    "coverId": "68769e800a55019045987752",
+                    "desc": "",
+                    "order": 0,
+                    "created_at": 1708632079987,
+                    "updated_at": 1752604319243,
+                    "parentId": null,
+                    "featured": null,
+                    "icon": null,
+                    "color": null,
+                    "id": "65d7a80f0e96d2f28c5dc574",
+                    "parent": null,
+                    "image": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "cover": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "formatted_updated_at": "2025-07-15 18:31:59",
+                    "formatted_created_at": "2024-02-22 20:01:19"
+                  },
+                  "image": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "cover": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "formatted_updated_at": "2025-05-18 00:04:24",
+                  "formatted_created_at": "2023-05-03 16:27:51"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:26",
+                "formatted_created_at": "2023-05-03 16:28:09"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:14",
+              "formatted_created_at": "2023-05-03 16:30:22"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:14",
+            "formatted_created_at": "2023-05-03 16:30:59"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:14",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "10DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655a985ae9f0004075aff4bb-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:31",
+      "formatted_created_at": "2023-11-19 23:20:58"
+    },
+    {
+      "version": "1.0.0",
+      "title": "GUTTA MANUELLE N°30 GRADUEE META BIOMED",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 10.485,
+      "description": "<p>GUTTA MANUELLE N°30 GRADUEE</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655a9a79e9f0004075aff4bf"
+      ],
+      "collectionsKeys": [
+        "manuelle"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655a9a67e9f0004075aff4bd",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 3,
+        "minPrice": 10.485,
+        "maxPrice": 10.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "metabiomed"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700436583830,
+      "updated_at": 1765239571687,
+      "id": "655a9a67e9f0004075aff4be",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20230228114134.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700436601230__87904__20230228114134_jpeg",
+          "size": 36774,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700436601397__45505__PREVIEW__20230228114134.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700436601430,
+          "updated_at": 1700436601430,
+          "id": "655a9a79e9f0004075aff4bf",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "GUTTA MANUELLE N°30 GRADUEE META BIOMED",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 10.485,
+        "shipping": {},
+        "key": "",
+        "imageId": "655a9a79e9f0004075aff4bf",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700436583827,
+        "updated_at": 1765239571682,
+        "id": "655a9a67e9f0004075aff4bd",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20230228114134.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700436601230__87904__20230228114134_jpeg",
+          "size": 36774,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700436601397__45505__PREVIEW__20230228114134.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700436601430,
+          "updated_at": 1700436601430,
+          "id": "655a9a79e9f0004075aff4bf",
+          "hidden": false
+        },
+        "formattedPrice": "10DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "manuelle",
+          "name": "manuelle",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c43e94d9e8083258189",
+          "created_at": 1683131470992,
+          "updated_at": 1747526714252,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4e11171505cf200765",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "cone-gutta-percha",
+            "name": "cône gutta percha",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528c1e11171505cf200710",
+            "created_at": 1683131459810,
+            "updated_at": 1747526714138,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c43e94d9e8083258189",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "obturation-canalaire",
+              "name": "obturation canalaire",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 16,
+              "parentId": "64528b99e94d9e8083258064",
+              "created_at": 1683131422988,
+              "updated_at": 1747526714020,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528c1e11171505cf200710",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "endodontie",
+                "name": "Endodontie",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 1,
+                "parentId": "64528b87e94d9e8083258034",
+                "created_at": 1683131289602,
+                "updated_at": 1747526666866,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b99e94d9e8083258064",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": false,
+                  "key": "produits-et-consommables",
+                  "name": "Produits et consommables ",
+                  "imageId": "",
+                  "coverId": "",
+                  "desc": "",
+                  "order": 8,
+                  "parentId": "65d7a80f0e96d2f28c5dc574",
+                  "created_at": 1683131271974,
+                  "updated_at": 1747526664551,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "64528b87e94d9e8083258034",
+                  "parent": {
+                    "display": true,
+                    "version": "1.0.0",
+                    "starred": "",
+                    "key": "cabinet-dentaire",
+                    "name": "Cabinet Dentaire",
+                    "imageId": "68769e800a55019045987752",
+                    "coverId": "68769e800a55019045987752",
+                    "desc": "",
+                    "order": 0,
+                    "created_at": 1708632079987,
+                    "updated_at": 1752604319243,
+                    "parentId": null,
+                    "featured": null,
+                    "icon": null,
+                    "color": null,
+                    "id": "65d7a80f0e96d2f28c5dc574",
+                    "parent": null,
+                    "image": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "cover": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "formatted_updated_at": "2025-07-15 18:31:59",
+                    "formatted_created_at": "2024-02-22 20:01:19"
+                  },
+                  "image": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "cover": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "formatted_updated_at": "2025-05-18 00:04:24",
+                  "formatted_created_at": "2023-05-03 16:27:51"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:26",
+                "formatted_created_at": "2023-05-03 16:28:09"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:14",
+              "formatted_created_at": "2023-05-03 16:30:22"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:14",
+            "formatted_created_at": "2023-05-03 16:30:59"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:14",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "10DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655a9a67e9f0004075aff4be-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:31",
+      "formatted_created_at": "2023-11-19 23:29:43"
+    },
+    {
+      "version": "1.0.0",
+      "title": "gutta graduée 40 - SureDent",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 13,
+      "description": "<p>gutta graduée 40</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655bc8ade9f0004075aff604"
+      ],
+      "collectionsKeys": [
+        "manuelle"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655bc89de9f0004075aff602",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 13,
+        "maxPrice": 13
+      },
+      "sideAdditionalAttributes": {
+        "mark": "sure-dent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700513949182,
+      "updated_at": 1765239589564,
+      "id": "655bc89de9f0004075aff603",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "69249799_654066568422634_1037279793629888512_n.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700513965148__62653__69249799_654066568422634_1037279793629888512_n_jpg",
+          "size": 27181,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700513965330__64506__PREVIEW__69249799_654066568422634_1037279793629888512_n.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700513965356,
+          "updated_at": 1700513965356,
+          "id": "655bc8ade9f0004075aff604",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "gutta graduée 40 - SureDent",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 13,
+        "shipping": {},
+        "key": "",
+        "imageId": "655bc8ade9f0004075aff604",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700513949181,
+        "updated_at": 1765239589560,
+        "id": "655bc89de9f0004075aff602",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "69249799_654066568422634_1037279793629888512_n.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700513965148__62653__69249799_654066568422634_1037279793629888512_n_jpg",
+          "size": 27181,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700513965330__64506__PREVIEW__69249799_654066568422634_1037279793629888512_n.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700513965356,
+          "updated_at": 1700513965356,
+          "id": "655bc8ade9f0004075aff604",
+          "hidden": false
+        },
+        "formattedPrice": "13DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "manuelle",
+          "name": "manuelle",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c43e94d9e8083258189",
+          "created_at": 1683131470992,
+          "updated_at": 1747526714252,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4e11171505cf200765",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "cone-gutta-percha",
+            "name": "cône gutta percha",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528c1e11171505cf200710",
+            "created_at": 1683131459810,
+            "updated_at": 1747526714138,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c43e94d9e8083258189",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "obturation-canalaire",
+              "name": "obturation canalaire",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 16,
+              "parentId": "64528b99e94d9e8083258064",
+              "created_at": 1683131422988,
+              "updated_at": 1747526714020,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528c1e11171505cf200710",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "endodontie",
+                "name": "Endodontie",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 1,
+                "parentId": "64528b87e94d9e8083258034",
+                "created_at": 1683131289602,
+                "updated_at": 1747526666866,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b99e94d9e8083258064",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": false,
+                  "key": "produits-et-consommables",
+                  "name": "Produits et consommables ",
+                  "imageId": "",
+                  "coverId": "",
+                  "desc": "",
+                  "order": 8,
+                  "parentId": "65d7a80f0e96d2f28c5dc574",
+                  "created_at": 1683131271974,
+                  "updated_at": 1747526664551,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "64528b87e94d9e8083258034",
+                  "parent": {
+                    "display": true,
+                    "version": "1.0.0",
+                    "starred": "",
+                    "key": "cabinet-dentaire",
+                    "name": "Cabinet Dentaire",
+                    "imageId": "68769e800a55019045987752",
+                    "coverId": "68769e800a55019045987752",
+                    "desc": "",
+                    "order": 0,
+                    "created_at": 1708632079987,
+                    "updated_at": 1752604319243,
+                    "parentId": null,
+                    "featured": null,
+                    "icon": null,
+                    "color": null,
+                    "id": "65d7a80f0e96d2f28c5dc574",
+                    "parent": null,
+                    "image": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "cover": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "formatted_updated_at": "2025-07-15 18:31:59",
+                    "formatted_created_at": "2024-02-22 20:01:19"
+                  },
+                  "image": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "cover": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "formatted_updated_at": "2025-05-18 00:04:24",
+                  "formatted_created_at": "2023-05-03 16:27:51"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:26",
+                "formatted_created_at": "2023-05-03 16:28:09"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:14",
+              "formatted_created_at": "2023-05-03 16:30:22"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:14",
+            "formatted_created_at": "2023-05-03 16:30:59"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:14",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "13DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655bc89de9f0004075aff603-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:49",
+      "formatted_created_at": "2023-11-20 20:59:09"
+    },
+    {
+      "version": "1.0.0",
+      "title": "GUTTA MANUELLE N°25 GRADUEE PEARL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                GUTTA MANUELLE N°25 GRADUEE\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645529bf524c69f6f124fca3"
+      ],
+      "collectionsKeys": [
+        "manuelle"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645529bf524c69f6f124fca4",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 15,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "pearl-endopia"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683302847485,
+      "updated_at": 1765239255317,
+      "id": "645529bf524c69f6f124fca5",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "gutta22555.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683302847333__11351__gutta22555_jpg",
+          "size": 68476,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683302847417__13809__PREVIEW__gutta22555.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683302847438,
+          "updated_at": 1683302847438,
+          "id": "645529bf524c69f6f124fca3",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "GUTTA MANUELLE N°25 GRADUEE PEARL",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "645529bf524c69f6f124fca3",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683302847483,
+        "updated_at": 1765239255314,
+        "id": "645529bf524c69f6f124fca4",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "gutta22555.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683302847333__11351__gutta22555_jpg",
+          "size": 68476,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683302847417__13809__PREVIEW__gutta22555.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683302847438,
+          "updated_at": 1683302847438,
+          "id": "645529bf524c69f6f124fca3",
+          "hidden": false
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "manuelle",
+          "name": "manuelle",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c43e94d9e8083258189",
+          "created_at": 1683131470992,
+          "updated_at": 1747526714252,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4e11171505cf200765",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "cone-gutta-percha",
+            "name": "cône gutta percha",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528c1e11171505cf200710",
+            "created_at": 1683131459810,
+            "updated_at": 1747526714138,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c43e94d9e8083258189",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "obturation-canalaire",
+              "name": "obturation canalaire",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 16,
+              "parentId": "64528b99e94d9e8083258064",
+              "created_at": 1683131422988,
+              "updated_at": 1747526714020,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528c1e11171505cf200710",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "endodontie",
+                "name": "Endodontie",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 1,
+                "parentId": "64528b87e94d9e8083258034",
+                "created_at": 1683131289602,
+                "updated_at": 1747526666866,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b99e94d9e8083258064",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": false,
+                  "key": "produits-et-consommables",
+                  "name": "Produits et consommables ",
+                  "imageId": "",
+                  "coverId": "",
+                  "desc": "",
+                  "order": 8,
+                  "parentId": "65d7a80f0e96d2f28c5dc574",
+                  "created_at": 1683131271974,
+                  "updated_at": 1747526664551,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "64528b87e94d9e8083258034",
+                  "parent": {
+                    "display": true,
+                    "version": "1.0.0",
+                    "starred": "",
+                    "key": "cabinet-dentaire",
+                    "name": "Cabinet Dentaire",
+                    "imageId": "68769e800a55019045987752",
+                    "coverId": "68769e800a55019045987752",
+                    "desc": "",
+                    "order": 0,
+                    "created_at": 1708632079987,
+                    "updated_at": 1752604319243,
+                    "parentId": null,
+                    "featured": null,
+                    "icon": null,
+                    "color": null,
+                    "id": "65d7a80f0e96d2f28c5dc574",
+                    "parent": null,
+                    "image": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "cover": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "formatted_updated_at": "2025-07-15 18:31:59",
+                    "formatted_created_at": "2024-02-22 20:01:19"
+                  },
+                  "image": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "cover": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "formatted_updated_at": "2025-05-18 00:04:24",
+                  "formatted_created_at": "2023-05-03 16:27:51"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:26",
+                "formatted_created_at": "2023-05-03 16:28:09"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:14",
+              "formatted_created_at": "2023-05-03 16:30:22"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:14",
+            "formatted_created_at": "2023-05-03 16:30:59"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:14",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645529bf524c69f6f124fca5-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:14:15",
+      "formatted_created_at": "2023-05-05 16:07:27"
+    },
+    {
+      "version": "1.0.0",
+      "title": "GUTTA MANUELLE N°30 GRADUEE PEARL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                GUTTA MANUELLE N°30 GRADUEE\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645529c5524c69f6f124fca6"
+      ],
+      "collectionsKeys": [
+        "manuelle"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645529c5524c69f6f124fca7",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 15,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "pearl-endopia"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683302853405,
+      "updated_at": 1765239255750,
+      "id": "645529c5524c69f6f124fca8",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "gutta22555.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683302853261__84169__gutta22555_jpg",
+          "size": 68476,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683302853355__83529__PREVIEW__gutta22555.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683302853375,
+          "updated_at": 1683302853375,
+          "id": "645529c5524c69f6f124fca6",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "GUTTA MANUELLE N°30 GRADUEE PEARL",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "645529c5524c69f6f124fca6",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683302853405,
+        "updated_at": 1765239255746,
+        "id": "645529c5524c69f6f124fca7",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "gutta22555.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683302853261__84169__gutta22555_jpg",
+          "size": 68476,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683302853355__83529__PREVIEW__gutta22555.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683302853375,
+          "updated_at": 1683302853375,
+          "id": "645529c5524c69f6f124fca6",
+          "hidden": false
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "manuelle",
+          "name": "manuelle",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c43e94d9e8083258189",
+          "created_at": 1683131470992,
+          "updated_at": 1747526714252,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4e11171505cf200765",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "cone-gutta-percha",
+            "name": "cône gutta percha",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528c1e11171505cf200710",
+            "created_at": 1683131459810,
+            "updated_at": 1747526714138,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c43e94d9e8083258189",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "obturation-canalaire",
+              "name": "obturation canalaire",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 16,
+              "parentId": "64528b99e94d9e8083258064",
+              "created_at": 1683131422988,
+              "updated_at": 1747526714020,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528c1e11171505cf200710",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "endodontie",
+                "name": "Endodontie",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 1,
+                "parentId": "64528b87e94d9e8083258034",
+                "created_at": 1683131289602,
+                "updated_at": 1747526666866,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b99e94d9e8083258064",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": false,
+                  "key": "produits-et-consommables",
+                  "name": "Produits et consommables ",
+                  "imageId": "",
+                  "coverId": "",
+                  "desc": "",
+                  "order": 8,
+                  "parentId": "65d7a80f0e96d2f28c5dc574",
+                  "created_at": 1683131271974,
+                  "updated_at": 1747526664551,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "64528b87e94d9e8083258034",
+                  "parent": {
+                    "display": true,
+                    "version": "1.0.0",
+                    "starred": "",
+                    "key": "cabinet-dentaire",
+                    "name": "Cabinet Dentaire",
+                    "imageId": "68769e800a55019045987752",
+                    "coverId": "68769e800a55019045987752",
+                    "desc": "",
+                    "order": 0,
+                    "created_at": 1708632079987,
+                    "updated_at": 1752604319243,
+                    "parentId": null,
+                    "featured": null,
+                    "icon": null,
+                    "color": null,
+                    "id": "65d7a80f0e96d2f28c5dc574",
+                    "parent": null,
+                    "image": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "cover": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "formatted_updated_at": "2025-07-15 18:31:59",
+                    "formatted_created_at": "2024-02-22 20:01:19"
+                  },
+                  "image": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "cover": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "formatted_updated_at": "2025-05-18 00:04:24",
+                  "formatted_created_at": "2023-05-03 16:27:51"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:26",
+                "formatted_created_at": "2023-05-03 16:28:09"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:14",
+              "formatted_created_at": "2023-05-03 16:30:22"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:14",
+            "formatted_created_at": "2023-05-03 16:30:59"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:14",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645529c5524c69f6f124fca8-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:14:15",
+      "formatted_created_at": "2023-05-05 16:07:33"
+    },
+    {
+      "version": "1.0.0",
+      "title": "GUTTA MANUELLE N°20 GRADUEE PEARL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                GUTTA MANUELLE N°20 GRADUEE\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645529cb524c69f6f124fca9"
+      ],
+      "collectionsKeys": [
+        "manuelle"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645529cb524c69f6f124fcaa",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 15,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "pearl-endopia"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683302859683,
+      "updated_at": 1765239256197,
+      "id": "645529cb524c69f6f124fcab",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "gutta22555.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683302859073__8339__gutta22555_jpg",
+          "size": 68476,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683302859620__39289__PREVIEW__gutta22555.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683302859657,
+          "updated_at": 1683302859657,
+          "id": "645529cb524c69f6f124fca9",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "GUTTA MANUELLE N°20 GRADUEE PEARL",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "645529cb524c69f6f124fca9",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683302859682,
+        "updated_at": 1765239256194,
+        "id": "645529cb524c69f6f124fcaa",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "gutta22555.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683302859073__8339__gutta22555_jpg",
+          "size": 68476,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683302859620__39289__PREVIEW__gutta22555.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683302859657,
+          "updated_at": 1683302859657,
+          "id": "645529cb524c69f6f124fca9",
+          "hidden": false
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "manuelle",
+          "name": "manuelle",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c43e94d9e8083258189",
+          "created_at": 1683131470992,
+          "updated_at": 1747526714252,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4e11171505cf200765",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "cone-gutta-percha",
+            "name": "cône gutta percha",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528c1e11171505cf200710",
+            "created_at": 1683131459810,
+            "updated_at": 1747526714138,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c43e94d9e8083258189",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "obturation-canalaire",
+              "name": "obturation canalaire",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 16,
+              "parentId": "64528b99e94d9e8083258064",
+              "created_at": 1683131422988,
+              "updated_at": 1747526714020,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528c1e11171505cf200710",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "endodontie",
+                "name": "Endodontie",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 1,
+                "parentId": "64528b87e94d9e8083258034",
+                "created_at": 1683131289602,
+                "updated_at": 1747526666866,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b99e94d9e8083258064",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": false,
+                  "key": "produits-et-consommables",
+                  "name": "Produits et consommables ",
+                  "imageId": "",
+                  "coverId": "",
+                  "desc": "",
+                  "order": 8,
+                  "parentId": "65d7a80f0e96d2f28c5dc574",
+                  "created_at": 1683131271974,
+                  "updated_at": 1747526664551,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "64528b87e94d9e8083258034",
+                  "parent": {
+                    "display": true,
+                    "version": "1.0.0",
+                    "starred": "",
+                    "key": "cabinet-dentaire",
+                    "name": "Cabinet Dentaire",
+                    "imageId": "68769e800a55019045987752",
+                    "coverId": "68769e800a55019045987752",
+                    "desc": "",
+                    "order": 0,
+                    "created_at": 1708632079987,
+                    "updated_at": 1752604319243,
+                    "parentId": null,
+                    "featured": null,
+                    "icon": null,
+                    "color": null,
+                    "id": "65d7a80f0e96d2f28c5dc574",
+                    "parent": null,
+                    "image": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "cover": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "formatted_updated_at": "2025-07-15 18:31:59",
+                    "formatted_created_at": "2024-02-22 20:01:19"
+                  },
+                  "image": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "cover": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "formatted_updated_at": "2025-05-18 00:04:24",
+                  "formatted_created_at": "2023-05-03 16:27:51"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:26",
+                "formatted_created_at": "2023-05-03 16:28:09"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:14",
+              "formatted_created_at": "2023-05-03 16:30:22"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:14",
+            "formatted_created_at": "2023-05-03 16:30:59"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:14",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645529cb524c69f6f124fcab-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:14:16",
+      "formatted_created_at": "2023-05-05 16:07:39"
+    },
+    {
+      "version": "1.0.0",
+      "title": "GUTTA MANUELLE N°15 GRADUEE PEARL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                GUTTA MANUELLE N°15 GRADUEE\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645529d2524c69f6f124fcac"
+      ],
+      "collectionsKeys": [
+        "manuelle"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645529d2524c69f6f124fcad",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 15,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "pearl-endopia"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683302866376,
+      "updated_at": 1765239256647,
+      "id": "645529d2524c69f6f124fcae",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "gutta22555.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683302866261__10704__gutta22555_jpg",
+          "size": 68476,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683302866322__33146__PREVIEW__gutta22555.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683302866351,
+          "updated_at": 1683302866351,
+          "id": "645529d2524c69f6f124fcac",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "GUTTA MANUELLE N°15 GRADUEE PEARL",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "645529d2524c69f6f124fcac",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683302866375,
+        "updated_at": 1765239256640,
+        "id": "645529d2524c69f6f124fcad",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "gutta22555.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683302866261__10704__gutta22555_jpg",
+          "size": 68476,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683302866322__33146__PREVIEW__gutta22555.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683302866351,
+          "updated_at": 1683302866351,
+          "id": "645529d2524c69f6f124fcac",
+          "hidden": false
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "manuelle",
+          "name": "manuelle",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c43e94d9e8083258189",
+          "created_at": 1683131470992,
+          "updated_at": 1747526714252,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4e11171505cf200765",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "cone-gutta-percha",
+            "name": "cône gutta percha",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528c1e11171505cf200710",
+            "created_at": 1683131459810,
+            "updated_at": 1747526714138,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c43e94d9e8083258189",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "obturation-canalaire",
+              "name": "obturation canalaire",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 16,
+              "parentId": "64528b99e94d9e8083258064",
+              "created_at": 1683131422988,
+              "updated_at": 1747526714020,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528c1e11171505cf200710",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "endodontie",
+                "name": "Endodontie",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 1,
+                "parentId": "64528b87e94d9e8083258034",
+                "created_at": 1683131289602,
+                "updated_at": 1747526666866,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b99e94d9e8083258064",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": false,
+                  "key": "produits-et-consommables",
+                  "name": "Produits et consommables ",
+                  "imageId": "",
+                  "coverId": "",
+                  "desc": "",
+                  "order": 8,
+                  "parentId": "65d7a80f0e96d2f28c5dc574",
+                  "created_at": 1683131271974,
+                  "updated_at": 1747526664551,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "64528b87e94d9e8083258034",
+                  "parent": {
+                    "display": true,
+                    "version": "1.0.0",
+                    "starred": "",
+                    "key": "cabinet-dentaire",
+                    "name": "Cabinet Dentaire",
+                    "imageId": "68769e800a55019045987752",
+                    "coverId": "68769e800a55019045987752",
+                    "desc": "",
+                    "order": 0,
+                    "created_at": 1708632079987,
+                    "updated_at": 1752604319243,
+                    "parentId": null,
+                    "featured": null,
+                    "icon": null,
+                    "color": null,
+                    "id": "65d7a80f0e96d2f28c5dc574",
+                    "parent": null,
+                    "image": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "cover": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "formatted_updated_at": "2025-07-15 18:31:59",
+                    "formatted_created_at": "2024-02-22 20:01:19"
+                  },
+                  "image": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "cover": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "formatted_updated_at": "2025-05-18 00:04:24",
+                  "formatted_created_at": "2023-05-03 16:27:51"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:26",
+                "formatted_created_at": "2023-05-03 16:28:09"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:14",
+              "formatted_created_at": "2023-05-03 16:30:22"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:14",
+            "formatted_created_at": "2023-05-03 16:30:59"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:14",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645529d2524c69f6f124fcae-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:14:16",
+      "formatted_created_at": "2023-05-05 16:07:46"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Gutta Percha - BECHT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<p><strong>Gutta Percha BECHT</strong></p><ul><li><p>Surface constamment lisse pour une pénétration et un glissement facile</p></li><li><p>Dimensionnellement stable mais toujours flexible</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6805690b9a290f812f0fc4e0"
+      ],
+      "collectionsKeys": [
+        "manuelle",
+        "mecanisee"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "680568879a290f812f0fc4dd",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 15,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "becht"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745184903849,
+      "updated_at": 1765241089751,
+      "id": "680568879a290f812f0fc4de",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "gutta-percha-great-taper-iso-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745185035733__79030__gutta_percha_great_taper_iso__jpg",
+          "size": 36257,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745185035874__50478__PREVIEW__gutta-percha-great-taper-iso-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745185035926,
+          "updated_at": 1745185035926,
+          "id": "6805690b9a290f812f0fc4e0"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Gutta Percha - BECHT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "6805690b9a290f812f0fc4e0",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745184903842,
+        "updated_at": 1765241089748,
+        "id": "680568879a290f812f0fc4dd",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "gutta-percha-great-taper-iso-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745185035733__79030__gutta_percha_great_taper_iso__jpg",
+          "size": 36257,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745185035874__50478__PREVIEW__gutta-percha-great-taper-iso-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745185035926,
+          "updated_at": 1745185035926,
+          "id": "6805690b9a290f812f0fc4e0"
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "manuelle",
+          "name": "manuelle",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c43e94d9e8083258189",
+          "created_at": 1683131470992,
+          "updated_at": 1747526714252,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4e11171505cf200765",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "cone-gutta-percha",
+            "name": "cône gutta percha",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528c1e11171505cf200710",
+            "created_at": 1683131459810,
+            "updated_at": 1747526714138,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c43e94d9e8083258189",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "obturation-canalaire",
+              "name": "obturation canalaire",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 16,
+              "parentId": "64528b99e94d9e8083258064",
+              "created_at": 1683131422988,
+              "updated_at": 1747526714020,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528c1e11171505cf200710",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "endodontie",
+                "name": "Endodontie",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 1,
+                "parentId": "64528b87e94d9e8083258034",
+                "created_at": 1683131289602,
+                "updated_at": 1747526666866,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b99e94d9e8083258064",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": false,
+                  "key": "produits-et-consommables",
+                  "name": "Produits et consommables ",
+                  "imageId": "",
+                  "coverId": "",
+                  "desc": "",
+                  "order": 8,
+                  "parentId": "65d7a80f0e96d2f28c5dc574",
+                  "created_at": 1683131271974,
+                  "updated_at": 1747526664551,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "64528b87e94d9e8083258034",
+                  "parent": {
+                    "display": true,
+                    "version": "1.0.0",
+                    "starred": "",
+                    "key": "cabinet-dentaire",
+                    "name": "Cabinet Dentaire",
+                    "imageId": "68769e800a55019045987752",
+                    "coverId": "68769e800a55019045987752",
+                    "desc": "",
+                    "order": 0,
+                    "created_at": 1708632079987,
+                    "updated_at": 1752604319243,
+                    "parentId": null,
+                    "featured": null,
+                    "icon": null,
+                    "color": null,
+                    "id": "65d7a80f0e96d2f28c5dc574",
+                    "parent": null,
+                    "image": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "cover": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "formatted_updated_at": "2025-07-15 18:31:59",
+                    "formatted_created_at": "2024-02-22 20:01:19"
+                  },
+                  "image": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "cover": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "formatted_updated_at": "2025-05-18 00:04:24",
+                  "formatted_created_at": "2023-05-03 16:27:51"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:26",
+                "formatted_created_at": "2023-05-03 16:28:09"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:14",
+              "formatted_created_at": "2023-05-03 16:30:22"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:14",
+            "formatted_created_at": "2023-05-03 16:30:59"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:14",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "mecanisee",
+          "name": "mécanisée",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528c43e94d9e8083258189",
+          "created_at": 1683131471165,
+          "updated_at": 1747526714336,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4fe94d9e808325819b",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "cone-gutta-percha",
+            "name": "cône gutta percha",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528c1e11171505cf200710",
+            "created_at": 1683131459810,
+            "updated_at": 1747526714138,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c43e94d9e8083258189",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "obturation-canalaire",
+              "name": "obturation canalaire",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 16,
+              "parentId": "64528b99e94d9e8083258064",
+              "created_at": 1683131422988,
+              "updated_at": 1747526714020,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528c1e11171505cf200710",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "endodontie",
+                "name": "Endodontie",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 1,
+                "parentId": "64528b87e94d9e8083258034",
+                "created_at": 1683131289602,
+                "updated_at": 1747526666866,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b99e94d9e8083258064",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": false,
+                  "key": "produits-et-consommables",
+                  "name": "Produits et consommables ",
+                  "imageId": "",
+                  "coverId": "",
+                  "desc": "",
+                  "order": 8,
+                  "parentId": "65d7a80f0e96d2f28c5dc574",
+                  "created_at": 1683131271974,
+                  "updated_at": 1747526664551,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "64528b87e94d9e8083258034",
+                  "parent": {
+                    "display": true,
+                    "version": "1.0.0",
+                    "starred": "",
+                    "key": "cabinet-dentaire",
+                    "name": "Cabinet Dentaire",
+                    "imageId": "68769e800a55019045987752",
+                    "coverId": "68769e800a55019045987752",
+                    "desc": "",
+                    "order": 0,
+                    "created_at": 1708632079987,
+                    "updated_at": 1752604319243,
+                    "parentId": null,
+                    "featured": null,
+                    "icon": null,
+                    "color": null,
+                    "id": "65d7a80f0e96d2f28c5dc574",
+                    "parent": null,
+                    "image": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "cover": {
+                      "ownerId": "64a553d60670ff1064abcfe0",
+                      "name": "placeholder.png",
+                      "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                      "size": 8148,
+                      "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                      "type": "image/png",
+                      "tag": "picture",
+                      "version": "1.0.0",
+                      "hidden": false,
+                      "remote": false,
+                      "used": false,
+                      "usedIn": [],
+                      "created_at": 1752604288139,
+                      "updated_at": 1752604288139,
+                      "id": "68769e800a55019045987752"
+                    },
+                    "formatted_updated_at": "2025-07-15 18:31:59",
+                    "formatted_created_at": "2024-02-22 20:01:19"
+                  },
+                  "image": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "cover": {
+                    "path": "/images/placeholder.png"
+                  },
+                  "formatted_updated_at": "2025-05-18 00:04:24",
+                  "formatted_created_at": "2023-05-03 16:27:51"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:26",
+                "formatted_created_at": "2023-05-03 16:28:09"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:05:14",
+              "formatted_created_at": "2023-05-03 16:30:22"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:14",
+            "formatted_created_at": "2023-05-03 16:30:59"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:14",
+          "formatted_created_at": "2023-05-03 16:31:11"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/680568879a290f812f0fc4de-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:44:49",
+      "formatted_created_at": "2025-04-20 21:35:03"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:35:21.616634"
+}

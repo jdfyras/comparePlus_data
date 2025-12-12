@@ -1,0 +1,627 @@
+# Hiérarchie des Collections ComparePlus
+- **Orthodontie** `orthodontie`
+  - **fils d'arc orthodontique** (45 produits) `fils-darc-orthodontique`
+  - **tube** (14 produits) `tube`
+  - **ciment de scellement ortho** (12 produits) `ciment-de-scellement-ortho`
+  - **résine de collage ortho** (3 produits) `resine-de-collage-ortho`
+  - **brackets** (18 produits) `brackets`
+  - **adhésif ortho** (3 produits) `adhesif-ortho`
+  - **bague** (32 produits) `bague`
+  - **bouton** (10 produits) `bouton`
+  - **ligatures élastiques** (6 produits) `ligatures-lastiques`
+  - **outil retrait gouttière** (1 produits) `outil-retrait-gouttiere`
+  - **chaine élastique** (10 produits) `chaine-elastique`
+  - **mandrin bracket autoligaturant** (1 produits) `mandrin-bracket-autoligaturant`
+  - **crochet** (7 produits) `crochet`
+  - **Pique langue** (1 produits) `pique-langue`
+  - **chaine bouton** (1 produits) `chaine-bouton`
+  - **bite turbo** (1 produits) `bite-turbo`
+  - **Jauge** (8 produits) `jauge`
+  - **stripping** (16 produits) `stripping`
+  - **pack orthodontie** (4 produits) `pack-orthodontie`
+  - **élastique de séparation** (3 produits) `elastique-de-separation`
+  - **débonding** (7 produits) `dbonding`
+  - **fil de ligature** (2 produits) `fil-de-ligature`
+  - **divers et accessoires ortho** (9 produits) `divers-et-accessoires-ortho`
+  - **mini vis** (5 produits) `mini-vis`
+  - **porte mini vis** (1 produits) `porte-mini-vis`
+  - **kit mini vis ortho** (2 produits) `kit-mini-vis`
+  - **boite pour gouttière** (4 produits) `boite-pour-gouttiere`
+  - **porte tube** (2 produits) `porte-tube`
+  - **applicateur de ligature** (10 produits) `applicateur-de-ligature`
+  - **porte brackets** (5 produits) `porte-brackets`
+  - **strip abrasif métallique** (3 produits) `strip-abrasif-metallique`
+  - **résine pour gouttière** (1 produits) `resine-pour-gouttiere`
+  - **enfonce bague** (3 produits) `enfonce-bague`
+  - **cire et silicone de protection** (3 produits) `cire-et-silicone-de-protection`
+  - **boite d'arrangement** (1 produits) `boite-darrangement`
+  - **correcteur de classe II** (2 produits) `correcteur-de-classe-ii`
+  - **élastiques intra et extra-oraux** (2 produits) `lastiques-orthodontiques`
+  - **tournevis et lame orthodontique** (1 produits) `tournevis-et-lame-orthodontique`
+- **Instrumentation** `instrumentation`
+  - **ZIRFING CHISEL** (2 produits) `zirfing-chisel`
+  - **daviers** (78 produits) `daviers`
+  - **bistouri d'orban** (3 produits) `bistouri-dorban`
+  - **couteau à cire** (20 produits) `couteau-a-cire`
+  - **curette alvéolaire** (29 produits) `curette-alveolaire`
+  - **curette paro** (139 produits) `curette-paro`
+  - **davier enfant** (31 produits) `davier-enfant`
+  - **pack instruments avec cassette** (36 produits) `pack-instruments-avec-cassette`
+  - **spatule pour fil rétracteur** (8 produits) `spatule-pour-fil-retracteur`
+  - **brunissoir** (18 produits) `brunissoir`
+  - **porte empreinte en plastique** (17 produits) `porte-empreinte-en-plastique`
+  - **syndesmotome** (16 produits) `syndesmotome`
+  - **spatule à malaxer** (12 produits) `spatule-a-malaxer`
+  - **spatule à bouche** (20 produits) `spatule-a-bouche`
+  - **pince porte aiguille** (35 produits) `pince-porte-aiguille`
+  - **Pince Hémostatique** (5 produits) `pince-hmostatique`
+  - **pince gouge** (10 produits) `pince-gouge`
+  - **Précelle college** (2 produits) `prcelle-college`
+  - **pince à griffe** (9 produits) `pince-a-griffe`
+  - **manche bistouri** (15 produits) `manche-bistouri`
+  - **Périotome ** (8 produits) `spatule-straight-periotome`
+  - **les kits instruments** (9 produits) `les-kits-instruments`
+  - **excavateur** (29 produits) `excavateur`
+  - **fouloir** (43 produits) `fouloir`
+  - **kit digue** (5 produits) `kit-digue`
+  - **arrache couronne** (11 produits) `arrache-couronne`
+  - **cassette stérilisation** (12 produits) `cassette-sterilisation`
+  - **élévateur** (99 produits) `elevateur`
+  - **ciseaux** (14 produits) `ciseaux`
+  - **lime et râpe à os** (14 produits) `lime-et-rape-a-os`
+  - **écarteur** (21 produits) `ecarteur`
+  - **décolleur** (28 produits) `decolleur`
+  - **bistouri de kirkland** (6 produits) `bistouri-de-kirkland`
+  - **pince pour papier à articuler** (1 produits) `pince-papier-articule`
+  - **porte empreinte métallique** (11 produits) `porte-empreinte-metallique`
+  - **règle de fox** (1 produits) `regle-de-fox`
+  - **ciseaux à gencive** (18 produits) `ciseaux-ophtalmo`
+  - **précelle à œillet** (5 produits) `precelle-a-oeillet`
+  - **porte matrice** (9 produits) `porte-matrice`
+  - **pince de Mathieu** (10 produits) `pince-de-mathieu`
+  - **pince Castroviejo** (8 produits) `pince-castroviejo`
+  - **cupule en inox** (4 produits) `cupule-en-inox`
+  - **instrument à sculpter** (47 produits) `instrument-a-sculpter`
+  - **Pince à crampon ** (4 produits) `pince-a-crampon-brewer`
+  - **porte amalgame** (5 produits) `porte-amalgame`
+  - **cadre de digue** (1 produits) `cadre-de-digue`
+  - **Pince à digue** (3 produits) `pince-a-perforer-ainsworth`
+  - **ouvre bouche** (1 produits) `ouvre-bouche`
+  - **Divers instruments** (20 produits) `divers-instruments`
+  - **Spatule Lecron** (6 produits) `spatule-lecron`
+  - **spatule zahle** (8 produits) `spatule-zahle`
+  - **pied à coulisse** (1 produits) `pied-a-coulisse`
+  - **précelle droite** (4 produits) `precelle-droite`
+  - **précelle adson** (3 produits) `precelle-adson`
+  - **porte empreinte pour totale** (2 produits) `porte-empreinte-pour-totale`
+  - **pince porte serviette** (5 produits) `pince-porte-serviette`
+  - **clamps** (4 produits) `clamps`
+  - **compas d'épaisseur** (4 produits) `compas-depaisseur`
+  - **boite en inox** (1 produits) `boite-en-inox`
+  - **tambour de stérilisation** (2 produits) `tambour-de-sterilisation`
+  - **couteau à plâtre** (8 produits) `couteau-a-platre`
+  - **coton clip** (1 produits) `coton-clip`
+  - **porte empreinte autoclavable** (1 produits) `porte-empreinte-autoclavable`
+  - **Bistouri de BUCK** (2 produits) `bistouri-de-buck`
+  - **Pince à pansement** (1 produits) `pince--pansement`
+  - **Précelle d'Albrecht** (1 produits) `prcelle-dalbrecht`
+  - **précelle de meriam** (4 produits) `precelle-de-meriam`
+  - **précelle perry** (1 produits) `precelle-perry`
+  - **précelle crane kaplan** (2 produits) `precelle-crane-kaplan`
+  - **précelle semken** (4 produits) `precelle-semken`
+- **Implantologie** `implantologie`
+  - **Substituts Osseux** (15 produits) `os`
+  - **ciment de scellement définitif implanto** (9 produits) `ciment-de-scellement-definitif-implanto`
+  - **kit d'irrigation** (3 produits) `kit-dirrigation`
+  - **ciment de scellement provisoire implanto** (3 produits) `ciment-de-scellement-provisoire-implanto`
+  - **Membrane** (9 produits) `membrane`
+  - **Maillet** (4 produits) `maillet`
+  - **godet de mélange implanto** (1 produits) `godet-de-melange-implanto`
+  - **récipient et godet** (1 produits) `recipient-et-godet`
+  - **porte os** (4 produits) `porte-os`
+  - **ostéotome** (13 produits) `osteotome`
+  - **prf box** (3 produits) `prf-box`
+  - **Guide full arch** (2 produits) `guide-full-arch`
+  - **kit sinus lift** (10 produits) `kit-sinus-lift`
+  - **kit mini vis os et membrane** (16 produits) `kit-mini-vis-membrane`
+  - **foret de trépanation** (7 produits) `foret-de-trepanation`
+  - **BROYEUR D’OS** (6 produits) `broyeur-dos`
+  - **Divers articles implanto** (28 produits) `divers-articles-implanto`
+  - **expanseur** (3 produits) `expanseur`
+  - **Mucotome** (2 produits) `mucotome`
+  - **kit chirurgical** (12 produits) `kit-chirurgical`
+  - **implant** (47 produits) `implant`
+  - **pilier** (49 produits) `pilier`
+  - **dévissage** (1 produits) `devissage`
+  - **vis de cicatrisation** (16 produits) `vis-de-cicatrisation`
+  - **Transfert** (11 produits) `transfert`
+  - **Analogue** (7 produits) `analogue`
+  - **Snap Scan Body** (9 produits) `snap-scan-body`
+  - **Ti-base** (3 produits) `ti-base`
+  - **Sinus Lift** (5 produits) `sinus-lift`
+  - **Ciseaux à Os** (2 produits) `ciseaux--os`
+  - **foret pilote** (2 produits) `foret`
+  - **kit split** (1 produits) `kit-split`
+  - **PILIER LOCATOR** (1 produits) `pilier-locator`
+  - **Ostéodensification** (3 produits) `kit-versah`
+  - **Pilote d'implant** (1 produits) `pilote-dimplant`
+  - **mini vis membrane** (3 produits) `mini-vis-membrane`
+- **Equipement** `equipement`
+  - **Détartreur ultrason - à air** (35 produits) `detartreur-ultrason`
+  - **Scanner radio** (6 produits) `scanner-radio`
+  - **Contre Angle** (38 produits) `contre-angle`
+  - **Scanner intra-oral** (22 produits) `scanner-intrabuccal`
+  - **RVG** (11 produits) `rvg`
+  - **Turbine** (46 produits) `turbine`
+  - **Activateur ultrasonic** (11 produits) `activateur-ultrasonic`
+  - **Thermosoudeuse** (7 produits) `thermo-soudeuse`
+  - **Lampe à photopolymériser** (31 produits) `lampe-composite`
+  - **Moteur Endo** (31 produits) `moteur-endo`
+  - **Moteur d'implant** (15 produits) `moteur-dimplant`
+  - **Loupe binoculaire et Casque** (17 produits) `loupe-binoculaire`
+  - **Localisateur d'apex** (17 produits) `localisateur-dapex`
+  - **Lampe blanchiment** (8 produits) `lampe-blanchiment`
+  - **Moteur Piézo** (11 produits) `moteur-piezo`
+  - **Aéropolisseur** (11 produits) `aeropolisseur`
+  - **Bac à ultrason** (2 produits) `bac-a-ultrason`
+  - **Articulateur** (4 produits) `articulateur`
+  - **Appareil Radio 2D/3D** (11 produits) `appareil-radio`
+  - **Amalgamateur** (3 produits) `amalgamateur`
+  - **Gutta Cutter** (9 produits) `gutta-cuts`
+  - **Obturateur Endo** (17 produits) `obturateur-endo`
+  - **Pièce à main** (10 produits) `piece-a-main`
+  - **Moniteur de stabilité implantaire** (1 produits) `moniteur-de-stabilite-implantaire`
+  - **Négatoscope** (5 produits) `negatoscope`
+  - **Divers équipements** (4 produits) `divers-equipements`
+  - **Pack instruments rotatifs** (12 produits) `pack-instruments-rotatifs`
+  - **Autoclave** (11 produits) `autoclave`
+  - **extracteur de racine** (3 produits) `extracteur-de-racine`
+  - **Aspirateur chirurgical** (14 produits) `aspirateur-chirurgical`
+  - **Caméra intrabuccale** (5 produits) `camera-intrabuccale`
+  - **Tabouret Roulant** (6 produits) `tabouret-roulant`
+  - **Kit Etudiant** (3 produits) `kit-etudiant`
+  - **Distillateur d'eau** (6 produits) `distillateur-deau`
+  - **Microscope optique** (6 produits) `microscope-optique`
+  - **Purificateur d'air** (4 produits) `ultrasonic-air-purifier`
+  - **extracteur de lime** (6 produits) `extracteur-de-lime`
+  - **Compresseur** (10 produits) `compresseur`
+  - **Développeuse Film Radio** (1 produits) `dveloppeuse-film-radio`
+  - **Micromoteur** (21 produits) `micromoteur`
+  - **Scialytique** (6 produits) `scialytique`
+  - **Aspirateur dentaire extra-oral** (1 produits) `aspirateur-dentaire-extra-oral`
+  - **Irrigation Endo** (1 produits) `irrigation-endo`
+  - **Hydropulseur Jet Dentaire** (3 produits) `hydropulseur-jet-dentaire`
+  - **Lampe frontale** (2 produits) `lampe-frontale`
+  - **Bistouri électrique** (2 produits) `bistouri-electrique`
+  - **Scanner facial** (2 produits) `scanner-facial`
+  - **Plafonnier** (1 produits) `plafonnier`
+  - **Thermo-désinfecteur** (1 produits) `thermo-desinfecteur`
+  - **Pulp test** (1 produits) `pulp-test`
+- **Résines composites** `resines-composites`
+  - **Résine composite postérieure** (34 produits) `resine-composite-posterieure`
+  - **Résine composite bulk fill** (5 produits) `resine-composite-bulk-fill`
+  - **Résine composite fluide** (24 produits) `resine-composite-fluide`
+  - **Résine composite antérieure** (35 produits) `resine-composite-anterieure`
+  - **Résine composite universelle** (45 produits) `resine-composite-universelle`
+  - **Résine composite capsule** (2 produits) `resine-composite-capsule`
+  - **Résine composite Autopolymérisable** (1 produits) `resine-composite-autopolymerisable`
+- **divers articles labo prothèse** `divers-articles-labo-prothese`
+  - **teintier** (4 produits) `teintier`
+  - **finition et polissage** (1 produits) `finition-et-polissage`
+- **Restauration** `restauration`
+  - **Matrice** (15 produits) `matrice`
+  - **verre ionomère** (27 produits) `verre-ionomere`
+  - **fond de cavité** (13 produits) `fond-de-cavite`
+  - **godets restauration** (4 produits) `godets-restauration`
+  - **coffret oxyde de zinc eugénol** (2 produits) `coffret-oxyde-de-zinc-eugenol`
+  - **oxyde de zinc** (5 produits) `oxyde-de-zinc`
+  - **screw post** (7 produits) `screw-post`
+  - **résine dual** (18 produits) `resine-dual`
+  - **tenon** (18 produits) `tenon`
+  - **coffret matrice** (4 produits) `coffret-matrice`
+  - **foret de largo** (13 produits) `foret-de-largo`
+  - **foret de gates** (15 produits) `foret-de-gates`
+  - **adhésif et bonding** (20 produits) `adhesif-et-bonding`
+  - **acide mordançage et conditionnement** (27 produits) `acide-mordancage-et-conditionnement`
+  - **cavit auto** (9 produits) `cavit-auto`
+  - **eugénol** (4 produits) `eugenol`
+  - **coins interdentaires** (3 produits) `coins-interdentaires`
+  - **packs restauration** (1 produits) `packs-restauration`
+  - **foret pour tenon** (1 produits) `foret-pour-tenon`
+  - **Biocéramique** (3 produits) `bioceramique`
+  - **pistolet composite** (2 produits) `pistolet-composite`
+  - **pistolet ciment verre ionomère** (4 produits) `pistolet-ciment-verre-ionomere`
+  - **vernis et conditioners** (3 produits) `vernis-et-conditioners`
+  - **pinceau résine** (1 produits) `pinceau-resine`
+  - **Indicateur de caries** (4 produits) `indicateur-de-caries`
+  - **cavit photo** (2 produits) `cavit-photo`
+- **Usage unique** `usage-unique`
+  - **Coton salivaire** (2 produits) `coton-salivaire`
+  - **Kit d'implantologie** (8 produits) `kit-dimplantologie`
+  - **Micro applicateur adhésif** (1 produits) `micro-applicateur-adhsif`
+  - **Gaine stérile pour moteur implant** (2 produits) `gaine-sterile-pour-moteur-implant`
+  - **Gaine de protection cordon** (1 produits) `gaine-de-protection-cordon`
+  - **Micro applicateur** (12 produits) `micro-applicateur`
+  - **Digues** (8 produits) `digues`
+  - **Charlotte jetable** (3 produits) `charlotte-jetable`
+  - **Canules salivaires** (3 produits) `canules-salivaires`
+  - **Compresses** (7 produits) `compresses`
+  - **Couvres chaussures** (3 produits) `couvres-chaussures`
+  - **Film adhésif de protection** (2 produits) `film-adhesif-de-protection`
+  - **Canule d'aspiration chirurgicale** (4 produits) `canule-daspiration-chirurgicale`
+  - **calot jetable** (2 produits) `calot-jetable`
+  - **Gobelets** (3 produits) `gobelets`
+  - **embouts jetables** (7 produits) `embouts-jetables`
+  - **papier en Z** (1 produits) `papier-en-z`
+  - **rouleau papier jumbo** (1 produits) `rouleau-papier-jumbo`
+  - **bobine papier** (1 produits) `bobine-papier`
+  - **Combinaison** (2 produits) `combinaison`
+  - **Seringue Jetable** (3 produits) `seringue-jetable`
+  - **lingette corps et visage** (2 produits) `lingette-corps-et-visage`
+  - **Plateau jetable** (2 produits) `plateau-jetable`
+- **Prothèses** `protheses`
+  - **ciment de scellement définitif** (16 produits) `ciment-de-scellement-definitif`
+  - **godet prothèse** (4 produits) `godet-prothese`
+  - **Bâtonnets thermoplastiques** (3 produits) `batonnets-thermoplastiques`
+  - **papier à articuler** (10 produits) `papier-a-articuler`
+  - **boite porte prothèse** (11 produits) `boite-porte-prothese`
+  - **pistolet mélangeur** (3 produits) `pistolet-melangeur`
+  - **ciment de scellement provisoire** (6 produits) `ciment-de-scellement-provisoire`
+  - **lampe à alcool** (5 produits) `lampe-a-alcool`
+  - **alginate** (16 produits) `alginate`
+  - **cire rose** (8 produits) `cire-rose`
+  - **bol à plâtre** (2 produits) `bol-a-platre`
+  - **bol à alginate** (6 produits) `bol-a-alginate`
+  - **spatule à plâtre** (5 produits) `spatule-a-platre`
+  - **embout mélangeur** (9 produits) `embout-melangeur`
+  - **empreinte à l'oxyde de zinc eugénole** (1 produits) `empreinte-a-loxyde-de-zinc-eugenole`
+  - **spatule à alginate** (8 produits) `spatule-a-alginate`
+  - **Divers articles de prothèse** (5 produits) `divers-articles-de-prothese`
+  - **acide fluorhydrique** (2 produits) `acide-fluorhydrique`
+  - **conditionneur de tissu** (2 produits) `conditionneur-de-tissu`
+  - **silicone d'enregistrement d'occlusion** (5 produits) `silicone-denregistrement-docclusion`
+  - **rétraction gingivale** (5 produits) `retraction-gingivale`
+  - **Silicone de Prise d'Empreinte Fonctionnelle** (1 produits) `silicone-de-prise-dempreinte-fonctionnelle`
+  - **empreinte zinc** (1 produits) `empreinte-zinc`
+- **Prophylaxie Polissage** `prophylaxie-polissage`
+  - **pâte de détartrage et polissage** (15 produits) `pate-de-detartrage-et-polissage`
+  - **Bain de bouche** (6 produits) `bain-de-bouche`
+  - **coffret de finition et polissage** (27 produits) `coffret-de-finition-et-polissage`
+  - **cupule en silicone / caoutchouc** (4 produits) `cupule-en-silicone`
+  - **Brosse et Brossette** (15 produits) `brosse-et-brossette`
+  - **Poudre aéropolisseur** (4 produits) `poudre-aeropolisseur`
+  - **bande et strip abrasive** (8 produits) `bande-et-strip-abrasive`
+  - **Divers articles de prophylaxie polissage** (5 produits) `divers-articles-de-prophylaxie-polissage`
+  - **pâte abrasive** (1 produits) `pate-abrasive`
+  - **Désensibilisant** (1 produits) `desensibilisant`
+- **cône gutta percha** `cone-gutta-percha`
+  - **mécanisée** (15 produits) `mecanisee`
+  - **manuelle** (10 produits) `manuelle`
+- **Fraises** `fraises`
+  - **kit fraises** (11 produits) `kit-fraises`
+  - **fraise zekrya** (8 produits) `fraise-zekrya`
+  - **porte fraises** (10 produits) `porte-fraises`
+  - **fraise transmétal/céramique** (8 produits) `fraise-transe-metalceramique`
+  - **fraises diamantées** (150 produits) `fraises-diamantees`
+  - **fraises carbures** (55 produits) `fraises-carbures`
+  - **fraise boule long col** (12 produits) `fraise-boule-long-col`
+  - **fraises contre angle** (18 produits) `fraises-contre-angle`
+  - **fraise coupe zircone** (1 produits) `fraise-coupe-zircone`
+  - **fraise dépose amalgame** (3 produits) `fraise-depose-amalgame`
+  - **fraise endo Z** (8 produits) `fraise-endo-z`
+  - **mandrin convertisseur** (1 produits) `mandrin-convertisseur`
+  - **brosse métallique** (1 produits) `brosse-metallique`
+  - **fraises diverses** (6 produits) `fraises-diverses`
+  - **fraise de débonding** (8 produits) `fraise-de-dbonding`
+  - **mandrin à disque** (2 produits) `mandrin-a-disque`
+  - **fraise à os** (4 produits) `fraise-a-os`
+  - **mandrin papier abrasif** (1 produits) `mandrin-papier-abrasif`
+  - **fraise en céramique** (1 produits) `fraise-en-ceramique`
+- **Sur blouse** `sur-blouse`
+  - **Sur blouse jetable** (4 produits) `sur-blouse-jetable`
+- **Endodontie** `endodontie`
+  - **réglette endo** (9 produits) `reglette-endo`
+  - **endobox et porte lime** (12 produits) `endobox-et-porte-lime`
+  - **médication provisoire** (7 produits) `medication-provisoire`
+  - **spreader** (8 produits) `spreader`
+  - **racleur** (10 produits) `racleur`
+  - **broche** (8 produits) `broche`
+  - **Bourre-Pâte et Lentulo** (3 produits) `lentulo`
+  - **Mta** (13 produits) `mta`
+  - **packs endo** (1 produits) `packs-endo`
+  - **pointes de papier absorbant** (23 produits) `points-papier-absorbant`
+  - **tire nerfs** (4 produits) `tire-nerfs`
+  - **accessoires endo** (12 produits) `accessoires-endo`
+  - **aiguille d'irrigation** (7 produits) `aiguille-dirrigation`
+  - **solvant canalaire** (3 produits) `solvant-canalaire`
+  - **plugger** (12 produits) `plugger`
+  - **divers produits endo** (2 produits) `divers-produits-endo`
+  - **irrigation canalaire** (6 produits) `irrigation-canalaire`
+- **Inserts** `inserts`
+  - **insert de prophylaxie** (25 produits) `insert-de-prophylaxie`
+  - **insert parodontologie** (26 produits) `insert-parodontologie`
+  - **insert endodontique** (42 produits) `insert-endodontique`
+  - **insert de prothèse** (13 produits) `insert-de-prothese`
+  - **clés** (1 produits) `cles`
+  - **insert pour implantologie** (17 produits) `insert-pour-implantologie`
+  - **Insert Piezochirurgie** (26 produits) `insert-piezochirurgie`
+  - **insert orthodontique** (1 produits) `insert-orthodontique`
+  - **porte inserts** (1 produits) `porte-inserts`
+- **obturation canalaire** `obturation-canalaire`
+  - **à base de résine** (8 produits) `a-base-de-resine`
+  - **biocéramique canalaire** (9 produits) `bioceramique-canalaire`
+  - **gutta percha poudre** (2 produits) `gutta-percha-poudre`
+  - **gutta percha bar** (2 produits) `gutta-percha-bar`
+  - **divers produits d’obturation endo** (2 produits) `divers-produits-dobturation-endo`
+- **silicone type C de condensation** `silicone-type-c-de-condensation`
+  - **Light C** (5 produits) `light-c`
+  - **Lourd C** (5 produits) `lourd-c`
+  - **Pack silicone type C** (5 produits) `pack-silicone-type-c`
+  - **Catalyseur** (5 produits) `catalyseur`
+- **Les résines** `les-resines`
+  - **résine pour provisoire** (13 produits) `resine-pour-provisoire`
+  - **résine de collage** (5 produits) `resine-de-collage`
+  - **résine calcinable** (8 produits) `resine-calcinable`
+  - **résine de rebasage** (7 produits) `resine-de-rebasage`
+- **Divers** `divers`
+  - **Visière de protection** (3 produits) `visiere-de-protection`
+  - **lubrifiant dentaire** (14 produits) `spray-lubrifiant`
+  - **écarteur de joue et ouvre bouche** (18 produits) `ecarteur-de-joue-et-ouvre-bouche`
+  - **cale bouche** (4 produits) `cale-bouche`
+  - **présentoir dentaire** (3 produits) `presentoir-dentaire`
+  - **miroir à main** (1 produits) `miroir-a-main`
+  - **modèle éducatif et explicatif** (1 produits) `modele-educatif-et-explicatif`
+  - **acide citrique poudre** (1 produits) `acide-citrique-poudre`
+  - **Lunettes de protection** (5 produits) `lunettes-de-protection`
+  - **pompe remplissage seringue** (1 produits) `pompe-remplissage-seringue`
+  - **acide citrique liquide** (3 produits) `acide-citrique-liquide`
+- **Examen et Diagnostic** `examen-et-diagnostic`
+  - **sonde paro** (25 produits) `sonde-paro`
+  - **Sonde** (58 produits) `sonde`
+  - **Precelle** (2 produits) `precelle`
+  - **Miroir** (25 produits) `miroir`
+  - **Manche miroir** (23 produits) `manche-miroir`
+  - **Kit examen et diagnostic** (9 produits) `kit-examen-et-diagnostic`
+  - **haricot** (3 produits) `haricot`
+  - **Plateau** (7 produits) `plateau`
+- **silicone type A par addition** `silicone-type-a-par-addition`
+  - **Light A** (20 produits) `light-a`
+  - **Lourd A** (8 produits) `lourd-a`
+  - **Pack silicone type A** (3 produits) `pack-silicone-type-a`
+- **Seringue d'anesthésie** `seringue-danesthesie`
+  - **Seringue d'anesthésie sans aspiration** (4 produits) `seringue-danesthesie-sans-aspiration`
+  - **Seringue d'anesthésie avec aspiration** (6 produits) `seringue-danesthesie-avec-aspiration`
+- **hydroxyde de calcium** `hydroxyde-de-calcium`
+  - **hydroxyde de calcium auto** (13 produits) `hydroxyde-de-calcium-auto`
+  - **hydroxyde de calcium poudre** (3 produits) `hydroxyde-de-calcium-poudre`
+  - **hydroxyde de calcium photo** (5 produits) `hydroxyde-de-calcium-photo`
+- **edta** `edta`
+  - **edta liquide** (10 produits) `liquide`
+  - **edta gel** (12 produits) `creme`
+- **Masque chirurgical** `masque-chirurgical`
+  - **Type IIR** (9 produits) `type-iir`
+- **Masque FFP** `masque-ffp`
+  - **FFP2** (2 produits) `ffp2`
+- **Hygiène et désinfection** `hygiene-et-desinfection`
+  - **lingette désinfectante** (9 produits) `lingette-desinfectante`
+  - **Chlorhexidine** (1 produits) `chlorhexidine`
+  - **désodorisant spray** (34 produits) `desodorisant-spray`
+  - **solution désinfectante et nettoyante** (25 produits) `solution-desinfectante-et-nettoyante`
+  - **spray désinfectant** (18 produits) `spray-desinfectant`
+  - **collecteur d'aiguilles** (6 produits) `collecteur-daiguilles`
+  - **box de désinfection fraises et limes** (1 produits) `box-de-desinfection-fraises-et-limes`
+  - **tapis de décontamination** (1 produits) `tapis-de-decontamination`
+  - **gel hydro alcoolique** (2 produits) `gel-hydro-alcoolique`
+  - **divers articles d’hygiène** (3 produits) `divers-articles-dhygiene`
+  - **savon liquide** (1 produits) `savon-liquide`
+  - **brosse de nettoyage** (1 produits) `brosse-de-nettoyage`
+  - **pack désinfectant** (1 produits) `pack-desinfectant`
+- **facettes** `facettes`
+  - **coffret de collage** (2 produits) `coffret-de-collage`
+  - **facettes résines** (1 produits) `facettes-resines`
+  - **kit facettes** (1 produits) `kit-facettes`
+- **Blanchiment** `blanchiment`
+  - **blanchiment sur fauteuil** (9 produits) `blanchiment-sur-fauteuil`
+  - **blanchiment ambulatoire** (11 produits) `blanchiment-ambulatoire`
+  - **micro abrasion** (3 produits) `micro-abrasion`
+  - **crayon de blanchiment** (1 produits) `crayon-de-blanchiment`
+  - **blanchiment interne** (1 produits) `blanchiment-interne`
+  - **dentifrice blanchissant** (1 produits) `dentifrice-blanchissant`
+- **Gants** `gants`
+  - **Gants Latex** (7 produits) `gants-latex`
+  - **Gants stériles chirurgicaux** (3 produits) `gants-steriles-chirurgicaux`
+  - **Gants nitrile** (7 produits) `gants-nitrile`
+- **Stérilisation** `sterilisation`
+  - **gaine et rouleau de stérilisation** (35 produits) `gaine-et-rouleau-de-sterilisation`
+  - **poche de stérilisation** (8 produits) `poche-de-sterilisation`
+  - **test de stérilisation** (1 produits) `test-de-sterilisation`
+  - **divers articles de stérilisation** (1 produits) `divers-articles-de-sterilisation`
+- **Lime** `lime`
+  - **lime mécanisée** (117 produits) `lime-mecanisee`
+  - **lime manuelle K** (37 produits) `lime-manuelle-k`
+  - **lime manuelle H** (15 produits) `lime-manuelle-h`
+  - **Lime Manuelle Diverse** (8 produits) `lime-manuelle-diverse`
+  - **lime de retraitement** (6 produits) `lime-de-retraitement`
+- **amalgame** `amalgame`
+  - **amalgame double dose** (3 produits) `amalgame-double-dose`
+  - **amalgame simple dose** (4 produits) `amalgame-simple-dose`
+  - **amalgame triple dose** (1 produits) `amalgame-triple-dose`
+- **Anesthésie** `anesthesie`
+  - **Aiguilles d'anesthésie** (14 produits) `aiguilles-danesthesie`
+  - **Spray d'anesthésie** (2 produits) `spray-danesthesie`
+  - **Appareils et Accessoires pour Anesthésie** (2 produits) `appareils-accessoires-anesthesie`
+  - **Pistolet d'anesthésie** (2 produits) `pistolet-danesthesie`
+- **Articulateur** `articulateur`
+  - **Articulateur anatomique** (1 produits) `articulateur-anatomique`
+  - **Plaque de montage** (3 produits) `plaque-de-montage`
+  - **Articulateur anatomique semi-adaptable** (1 produits) `articulateur-anatomique-semi-adaptable`
+  - **Arc facial** (1 produits) `arc-facial`
+  - **Table de montage** (1 produits) `table-de-montage`
+  - **Support fourchette** (1 produits) `support-fourchette`
+- **Meuble** `meuble`
+  - **chariot mobile** (9 produits) `chariot-mobile`
+  - **mobilier dentaire** (5 produits) `mobilier-dentaire`
+- **Champ jetable** `champ-jetable`
+  - **Champs carrés** (4 produits) `champs-carres`
+  - **Bavoirs** (5 produits) `bavoirs`
+  - **Rouleau de champs** (1 produits) `rouleau-de-champs`
+  - **Rouleau de champs imperméables** (2 produits) `rouleau-de-champs-impermeables`
+  - **Champ stérile** (3 produits) `champ-sterile`
+  - **Champ bébé** (1 produits) `champ-bebe`
+- **Chirurgie** `chirurgie`
+  - **éponge hémostatique** (1 produits) `eponge-hemostatique`
+  - **lame bistouri** (12 produits) `lame-bistouri`
+- **Radiologie** `radiologie`
+  - **films et clichés radio X** (4 produits) `films-et-cliches-radio-x`
+  - **Étuis de protection** (1 produits) `etuis-de-protection`
+  - **porte radio X** (1 produits) `porte-radio-x`
+  - **Divers articles radio** (2 produits) `divers-articles-radio`
+- **Pédodontie prévention** `pedodontie-prevention`
+  - **sealant** (2 produits) `sealant`
+  - **produit de pulpotomie** (1 produits) `produit-de-pulpotomie`
+  - **lime mécanisée pédo** (5 produits) `lime-mecanisee-pedo`
+  - **Divers articles pédo-prévention** (1 produits) `divers-articles-pedo-prevention`
+  - **gel fluoré** (2 produits) `gel-fluore`
+- **Esthétique** `esthetique`
+  - **digue photo polymérisable** (5 produits) `digue-photo-polymerisable`
+  - **divers articles esthétiques** (4 produits) `divers-articles-esthetiques`
+  - **boite porte gouttière** (4 produits) `boite-porte-gouttiere`
+  - **strass dentaire** (2 produits) `strass-dentaire`
+  - **infiltration de carie** (3 produits) `infiltration-de-carie`
+- **Distributeurs** `distributeurs`
+  - **Distributeur de micro applicateurs** (1 produits) `distributeur-de-micro-applicateurs`
+  - **Distributeur et Pot à coton** (6 produits) `distributeur-et-pot-a-coton`
+  - **Distributeur de gobelets** (2 produits) `distributeur-de-gobelets`
+  - **Distributeur de gants** (1 produits) `distributeur-de-gants`
+  - **Distributeur de bavoirs et champs** (1 produits) `distributeur-de-bavoirs-et-champs`
+  - **Distributeur papier mèche** (2 produits) `distributeur-papier-meche`
+  - **Distributeur de savon** (1 produits) `distributeur-de-savon`
+  - **Distributeur papier en rouleau** (1 produits) `distributeur-papier-en-rouleau`
+  - **Distributeur papier zig zag** (1 produits) `distributeur-papier-zig-zag`
+  - **Distributeur de rouleaux de coton** (1 produits) `distributeur-de-rouleaux-de-coton`
+  - **Distributeur gobelets et papiers** (1 produits) `distributeur-gobelets-et-papiers`
+  - **Distributeur de serviettes** (1 produits) `distributeur-de-serviettes`
+  - **DISTRIBUTEUR DE COMPRESSES** (1 produits) `distributeur-de-compresses`
+- **ressort** `ressort`
+  - **ressort orthodontique** (5 produits) `ressort-orthodontique`
+  - **ressort hélicoïdal ouvert** (3 produits) `ressort-helicoidal-ouvert`
+- **vêtements médicaux** `vetements-medicaux`
+  - **Casaque** (6 produits) `casaque`
+  - **Sabot orthopédique** (1 produits) `sabot-orthopedique`
+- **instrumentations labo** `instrumentations-labo`
+  - **spatule** (10 produits) `spatule`
+  - **instrument à cire** (5 produits) `instrument-a-cire`
+  - **pince de labo** (8 produits) `pince-de-labo`
+  - **compas** (2 produits) `compas`
+  - **Marteau** (1 produits) `marteau`
+  - **ciseaux à plâtre** (1 produits) `ciseaux-a-platre`
+  - **pince coupante** (1 produits) `pince-coupante`
+  - **scie manuel** (1 produits) `scie-manuel`
+  - **pinceaux** (8 produits) `pinceaux`
+- **pinces orthodontiques** `pinces-orthodontiques`
+  - **présentoir pince ortho** (5 produits) `presentoir-pince-ortho`
+  - **pince retrait brackets et bagues** (10 produits) `pince-retrait-brackets`
+  - **pince de pliage** (24 produits) `pince-de-pliage`
+  - **Pince coupante ortho** (18 produits) `pince-distale`
+  - **pince de tweed** (10 produits) `pince-de-tweed`
+  - **pince weingart** (4 produits) `pince-weingart`
+  - **pince tri bec** (4 produits) `pince-tri-bec`
+  - **pinces ortho diverses** (5 produits) `pinces-ortho-diverses`
+  - **Pince de séparation élastique** (2 produits) `pince-de-sparation-lastique`
+  - **Pince à aligneurs** (6 produits) `pince--aligneurs`
+- **Photographie** `photographie`
+  - **miroir photographique** (9 produits) `miroir-photographique`
+  - **écarteur noir** (2 produits) `ecarteur-noir`
+  - **contrasteur photo** (9 produits) `contrasteur-photo`
+  - **divers articles de photographie** (2 produits) `divers-articles-de-photographie`
+  - **kit photographie** (3 produits) `kit-photographie`
+  - **trépied** (1 produits) `trepied`
+  - **flash et lumière** (3 produits) `flash-et-lumiere`
+- **contention** `contention`
+  - **fil de contention** (11 produits) `fil-de-contention`
+- **Housse de protection** `housse-de-protection`
+  - **Housse fauteuil** (3 produits) `housse-fauteuil`
+  - **Housse têtière** (1 produits) `housse-tetiere`
+  - **Housse siège** (1 produits) `housse-siege`
+  - **Housse capteur RVG** (2 produits) `housse-capteur-rvg`
+- **Blouse** `blouse`
+  - **Blouse unisexe** (2 produits) `blouse-unisexe`
+- **Médical et Paramédical** `medical-et-paramedical`
+  - **Seringue à insuline** (2 produits) `seringue-a-insuline`
+  - **test rapide covid** (1 produits) `test-rapide-covid`
+  - **Tensiomètre** (1 produits) `tensiometre`
+  - **glucomètre** (1 produits) `glucometre`
+  - **Paravent médical** (1 produits) `paravent-medical`
+  - **Toise** (1 produits) `toise`
+  - **Otoscope** (1 produits) `otoscope`
+  - **Stéthoscope** (1 produits) `stethoscope`
+  - **Balance pèse personnes** (1 produits) `balance-pse-personnes`
+  - **Marteau à reflexes** (1 produits) `marteau--reflexes`
+  - **Abaisse langue** (1 produits) `abaisse-langue`
+  - **oxymètre de pouls** (1 produits) `oxymetre-de-pouls`
+  - **thermomètre** (1 produits) `thermomtre`
+  - **fibre optique laser** (1 produits) `fibre-optique-laser`
+- **Cabinet Dentaire** `cabinet-dentaire`
+  - **Unité et Fauteuil Dentaire** (25 produits) `unite-et-fauteuil-dentaire`
+  - **Pack Cabinet** (1 produits) `pack-cabinet`
+- **produits et consommables labo** `produits-et-consommables-labo`
+  - **silicone** (1 produits) `silicone`
+  - **céramique ** (3 produits) `ceramique-feldspathique`
+  - **Plâtre** (4 produits) `platre`
+  - **plaque de mélange** (1 produits) `plaque-de-melange`
+  - **Fil pour crochet** (1 produits) `fil-pour-crochet`
+  - **boite de cire** (2 produits) `boite-de-cire`
+  - **revêtement** (3 produits) `revetement`
+  - **séparateurs** (2 produits) `separateurs`
+  - **Vernis** (2 produits) `vernis`
+  - **Dents en acrylique** (3 produits) `dents-en-acrylique`
+  - **disque diamanté** (5 produits) `disque-diamante`
+  - **résine à chaud** (6 produits) `resine-a-chaud`
+  - **résine à froid** (11 produits) `resine-a-froid`
+  - **métal** (4 produits) `metal`
+  - **PLAQUES DE THERMOFORMAGE** (8 produits) `plaque-thermoplastique`
+  - **SABLE POUR SABLEUSE** (4 produits) `sable-pour-sableuse`
+  - **gouttière photo pour PEI** (2 produits) `gouttiere-photo-pour-pei`
+  - **résine auto** (2 produits) `resine-auto`
+  - **baguette de soudure** (1 produits) `baguette-de-soudure`
+  - **résines acryliques** (3 produits) `resines-acryliques`
+  - **Spray occlusal** (1 produits) `spray-occlusal`
+  - **scan spray** (1 produits) `scan-spray`
+  - **résine d'imprimante** (15 produits) `resine-dimprimante`
+  - **disque zircone** (6 produits) `disque-zircone`
+  - **Disque Standard** (2 produits) `disque-standard`
+  - **cire** (1 produits) `cire`
+  - **pâte à polir** (1 produits) `pate-a-polir`
+- **équipement labo** `equipement-labo`
+  - **Fraiseuse** (10 produits) `fraiseuse`
+  - **Polymérisateurs** (4 produits) `polymerisateurs`
+  - **chambre UV** (1 produits) `chambre-uv`
+  - **ASPIRATEUR LABO** (4 produits) `aspirateur-labo`
+  - **Centrifugeuse** (3 produits) `centrifugeuse`
+  - **vibrateur** (2 produits) `vibrateur`
+  - **four de chauffe** (4 produits) `four-de-chauffe`
+  - **Fronde à induction** (1 produits) `fronde-a-induction`
+  - **générateur de vapeur** (1 produits) `generateur-de-vapeur`
+  - **malaxeur sous vide** (1 produits) `malaxeur-sous-vide`
+  - **micromoteur de labo** (16 produits) `micromoteur-de-labo`
+  - **moufle et bride** (2 produits) `moufle-et-bride`
+  - **pindex** (1 produits) `pindex`
+  - **presse** (3 produits) `presse`
+  - **sableuse** (5 produits) `sableuse`
+  - **Décanteurs** (1 produits) `decanteurs`
+  - **taille plâtre** (3 produits) `taille-platre`
+  - **tour à polir** (1 produits) `tour-a-polir`
+  - **scanner labo** (3 produits) `scanner-labo`
+  - **Four zircone** (6 produits) `four-zircone`
+  - **imprimante 3d** (7 produits) `imprimante-3d`
+  - **appareil de thermoformage** (3 produits) `appareil-de-thermoformage`
+  - **Accessoires Imprimante 3d** (11 produits) `accessoires-imprimante-3d`
+  - **Four céramique** (2 produits) `four-ceramique`
+- **Laser dentaire** `laser-dentaire`
+  - **Laser tissus mous** (9 produits) `laser-tissus-mous`
+  - **Laser polyvalent** (3 produits) `laser-polyvalent`
+- **Laboratoire de Prothèse** `laboratoire-de-prothese`
+  - **fraises de labo** (85 produits) `fraises-de-labo`
+  - **divers articles labo prothèse** (1 produits) `divers-articles-labo-prothese`
+- **Produits et consommables ** `produits-et-consommables`
+  - **Prophylaxie Polissage** (1 produits) `prophylaxie-polissage`

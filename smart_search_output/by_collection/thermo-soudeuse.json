@@ -1,0 +1,1569 @@
+{
+  "collection": {
+    "key": "thermo-soudeuse",
+    "count": 7,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "thermo-soudeuse",
+      "name": "Thermosoudeuse",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 20,
+      "parentId": "64528b87e94d9e8083258032",
+      "created_at": 1683131279529,
+      "updated_at": 1747526602592,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528b8fe94d9e8083258049",
+      "parent": {
+        "name": "Equipement",
+        "key": "equipement"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:03:22",
+      "formatted_created_at": "2023-05-03 16:27:59"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=thermo-soudeuse&tags_filters="
+  },
+  "products_count": 7,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Thermosoudeuse - 3TECH DENTAL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 560,
+      "description": "<ul><li><p>Idéal pour sceller les emballages de stérilisation avec des soudures rapides.</p></li><li><p>Réalise des soudures rapides sur les gaines et les sachets de stérilisation.</p></li><li><p>Pas besoin de temps de refroidissement entre deux opérations successives.</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67ef2b07ca012ec5adda1a33"
+      ],
+      "collectionsKeys": [
+        "thermo-soudeuse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67ef2a89ca012ec5adda1a2f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 560,
+        "maxPrice": 560
+      },
+      "sideAdditionalAttributes": {
+        "mark": "3tech"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743727241961,
+      "updated_at": 1765240992519,
+      "id": "67ef2a89ca012ec5adda1a30",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Thermosoudeuse.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743727366365__1038__thermosoudeuse_jpg",
+          "size": 47885,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743727366774__30966__PREVIEW__Thermosoudeuse.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743727367048,
+          "updated_at": 1743727367048,
+          "id": "67ef2b07ca012ec5adda1a33"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Thermosoudeuse - 3TECH DENTAL",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 560,
+        "shipping": {},
+        "key": "",
+        "imageId": "67ef2b07ca012ec5adda1a33",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743727241933,
+        "updated_at": 1765240992516,
+        "id": "67ef2a89ca012ec5adda1a2f",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Thermosoudeuse.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743727366365__1038__thermosoudeuse_jpg",
+          "size": 47885,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743727366774__30966__PREVIEW__Thermosoudeuse.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743727367048,
+          "updated_at": 1743727367048,
+          "id": "67ef2b07ca012ec5adda1a33"
+        },
+        "formattedPrice": "560DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "thermo-soudeuse",
+          "name": "Thermosoudeuse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 20,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1683131279529,
+          "updated_at": 1747526602592,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8fe94d9e8083258049",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:59"
+        }
+      ],
+      "price": "560DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67ef2a89ca012ec5adda1a30-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:12",
+      "formatted_created_at": "2025-04-04 00:40:41"
+    },
+    {
+      "version": "1.0.0",
+      "title": "THERMOSOUDEUSE - LAFOMED",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 650,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                THERMOSODEUSE - LAFOMED\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64551d93524c69f6f124f6d6"
+      ],
+      "collectionsKeys": [
+        "thermo-soudeuse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64551d93524c69f6f124f6d7",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 650,
+        "maxPrice": 650
+      },
+      "sideAdditionalAttributes": {
+        "mark": "lafomed"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683299731378,
+      "updated_at": 1765238953657,
+      "id": "64551d93524c69f6f124f6d8",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "THERMOSODEUSE.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299731261__93030__thermosodeuse_jpg",
+          "size": 42672,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299731330__2391__PREVIEW__THERMOSODEUSE.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683299731356,
+          "updated_at": 1683299731356,
+          "id": "64551d93524c69f6f124f6d6",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "THERMOSOUDEUSE - LAFOMED",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 650,
+        "shipping": {},
+        "key": "",
+        "imageId": "64551d93524c69f6f124f6d6",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683299731378,
+        "updated_at": 1765238953654,
+        "id": "64551d93524c69f6f124f6d7",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "THERMOSODEUSE.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299731261__93030__thermosodeuse_jpg",
+          "size": 42672,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299731330__2391__PREVIEW__THERMOSODEUSE.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683299731356,
+          "updated_at": 1683299731356,
+          "id": "64551d93524c69f6f124f6d6",
+          "hidden": false
+        },
+        "formattedPrice": "650DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "thermo-soudeuse",
+          "name": "Thermosoudeuse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 20,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1683131279529,
+          "updated_at": 1747526602592,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8fe94d9e8083258049",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:59"
+        }
+      ],
+      "price": "650DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64551d93524c69f6f124f6d8-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:09:13",
+      "formatted_created_at": "2023-05-05 15:15:31"
+    },
+    {
+      "version": "1.0.0",
+      "title": "THERMOSOUDEUSE SEAL120 - RUNYES",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 677.4,
+      "description": "<ul><li><p><strong>Tension:</strong> AC 230V 50-60Hz</p></li><li><p><strong>Puissance:</strong> 100W</p></li><li><p><strong>Largeur d’indentation:</strong> 12 mm</p></li><li><p><strong>Largeur d’étanchéité maximale:</strong> 300 mm</p></li><li><p><strong>Vitesse de scellage:</strong> 7,5 m / Minute</p></li><li><p><strong>Température d’étanchéité:</strong> 200 ± 100 degrés</p></li><li><p><strong>Taille de l’emballage:</strong> 545 X 440 X 240 mm</p></li><li><p><strong>Poids N/G:</strong> 4,8 Kg / 7 Kg</p></li><li><p><strong>Chauffage:</strong> Seulement 3 Minutes pour atteindre 200 ± 100 degrés</p></li><li><p><strong>Garde une température constante</strong></p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663fd911fb36134d99b7376e",
+        "663fd877fb36134d99b7376d"
+      ],
+      "collectionsKeys": [
+        "thermo-soudeuse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663fd84ffb36134d99b7376b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 677.4,
+        "maxPrice": 677.4
+      },
+      "sideAdditionalAttributes": {
+        "mark": "runyes"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715460175173,
+      "updated_at": 1765240475897,
+      "id": "663fd84ffb36134d99b7376c",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "73878-10373644.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715460369504__29851__73878_10373644_jpg",
+          "size": 90913,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715460369919__95882__PREVIEW__73878-10373644.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715460369968,
+          "updated_at": 1715460369968,
+          "id": "663fd911fb36134d99b7376e",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "RYSEAL120.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715460215688__36592__ryseal120_jpg",
+          "size": 13545,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715460215901__45379__PREVIEW__RYSEAL120.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715460215938,
+          "updated_at": 1715460215938,
+          "id": "663fd877fb36134d99b7376d",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "THERMOSOUDEUSE SEAL120 - RUNYES",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 677.4,
+        "shipping": {},
+        "key": "",
+        "imageId": "663fd911fb36134d99b7376e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715460175172,
+        "updated_at": 1765240475894,
+        "id": "663fd84ffb36134d99b7376b",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "73878-10373644.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715460369504__29851__73878_10373644_jpg",
+          "size": 90913,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715460369919__95882__PREVIEW__73878-10373644.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715460369968,
+          "updated_at": 1715460369968,
+          "id": "663fd911fb36134d99b7376e",
+          "hidden": false
+        },
+        "formattedPrice": "677DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "thermo-soudeuse",
+          "name": "Thermosoudeuse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 20,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1683131279529,
+          "updated_at": 1747526602592,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8fe94d9e8083258049",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:59"
+        }
+      ],
+      "price": "677DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663fd84ffb36134d99b7376c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:34:35",
+      "formatted_created_at": "2024-05-11 20:42:55"
+    },
+    {
+      "version": "1.0.0",
+      "title": "THERMOSOUDEUSE SEALER X330 - SIGER",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 700,
+      "description": "<p>– Le réchauffeur spécial rend le sac de stérilisation uniformément chauffé et offre de bonnes performances d’étanchéité. </p><p>– La bande d’étanchéité de 12 mm rend l’étanchéité plus solide. </p><p>– La lame en acier inoxydable intégrée permet une coupe à plat.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65d1549202f2a9d15aec347f"
+      ],
+      "collectionsKeys": [
+        "thermo-soudeuse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65d1547d02f2a9d15aec347d",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 700,
+        "maxPrice": 750
+      },
+      "sideAdditionalAttributes": {
+        "mark": "siger"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708217469505,
+      "updated_at": 1765239933324,
+      "id": "65d1547d02f2a9d15aec347e",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-2d370db9-f8e2-45c2-89e6-713c8f7703ac.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708217490092__9462__pimage_2d370db9_f8e2_45c2_89e6_713c8f7703ac_jpg",
+          "size": 56776,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708217490539__10645__PREVIEW__pImage-2d370db9-f8e2-45c2-89e6-713c8f7703ac.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708217490591,
+          "updated_at": 1708217490592,
+          "id": "65d1549202f2a9d15aec347f",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "THERMOSOUDEUSE SEALER X330 - SIGER",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 700,
+        "shipping": {},
+        "key": "",
+        "imageId": "65d1549202f2a9d15aec347f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708217469498,
+        "updated_at": 1765239933320,
+        "id": "65d1547d02f2a9d15aec347d",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-2d370db9-f8e2-45c2-89e6-713c8f7703ac.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708217490092__9462__pimage_2d370db9_f8e2_45c2_89e6_713c8f7703ac_jpg",
+          "size": 56776,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708217490539__10645__PREVIEW__pImage-2d370db9-f8e2-45c2-89e6-713c8f7703ac.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708217490591,
+          "updated_at": 1708217490592,
+          "id": "65d1549202f2a9d15aec347f",
+          "hidden": false
+        },
+        "formattedPrice": "700DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "thermo-soudeuse",
+          "name": "Thermosoudeuse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 20,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1683131279529,
+          "updated_at": 1747526602592,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8fe94d9e8083258049",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:59"
+        }
+      ],
+      "price": "700DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65d1547d02f2a9d15aec347e-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:33",
+      "formatted_created_at": "2024-02-18 00:51:09"
+    },
+    {
+      "version": "1.0.0",
+      "title": "THERMOSOUDEUSE BMS SEAL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1300,
+      "description": "<p>BMS-03</p><p>– Thermo soudeuse électronique.</p><p>– Dimensions contenues pour un facile encaissement dans les ameublements des salles de stérilisation.</p><p>– Le dispositif de blocage rouleau en métal, maintenant le rouleau toujours arrêté, rend plus facile et meilleur l’utilisation.</p><p><strong>La fiche technique:</strong></p><ul><li><p>Dimensions: 445 x 198 x 385 mm (lxhxp)</p></li><li><p>Tension d’alimentation : 230 V – 50-60 Hz</p></li><li><p>Puissance : 100 W</p></li><li><p>Poids : 7,5 Kg;</p></li><li><p>Soudage à température constante : 12 mm</p></li><li><p>Utilisable avec des rouleaux de 100 à 200 m</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6622f92c0ff19edc6bb10cc6",
+        "6622f9430ff19edc6bb10cc7"
+      ],
+      "collectionsKeys": [
+        "thermo-soudeuse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6622f90a0ff19edc6bb10cc4",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1300,
+        "maxPrice": 1300
+      },
+      "sideAdditionalAttributes": {
+        "mark": "bms-dental-"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713568010324,
+      "updated_at": 1765240093928,
+      "id": "6622f90a0ff19edc6bb10cc5",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "BMS-SEAL..-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713568043736__61584__bms_seal___1_png",
+          "size": 69457,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713568044864__60694__PREVIEW__BMS-SEAL..-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713568044902,
+          "updated_at": 1713568044902,
+          "id": "6622f92c0ff19edc6bb10cc6",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "BMS-SEAL..avif",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713568066467__75926__bms_seal__avif",
+          "size": 94905,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713568067359__67222__PREVIEW__BMS-SEAL..avif",
+          "type": "image/avif",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713568067388,
+          "updated_at": 1713568067388,
+          "id": "6622f9430ff19edc6bb10cc7",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "THERMOSOUDEUSE BMS SEAL",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1300,
+        "shipping": {},
+        "key": "",
+        "imageId": "6622f92c0ff19edc6bb10cc6",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713568010323,
+        "updated_at": 1765240093924,
+        "id": "6622f90a0ff19edc6bb10cc4",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "BMS-SEAL..-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713568043736__61584__bms_seal___1_png",
+          "size": 69457,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713568044864__60694__PREVIEW__BMS-SEAL..-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713568044902,
+          "updated_at": 1713568044902,
+          "id": "6622f92c0ff19edc6bb10cc6",
+          "hidden": false
+        },
+        "formattedPrice": "1 300DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "thermo-soudeuse",
+          "name": "Thermosoudeuse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 20,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1683131279529,
+          "updated_at": 1747526602592,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8fe94d9e8083258049",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:59"
+        }
+      ],
+      "price": "1 300DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6622f90a0ff19edc6bb10cc5-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:28:13",
+      "formatted_created_at": "2024-04-19 23:06:50"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Euroseal® Thermosoudeuse - Euronda",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1500,
+      "description": "<p>Design, qualité, simplicité et adaptabilité dans une seule thermosoudeuse.</p><p>La thermosoudeuse Euroseal® est design, compacte, ergonomique et facile à utiliser.&nbsp;</p><p>Largeur de soudure :&nbsp;12 mm</p><p>Largeur de la zone de soudure :&nbsp;310 mm</p><p>Dimensions</p><p>standard:&nbsp;440 x 390 x 315 mm</p><ul><li><p>avec rouleaux au mur:&nbsp;440 x 300 x 200 mm</p></li><li><p>avec double rouleaux:&nbsp;440 x 390 x 420 mm</p></li></ul><p>Poids&nbsp;7,1 kg</p><p>Puissance Puissance absorbée :&nbsp;100 W</p><p>Tension d’alimentation:&nbsp;200 – 240 V; 50/60 Hz</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "665dc79709d254be07832246"
+      ],
+      "collectionsKeys": [
+        "thermo-soudeuse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "665dc71109d254be07832244",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1500,
+        "maxPrice": 1500
+      },
+      "sideAdditionalAttributes": {
+        "mark": "euronda"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1717421841511,
+      "updated_at": 1765240643936,
+      "id": "665dc71109d254be07832245",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "thermosoudeuse-euronda-euroseal.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717421975603__13248__thermosoudeuse_euronda_euroseal_jpg",
+          "size": 48315,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717421975895__90573__PREVIEW__thermosoudeuse-euronda-euroseal.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717421975940,
+          "updated_at": 1717421975940,
+          "id": "665dc79709d254be07832246"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Euroseal® Thermosoudeuse - Euronda",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1500,
+        "shipping": {},
+        "key": "",
+        "imageId": "665dc79709d254be07832246",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1717421841508,
+        "updated_at": 1765240643933,
+        "id": "665dc71109d254be07832244",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "thermosoudeuse-euronda-euroseal.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717421975603__13248__thermosoudeuse_euronda_euroseal_jpg",
+          "size": 48315,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717421975895__90573__PREVIEW__thermosoudeuse-euronda-euroseal.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717421975940,
+          "updated_at": 1717421975940,
+          "id": "665dc79709d254be07832246"
+        },
+        "formattedPrice": "1 500DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "thermo-soudeuse",
+          "name": "Thermosoudeuse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 20,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1683131279529,
+          "updated_at": 1747526602592,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8fe94d9e8083258049",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:59"
+        }
+      ],
+      "price": "1 500DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/665dc71109d254be07832245-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:37:23",
+      "formatted_created_at": "2024-06-03 13:37:21"
+    },
+    {
+      "version": "1.0.0",
+      "title": "MELAseal 200 (Thermosoudeuse) - MELAG",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1750,
+      "description": "<p>La soudeuse compacte à valider MELAseal 200 réunit les avantages de la célèbre série MELAseal 100+ et ceux des soudeuses de grande taille à défilement continu. Elle est une référence dans le domaine des soudeuses, en raison notamment de sa simplicité d'utilisation et de son système de documentation.</p><p><strong>MELAseal 200</strong></p><p><strong>La réinvention du dispositif de scellement.</strong></p><p>Sceller des instruments peut être si simple. Avec la scelleuse à barres MELAseal 200, vous pouvez achever le processus d'emballage en un rien de temps - et sans pauses gênantes.</p><ul><li><p><strong>Dimensions compactes de l'appareil</strong></p><p>avec dispositif de coupe intégré</p></li><li><p><strong>Temps de préchauffage courts</strong></p><p>de seulement 100 secondes</p></li><li><p><strong>Documentation sécurisée</strong></p><p>par le biais de deux interfaces USB intégrées</p></li><li><p><strong>Assistant d'installation intelligent</strong></p><p>pour l'auto-commissionnement par l'équipe du cabinet</p></li></ul><ul><li><p><strong>Particulièrement conviviale</strong></p><p>grâce au concept MELAG à 4 touches avec écran LCD</p></li><li><p><strong>Concept d'exploitation individuel</strong></p><p>avec poignée à droite ou à gauche</p></li><li><p><strong>Une efficacité énergétique remarquable</strong></p><p>avec fonctions éco et veille</p></li></ul><p><strong>Qualité fabriquée en Allemagne</strong></p><p>développé, conçu et produit à Berlin</p><p style=\"text-align: left\"><strong>Faites-le vous-même :<br>Installation et validation</strong></p><p>Grâce à nos didacticiels vidéo et à nos instructions de validation, vous pouvez effectuer la mise en service vous-même, sans l'aide d'un technicien.</p><p style=\"text-align: left\"><strong>Pour les tâches importantes. Dans les espaces les plus restreints.</strong></p><p>MELAseal 200 est le dispositif de scellement validable le plus compact de sa catégorie. Les dimensions compactes et le concept innovant MELAG de la barre de soudure garantissent un emballage efficace des instruments en cabinet et en clinique.</p><p style=\"text-align: left\"><strong>Tient ses promesses : notre porte-bobine.</strong></p><p>La diversité des distributeurs de bobines disponibles permet d'adapter l'appareil de scellage aux besoins de votre salle de décontamination - que vous souhaitiez stocker les bobines derrière ou au-dessus de l'appareil de scellage.</p><p>Vous souhaitez encore plus de confort ? Le distributeur de bobines \"Deluxe\" établit de nouvelles normes : Son volant intégré permet de contrôler entièrement l'alimentation en rouleaux de stérilisation transparents. Il n'est plus nécessaire de procéder à une alimentation manuelle qui prend du temps.</p><p>L'appareil de scellage est prêt à l'emploi en 90 secondes et permet l'emballage successif d'instruments en seulement 3 secondes sans pause.</p><p style=\"text-align: center\"><strong>Les avantages en un coup d'œil</strong></p><h4>Deux interfaces USB pour la sortie des journaux</h4><p>Pour une sécurité maximale, MELAseal 200 surveille les paramètres du processus, à savoir la température, la pression de contact et la durée des processus de scellage. Les journaux de scellage sont transférés rapidement et conformément à la loi via les interfaces vers la clé USB ou vers votre ordinateur.</p><h4>Sécurité juridique grâce à la conformité à la norme EN ISO 11607-2</h4><p>MELAseal 200 répond à toutes les exigences normatives et garantit ainsi une sécurité juridique totale. Grâce à nos tutoriels vidéo et au guide de validation, vous pouvez effectuer vous-même l'installation, la mise en service et la validation initiale.</p><h4>Concept intuitif à quatre touches avec affichage et signal LED</h4><p>Grâce aux touches programmables et à l'écran LCD, toutes les fonctions peuvent être adaptées aux besoins de votre cabinet : Profitez des fonctions intégrées de gestion des utilisateurs, de contrôle des scellés, d'écologie et de veille pour un maximum de confort.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "680e9875cc69aed45ed5bae4"
+      ],
+      "collectionsKeys": [
+        "thermo-soudeuse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "680e94b2cc69aed45ed5baca",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1750,
+        "maxPrice": 1750
+      },
+      "sideAdditionalAttributes": {
+        "mark": "melag"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745786034096,
+      "updated_at": 1765241116869,
+      "id": "680e94b2cc69aed45ed5bacb",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "MicrosoftTeams-image__799_-min.avif",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745786997527__38908__microsoftteams_image__799__min_avif",
+          "size": 23460,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745786997893__36666__PREVIEW__MicrosoftTeams-image__799_-min.avif",
+          "type": "image/avif",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745786997936,
+          "updated_at": 1745786997936,
+          "id": "680e9875cc69aed45ed5bae4"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "MELAseal 200 (Thermosoudeuse) - MELAG",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1750,
+        "shipping": {},
+        "key": "",
+        "imageId": "680e9875cc69aed45ed5bae4",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745786034093,
+        "updated_at": 1765241116865,
+        "id": "680e94b2cc69aed45ed5baca",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "MicrosoftTeams-image__799_-min.avif",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745786997527__38908__microsoftteams_image__799__min_avif",
+          "size": 23460,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745786997893__36666__PREVIEW__MicrosoftTeams-image__799_-min.avif",
+          "type": "image/avif",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745786997936,
+          "updated_at": 1745786997936,
+          "id": "680e9875cc69aed45ed5bae4"
+        },
+        "formattedPrice": "1 750DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "thermo-soudeuse",
+          "name": "Thermosoudeuse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 20,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1683131279529,
+          "updated_at": 1747526602592,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8fe94d9e8083258049",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:59"
+        }
+      ],
+      "price": "1 750DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/680e94b2cc69aed45ed5bacb-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:16",
+      "formatted_created_at": "2025-04-27 20:33:54"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:31:39.587519"
+}

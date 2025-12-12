@@ -1,0 +1,681 @@
+{
+  "collection": {
+    "key": "seringue-jetable",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "seringue-jetable",
+      "name": "Seringue Jetable",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 1,
+      "parentId": "64528b89e94d9e8083258039",
+      "created_at": 1717546526530,
+      "updated_at": 1747526948645,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "665fae1ea174b1f51e78249d",
+      "parent": {
+        "name": "Usage unique",
+        "key": "usage-unique"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:09:08",
+      "formatted_created_at": "2024-06-05 00:15:26"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=seringue-jetable&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "100 SERINGUES JETABLES 3ML - TOTAL SAFETY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 25,
+      "description": "<p><strong>Marque: </strong>Total Safety</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "665fafeba174b1f51e7824ad"
+      ],
+      "collectionsKeys": [
+        "seringue-jetable"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "665fafd9a174b1f51e7824a8",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 25,
+        "maxPrice": 25
+      },
+      "sideAdditionalAttributes": {
+        "mark": "totalsafety"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1717546969537,
+      "updated_at": 1765240673290,
+      "id": "665fafd9a174b1f51e7824a9",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "seringue-irrigation-3ml-100pieces.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717546987279__55437__seringue_irrigation_3ml_100pieces_jpg",
+          "size": 15719,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717546987401__46560__PREVIEW__seringue-irrigation-3ml-100pieces.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717546987449,
+          "updated_at": 1717546987449,
+          "id": "665fafeba174b1f51e7824ad"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "100 SERINGUES JETABLES 3ML - TOTAL SAFETY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 25,
+        "shipping": {},
+        "key": "",
+        "imageId": "665fafeba174b1f51e7824ad",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1717546969532,
+        "updated_at": 1765240673288,
+        "id": "665fafd9a174b1f51e7824a8",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "seringue-irrigation-3ml-100pieces.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717546987279__55437__seringue_irrigation_3ml_100pieces_jpg",
+          "size": 15719,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717546987401__46560__PREVIEW__seringue-irrigation-3ml-100pieces.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717546987449,
+          "updated_at": 1717546987449,
+          "id": "665fafeba174b1f51e7824ad"
+        },
+        "formattedPrice": "25DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "seringue-jetable",
+          "name": "Seringue Jetable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b89e94d9e8083258039",
+          "created_at": 1717546526530,
+          "updated_at": 1747526948645,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "665fae1ea174b1f51e78249d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "usage-unique",
+            "name": "Usage unique",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 18,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273765,
+            "updated_at": 1747526948258,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b89e94d9e8083258039",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:09:08",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:09:08",
+          "formatted_created_at": "2024-06-05 00:15:26"
+        }
+      ],
+      "price": "25DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/665fafd9a174b1f51e7824a9-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:37:53",
+      "formatted_created_at": "2024-06-05 00:22:49"
+    },
+    {
+      "version": "1.0.0",
+      "title": "100 SERINGUES JETABLES 5ML - TOTAL SAFETY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 33,
+      "description": "<p><strong>Marque: </strong>Total Safety</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "665fb0aea174b1f51e7824b7"
+      ],
+      "collectionsKeys": [
+        "seringue-jetable"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "665fb07fa174b1f51e7824b5",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 33,
+        "maxPrice": 33
+      },
+      "sideAdditionalAttributes": {
+        "mark": "totalsafety"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1717547135559,
+      "updated_at": 1765240673729,
+      "id": "665fb07fa174b1f51e7824b6",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "seringue-irrigation-5ml-100pieces.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717547182036__34962__seringue_irrigation_5ml_100pieces_jpg",
+          "size": 47570,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717547182287__26273__PREVIEW__seringue-irrigation-5ml-100pieces.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717547182316,
+          "updated_at": 1717547182316,
+          "id": "665fb0aea174b1f51e7824b7"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "100 SERINGUES JETABLES 5ML - TOTAL SAFETY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 33,
+        "shipping": {},
+        "key": "",
+        "imageId": "665fb0aea174b1f51e7824b7",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1717547135558,
+        "updated_at": 1765240673725,
+        "id": "665fb07fa174b1f51e7824b5",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "seringue-irrigation-5ml-100pieces.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717547182036__34962__seringue_irrigation_5ml_100pieces_jpg",
+          "size": 47570,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717547182287__26273__PREVIEW__seringue-irrigation-5ml-100pieces.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717547182316,
+          "updated_at": 1717547182316,
+          "id": "665fb0aea174b1f51e7824b7"
+        },
+        "formattedPrice": "33DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "seringue-jetable",
+          "name": "Seringue Jetable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b89e94d9e8083258039",
+          "created_at": 1717546526530,
+          "updated_at": 1747526948645,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "665fae1ea174b1f51e78249d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "usage-unique",
+            "name": "Usage unique",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 18,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273765,
+            "updated_at": 1747526948258,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b89e94d9e8083258039",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:09:08",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:09:08",
+          "formatted_created_at": "2024-06-05 00:15:26"
+        }
+      ],
+      "price": "33DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/665fb07fa174b1f51e7824b6-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:37:53",
+      "formatted_created_at": "2024-06-05 00:25:35"
+    },
+    {
+      "version": "1.0.0",
+      "title": "100 SERINGUES JETABLES 10ML - TOTAL SAFETY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 47,
+      "description": "<p><strong>Marque: </strong>Total Safety</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "665fad7aa174b1f51e782492"
+      ],
+      "collectionsKeys": [
+        "seringue-jetable"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "665fac02a174b1f51e782489",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 47,
+        "maxPrice": 47
+      },
+      "sideAdditionalAttributes": {
+        "mark": "totalsafety"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1717545986477,
+      "updated_at": 1765240672430,
+      "id": "665fac02a174b1f51e78248a",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "seringue-irrigation-10ml-100pieces.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717546362629__97799__seringue_irrigation_10ml_100pieces_jpg",
+          "size": 24714,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717546362748__41458__PREVIEW__seringue-irrigation-10ml-100pieces.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717546362792,
+          "updated_at": 1717546362792,
+          "id": "665fad7aa174b1f51e782492"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "100 SERINGUES JETABLES 10ML - TOTAL SAFETY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 47,
+        "shipping": {},
+        "key": "",
+        "imageId": "665fad7aa174b1f51e782492",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1717545986476,
+        "updated_at": 1765240672425,
+        "id": "665fac02a174b1f51e782489",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "seringue-irrigation-10ml-100pieces.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717546362629__97799__seringue_irrigation_10ml_100pieces_jpg",
+          "size": 24714,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717546362748__41458__PREVIEW__seringue-irrigation-10ml-100pieces.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717546362792,
+          "updated_at": 1717546362792,
+          "id": "665fad7aa174b1f51e782492"
+        },
+        "formattedPrice": "47DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "seringue-jetable",
+          "name": "Seringue Jetable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b89e94d9e8083258039",
+          "created_at": 1717546526530,
+          "updated_at": 1747526948645,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "665fae1ea174b1f51e78249d",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "usage-unique",
+            "name": "Usage unique",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 18,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273765,
+            "updated_at": 1747526948258,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b89e94d9e8083258039",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:09:08",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:09:08",
+          "formatted_created_at": "2024-06-05 00:15:26"
+        }
+      ],
+      "price": "47DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/665fac02a174b1f51e78248a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:37:52",
+      "formatted_created_at": "2024-06-05 00:06:26"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:46:43.498357"
+}

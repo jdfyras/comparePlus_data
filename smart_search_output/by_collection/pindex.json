@@ -1,0 +1,227 @@
+{
+  "collection": {
+    "key": "pindex",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "pindex",
+      "name": "pindex",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 37,
+      "parentId": "64528b8a11171505cf200605",
+      "created_at": 1683131360932,
+      "updated_at": 1747527057988,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be0e94d9e80832580ff",
+      "parent": {
+        "name": "équipement labo",
+        "key": "equipement-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:57",
+      "formatted_created_at": "2023-05-03 16:29:20"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=pindex&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "PINDEX POUR FORAGE DE PLÂTRE - EUROCEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 2717.55,
+      "description": "<p>EUROCEM EFG130</p><ul><li><p><strong>Input Voltage:</strong> 230 V ac 50 Hz</p></li><li><p><strong>Power:</strong> 150 W</p></li><li><p><strong>Overall dimensions (Cm):</strong> 25W x 26D x 40H</p></li><li><p><strong>Weight:</strong> 15 Kg</p></li><li><p><strong>Speed:</strong> 2800 rpm</p></li><li><p><strong>Drill Diameter:</strong> 3 mm</p></li></ul><p>Drilling device for plaster mouldings, Plexiglas or PVC bases to drive conical pins into the pullout stump technique.</p><p>Equipped with aiming laser for a fine and reliable drilling.</p><p>Drill depth setting through a knob on the device front.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663e8475fb36134d99b735fc"
+      ],
+      "collectionsKeys": [
+        "pindex"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663e83dffb36134d99b735fa",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 2717.55,
+        "maxPrice": 2717.55
+      },
+      "sideAdditionalAttributes": {
+        "mark": "eurocem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715373023179,
+      "updated_at": 1765240447695,
+      "id": "663e83dffb36134d99b735fb",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "EUEFG130-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715373172993__40842__euefg130_1_jpg",
+          "size": 8646,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715373173127__56427__PREVIEW__EUEFG130-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715373173167,
+          "updated_at": 1715373173167,
+          "id": "663e8475fb36134d99b735fc",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PINDEX POUR FORAGE DE PLÂTRE - EUROCEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 2717.55,
+        "shipping": {},
+        "key": "",
+        "imageId": "663e8475fb36134d99b735fc",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715373023176,
+        "updated_at": 1765240447691,
+        "id": "663e83dffb36134d99b735fa",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "EUEFG130-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715373172993__40842__euefg130_1_jpg",
+          "size": 8646,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715373173127__56427__PREVIEW__EUEFG130-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715373173167,
+          "updated_at": 1715373173167,
+          "id": "663e8475fb36134d99b735fc",
+          "hidden": false
+        },
+        "formattedPrice": "2 718DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "pindex",
+          "name": "pindex",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 37,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131360932,
+          "updated_at": 1747527057988,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be0e94d9e80832580ff",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:57",
+          "formatted_created_at": "2023-05-03 16:29:20"
+        }
+      ],
+      "price": "2 718DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663e83dffb36134d99b735fb-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:34:07",
+      "formatted_created_at": "2024-05-10 20:30:23"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:45:38.570966"
+}

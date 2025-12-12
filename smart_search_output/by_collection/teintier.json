@@ -1,0 +1,680 @@
+{
+  "collection": {
+    "key": "teintier",
+    "count": 4,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "teintier",
+      "name": "teintier",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 4,
+      "parentId": "64528b8b11171505cf200607",
+      "created_at": 1683131372143,
+      "updated_at": 1747527115810,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bec11171505cf2006ea",
+      "parent": {
+        "name": "divers articles labo prothèse",
+        "key": "divers-articles-labo-prothese"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:55",
+      "formatted_created_at": "2023-05-03 16:29:32"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=teintier&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Teintier Vita Classique 16 Couleurs",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 150,
+      "description": "<p>Teintier Vita Classique 16 Couleurs A1 - D4</p><p>Le teintier VITA classical A1 – D4&nbsp;<strong>sert à déterminer avec certitude la couleur de la dent</strong>. Avantages: Le teintier VITA classical A1 – D4 est fabriqué avec des dents en céramique stratifiées à la main. La définition sûre des teintes dentaires.&nbsp;</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65d3d59c0e96d2f28c5dc39d"
+      ],
+      "collectionsKeys": [
+        "teintier",
+        "teintier"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65d3d5600e96d2f28c5dc39b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 150,
+        "maxPrice": 150
+      },
+      "sideAdditionalAttributes": {
+        "mark": "vita"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708381536632,
+      "updated_at": 1765239955937,
+      "id": "65d3d5600e96d2f28c5dc39c",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-febba99a-e3e2-4c1c-8650-751a076ce4ca.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708381596551__59966__pimage_febba99a_e3e2_4c1c_8650_751a076ce4ca_jpeg",
+          "size": 39484,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708381596704__33864__PREVIEW__pImage-febba99a-e3e2-4c1c-8650-751a076ce4ca.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708381596752,
+          "updated_at": 1708381596752,
+          "id": "65d3d59c0e96d2f28c5dc39d",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Teintier Vita Classique 16 Couleurs",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 150,
+        "shipping": {},
+        "key": "",
+        "imageId": "65d3d59c0e96d2f28c5dc39d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708381536631,
+        "updated_at": 1765239955933,
+        "id": "65d3d5600e96d2f28c5dc39b",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-febba99a-e3e2-4c1c-8650-751a076ce4ca.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708381596551__59966__pimage_febba99a_e3e2_4c1c_8650_751a076ce4ca_jpeg",
+          "size": 39484,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708381596704__33864__PREVIEW__pImage-febba99a-e3e2-4c1c-8650-751a076ce4ca.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708381596752,
+          "updated_at": 1708381596752,
+          "id": "65d3d59c0e96d2f28c5dc39d",
+          "hidden": false
+        },
+        "formattedPrice": "150DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "teintier",
+          "name": "teintier",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b8b11171505cf200607",
+          "created_at": 1683131372143,
+          "updated_at": 1747527115810,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bec11171505cf2006ea",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers-articles-labo-prothese",
+            "name": "divers articles labo prothèse",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131275065,
+            "updated_at": 1747527115024,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8b11171505cf200607",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:55",
+            "formatted_created_at": "2023-05-03 16:27:55"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:55",
+          "formatted_created_at": "2023-05-03 16:29:32"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "teintier",
+          "name": "teintier",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 32,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131438678,
+          "updated_at": 1747526761579,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2e11171505cf20072c",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:01",
+          "formatted_created_at": "2023-05-03 16:30:38"
+        }
+      ],
+      "price": "150DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65d3d5600e96d2f28c5dc39c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:55",
+      "formatted_created_at": "2024-02-19 22:25:36"
+    },
+    {
+      "version": "1.0.0",
+      "title": "TEINTIER 3D - VITA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 235,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <div class=\"liste\"> <div class=\"text\"> <p>Avec le VITA Linearguide 3D-MASTER, vous définissez rapidement et précisément la teinte de dent correcte. Grâce au design moderne et à la conception systématisée du VITA Linearguide, vous pouvez rapidement identifier la bonne teinte 3D-MASTER.</p> <p>Le VITA Linearguide 3D-MASTER facilite le passage d’un système de prise de teinte classique au VITA SYSTEM 3D-MASTER, un système précis pour la définition et la communication de la teinte.</p> <p>Le VITA Linearguide 3D-MASTER contient les 29 teintes échantillons identiques à celles du VITA Toothguide 3D-MASTER.</p> </div> </div> <div class=\"liste\"> <h3>Avantages</h3> <div class=\"text\"> <p>- Manipulation classique</p> <p>- Utilisation facile</p> <p>- Définition de la teinte sûre, rapide et précise pour satisfaire vos clients</p> <p>- Design moderne reflétant l’esthétique et la clarté</p> </div> </div>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64551910524c69f6f124f494"
+      ],
+      "collectionsKeys": [
+        "teintier",
+        "teintier"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64551910524c69f6f124f495",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 235,
+        "maxPrice": 235
+      },
+      "sideAdditionalAttributes": {
+        "mark": "vita"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683298576354,
+      "updated_at": 1765238874337,
+      "id": "64551910524c69f6f124f496",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "3d.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298576222__23464__3d_jpg",
+          "size": 28744,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298576307__7784__PREVIEW__3d.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683298576329,
+          "updated_at": 1683298576329,
+          "id": "64551910524c69f6f124f494",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "TEINTIER 3D - VITA",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 235,
+        "shipping": {},
+        "key": "",
+        "imageId": "64551910524c69f6f124f494",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683298576353,
+        "updated_at": 1765238874333,
+        "id": "64551910524c69f6f124f495",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "3d.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298576222__23464__3d_jpg",
+          "size": 28744,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683298576307__7784__PREVIEW__3d.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683298576329,
+          "updated_at": 1683298576329,
+          "id": "64551910524c69f6f124f494",
+          "hidden": false
+        },
+        "formattedPrice": "235DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "teintier",
+          "name": "teintier",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528b8b11171505cf200607",
+          "created_at": 1683131372143,
+          "updated_at": 1747527115810,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bec11171505cf2006ea",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers-articles-labo-prothese",
+            "name": "divers articles labo prothèse",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131275065,
+            "updated_at": 1747527115024,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8b11171505cf200607",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:55",
+            "formatted_created_at": "2023-05-03 16:27:55"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:55",
+          "formatted_created_at": "2023-05-03 16:29:32"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "teintier",
+          "name": "teintier",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 32,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131438678,
+          "updated_at": 1747526761579,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2e11171505cf20072c",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:06:01",
+          "formatted_created_at": "2023-05-03 16:30:38"
+        }
+      ],
+      "price": "235DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64551910524c69f6f124f496-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:07:54",
+      "formatted_created_at": "2023-05-05 14:56:16"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:29:45.237778"
+}

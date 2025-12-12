@@ -1,0 +1,948 @@
+{
+  "collection": {
+    "key": "cale-bouche",
+    "count": 4,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "cale-bouche",
+      "name": "cale bouche",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 7,
+      "parentId": "64528b8ae94d9e808325803a",
+      "created_at": 1683131354448,
+      "updated_at": 1747527007636,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bdae94d9e80832580ec",
+      "parent": {
+        "name": "Divers",
+        "key": "divers"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:07",
+      "formatted_created_at": "2023-05-03 16:29:14"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=cale-bouche&tags_filters="
+  },
+  "products_count": 4,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "CALE BOUCHE AUTOCLAVABLE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 12,
+      "description": "<p>-Matériau : silicone.</p><p>-Permet au dentiste de s'assurer que le patient ne ferme pas la cavité buccale pendant le travail.</p><p>-Les différentes tailles permettent de travailler sur des patients d'âges différents.</p><p>-Stérilisable en autoclave à 121°C.</p><p></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645538c7524c69f6f12503fe"
+      ],
+      "collectionsKeys": [
+        "cale-bouche"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645538c7524c69f6f12503ff",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 12,
+        "maxPrice": 35
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cotisen"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683306695410,
+      "updated_at": 1765239345190,
+      "id": "645538c7524c69f6f1250400",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "He967dd11f8c24fcabfecf69c00edce612.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306695231__1144__he967dd11f8c24fcabfecf69c00edce612_jpg",
+          "size": 27747,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306695355__3308__PREVIEW__He967dd11f8c24fcabfecf69c00edce612.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306695380,
+          "updated_at": 1683306695380,
+          "id": "645538c7524c69f6f12503fe",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CALE BOUCHE AUTOCLAVABLE",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 12,
+        "shipping": {},
+        "key": "",
+        "imageId": "645538c7524c69f6f12503fe",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683306695409,
+        "updated_at": 1765239345187,
+        "id": "645538c7524c69f6f12503ff",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "He967dd11f8c24fcabfecf69c00edce612.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306695231__1144__he967dd11f8c24fcabfecf69c00edce612_jpg",
+          "size": 27747,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306695355__3308__PREVIEW__He967dd11f8c24fcabfecf69c00edce612.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306695380,
+          "updated_at": 1683306695380,
+          "id": "645538c7524c69f6f12503fe",
+          "hidden": false
+        },
+        "formattedPrice": "12DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "cale-bouche",
+          "name": "cale bouche",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 7,
+          "parentId": "64528b8ae94d9e808325803a",
+          "created_at": 1683131354448,
+          "updated_at": 1747527007636,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdae94d9e80832580ec",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers",
+            "name": "Divers",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 19,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131274123,
+            "updated_at": 1747527006438,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803a",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:06",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:07",
+          "formatted_created_at": "2023-05-03 16:29:14"
+        }
+      ],
+      "price": "12DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645538c7524c69f6f1250400-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:15:45",
+      "formatted_created_at": "2023-05-05 17:11:35"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Cale Bouche - COTISEN",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 12,
+      "description": "<p>écarteur de bouche à large champ de vision, autoclavable 134° </p><ul><li><p>Il existe 2 couleurs différentes disponibles, vous pouvez choisir en fonction de vos besoins.</p></li><li><p>Fabriqué en matière plastique de qualité, pas facile à déformer ou à endommager.</p></li><li><p>Soutient bien la dent pendant le traitement, magnifique accessoire dentaire.</p></li><li><p>Grand angle de support, large champ de vision, facile et pratique à utiliser.</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65d2728902f2a9d15aec3509",
+        "65d2726602f2a9d15aec3506",
+        "65d2727202f2a9d15aec3507",
+        "65d2727e02f2a9d15aec3508"
+      ],
+      "collectionsKeys": [
+        "cale-bouche"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65d2723102f2a9d15aec3504",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 12,
+        "maxPrice": 12
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cotisen"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708290609133,
+      "updated_at": 1765239939051,
+      "id": "65d2723102f2a9d15aec3505",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-ff9945d2-5eea-4b9b-ace0-ed4062189134.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708290697367__10696__pimage_ff9945d2_5eea_4b9b_ace0_ed4062189134_jpg",
+          "size": 79015,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708290697458__87169__PREVIEW__pImage-ff9945d2-5eea-4b9b-ace0-ed4062189134.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708290697481,
+          "updated_at": 1708290697481,
+          "id": "65d2728902f2a9d15aec3509",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-a07538cb-7a25-42b8-aaf7-1bd902d868a9.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708290662298__52977__pimage_a07538cb_7a25_42b8_aaf7_1bd902d868a9_jpg",
+          "size": 67185,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708290662611__6282__PREVIEW__pImage-a07538cb-7a25-42b8-aaf7-1bd902d868a9.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708290662641,
+          "updated_at": 1708290662641,
+          "id": "65d2726602f2a9d15aec3506",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-d4ec6a84-75fb-4f36-805f-9c355b64791f.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708290674694__3505__pimage_d4ec6a84_75fb_4f36_805f_9c355b64791f_jpg",
+          "size": 12030,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708290674795__1543__PREVIEW__pImage-d4ec6a84-75fb-4f36-805f-9c355b64791f.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708290674842,
+          "updated_at": 1708290674842,
+          "id": "65d2727202f2a9d15aec3507",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-48c11cfa-2e42-4772-943c-f2c72d00f373.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708290686408__3506__pimage_48c11cfa_2e42_4772_943c_f2c72d00f373_jpg",
+          "size": 194747,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708290686632__80220__PREVIEW__pImage-48c11cfa-2e42-4772-943c-f2c72d00f373.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708290686662,
+          "updated_at": 1708290686662,
+          "id": "65d2727e02f2a9d15aec3508",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Cale Bouche - COTISEN",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 12,
+        "shipping": {},
+        "key": "",
+        "imageId": "65d2728902f2a9d15aec3509",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708290609099,
+        "updated_at": 1765239939048,
+        "id": "65d2723102f2a9d15aec3504",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-ff9945d2-5eea-4b9b-ace0-ed4062189134.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708290697367__10696__pimage_ff9945d2_5eea_4b9b_ace0_ed4062189134_jpg",
+          "size": 79015,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708290697458__87169__PREVIEW__pImage-ff9945d2-5eea-4b9b-ace0-ed4062189134.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708290697481,
+          "updated_at": 1708290697481,
+          "id": "65d2728902f2a9d15aec3509",
+          "hidden": false
+        },
+        "formattedPrice": "12DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "cale-bouche",
+          "name": "cale bouche",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 7,
+          "parentId": "64528b8ae94d9e808325803a",
+          "created_at": 1683131354448,
+          "updated_at": 1747527007636,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdae94d9e80832580ec",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers",
+            "name": "Divers",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 19,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131274123,
+            "updated_at": 1747527006438,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803a",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:06",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:07",
+          "formatted_created_at": "2023-05-03 16:29:14"
+        }
+      ],
+      "price": "12DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65d2723102f2a9d15aec3505-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:39",
+      "formatted_created_at": "2024-02-18 21:10:09"
+    },
+    {
+      "version": "1.0.0",
+      "title": "CALE BOUCHE AVEC PROTEGE LANGUE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<p><strong>Description:</strong></p><p>-Cale-bouche de taille moyenne et de couleur vert pour l'odonthologie.</p><p>-Matériau : silicone.</p><p>-Permet au dentiste de s'assurer que le patient ne ferme pas la cavité buccale pendant le travail.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65cc16f102f2a9d15aec31d3"
+      ],
+      "collectionsKeys": [
+        "cale-bouche"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65cc16da02f2a9d15aec31d1",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 15,
+        "maxPrice": 60
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cotisen"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1707874010473,
+      "updated_at": 1765239876742,
+      "id": "65cc16da02f2a9d15aec31d2",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "cale vec tangue gard-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707874033573__95020__cale_vec_tangue_gard_min_jpg",
+          "size": 12591,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707874033674__34391__PREVIEW__cale vec tangue gard-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1707874033708,
+          "updated_at": 1707874033708,
+          "id": "65cc16f102f2a9d15aec31d3",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CALE BOUCHE AVEC PROTEGE LANGUE",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "65cc16f102f2a9d15aec31d3",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1707874010472,
+        "updated_at": 1765239876739,
+        "id": "65cc16da02f2a9d15aec31d1",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "cale vec tangue gard-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707874033573__95020__cale_vec_tangue_gard_min_jpg",
+          "size": 12591,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707874033674__34391__PREVIEW__cale vec tangue gard-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1707874033708,
+          "updated_at": 1707874033708,
+          "id": "65cc16f102f2a9d15aec31d3",
+          "hidden": false
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "cale-bouche",
+          "name": "cale bouche",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 7,
+          "parentId": "64528b8ae94d9e808325803a",
+          "created_at": 1683131354448,
+          "updated_at": 1747527007636,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdae94d9e80832580ec",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers",
+            "name": "Divers",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 19,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131274123,
+            "updated_at": 1747527006438,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803a",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:06",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:07",
+          "formatted_created_at": "2023-05-03 16:29:14"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65cc16da02f2a9d15aec31d2-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:24:36",
+      "formatted_created_at": "2024-02-14 01:26:50"
+    },
+    {
+      "version": "1.0.0",
+      "title": "CALES BOUCHE SILICONE JAUNE 825/G - MEDESY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 40.7,
+      "description": "<p>MEDESY 825/G SMALL</p><p>– Accessoires buccaux en silicone <strong>autoclavables</strong>, avec trou de sécurité (<strong>vendus par paire</strong>)</p><p>-Un accessoire en forme de coin utilisé en dentisterie pour les dentistes travaillant avec des enfants et d’autres patients qui ont des difficultés à garder la bouche grande ouverte et stable pendant une procédure ou pendant des procédures où le patient est sous sédatif.</p><p>– Support buccal en silicone jaune, autoclavable, avec trou de sécurité. <strong>Petit.</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662aa4f128927fea4e6971e9"
+      ],
+      "collectionsKeys": [
+        "cale-bouche"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "662aa45828927fea4e6971e7",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 40.7,
+        "maxPrice": 40.7
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medesy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714070616405,
+      "updated_at": 1765240206176,
+      "id": "662aa45828927fea4e6971e8",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "ACCESSOIRES-DE-BOUCHE-JAUNE-DE-SILICIUM.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714070769031__49364__accessoires_de_bouche_jaune_de_silicium_png",
+          "size": 63348,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714070769373__6482__PREVIEW__ACCESSOIRES-DE-BOUCHE-JAUNE-DE-SILICIUM.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714070769417,
+          "updated_at": 1714070769417,
+          "id": "662aa4f128927fea4e6971e9",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CALES BOUCHE SILICONE JAUNE 825/G - MEDESY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 40.7,
+        "shipping": {},
+        "key": "",
+        "imageId": "662aa4f128927fea4e6971e9",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714070616404,
+        "updated_at": 1765240206173,
+        "id": "662aa45828927fea4e6971e7",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "ACCESSOIRES-DE-BOUCHE-JAUNE-DE-SILICIUM.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714070769031__49364__accessoires_de_bouche_jaune_de_silicium_png",
+          "size": 63348,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714070769373__6482__PREVIEW__ACCESSOIRES-DE-BOUCHE-JAUNE-DE-SILICIUM.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714070769417,
+          "updated_at": 1714070769417,
+          "id": "662aa4f128927fea4e6971e9",
+          "hidden": false
+        },
+        "formattedPrice": "41DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "cale-bouche",
+          "name": "cale bouche",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 7,
+          "parentId": "64528b8ae94d9e808325803a",
+          "created_at": 1683131354448,
+          "updated_at": 1747527007636,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdae94d9e80832580ec",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers",
+            "name": "Divers",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 19,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131274123,
+            "updated_at": 1747527006438,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803a",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:06",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:07",
+          "formatted_created_at": "2023-05-03 16:29:14"
+        }
+      ],
+      "price": "41DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/662aa45828927fea4e6971e8-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:30:06",
+      "formatted_created_at": "2024-04-25 18:43:36"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:36:07.993193"
+}

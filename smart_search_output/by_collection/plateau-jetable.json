@@ -1,0 +1,612 @@
+{
+  "collection": {
+    "key": "plateau-jetable",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "plateau-jetable",
+      "name": "Plateau jetable",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 15,
+      "parentId": "64528b89e94d9e8083258039",
+      "created_at": 1683131348403,
+      "updated_at": 1747526995513,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bd411171505cf2006a5",
+      "parent": {
+        "name": "Usage unique",
+        "key": "usage-unique"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:09:55",
+      "formatted_created_at": "2023-05-03 16:29:08"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=plateau-jetable&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "KIT DE DIAGNOSTIC JETABLE STÉRILE - Eodontic",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 2.5,
+      "description": "<p>KIT DE PLATEAU DENTAIRE JETABLE<br>CONTIENT 5 PIÈCES :<br>- SONDE<br>- PRECELLE<br>- MIROIR<br>- PLATEAU<br>- SERVIETTE</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e32e5d578468c75f6b7dad",
+        "67e32e3b578468c75f6b7dab",
+        "67e32e4c578468c75f6b7dac"
+      ],
+      "collectionsKeys": [
+        "plateau-jetable",
+        "kit-examen-et-diagnostic"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e32cc2578468c75f6b7da8",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 2.5,
+        "maxPrice": 2.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "chine"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742941378779,
+      "updated_at": 1765240936867,
+      "id": "67e32cc2578468c75f6b7da9",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "640 (1).webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742941789775__4095__640__1__webp",
+          "size": 49022,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742941789893__95432__PREVIEW__640 (1).webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742941789962,
+          "updated_at": 1742941789962,
+          "id": "67e32e5d578468c75f6b7dad"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "plaque-dexamen-a-usage-unique.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742941755546__26191__plaque_dexamen_a_usage_unique_jpg",
+          "size": 33714,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742941755633__91198__PREVIEW__plaque-dexamen-a-usage-unique.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742941755663,
+          "updated_at": 1742941755663,
+          "id": "67e32e3b578468c75f6b7dab"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "640.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742941772409__27917__640_webp",
+          "size": 40674,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742941772491__67130__PREVIEW__640.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742941772517,
+          "updated_at": 1742941772517,
+          "id": "67e32e4c578468c75f6b7dac"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "KIT DE DIAGNOSTIC JETABLE STÉRILE - Eodontic",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 2.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e32e5d578468c75f6b7dad",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742941378764,
+        "updated_at": 1765240936864,
+        "id": "67e32cc2578468c75f6b7da8",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "640 (1).webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742941789775__4095__640__1__webp",
+          "size": 49022,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742941789893__95432__PREVIEW__640 (1).webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742941789962,
+          "updated_at": 1742941789962,
+          "id": "67e32e5d578468c75f6b7dad"
+        },
+        "formattedPrice": "3DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "plateau-jetable",
+          "name": "Plateau jetable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 15,
+          "parentId": "64528b89e94d9e8083258039",
+          "created_at": 1683131348403,
+          "updated_at": 1747526995513,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bd411171505cf2006a5",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "usage-unique",
+            "name": "Usage unique",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 18,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273765,
+            "updated_at": 1747526948258,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b89e94d9e8083258039",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:09:08",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:09:55",
+          "formatted_created_at": "2023-05-03 16:29:08"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "kit-examen-et-diagnostic",
+          "name": "Kit examen et diagnostic",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b87e94d9e8083258033",
+          "created_at": 1683131287073,
+          "updated_at": 1747526663134,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b97e94d9e808325805e",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "examen-et-diagnostic",
+            "name": "Examen et Diagnostic",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 6,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271590,
+            "updated_at": 1747526663030,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258033",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:23",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:23",
+          "formatted_created_at": "2023-05-03 16:28:07"
+        }
+      ],
+      "price": "3DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e32cc2578468c75f6b7da9-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:16",
+      "formatted_created_at": "2025-03-25 22:22:58"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Kit d'examen dentaire jetable (8 en 1) - COTISEN",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 8,
+      "description": "<p style=\"text-align: left;\"><strong>🧰 Le kit contient :</strong></p><ul><li><p>1 Miroir buccal&nbsp;</p></li><li><p>1 Sonde dentaire&nbsp;</p></li><li><p>1 Pince / Pince à usage dentaire&nbsp;</p></li><li><p>1 Serviette / Bavette patient&nbsp;</p></li><li><p>1 Mouchoir / Papier facial</p></li><li><p>1 Plateau plastique&nbsp;</p></li><li><p>1 Grosse boule de coton&nbsp;</p></li><li><p>1 Aspirateur salivaire&nbsp;</p></li></ul><p style=\"text-align: left;\"><strong>✅ Avantages du kit</strong></p><ul><li><p>🌡️ <strong>Stérilité assurée</strong> – Conditionné individuellement pour une hygiène irréprochable</p></li><li><p>⏱️ <strong>Gain de temps</strong> – Tout le nécessaire réuni en un seul kit</p></li><li><p>💰 <strong>Économique</strong> – Réduction des coûts de stérilisation et de préparation</p></li><li><p>🚮 <strong>Jetable</strong> – Pas de risque de contamination croisée</p></li><li><p>📦 <strong>Facile à stocker</strong> – Format compact, prêt à l’emploi</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68e70688a5eba34fad73f75e"
+      ],
+      "collectionsKeys": [
+        "plateau-jetable"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68e705f5a5eba34fad73f67e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 8,
+        "maxPrice": 8
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cotisen"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1759970805736,
+      "updated_at": 1765241276818,
+      "id": "68e705f5a5eba34fad73f67f",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "kit-d-examen-dentaire-jetable-8-en-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1759970951860__5956__kit_d_examen_dentaire_jetable_8_en_1_jpg",
+          "size": 87372,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1759970952275__89486__PREVIEW__kit-d-examen-dentaire-jetable-8-en-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1759970952316,
+          "updated_at": 1759970952316,
+          "id": "68e70688a5eba34fad73f75e"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Kit d'examen dentaire jetable (8 en 1) - COTISEN",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 8,
+        "shipping": {},
+        "key": "",
+        "imageId": "68e70688a5eba34fad73f75e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1759970805735,
+        "updated_at": 1765241276815,
+        "id": "68e705f5a5eba34fad73f67e",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "kit-d-examen-dentaire-jetable-8-en-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1759970951860__5956__kit_d_examen_dentaire_jetable_8_en_1_jpg",
+          "size": 87372,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1759970952275__89486__PREVIEW__kit-d-examen-dentaire-jetable-8-en-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1759970952316,
+          "updated_at": 1759970952316,
+          "id": "68e70688a5eba34fad73f75e"
+        },
+        "formattedPrice": "8DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "plateau-jetable",
+          "name": "Plateau jetable",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 15,
+          "parentId": "64528b89e94d9e8083258039",
+          "created_at": 1683131348403,
+          "updated_at": 1747526995513,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bd411171505cf2006a5",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "usage-unique",
+            "name": "Usage unique",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 18,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273765,
+            "updated_at": 1747526948258,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b89e94d9e8083258039",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:09:08",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:09:55",
+          "formatted_created_at": "2023-05-03 16:29:08"
+        }
+      ],
+      "price": "8DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68e705f5a5eba34fad73f67f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:47:56",
+      "formatted_created_at": "2025-10-09 00:46:45"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:47:42.273339"
+}

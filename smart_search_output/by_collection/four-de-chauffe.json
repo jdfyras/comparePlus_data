@@ -1,0 +1,836 @@
+{
+  "collection": {
+    "key": "four-de-chauffe",
+    "count": 4,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "four-de-chauffe",
+      "name": "four de chauffe",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 26,
+      "parentId": "64528b8a11171505cf200605",
+      "created_at": 1683131359012,
+      "updated_at": 1747527056256,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bdf11171505cf2006c4",
+      "parent": {
+        "name": "équipement labo",
+        "key": "equipement-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:56",
+      "formatted_created_at": "2023-05-03 16:29:19"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=four-de-chauffe&tags_filters="
+  },
+  "products_count": 4,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "FOUR DE PRÉCHAUFFE - ECF 3N1 - EUROCEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 2999,
+      "description": "<p><strong>(6 CYLINDRES 3X OU 3 CYLINDRES 6X)</strong></p><ul><li><p><strong>Overall dimensions (Cm):</strong> 30W x 38.5D x 44H</p></li><li><p><strong>Inner Chamber dimensions (Cm):</strong> 12W x 16D x 9H</p></li><li><p><strong>Cylinder capacity:</strong> 6 3x or 3 6x</p></li><li><p><strong>Power:</strong> 1700 W</p></li><li><p><strong>Weight:</strong> 18.5 Kg</p></li><li><p><strong>Input Voltage:</strong> 230 V ac 50 / 60 Hz</p></li></ul><p>&nbsp;– Pre-heating oven ECF 3N series with a new simple and functional electronic card which controls a three-stage cycle with temperatures, rising speed and standby times that may be preset by the operator according to his needs.</p><p>– LCD display.</p><p>– Possibility to preset the cooling phase.</p><p>– Timer for deferred ignition which may be set up to 99 hours and 59 minutes.</p><p>– Final temperature which may be preset up to 1100 °C.</p><p>– Heating system by muffle with resistances on the four sides.</p><p>– Safety microswitch that cuts off the power to the resistance in any phase of the heating cycle when the door opens.</p><p>– Upper part made of stainless steel.</p><p>Set for the connection to an extractor equipped with intake fan (AS) controlled by card with <strong>two options:</strong></p><ul><li><p>Automatic ignition of the fan when the heating system starts with temperature programming for stopping the fan.</p></li><li><p>Manually fan drive with timer programming for the duration of the intake time.</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663548e628927fea4e69792a",
+        "66354ac428927fea4e697941"
+      ],
+      "collectionsKeys": [
+        "four-de-chauffe"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663547a928927fea4e697927",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 2999,
+        "maxPrice": 2999
+      },
+      "sideAdditionalAttributes": {
+        "mark": "eurocem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714767785978,
+      "updated_at": 1765240340103,
+      "id": "663547a928927fea4e697928",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "72134-8248851.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768102476__8775__72134_8248851_webp",
+          "size": 10612,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768102623__82930__PREVIEW__72134-8248851.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714768102654,
+          "updated_at": 1714768102654,
+          "id": "663548e628927fea4e69792a",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "ecf.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768579720__85264__ecf_png",
+          "size": 70535,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768580168__13546__PREVIEW__ecf.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714768580203,
+          "updated_at": 1714768580203,
+          "id": "66354ac428927fea4e697941",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "FOUR DE PRÉCHAUFFE - ECF 3N1 - EUROCEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 2999,
+        "shipping": {},
+        "key": "",
+        "imageId": "663548e628927fea4e69792a",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714767785977,
+        "updated_at": 1765240340101,
+        "id": "663547a928927fea4e697927",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "72134-8248851.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768102476__8775__72134_8248851_webp",
+          "size": 10612,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768102623__82930__PREVIEW__72134-8248851.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714768102654,
+          "updated_at": 1714768102654,
+          "id": "663548e628927fea4e69792a",
+          "hidden": false
+        },
+        "formattedPrice": "2 999DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "four-de-chauffe",
+          "name": "four de chauffe",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 26,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131359012,
+          "updated_at": 1747527056256,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdf11171505cf2006c4",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:56",
+          "formatted_created_at": "2023-05-03 16:29:19"
+        }
+      ],
+      "price": "2 999DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663547a928927fea4e697928-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:32:20",
+      "formatted_created_at": "2024-05-03 20:23:05"
+    },
+    {
+      "version": "1.0.0",
+      "title": "FOUR DE PRÉCHAUFFE - ECF 3N2 - EUROCEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 3800,
+      "description": "<p><strong>(CAPACITÉ 9 CYLINDRES 3X OU 5 CYLINDRES 6X)</strong></p><ul><li><p><strong>Input Voltage:</strong> 230 V ac 50 / 60 Hz</p></li><li><p><strong>Power:</strong> 2400 W</p></li><li><p><strong>Overall dimensions (Cm):</strong> 39W x 42D x 49.5H</p></li><li><p><strong>Inner Chamber dimensions (Cm):</strong> 16.5W x 16D x 11H</p></li><li><p><strong>Cylinder capacity:</strong> 9 3x or 5 6x</p></li><li><p><strong>Weight:</strong> 30 Kg</p></li></ul><p>&nbsp;– Pre-heating oven ECF 3N series with a new simple and functional electronic card which controls a three-stage cycle with temperatures, rising speed and standby times that may be preset by the operator according to his needs.</p><p>– LCD display.</p><p>– Possibility to preset the cooling phase.</p><p>– Timer for deferred ignition which may be set up to 99 hours and 59 minutes.</p><p>– Final temperature which may be preset up to 1100 °C.</p><p>– Heating system by muffle with resistances on the four sides.</p><p>– Safety microswitch that cuts off the power to the resistance in any phase of the heating cycle when the door opens.</p><p>– Upper part made of stainless steel.</p><p>Set for the connection to an extractor equipped with intake fan (AS) controlled by card with <strong>two options:</strong></p><ul><li><p>Automatic ignition of the fan when the heating system starts with temperature programming for stopping the fan.</p></li><li><p>Manually fan drive with timer programming for the duration of the intake time.</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663548e628927fea4e69792a",
+        "66354ac428927fea4e697941"
+      ],
+      "collectionsKeys": [
+        "four-de-chauffe"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66354b2728927fea4e697942",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 3800,
+        "maxPrice": 3800
+      },
+      "sideAdditionalAttributes": {
+        "mark": "eurocem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714768679245,
+      "updated_at": 1765240340994,
+      "id": "66354b2728927fea4e697943",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "72134-8248851.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768102476__8775__72134_8248851_webp",
+          "size": 10612,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768102623__82930__PREVIEW__72134-8248851.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714768102654,
+          "updated_at": 1714768102654,
+          "id": "663548e628927fea4e69792a",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "ecf.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768579720__85264__ecf_png",
+          "size": 70535,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768580168__13546__PREVIEW__ecf.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714768580203,
+          "updated_at": 1714768580203,
+          "id": "66354ac428927fea4e697941",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "FOUR DE PRÉCHAUFFE - ECF 3N2 - EUROCEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 3800,
+        "shipping": {},
+        "key": "",
+        "imageId": "663548e628927fea4e69792a",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714768679238,
+        "updated_at": 1765240340992,
+        "id": "66354b2728927fea4e697942",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "72134-8248851.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768102476__8775__72134_8248851_webp",
+          "size": 10612,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768102623__82930__PREVIEW__72134-8248851.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714768102654,
+          "updated_at": 1714768102654,
+          "id": "663548e628927fea4e69792a",
+          "hidden": false
+        },
+        "formattedPrice": "3 800DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "four-de-chauffe",
+          "name": "four de chauffe",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 26,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131359012,
+          "updated_at": 1747527056256,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdf11171505cf2006c4",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:56",
+          "formatted_created_at": "2023-05-03 16:29:19"
+        }
+      ],
+      "price": "3 800DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66354b2728927fea4e697943-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:32:20",
+      "formatted_created_at": "2024-05-03 20:37:59"
+    },
+    {
+      "version": "1.0.0",
+      "title": "FOUR DE PRÉCHAUFFE - ECF 3N3 - EUROCEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 4120,
+      "description": "<p><strong>(CAPACITÉ 8 CYLINDRES 6X OU 6 CYLINDRES 9X)</strong></p><ul><li><p><strong>Overall dimensions (Cm):</strong> 39W x 52D x 49.5H</p></li><li><p><strong>Inner Chamber dimensions (Cm):</strong> 16.5W x 26D x 11H</p></li><li><p><strong>Cylinder Capacity:</strong> 8 6x or 6 9x</p></li><li><p><strong>Power:</strong> 2,850 W</p></li><li><p><strong>Weight:</strong> 35 Kg</p></li><li><p><strong>Input Voltage:</strong> 230 V ac 50 / 60 Hz</p></li></ul><p>&nbsp;– Pre-heating oven ECF 3N series with a new simple and functional electronic card which controls a three-stage cycle with temperatures, rising speed and standby times that may be preset by the operator according to his needs.</p><p>– LCD display.</p><p>– Possibility to preset the cooling phase.</p><p>– Timer for deferred ignition which may be set up to 99 hours and 59 minutes.</p><p>– Final temperature which may be preset up to 1100 °C.</p><p>– Heating system by muffle with resistances on the four sides.</p><p>– Safety microswitch that cuts off the power to the resistance in any phase of the heating cycle when the door opens.</p><p>– Upper part made of stainless steel.</p><p>Set for the connection to an extractor equipped with intake fan (AS) controlled by card with <strong>two options:</strong></p><ul><li><p>Automatic ignition of the fan when the heating system starts with temperature programming for stopping the fan.</p></li><li><p>Manually fan drive with timer programming for the duration of the intake time.</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663548e628927fea4e69792a",
+        "66354ac428927fea4e697941"
+      ],
+      "collectionsKeys": [
+        "four-de-chauffe"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6635494428927fea4e69792b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 4120,
+        "maxPrice": 4120
+      },
+      "sideAdditionalAttributes": {
+        "mark": "eurocem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714768196297,
+      "updated_at": 1765240340555,
+      "id": "6635494428927fea4e69792c",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "72134-8248851.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768102476__8775__72134_8248851_webp",
+          "size": 10612,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768102623__82930__PREVIEW__72134-8248851.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714768102654,
+          "updated_at": 1714768102654,
+          "id": "663548e628927fea4e69792a",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "ecf.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768579720__85264__ecf_png",
+          "size": 70535,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768580168__13546__PREVIEW__ecf.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714768580203,
+          "updated_at": 1714768580203,
+          "id": "66354ac428927fea4e697941",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "FOUR DE PRÉCHAUFFE - ECF 3N3 - EUROCEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 4120,
+        "shipping": {},
+        "key": "",
+        "imageId": "663548e628927fea4e69792a",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714768196296,
+        "updated_at": 1765240340550,
+        "id": "6635494428927fea4e69792b",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "72134-8248851.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768102476__8775__72134_8248851_webp",
+          "size": 10612,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714768102623__82930__PREVIEW__72134-8248851.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714768102654,
+          "updated_at": 1714768102654,
+          "id": "663548e628927fea4e69792a",
+          "hidden": false
+        },
+        "formattedPrice": "4 120DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "four-de-chauffe",
+          "name": "four de chauffe",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 26,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131359012,
+          "updated_at": 1747527056256,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdf11171505cf2006c4",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:56",
+          "formatted_created_at": "2023-05-03 16:29:19"
+        }
+      ],
+      "price": "4 120DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6635494428927fea4e69792c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:32:20",
+      "formatted_created_at": "2024-05-03 20:29:56"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Four de chauffe - Roko",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 5000,
+      "description": "<p><span style=\"color: rgb(102, 102, 102)\">C’est une série de fours avec des régulateurs à microprocesseur.</span><br><span style=\"color: rgb(102, 102, 102)\">Ce sont des appareils modernes, économes en énergie pour le chauffage précis de moules.</span><br><span style=\"color: rgb(102, 102, 102)\">Le choix de quatre types de programmeurs et trois dimensions de la chambre permettent un ajustement précis des paramètres de chauffage aux besoins de l’utilisateur.</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67ef23f59387e102e8b8c70c"
+      ],
+      "collectionsKeys": [
+        "four-de-chauffe"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67ef22869387e102e8b8c5a6",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 5000,
+        "maxPrice": 5000
+      },
+      "sideAdditionalAttributes": {
+        "mark": "roko"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743725190600,
+      "updated_at": 1765240991216,
+      "id": "67ef22869387e102e8b8c5a7",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "four-de-chauffage.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743725556239__20428__four_de_chauffage_jpg",
+          "size": 45234,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743725557441__2687__PREVIEW__four-de-chauffage.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743725557788,
+          "updated_at": 1743725557788,
+          "id": "67ef23f59387e102e8b8c70c"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Four de chauffe - Roko",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 5000,
+        "shipping": {},
+        "key": "",
+        "imageId": "67ef23f59387e102e8b8c70c",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743725190574,
+        "updated_at": 1765240991213,
+        "id": "67ef22869387e102e8b8c5a6",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "four-de-chauffage.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743725556239__20428__four_de_chauffage_jpg",
+          "size": 45234,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743725557441__2687__PREVIEW__four-de-chauffage.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743725557788,
+          "updated_at": 1743725557788,
+          "id": "67ef23f59387e102e8b8c70c"
+        },
+        "formattedPrice": "5 000DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "four-de-chauffe",
+          "name": "four de chauffe",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 26,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131359012,
+          "updated_at": 1747527056256,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdf11171505cf2006c4",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:56",
+          "formatted_created_at": "2023-05-03 16:29:19"
+        }
+      ],
+      "price": "5 000DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67ef22869387e102e8b8c5a7-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:11",
+      "formatted_created_at": "2025-04-04 00:06:30"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:45:11.423613"
+}

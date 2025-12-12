@@ -1,0 +1,227 @@
+{
+  "collection": {
+    "key": "cire",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "cire",
+      "name": "cire",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 14,
+      "parentId": "64528b8ae94d9e808325803b",
+      "created_at": 1683131364353,
+      "updated_at": 1747527061824,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be4e94d9e8083258109",
+      "parent": {
+        "name": "produits et consommables labo",
+        "key": "produits-et-consommables-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:01",
+      "formatted_created_at": "2023-05-03 16:29:24"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=cire&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Blocs de cire dentaire compatibles CFAO - AIDITE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 40,
+      "description": "<p>Blocs de cire dentaire Aidite® 98/95/87 mm, compatibles avec les systèmes CFAO Amann / Open / Wieland / Zirkonzahn<br><br>Cire facile à usiner, ne colle pas aux forets&nbsp;; faible coefficient de dilatation thermique (CET), convient à la coulée.<br><br>Ingrédients purs&nbsp;:<br>Peu d'impuretés, aucun résidu après fusion, facile à couler. Après l'usinage, aucune déformation, propreté et netteté.<br><br>Adaptation optimale&nbsp;:<br>Peut être utilisé avec les matériaux d'enrobage courants du marché.<br><br>Grandes tailles et couleurs disponibles&nbsp;:<br>Couleurs bleu, rouge et blanc, tailles de 10 à 40 mm, personnalisation possible.<br><br>Excellente protection de l'environnement&nbsp;:<br>Sans poussière ni odeur nocives.<br><br>Toutes les cires et blocs de zircone sont certifiés CE et ISO 13485.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67ed98f795271bd8d5f31080"
+      ],
+      "collectionsKeys": [
+        "cire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67ed979f95271bd8d5f3107d",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 40,
+        "maxPrice": 40
+      },
+      "sideAdditionalAttributes": {
+        "mark": "aidite"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743624095234,
+      "updated_at": 1765240982904,
+      "id": "67ed979f95271bd8d5f3107e",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "wax.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743624439241__2896__wax_jpg",
+          "size": 21794,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743624439636__18985__PREVIEW__wax.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743624439669,
+          "updated_at": 1743624439669,
+          "id": "67ed98f795271bd8d5f31080"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Blocs de cire dentaire compatibles CFAO - AIDITE",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 40,
+        "shipping": {},
+        "key": "",
+        "imageId": "67ed98f795271bd8d5f31080",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743624095230,
+        "updated_at": 1765240982901,
+        "id": "67ed979f95271bd8d5f3107d",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "wax.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743624439241__2896__wax_jpg",
+          "size": 21794,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743624439636__18985__PREVIEW__wax.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743624439669,
+          "updated_at": 1743624439669,
+          "id": "67ed98f795271bd8d5f31080"
+        },
+        "formattedPrice": "40DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "cire",
+          "name": "cire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 14,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131364353,
+          "updated_at": 1747527061824,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be4e94d9e8083258109",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:01",
+          "formatted_created_at": "2023-05-03 16:29:24"
+        }
+      ],
+      "price": "40DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67ed979f95271bd8d5f3107e-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:02",
+      "formatted_created_at": "2025-04-02 20:01:35"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:48:00.746403"
+}

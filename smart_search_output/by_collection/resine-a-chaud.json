@@ -1,0 +1,1152 @@
+{
+  "collection": {
+    "key": "resine-a-chaud",
+    "count": 6,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "resine-a-chaud",
+      "name": "résine à chaud",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 29,
+      "parentId": "64528b8ae94d9e808325803b",
+      "created_at": 1683131366943,
+      "updated_at": 1747527107778,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be611171505cf2006db",
+      "parent": {
+        "name": "produits et consommables labo",
+        "key": "produits-et-consommables-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:47",
+      "formatted_created_at": "2023-05-03 16:29:26"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=resine-a-chaud&tags_filters="
+  },
+  "products_count": 6,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "AKROHEAT LIQUIDE POUR RESINE A CHAUD (250ML)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 17.5,
+      "description": "<div class=\"woocommerce et-dynamic-content-woo et-dynamic-content-woo--product_description\"><p><strong>Polymère à base de poly-methylmethacrylate pour prothèse dentaire (Liquide)</strong></p>\n<p>Akroheat est un polymère de base pour prothèse dentaire, doté de particules fines</p>\n<p>et un poids moléculaire élevé.</p>\n<p>Il peut être durci rapidement pour créer des prothèses dentaires de haute qualité</p>\n<p><em> </em></p>\n<p>C’est un matériau acrylique à base de PMMA utilisé pour prothèses dentaires totale et partielle avec polymérisation thermique, sans cadmium, pas de porosité.</p>\n<ul>\n<li>Excellente stabilité des couleurs</li>\n<li>Haute résistance à la flexion</li>\n<li>Adhésion durable aux dents en acrylique</li>\n<li>Stabilité de forme</li>\n<li>Résistance à la casse</li>\n<li>Finition et polissage faciles</li>\n</ul>\n</div></div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67a53e6fbe5b132a0b3b15f7"
+      ],
+      "collectionsKeys": [
+        "resine-a-chaud"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67a53e28be5b132a0b3b15f4",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 17.5,
+        "maxPrice": 17.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "akrodent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738882600203,
+      "updated_at": 1765240787210,
+      "id": "67a53e28be5b132a0b3b15f5",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "akroheat-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738882671480__58788__akroheat_1_jpg",
+          "size": 9547,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738882671546__83586__PREVIEW__akroheat-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738882671629,
+          "updated_at": 1738882671629,
+          "id": "67a53e6fbe5b132a0b3b15f7"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "AKROHEAT LIQUIDE POUR RESINE A CHAUD (250ML)",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 17.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "67a53e6fbe5b132a0b3b15f7",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738882600201,
+        "updated_at": 1765240787207,
+        "id": "67a53e28be5b132a0b3b15f4",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "akroheat-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738882671480__58788__akroheat_1_jpg",
+          "size": 9547,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738882671546__83586__PREVIEW__akroheat-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738882671629,
+          "updated_at": 1738882671629,
+          "id": "67a53e6fbe5b132a0b3b15f7"
+        },
+        "formattedPrice": "18DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-a-chaud",
+          "name": "résine à chaud",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 29,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131366943,
+          "updated_at": 1747527107778,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be611171505cf2006db",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:47",
+          "formatted_created_at": "2023-05-03 16:29:26"
+        }
+      ],
+      "price": "18DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67a53e28be5b132a0b3b15f5-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:47",
+      "formatted_created_at": "2025-02-06 22:56:40"
+    },
+    {
+      "version": "1.0.0",
+      "title": "MAJOR BASE 20 (250ml) - MAJOR",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 30.195,
+      "description": "<p>LIQUIDE POUR <strong><u>RÉSINE À CHAUD</u></strong></p><p>Polymère à base de poly-methylmethacrylate pour base de Prothèse Dentaire (Polymérisation à Chaud)</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663abf7028927fea4e69842f"
+      ],
+      "collectionsKeys": [
+        "resine-a-chaud"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663abef628927fea4e69842d",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 30.195,
+        "maxPrice": 30.195
+      },
+      "sideAdditionalAttributes": {
+        "mark": "major"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715126006729,
+      "updated_at": 1765240411021,
+      "id": "663abef628927fea4e69842e",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "LIQUIDE-POUR-RESINE-A-CHAUD-250ML-MAJOR-BASE-20.gif",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715126128177__80729__liquide_pour_resine_a_chaud_250ml_major_base_20_gif",
+          "size": 74461,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715126128447__78436__PREVIEW__LIQUIDE-POUR-RESINE-A-CHAUD-250ML-MAJOR-BASE-20.gif",
+          "type": "image/gif",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715126128488,
+          "updated_at": 1715126128488,
+          "id": "663abf7028927fea4e69842f",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "MAJOR BASE 20 (250ml) - MAJOR",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 30.195,
+        "shipping": {},
+        "key": "",
+        "imageId": "663abf7028927fea4e69842f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715126006726,
+        "updated_at": 1765240411014,
+        "id": "663abef628927fea4e69842d",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "LIQUIDE-POUR-RESINE-A-CHAUD-250ML-MAJOR-BASE-20.gif",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715126128177__80729__liquide_pour_resine_a_chaud_250ml_major_base_20_gif",
+          "size": 74461,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715126128447__78436__PREVIEW__LIQUIDE-POUR-RESINE-A-CHAUD-250ML-MAJOR-BASE-20.gif",
+          "type": "image/gif",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715126128488,
+          "updated_at": 1715126128488,
+          "id": "663abf7028927fea4e69842f",
+          "hidden": false
+        },
+        "formattedPrice": "30DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-a-chaud",
+          "name": "résine à chaud",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 29,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131366943,
+          "updated_at": 1747527107778,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be611171505cf2006db",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:47",
+          "formatted_created_at": "2023-05-03 16:29:26"
+        }
+      ],
+      "price": "30DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663abef628927fea4e69842e-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:33:31",
+      "formatted_created_at": "2024-05-07 23:53:26"
+    },
+    {
+      "version": "1.0.0",
+      "title": "AKROHEAT (SACHET 500GR) RESINE A CHAUD POUDRE TEINTE 55 VEINEE ",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 53.4,
+      "description": "<div class=\"woocommerce et-dynamic-content-woo et-dynamic-content-woo--product_description\"><p><strong>Polymère à base de poly-methylmethacrylate pour prothèse dentaire (Poudre)</strong></p>\n</div></div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67a53621be5b132a0b3b15e2"
+      ],
+      "collectionsKeys": [
+        "resine-a-chaud"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67a535a9be5b132a0b3b15df",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 53.4,
+        "maxPrice": 53.4
+      },
+      "sideAdditionalAttributes": {
+        "mark": "akrodent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738880425323,
+      "updated_at": 1765240785459,
+      "id": "67a535a9be5b132a0b3b15e0",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "akrodent-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738880544938__62932__akrodent_1_png",
+          "size": 62648,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738880545362__51186__PREVIEW__akrodent-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738880545395,
+          "updated_at": 1738880545395,
+          "id": "67a53621be5b132a0b3b15e2"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "AKROHEAT (SACHET 500GR) RESINE A CHAUD POUDRE TEINTE 55 VEINEE ",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 53.4,
+        "shipping": {},
+        "key": "",
+        "imageId": "67a53621be5b132a0b3b15e2",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738880425321,
+        "updated_at": 1765240785456,
+        "id": "67a535a9be5b132a0b3b15df",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "akrodent-1.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738880544938__62932__akrodent_1_png",
+          "size": 62648,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738880545362__51186__PREVIEW__akrodent-1.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738880545395,
+          "updated_at": 1738880545395,
+          "id": "67a53621be5b132a0b3b15e2"
+        },
+        "formattedPrice": "53DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-a-chaud",
+          "name": "résine à chaud",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 29,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131366943,
+          "updated_at": 1747527107778,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be611171505cf2006db",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:47",
+          "formatted_created_at": "2023-05-03 16:29:26"
+        }
+      ],
+      "price": "53DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67a535a9be5b132a0b3b15e0-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:45",
+      "formatted_created_at": "2025-02-06 22:20:25"
+    },
+    {
+      "version": "1.0.0",
+      "title": "AKROHEAT (POT DE 500GR) RESINE A CHAUD POUDRE TEINTE 55 VEINEE",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 59.99,
+      "description": "<div class=\"woocommerce et-dynamic-content-woo et-dynamic-content-woo--product_description\"><p><strong>Polymère à base de poly-methylmethacrylate pour prothèse dentaire (Poudre)</strong></p>\n<p>Akroheat est un polymère de base pour prothèse dentaire, doté de particules fines et un poids moléculaire élevé.</p>\n<p>Il peut être durci rapidement pour créer des prothèses dentaires de haute qualité<em> </em></p>\n<p>C’est un matériau acrylique à base de PMMA utilisé pour prothèses dentaires totale et partielle avec polymérisation thermique, sans cadmium, pas de porosité.</p>\n<ul>\n<li>Excellente stabilité des couleurs</li>\n<li>Haute résistance à la flexion</li>\n<li>Adhésion durable aux dents en acrylique</li>\n<li>Stabilité de forme</li>\n<li>Résistance à la casse</li>\n<li>Finition et polissage faciles</li>\n</ul>\n</div></div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67a52bf2be5b132a0b3b15d3"
+      ],
+      "collectionsKeys": [
+        "resine-a-chaud"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67a52b87be5b132a0b3b15d0",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 59.99,
+        "maxPrice": 59.99
+      },
+      "sideAdditionalAttributes": {
+        "mark": "akrodent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738877831208,
+      "updated_at": 1765240784124,
+      "id": "67a52b87be5b132a0b3b15d1",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "akroheat-p-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738877938464__82126__akroheat_p_1_jpg",
+          "size": 8914,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738877938562__99877__PREVIEW__akroheat-p-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738877938681,
+          "updated_at": 1738877938681,
+          "id": "67a52bf2be5b132a0b3b15d3"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "AKROHEAT (POT DE 500GR) RESINE A CHAUD POUDRE TEINTE 55 VEINEE",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 59.99,
+        "shipping": {},
+        "key": "",
+        "imageId": "67a52bf2be5b132a0b3b15d3",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738877831206,
+        "updated_at": 1765240784120,
+        "id": "67a52b87be5b132a0b3b15d0",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "akroheat-p-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738877938464__82126__akroheat_p_1_jpg",
+          "size": 8914,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738877938562__99877__PREVIEW__akroheat-p-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738877938681,
+          "updated_at": 1738877938681,
+          "id": "67a52bf2be5b132a0b3b15d3"
+        },
+        "formattedPrice": "60DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-a-chaud",
+          "name": "résine à chaud",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 29,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131366943,
+          "updated_at": 1747527107778,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be611171505cf2006db",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:47",
+          "formatted_created_at": "2023-05-03 16:29:26"
+        }
+      ],
+      "price": "60DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67a52b87be5b132a0b3b15d1-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:44",
+      "formatted_created_at": "2025-02-06 21:37:11"
+    },
+    {
+      "version": "1.0.0",
+      "title": "MAJOR BASE 20: RÉSINE À CHAUD (453Gr)- MAJOR",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 79.7,
+      "description": "<p>MAJOR C3041MV</p><p><strong>Polymère à base de poly-methylmethacrylate pour prothèse dentaire (Poudre)</strong></p><p><strong>Major base 20</strong> a été développé afin d’atteindre le plus haut standard de qualité</p><p><strong>Major base 20</strong> est disponible en version unie ou veinée, en 4 couleurs naturelles différentes</p><p><strong>Caractéristiques et Avantages:</strong></p><ul><li><p>Norme technique: ISO1567</p></li><li><p>Résistance à la flexion: 78 MPa</p></li><li><p>Module de flexion: 2390 MPa</p></li><li><p>Absorption d’eau: 22,0 mg / mm3</p></li><li><p>Solubilité dans l’eau: 1,5 mg / mm3</p></li><li><p>Monomère résiduel: 1,8%</p></li><li><p>Couleurs: k / kv / i / iv / m / mv / t</p></li><li><p>Disponible dans une grande sélection de couleurs</p></li><li><p>Protocole de polymérisation rapide</p></li><li><p>Grande stabilité dimensionnelle</p></li><li><p>Haute stabilité des couleurs</p></li><li><p>Faible teneur en monomère résiduel</p></li><li><p>Prothèse totale / Prothèse partielle / Prothèse fixe</p></li><li><p>Fermeture des prothèses dentaires</p></li><li><p>Le protocole à prise rapide réduit les temps d’attente pendant la procédure de polymérisation</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663ea7dafb36134d99b73650"
+      ],
+      "collectionsKeys": [
+        "resine-a-chaud"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663ea77bfb36134d99b7364e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 79.7,
+        "maxPrice": 79.7
+      },
+      "sideAdditionalAttributes": {
+        "mark": "major"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715382139936,
+      "updated_at": 1765240457795,
+      "id": "663ea77bfb36134d99b7364f",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Major-Base-20-Standard-Set.gif",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715382233805__88178__major_base_20_standard_set_gif",
+          "size": 74461,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715382234111__58381__PREVIEW__Major-Base-20-Standard-Set.gif",
+          "type": "image/gif",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715382234152,
+          "updated_at": 1715382234152,
+          "id": "663ea7dafb36134d99b73650",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "MAJOR BASE 20: RÉSINE À CHAUD (453Gr)- MAJOR",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 79.7,
+        "shipping": {},
+        "key": "",
+        "imageId": "663ea7dafb36134d99b73650",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715382139932,
+        "updated_at": 1765240457792,
+        "id": "663ea77bfb36134d99b7364e",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Major-Base-20-Standard-Set.gif",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715382233805__88178__major_base_20_standard_set_gif",
+          "size": 74461,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715382234111__58381__PREVIEW__Major-Base-20-Standard-Set.gif",
+          "type": "image/gif",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715382234152,
+          "updated_at": 1715382234152,
+          "id": "663ea7dafb36134d99b73650",
+          "hidden": false
+        },
+        "formattedPrice": "80DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-a-chaud",
+          "name": "résine à chaud",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 29,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131366943,
+          "updated_at": 1747527107778,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be611171505cf2006db",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:47",
+          "formatted_created_at": "2023-05-03 16:29:26"
+        }
+      ],
+      "price": "80DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663ea77bfb36134d99b7364f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:34:17",
+      "formatted_created_at": "2024-05-10 23:02:19"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Veracril Résine à chaud - New Stetic",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 175,
+      "description": "<p><span style=\"color: rgb(102, 102, 102)\">Les résines acryliques thermodurcissables -polymère et monomère- sont utilisées pour la réalisation de prothèses totales ou partielles et de dents provisoires.</span><br><span style=\"color: rgb(102, 102, 102)\">– Ces résines sont très résistantes aux fractures.</span><br><span style=\"color: rgb(102, 102, 102)\">– Ils ont besoin d'énergie thermique pour polymériser</span><br><span style=\"color: rgb(102, 102, 102)\">– Ils permettent une coupe et un polissage faciles et récupèrent leur brillant d'origine.</span><br><span style=\"color: rgb(102, 102, 102)\">– Un maximum de naturel est atteint lorsque la bonne sélection d'une nuance de couleur est faite pour chaque patient.</span><br><span style=\"color: rgb(102, 102, 102)\">– Une stabilité dimensionnelle optimale et une structure dentaire exempte de porosités internes et externes peuvent être obtenues lorsque le bon rapport liquide/poudre est utilisé comme indiqué.</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67ef13a99387e102e8b8c486"
+      ],
+      "collectionsKeys": [
+        "resine-a-chaud"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67ef13429387e102e8b8c483",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 175,
+        "maxPrice": 175
+      },
+      "sideAdditionalAttributes": {
+        "mark": "new-stetic"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743721282985,
+      "updated_at": 1765240988544,
+      "id": "67ef13429387e102e8b8c484",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "veracril-resine-a-chaud-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743721384993__35767__veracril_resine_a_chaud__jpg",
+          "size": 62644,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743721385265__21375__PREVIEW__veracril-resine-a-chaud-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743721385379,
+          "updated_at": 1743721385379,
+          "id": "67ef13a99387e102e8b8c486"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Veracril Résine à chaud - New Stetic",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 175,
+        "shipping": {},
+        "key": "",
+        "imageId": "67ef13a99387e102e8b8c486",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743721282976,
+        "updated_at": 1765240988541,
+        "id": "67ef13429387e102e8b8c483",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "veracril-resine-a-chaud-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743721384993__35767__veracril_resine_a_chaud__jpg",
+          "size": 62644,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743721385265__21375__PREVIEW__veracril-resine-a-chaud-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743721385379,
+          "updated_at": 1743721385379,
+          "id": "67ef13a99387e102e8b8c486"
+        },
+        "formattedPrice": "175DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "resine-a-chaud",
+          "name": "résine à chaud",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 29,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131366943,
+          "updated_at": 1747527107778,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be611171505cf2006db",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:47",
+          "formatted_created_at": "2023-05-03 16:29:26"
+        }
+      ],
+      "price": "175DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67ef13429387e102e8b8c484-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:08",
+      "formatted_created_at": "2025-04-03 23:01:22"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:45:21.256358"
+}

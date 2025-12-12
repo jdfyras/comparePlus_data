@@ -1,0 +1,837 @@
+{
+  "collection": {
+    "key": "amalgame-double-dose",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "amalgame-double-dose",
+      "name": "amalgame double dose",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 1,
+      "parentId": "64528bf2e94d9e8083258132",
+      "created_at": 1683417774508,
+      "updated_at": 1747526665730,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "6456eaae524c69f6f12504b3",
+      "parent": {
+        "name": "amalgame",
+        "key": "amalgame"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:04:25",
+      "formatted_created_at": "2023-05-07 00:02:54"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=amalgame-double-dose&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "AMALGAME DOUBLE DOSES - WORLD WORK",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 150,
+      "description": "<p>AMALGAME DOUBLE DOSES</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65fb335243294333c5e21c23"
+      ],
+      "collectionsKeys": [
+        "amalgame-double-dose"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645536d6524c69f6f1250319",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 4,
+        "scrapeWebsitesCount": 4,
+        "minPrice": 150,
+        "maxPrice": 200
+      },
+      "sideAdditionalAttributes": {
+        "mark": "world-work"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683306198977,
+      "updated_at": 1765239198161,
+      "id": "645536d6524c69f6f125031a",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "amalgam-2spill.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1710961490290__17858__amalgam_2spill_jpg",
+          "size": 632222,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1710961490948__69713__PREVIEW__amalgam-2spill.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1710961490998,
+          "updated_at": 1710961490998,
+          "id": "65fb335243294333c5e21c23",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "AMALGAME DOUBLE DOSES - WORLD WORK",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 150,
+        "shipping": {},
+        "key": "",
+        "imageId": "65fb335243294333c5e21c23",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683306198977,
+        "updated_at": 1765239198158,
+        "id": "645536d6524c69f6f1250319",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "amalgam-2spill.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1710961490290__17858__amalgam_2spill_jpg",
+          "size": 632222,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1710961490948__69713__PREVIEW__amalgam-2spill.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1710961490998,
+          "updated_at": 1710961490998,
+          "id": "65fb335243294333c5e21c23",
+          "hidden": false
+        },
+        "formattedPrice": "150DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "amalgame-double-dose",
+          "name": "amalgame double dose",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bf2e94d9e8083258132",
+          "created_at": 1683417774508,
+          "updated_at": 1747526665730,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "6456eaae524c69f6f12504b3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "amalgame",
+            "name": "amalgame",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 7,
+            "parentId": "64528b9811171505cf20062e",
+            "created_at": 1683131378488,
+            "updated_at": 1747526665626,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf2e94d9e8083258132",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "restauration",
+              "name": "Restauration",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 0,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131288941,
+              "updated_at": 1747526664625,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9811171505cf20062e",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:28:08"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:25",
+            "formatted_created_at": "2023-05-03 16:29:38"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:25",
+          "formatted_created_at": "2023-05-07 00:02:54"
+        }
+      ],
+      "price": "150DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645536d6524c69f6f125031a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:13:18",
+      "formatted_created_at": "2023-05-05 17:03:18"
+    },
+    {
+      "version": "1.0.0",
+      "title": "VENTURA NG CAP AMALGAME DOUBLE DOSE - MADESPA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 155.5,
+      "description": "<p>ventura ng. Amalgame NON GAMMA 2</p><p>Un amalgame NON GAMMA 2 techniquement avancé, à haute teneur en cuivre, qui offre des performances optimales.</p><p><strong>Caractéristiques et avantages :</strong></p><p>Condensation ferme.</p><p>Polissage optimal.</p><p>Facile à façonner.</p><p><strong>Composition :</strong> Ag : 40.50% - Sn : 31.90 % - Cu : 27,60 %.</p><p><strong>Types de particules :</strong> 70% sphériques / 30% irrégulières.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645532eb524c69f6f1250127"
+      ],
+      "collectionsKeys": [
+        "amalgame-double-dose"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645532eb524c69f6f1250128",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 155.5,
+        "maxPrice": 155.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "madespa"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683305195653,
+      "updated_at": 1765239131665,
+      "id": "645532eb524c69f6f1250129",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "Webp.net-compress-image (26).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305195442__19626__webp_net_compress_image__26__jpg",
+          "size": 25298,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305195591__7028__PREVIEW__Webp.net-compress-image (26).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305195621,
+          "updated_at": 1683305195621,
+          "id": "645532eb524c69f6f1250127",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "VENTURA NG CAP AMALGAME DOUBLE DOSE - MADESPA",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 155.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "645532eb524c69f6f1250127",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683305195653,
+        "updated_at": 1765239131662,
+        "id": "645532eb524c69f6f1250128",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "Webp.net-compress-image (26).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305195442__19626__webp_net_compress_image__26__jpg",
+          "size": 25298,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305195591__7028__PREVIEW__Webp.net-compress-image (26).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305195621,
+          "updated_at": 1683305195621,
+          "id": "645532eb524c69f6f1250127",
+          "hidden": false
+        },
+        "formattedPrice": "156DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "amalgame-double-dose",
+          "name": "amalgame double dose",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bf2e94d9e8083258132",
+          "created_at": 1683417774508,
+          "updated_at": 1747526665730,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "6456eaae524c69f6f12504b3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "amalgame",
+            "name": "amalgame",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 7,
+            "parentId": "64528b9811171505cf20062e",
+            "created_at": 1683131378488,
+            "updated_at": 1747526665626,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf2e94d9e8083258132",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "restauration",
+              "name": "Restauration",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 0,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131288941,
+              "updated_at": 1747526664625,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9811171505cf20062e",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:28:08"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:25",
+            "formatted_created_at": "2023-05-03 16:29:38"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:25",
+          "formatted_created_at": "2023-05-07 00:02:54"
+        }
+      ],
+      "price": "156DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645532eb524c69f6f1250129-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:12:11",
+      "formatted_created_at": "2023-05-05 16:46:35"
+    },
+    {
+      "version": "1.0.0",
+      "title": "AMALGAME DOUBLE DOSE - CAVEX",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 212.32,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p> Amalgame non gamma-2 à forte teneur en argent composé de particules sphériques et limailles.</p> <p> -Haute résistance.</p> <p> -Haute polissabilité.</p> <p> -Qualité de maniabilité supérieure.</p> <p> -Faible taux de microfuites : sensibilité postopératoire réduite au minimum.\n            </p></div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645532f1524c69f6f125012a"
+      ],
+      "collectionsKeys": [
+        "amalgame-double-dose"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645532f1524c69f6f125012b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 212.32,
+        "maxPrice": 212.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cavex"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683305201979,
+      "updated_at": 1765239132128,
+      "id": "645532f1524c69f6f125012c",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "cavex2.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305201475__70616__cavex2_jpg",
+          "size": 40296,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305201931__78942__PREVIEW__cavex2.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305201953,
+          "updated_at": 1683305201953,
+          "id": "645532f1524c69f6f125012a",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "AMALGAME DOUBLE DOSE - CAVEX",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 212.32,
+        "shipping": {},
+        "key": "",
+        "imageId": "645532f1524c69f6f125012a",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683305201978,
+        "updated_at": 1765239132125,
+        "id": "645532f1524c69f6f125012b",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "cavex2.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305201475__70616__cavex2_jpg",
+          "size": 40296,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683305201931__78942__PREVIEW__cavex2.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683305201953,
+          "updated_at": 1683305201953,
+          "id": "645532f1524c69f6f125012a",
+          "hidden": false
+        },
+        "formattedPrice": "212DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "amalgame-double-dose",
+          "name": "amalgame double dose",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bf2e94d9e8083258132",
+          "created_at": 1683417774508,
+          "updated_at": 1747526665730,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "6456eaae524c69f6f12504b3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "amalgame",
+            "name": "amalgame",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 7,
+            "parentId": "64528b9811171505cf20062e",
+            "created_at": 1683131378488,
+            "updated_at": 1747526665626,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf2e94d9e8083258132",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "restauration",
+              "name": "Restauration",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 0,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131288941,
+              "updated_at": 1747526664625,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b9811171505cf20062e",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:28:08"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:25",
+            "formatted_created_at": "2023-05-03 16:29:38"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:25",
+          "formatted_created_at": "2023-05-07 00:02:54"
+        }
+      ],
+      "price": "212DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645532f1524c69f6f125012c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:12:12",
+      "formatted_created_at": "2023-05-05 16:46:41"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:34:20.196940"
+}

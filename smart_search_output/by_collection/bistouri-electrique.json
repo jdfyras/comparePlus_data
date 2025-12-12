@@ -1,0 +1,468 @@
+{
+  "collection": {
+    "key": "bistouri-electrique",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "bistouri-electrique",
+      "name": "Bistouri électrique",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 12,
+      "parentId": "64528b87e94d9e8083258032",
+      "created_at": 1683131278023,
+      "updated_at": 1747526602546,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528b8ee94d9e8083258045",
+      "parent": {
+        "name": "Equipement",
+        "key": "equipement"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:03:22",
+      "formatted_created_at": "2023-05-03 16:27:58"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=bistouri-electrique&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Bistouri électrique 50W - BMS DENTAL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 3210,
+      "description": "<p>Il y a trois différentes et distinctes fonctions d’opération : coupure, coupure-coagulation et, coagulation.</p><p style=\"text-align: left\">Une grande sûreté pour le patient et un résultat excellent pour le chirurgien.</p><p style=\"text-align: left\">L’appareil bistouri électrique est vendu ensemble aux suivants accessoires: Poignée, nr. 8 électrodes et cȃble avec électrode qui peut être stérilisé en autoclave à 127° C.</p><p style=\"text-align: left\">Des dispositifs sophistiqués sont fondamentales dans toutes les interventions chirurgicales à haute fréquence où on requiert une grande sûreté, précision et fiabilité.</p><p>Fonctionnalité: de coagulation</p><p>Procédure médicale: pour chirurgie dentaire</p><p>Technologie: à haute fréquence</p><p>Les informations techniques:</p><ul><li><p>Tension et fréquence : 230 V 50/60 Hz</p></li><li><p>Fusibile retardé: T 2x 1,6A – 250V</p></li><li><p>Puissance de crete absorbée : 120W</p></li><li><p>Puissance de rend. à 750 KHz / 1500W 50W ± 20%</p></li><li><p>Dimensions 250 x 200 x 100h mm</p></li><li><p>Poids: 4 kg</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67ccef853bdbb3b034c96b4b"
+      ],
+      "collectionsKeys": [
+        "bistouri-electrique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67ccef193bdbb3b034c96b48",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 3210,
+        "maxPrice": 3210
+      },
+      "sideAdditionalAttributes": {
+        "mark": "bms-dental-"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1741483801145,
+      "updated_at": 1765240852444,
+      "id": "67ccef193bdbb3b034c96b49",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "blast-5.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741483908786__94387__blast_5_png",
+          "size": 65879,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741483909174__48087__PREVIEW__blast-5.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741483909209,
+          "updated_at": 1741483909209,
+          "id": "67ccef853bdbb3b034c96b4b"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Bistouri électrique 50W - BMS DENTAL",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 3210,
+        "shipping": {},
+        "key": "",
+        "imageId": "67ccef853bdbb3b034c96b4b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1741483801134,
+        "updated_at": 1765240852434,
+        "id": "67ccef193bdbb3b034c96b48",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "blast-5.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741483908786__94387__blast_5_png",
+          "size": 65879,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741483909174__48087__PREVIEW__blast-5.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741483909209,
+          "updated_at": 1741483909209,
+          "id": "67ccef853bdbb3b034c96b4b"
+        },
+        "formattedPrice": "3 210DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bistouri-electrique",
+          "name": "Bistouri électrique",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 12,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1683131278023,
+          "updated_at": 1747526602546,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8ee94d9e8083258045",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:58"
+        }
+      ],
+      "price": "3 210DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67ccef193bdbb3b034c96b49-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:40:52",
+      "formatted_created_at": "2025-03-09 01:30:01"
+    },
+    {
+      "version": "1.0.0",
+      "title": "SERVOTOME - ACTEON",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 5500,
+      "description": "<p>Bistouri électrique à hautes fréquences pour l'orthodontie, la parodontie et toutes les chirurgies de la cavité buccale</p><p>Le générateur de hautes fréquences bénéficie de la technique&nbsp;monopolaire/biterminale&nbsp;de dernière génération. Il pilote l'électrode active, dont la puissance est autorégulée grâce au \"coupleur capacitif\".  </p><p>Le Servotome utilise un courant alternatif dont l'enveloppe est redressée et filtrée procurant un bon rendement&nbsp;: l'électrosection présente une&nbsp;coupe régulière,&nbsp;sans effet secondaire&nbsp;et une&nbsp;cicatrisation de qualité.  </p><p>En mode coagulation, le rendement du courant inférieur au seuil de coupe et le dégagement de chaleur sont contrôlés pour obtenir l'effet d'hémostase souhaité, sans endommager les tissus sous-jacents.  </p><p>Offrir la possibilté de régler indépendamment la profondeur de coupe et l'effet de coagulation. </p><p>Les électrodes actives&nbsp;stérilisables&nbsp;assurent une diffusion&nbsp;optimale&nbsp;des hautes fréquences et sont faciles à sélectionner grâce au&nbsp;code de couleurs: </p><p>- Code bleu: coupe (électrodes aiguilles). </p><p>- Code jaune: coupe et coagulation combinées (électrodes bâtonnets). </p><p>- Code blanc: stripping et plasties (électrodes loupes ou boucles). </p><p>- Code rouge: coagulation pure (électrodes sphériques ou coniques). </p><p><u> Avantages</u>&nbsp;: </p><p>Le porte-électrode,&nbsp;léger&nbsp;et&nbsp;autoclavable, permet de monter ou de changer les électrodes en toute sécurité. Le practicien et le patient sont isolés, pour ne laisser que la partie active au contact des tissus, évitant tout risque de brûlure.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "665f8560a174b1f51e782422"
+      ],
+      "collectionsKeys": [
+        "bistouri-electrique"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "665f84e4a174b1f51e782420",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 5500,
+        "maxPrice": 5500
+      },
+      "sideAdditionalAttributes": {
+        "mark": "acteon"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1717535972760,
+      "updated_at": 1765240666381,
+      "id": "665f84e4a174b1f51e782421",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "servotome-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717536095987__10715__servotome__jpg",
+          "size": 31980,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717536096177__55793__PREVIEW__servotome-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717536096220,
+          "updated_at": 1717536096220,
+          "id": "665f8560a174b1f51e782422"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SERVOTOME - ACTEON",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 5500,
+        "shipping": {},
+        "key": "",
+        "imageId": "665f8560a174b1f51e782422",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1717535972758,
+        "updated_at": 1765240666377,
+        "id": "665f84e4a174b1f51e782420",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "servotome-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717536095987__10715__servotome__jpg",
+          "size": 31980,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717536096177__55793__PREVIEW__servotome-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717536096220,
+          "updated_at": 1717536096220,
+          "id": "665f8560a174b1f51e782422"
+        },
+        "formattedPrice": "5 500DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bistouri-electrique",
+          "name": "Bistouri électrique",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 12,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1683131278023,
+          "updated_at": 1747526602546,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8ee94d9e8083258045",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:58"
+        }
+      ],
+      "price": "5 500DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/665f84e4a174b1f51e782421-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:37:46",
+      "formatted_created_at": "2024-06-04 21:19:32"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:46:41.629919"
+}

@@ -1,0 +1,307 @@
+{
+  "collection": {
+    "key": "chambre-uv",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "chambre-uv",
+      "name": "chambre UV",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 21,
+      "parentId": "64528b8a11171505cf200605",
+      "created_at": 1683131358168,
+      "updated_at": 1747527055288,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bdee94d9e80832580f7",
+      "parent": {
+        "name": "équipement labo",
+        "key": "equipement-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:55",
+      "formatted_created_at": "2023-05-03 16:29:18"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=chambre-uv&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "APPAREIL DE POLYMÉRISATION PHOTO EFP8 - EUROCEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 2894,
+      "description": "<p><strong>Standard Equipment:</strong></p><ul><li><p>Four 4 x 9 W PLS910 Lamps</p></li><li><p>Four 4 x 9 W PLS952 Lamps</p></li><li><p>One 150 W Halogen Lamp</p></li><li><p>Five Support Pins</p></li><li><p>One Perforated Plexiglas Plate</p></li><li><p><strong>Input voltage:</strong> 230 V ac 50 / 60 Hz</p></li></ul><ul><li><p><strong>Power:</strong> 320 W</p></li><li><p><strong>Overall dimensions (Cm):</strong> 22W x 28D x 25H</p></li><li><p><strong>Weight:</strong> 10 Kg</p></li></ul><p>&nbsp;Device which allows photopolymerization of all active photo materials available on the market. It is equipped with 8 fluorescent lamps and one 150W halogen lamp, arranged around a rotating plate, which emits UVA rays and white light (photopolymerization range 320/550 nm). It also has a cooling fan so it is possible to work for long periods of time without overheating the materials. During photopolymerization, the inside temperature does not exceed 50°C. Through an electronic microprocessor control it is possible to set a cycle either with or without the halogen lamp, to set photopolymerization time, to run or not run the final cooling cycle.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662eac6b28927fea4e6974f5"
+      ],
+      "collectionsKeys": [
+        "polymerisateurs",
+        "chambre-uv"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "662eabf928927fea4e6974f3",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 2894,
+        "maxPrice": 2894
+      },
+      "sideAdditionalAttributes": {
+        "mark": "eurocem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714334713146,
+      "updated_at": 1765240267936,
+      "id": "662eabf928927fea4e6974f4",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "EUEFP8.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714334827286__55738__euefp8_jpg",
+          "size": 9609,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714334827420__30747__PREVIEW__EUEFP8.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714334827469,
+          "updated_at": 1714334827469,
+          "id": "662eac6b28927fea4e6974f5",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "APPAREIL DE POLYMÉRISATION PHOTO EFP8 - EUROCEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 2894,
+        "shipping": {},
+        "key": "",
+        "imageId": "662eac6b28927fea4e6974f5",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714334713144,
+        "updated_at": 1765240267933,
+        "id": "662eabf928927fea4e6974f3",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "EUEFP8.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714334827286__55738__euefp8_jpg",
+          "size": 9609,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714334827420__30747__PREVIEW__EUEFP8.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714334827469,
+          "updated_at": 1714334827469,
+          "id": "662eac6b28927fea4e6974f5",
+          "hidden": false
+        },
+        "formattedPrice": "2 894DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "polymerisateurs",
+          "name": "Polymérisateurs",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131355095,
+          "updated_at": 1747527010233,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdbe94d9e80832580ee",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:10",
+          "formatted_created_at": "2023-05-03 16:29:15"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "chambre-uv",
+          "name": "chambre UV",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 21,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131358168,
+          "updated_at": 1747527055288,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdee94d9e80832580f7",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:55",
+          "formatted_created_at": "2023-05-03 16:29:18"
+        }
+      ],
+      "price": "2 894DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/662eabf928927fea4e6974f4-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:31:07",
+      "formatted_created_at": "2024-04-28 20:05:13"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:44:52.071038"
+}

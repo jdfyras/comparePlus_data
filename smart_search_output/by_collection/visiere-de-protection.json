@@ -1,0 +1,717 @@
+{
+  "collection": {
+    "key": "visiere-de-protection",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "visiere-de-protection",
+      "name": "Visière de protection",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 12,
+      "parentId": "64528b8ae94d9e808325803a",
+      "created_at": 1683131353059,
+      "updated_at": 1747527008344,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bd9e94d9e80832580e8",
+      "parent": {
+        "name": "Divers",
+        "key": "divers"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:08",
+      "formatted_created_at": "2023-05-03 16:29:13"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=visiere-de-protection&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Visière De Protection avec 10 recharges",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 30,
+      "description": "<p>Visière De Protection avec 10 recharges</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6775c300e17619bcba334cd7",
+        "6775c30fe17619bcba334cd8",
+        "64551c74524c69f6f124f643"
+      ],
+      "collectionsKeys": [
+        "visiere-de-protection"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64551c74524c69f6f124f644",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 30,
+        "maxPrice": 35
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683299444842,
+      "updated_at": 1765238934218,
+      "id": "64551c74524c69f6f124f645",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "20220928100306.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1735770880547__73924__20220928100306_jpg",
+          "size": 29026,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1735770880699__66224__PREVIEW__20220928100306.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1735770880823,
+          "updated_at": 1735770880823,
+          "id": "6775c300e17619bcba334cd7"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "306711235_583034263505924_427176089840164883_n.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1735770895537__88050__306711235_583034263505924_427176089840164883_n_jpg",
+          "size": 28793,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1735770895611__19926__PREVIEW__306711235_583034263505924_427176089840164883_n.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1735770895665,
+          "updated_at": 1735770895665,
+          "id": "6775c30fe17619bcba334cd8"
+        },
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "visiere-de-protection-1-monture-10-visieres.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299444656__57004__visiere_de_protection_1_monture_10_visieres_png",
+          "size": 443926,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683299444783__20592__PREVIEW__visiere-de-protection-1-monture-10-visieres.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683299444808,
+          "updated_at": 1683299444808,
+          "id": "64551c74524c69f6f124f643",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Visière De Protection avec 10 recharges",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 30,
+        "shipping": {},
+        "key": "",
+        "imageId": "6775c300e17619bcba334cd7",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683299444841,
+        "updated_at": 1765238934215,
+        "id": "64551c74524c69f6f124f644",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "20220928100306.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1735770880547__73924__20220928100306_jpg",
+          "size": 29026,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1735770880699__66224__PREVIEW__20220928100306.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1735770880823,
+          "updated_at": 1735770880823,
+          "id": "6775c300e17619bcba334cd7"
+        },
+        "formattedPrice": "30DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "visiere-de-protection",
+          "name": "Visière de protection",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 12,
+          "parentId": "64528b8ae94d9e808325803a",
+          "created_at": 1683131353059,
+          "updated_at": 1747527008344,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bd9e94d9e80832580e8",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers",
+            "name": "Divers",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 19,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131274123,
+            "updated_at": 1747527006438,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803a",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:06",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:08",
+          "formatted_created_at": "2023-05-03 16:29:13"
+        }
+      ],
+      "price": "30DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64551c74524c69f6f124f645-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:08:54",
+      "formatted_created_at": "2023-05-05 15:10:44"
+    },
+    {
+      "version": "1.0.0",
+      "title": "visiere-pro en polycarbonate",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 30,
+      "description": " avec des vis inoxidable",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65480bcfd5e0d8bebf19532b"
+      ],
+      "collectionsKeys": [
+        "visiere-de-protection"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65480b82d5e0d8bebf195329",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 30,
+        "maxPrice": 30
+      },
+      "sideAdditionalAttributes": {
+        "mark": "ysas"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1699220354542,
+      "updated_at": 1765239446754,
+      "id": "65480b82d5e0d8bebf19532a",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "visier.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699220431052__21545__visier_jpg",
+          "size": 121164,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699220431659__72385__PREVIEW__visier.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699220431692,
+          "updated_at": 1699220431692,
+          "id": "65480bcfd5e0d8bebf19532b",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "visiere-pro en polycarbonate",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 30,
+        "shipping": {},
+        "key": "",
+        "imageId": "65480bcfd5e0d8bebf19532b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1699220354541,
+        "updated_at": 1765239446750,
+        "id": "65480b82d5e0d8bebf195329",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "visier.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699220431052__21545__visier_jpg",
+          "size": 121164,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699220431659__72385__PREVIEW__visier.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699220431692,
+          "updated_at": 1699220431692,
+          "id": "65480bcfd5e0d8bebf19532b",
+          "hidden": false
+        },
+        "formattedPrice": "30DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "visiere-de-protection",
+          "name": "Visière de protection",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 12,
+          "parentId": "64528b8ae94d9e808325803a",
+          "created_at": 1683131353059,
+          "updated_at": 1747527008344,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bd9e94d9e80832580e8",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers",
+            "name": "Divers",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 19,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131274123,
+            "updated_at": 1747527006438,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803a",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:06",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:08",
+          "formatted_created_at": "2023-05-03 16:29:13"
+        }
+      ],
+      "price": "30DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65480b82d5e0d8bebf19532a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:17:26",
+      "formatted_created_at": "2023-11-05 21:39:14"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Kit 5 Visière de protection invisible Anti Buée",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 30,
+      "description": "<p>5 montures + 5 recharges</p><ul><li><p>Le modèle se compose de 1 armature et 1 visière.</p></li><li><p>Très léger et confortable à porter.</p></li><li><p>Grâce au long pont de nez, il peut également être fixé sur une paire de lunettes.</p></li><li><p>Les visières sont revêtues d'un revêtement anti-buée et peuvent être commandées par lot de 5.</p></li><li><p>Protection parfaite du visage contre les éclaboussures et les particules qui apparaissent de l'avant.</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65d27e3802f2a9d15aec3524"
+      ],
+      "collectionsKeys": [
+        "visiere-de-protection"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65d27e2502f2a9d15aec3522",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 30,
+        "maxPrice": 30
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708293669144,
+      "updated_at": 1765239941230,
+      "id": "65d27e2502f2a9d15aec3523",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-305ab112-bb05-4e53-a0e3-0263933b95ed.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708293687854__99071__pimage_305ab112_bb05_4e53_a0e3_0263933b95ed_jpg",
+          "size": 8796,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708293688004__21378__PREVIEW__pImage-305ab112-bb05-4e53-a0e3-0263933b95ed.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708293688038,
+          "updated_at": 1708293688038,
+          "id": "65d27e3802f2a9d15aec3524",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Kit 5 Visière de protection invisible Anti Buée",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 30,
+        "shipping": {},
+        "key": "",
+        "imageId": "65d27e3802f2a9d15aec3524",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708293669110,
+        "updated_at": 1765239941228,
+        "id": "65d27e2502f2a9d15aec3522",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-305ab112-bb05-4e53-a0e3-0263933b95ed.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708293687854__99071__pimage_305ab112_bb05_4e53_a0e3_0263933b95ed_jpg",
+          "size": 8796,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708293688004__21378__PREVIEW__pImage-305ab112-bb05-4e53-a0e3-0263933b95ed.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708293688038,
+          "updated_at": 1708293688038,
+          "id": "65d27e3802f2a9d15aec3524",
+          "hidden": false
+        },
+        "formattedPrice": "30DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "visiere-de-protection",
+          "name": "Visière de protection",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 12,
+          "parentId": "64528b8ae94d9e808325803a",
+          "created_at": 1683131353059,
+          "updated_at": 1747527008344,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bd9e94d9e80832580e8",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers",
+            "name": "Divers",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 19,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131274123,
+            "updated_at": 1747527006438,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803a",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:06",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:08",
+          "formatted_created_at": "2023-05-03 16:29:13"
+        }
+      ],
+      "price": "30DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65d27e2502f2a9d15aec3523-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:41",
+      "formatted_created_at": "2024-02-18 22:01:09"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:31:31.245936"
+}

@@ -1,0 +1,2265 @@
+{
+  "collection": {
+    "key": "embout-melangeur",
+    "count": 9,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "embout-melangeur",
+      "name": "embout mélangeur",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 13,
+      "parentId": "64528b9a11171505cf200630",
+      "created_at": 1683131435101,
+      "updated_at": 1747526718546,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c2be94d9e8083258158",
+      "parent": {
+        "name": "Prothèses",
+        "key": "protheses"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:18",
+      "formatted_created_at": "2023-05-03 16:30:35"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=embout-melangeur&tags_filters="
+  },
+  "products_count": 9,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "embout mélangeur + applicateur intraoral",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1.25,
+      "description": "<p>embout mélangeur + applicateur intraoral</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6557c653e9f0004075aff2e7"
+      ],
+      "collectionsKeys": [
+        "embout-melangeur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6557c60be9f0004075aff2e5",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1.25,
+        "maxPrice": 1.25
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700251147387,
+      "updated_at": 1765239520684,
+      "id": "6557c60be9f0004075aff2e6",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "7910262_01_FRONT_600x600.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700251219697__58918__7910262_01_front_600x600_jpg",
+          "size": 9419,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700251219792__30970__PREVIEW__7910262_01_FRONT_600x600.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700251219826,
+          "updated_at": 1700251219826,
+          "id": "6557c653e9f0004075aff2e7",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "embout mélangeur + applicateur intraoral",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1.25,
+        "shipping": {},
+        "key": "",
+        "imageId": "6557c653e9f0004075aff2e7",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700251147386,
+        "updated_at": 1765239520673,
+        "id": "6557c60be9f0004075aff2e5",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "7910262_01_FRONT_600x600.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700251219697__58918__7910262_01_front_600x600_jpg",
+          "size": 9419,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700251219792__30970__PREVIEW__7910262_01_FRONT_600x600.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700251219826,
+          "updated_at": 1700251219826,
+          "id": "6557c653e9f0004075aff2e7",
+          "hidden": false
+        },
+        "formattedPrice": "1DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "embout-melangeur",
+          "name": "embout mélangeur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131435101,
+          "updated_at": 1747526718546,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2be94d9e8083258158",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:30:35"
+        }
+      ],
+      "price": "1DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6557c60be9f0004075aff2e6-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:40",
+      "formatted_created_at": "2023-11-17 19:59:07"
+    },
+    {
+      "version": "1.0.0",
+      "title": "EMBOUT MELANGEUR POUR RESINE DUAL AVEC TIP",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1.5,
+      "description": "<p>EMBOUT MELANGEUR POUR RESINE DUAL AVEC TIP</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65cbba4f02f2a9d15aec3150"
+      ],
+      "collectionsKeys": [
+        "embout-melangeur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65cbba4002f2a9d15aec314e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1.5,
+        "maxPrice": 1.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1707850304036,
+      "updated_at": 1765239865395,
+      "id": "65cbba4002f2a9d15aec314f",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "dual 2222.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707850319126__11532__dual_2222_jpg",
+          "size": 41916,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707850319493__38308__PREVIEW__dual 2222.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1707850319530,
+          "updated_at": 1707850319530,
+          "id": "65cbba4f02f2a9d15aec3150",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "EMBOUT MELANGEUR POUR RESINE DUAL AVEC TIP",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "65cbba4f02f2a9d15aec3150",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1707850304035,
+        "updated_at": 1765239865392,
+        "id": "65cbba4002f2a9d15aec314e",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "dual 2222.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707850319126__11532__dual_2222_jpg",
+          "size": 41916,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707850319493__38308__PREVIEW__dual 2222.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1707850319530,
+          "updated_at": 1707850319530,
+          "id": "65cbba4f02f2a9d15aec3150",
+          "hidden": false
+        },
+        "formattedPrice": "2DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "embout-melangeur",
+          "name": "embout mélangeur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131435101,
+          "updated_at": 1747526718546,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2be94d9e8083258158",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:30:35"
+        }
+      ],
+      "price": "2DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65cbba4002f2a9d15aec314f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:24:25",
+      "formatted_created_at": "2024-02-13 18:51:44"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Embout Mélangeur 10 pcs",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 7.5,
+      "description": "<p>EMBOUT MELANGEUR POUR EMPREINTE ET RESINE DUAL</p><p>TAILLES DISPONIBLES: JAUNE 1:1, ROSE 1:1, VERT 1:1, BLEU&amp;ORANGÉ10:1, BLEU&amp;BLANC 1:1, MARRON&amp;NOIR1:1, MARRON&amp;BLANC 1:1, LILAS 1:1</p><p>Les embouts mélangeurs dentaires&nbsp;<strong>sont destinés à accueillir les matériaux d'empreinte dentaire et les matériaux de rebasage souple</strong>. Ils peuvent être utilisés aussi bien avec les silicones, les ciments et les résines composites. Vous pouvez également vous tourner vers les pistolets dentaires.&nbsp;</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65cfd32b02f2a9d15aec3395"
+      ],
+      "collectionsKeys": [
+        "embout-melangeur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65cfd31902f2a9d15aec3393",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 7.5,
+        "maxPrice": 7.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708118809161,
+      "updated_at": 1765239911472,
+      "id": "65cfd31902f2a9d15aec3394",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-cab111fb-4d4b-4559-aaca-1ddb71d66318.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708118826769__52759__pimage_cab111fb_4d4b_4559_aaca_1ddb71d66318_jpg",
+          "size": 32372,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708118826946__82691__PREVIEW__pImage-cab111fb-4d4b-4559-aaca-1ddb71d66318.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708118827092,
+          "updated_at": 1708118827092,
+          "id": "65cfd32b02f2a9d15aec3395",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Embout Mélangeur 10 pcs",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 7.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "65cfd32b02f2a9d15aec3395",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708118809161,
+        "updated_at": 1765239911469,
+        "id": "65cfd31902f2a9d15aec3393",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-cab111fb-4d4b-4559-aaca-1ddb71d66318.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708118826769__52759__pimage_cab111fb_4d4b_4559_aaca_1ddb71d66318_jpg",
+          "size": 32372,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708118826946__82691__PREVIEW__pImage-cab111fb-4d4b-4559-aaca-1ddb71d66318.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708118827092,
+          "updated_at": 1708118827092,
+          "id": "65cfd32b02f2a9d15aec3395",
+          "hidden": false
+        },
+        "formattedPrice": "8DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "embout-melangeur",
+          "name": "embout mélangeur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131435101,
+          "updated_at": 1747526718546,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2be94d9e8083258158",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:30:35"
+        }
+      ],
+      "price": "8DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65cfd31902f2a9d15aec3394-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:11",
+      "formatted_created_at": "2024-02-16 21:26:49"
+    },
+    {
+      "version": "1.0.0",
+      "title": "10 embout melangeur marron",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 14.5,
+      "description": "<p>10 embout melangeur marron</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "654eac24d5e0d8bebf19540f"
+      ],
+      "collectionsKeys": [
+        "embout-melangeur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "654eab6ed5e0d8bebf19540d",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 14.5,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1699654510853,
+      "updated_at": 1765239465472,
+      "id": "654eab6ed5e0d8bebf19540e",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1maron.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699654692557__67619__1maron_jpg",
+          "size": 2351,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699654692666__78134__PREVIEW__1maron.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699654692705,
+          "updated_at": 1699654692705,
+          "id": "654eac24d5e0d8bebf19540f",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "10 embout melangeur marron",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 14.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "654eac24d5e0d8bebf19540f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1699654510850,
+        "updated_at": 1765239465469,
+        "id": "654eab6ed5e0d8bebf19540d",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1maron.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699654692557__67619__1maron_jpg",
+          "size": 2351,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699654692666__78134__PREVIEW__1maron.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699654692705,
+          "updated_at": 1699654692705,
+          "id": "654eac24d5e0d8bebf19540f",
+          "hidden": false
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "embout-melangeur",
+          "name": "embout mélangeur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131435101,
+          "updated_at": 1747526718546,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2be94d9e8083258158",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:30:35"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/654eab6ed5e0d8bebf19540e-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:17:45",
+      "formatted_created_at": "2023-11-10 22:15:10"
+    },
+    {
+      "version": "1.0.0",
+      "title": "12 embouts melangeurs avec 12 empreintes buccales",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 19,
+      "description": "<p>10 embout melangeur</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65495b9ed5e0d8bebf1953b4",
+        "65495babd5e0d8bebf1953b5",
+        "65495bb6d5e0d8bebf1953b6"
+      ],
+      "collectionsKeys": [
+        "embout-melangeur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65495b1fd5e0d8bebf1953b2",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 19,
+        "maxPrice": 19
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1699306271631,
+      "updated_at": 1765239464139,
+      "id": "65495b1fd5e0d8bebf1953b3",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20220927121409.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699306397915__28629__20220927121409_jpg",
+          "size": 29416,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699306398032__37488__PREVIEW__20220927121409.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699306398072,
+          "updated_at": 1699306398072,
+          "id": "65495b9ed5e0d8bebf1953b4",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20220927121409.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699306411184__79934__20220927121409_png",
+          "size": 130705,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699306411688__76316__PREVIEW__20220927121409.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699306411710,
+          "updated_at": 1699306411710,
+          "id": "65495babd5e0d8bebf1953b5",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20220927115841.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699306421804__684__20220927115841_png",
+          "size": 96027,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699306422079__63143__PREVIEW__20220927115841.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699306422110,
+          "updated_at": 1699306422110,
+          "id": "65495bb6d5e0d8bebf1953b6",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "12 embouts melangeurs avec 12 empreintes buccales",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 19,
+        "shipping": {},
+        "key": "",
+        "imageId": "65495b9ed5e0d8bebf1953b4",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1699306271629,
+        "updated_at": 1765239464131,
+        "id": "65495b1fd5e0d8bebf1953b2",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20220927121409.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699306397915__28629__20220927121409_jpg",
+          "size": 29416,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1699306398032__37488__PREVIEW__20220927121409.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1699306398072,
+          "updated_at": 1699306398072,
+          "id": "65495b9ed5e0d8bebf1953b4",
+          "hidden": false
+        },
+        "formattedPrice": "19DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "embout-melangeur",
+          "name": "embout mélangeur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131435101,
+          "updated_at": 1747526718546,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2be94d9e8083258158",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:30:35"
+        }
+      ],
+      "price": "19DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65495b1fd5e0d8bebf1953b3-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:17:44",
+      "formatted_created_at": "2023-11-06 21:31:11"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Embouts de mélange pour LuxaTemp (50pcs ) - DMG",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 45,
+      "description": "<p>Embouts de mélange pour LuxaTemp&nbsp;</p><p>50pcs&nbsp;</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "680960d4f788da1a22a70b01"
+      ],
+      "collectionsKeys": [
+        "embout-melangeur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "680961c7f788da1a22a70b0b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 45,
+        "maxPrice": 45
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dmg"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745445319621,
+      "updated_at": 1765241114538,
+      "id": "680961c7f788da1a22a70b0c",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "embout-de-melange.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745445075802__75780__embout_de_melange_jpg",
+          "size": 24082,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745445076234__73331__PREVIEW__embout-de-melange.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745445076403,
+          "updated_at": 1745445076403,
+          "id": "680960d4f788da1a22a70b01"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Embouts de mélange pour LuxaTemp (50pcs ) - DMG",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 45,
+        "shipping": {},
+        "key": "",
+        "imageId": "680960d4f788da1a22a70b01",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745445319617,
+        "updated_at": 1765241114536,
+        "id": "680961c7f788da1a22a70b0b",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "embout-de-melange.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745445075802__75780__embout_de_melange_jpg",
+          "size": 24082,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745445076234__73331__PREVIEW__embout-de-melange.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745445076403,
+          "updated_at": 1745445076403,
+          "id": "680960d4f788da1a22a70b01"
+        },
+        "formattedPrice": "45DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "embout-melangeur",
+          "name": "embout mélangeur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131435101,
+          "updated_at": 1747526718546,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2be94d9e8083258158",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:30:35"
+        }
+      ],
+      "price": "45DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/680961c7f788da1a22a70b0c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:14",
+      "formatted_created_at": "2025-04-23 21:55:19"
+    },
+    {
+      "version": "1.0.0",
+      "title": "50 Embouts mélangeurs jaune  et 25 embouts applicateur intra-oral",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 68,
+      "description": "<p>sachet contenant</p><p>50Embouts mélangeurs jaune&nbsp;</p><p>&nbsp; 25embouts applicateur intra-oral</p><p></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6556c73fe9f0004075aff2a9"
+      ],
+      "collectionsKeys": [
+        "embout-melangeur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6556c713e9f0004075aff2a7",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 68,
+        "maxPrice": 68
+      },
+      "sideAdditionalAttributes": {
+        "mark": "spident"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700185875802,
+      "updated_at": 1765239520224,
+      "id": "6556c713e9f0004075aff2a8",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "MixingTips-001_640x640.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700185919260__72326__mixingtips_001_640x640_jpg",
+          "size": 19880,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700185919349__4188__PREVIEW__MixingTips-001_640x640.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700185919404,
+          "updated_at": 1700185919404,
+          "id": "6556c73fe9f0004075aff2a9",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "50 Embouts mélangeurs jaune  et 25 embouts applicateur intra-oral",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 68,
+        "shipping": {},
+        "key": "",
+        "imageId": "6556c73fe9f0004075aff2a9",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700185875801,
+        "updated_at": 1765239520221,
+        "id": "6556c713e9f0004075aff2a7",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "MixingTips-001_640x640.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700185919260__72326__mixingtips_001_640x640_jpg",
+          "size": 19880,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700185919349__4188__PREVIEW__MixingTips-001_640x640.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700185919404,
+          "updated_at": 1700185919404,
+          "id": "6556c73fe9f0004075aff2a9",
+          "hidden": false
+        },
+        "formattedPrice": "68DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "embout-melangeur",
+          "name": "embout mélangeur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131435101,
+          "updated_at": 1747526718546,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2be94d9e8083258158",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:30:35"
+        }
+      ],
+      "price": "68DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6556c713e9f0004075aff2a8-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:40",
+      "formatted_created_at": "2023-11-17 01:51:15"
+    },
+    {
+      "version": "1.0.0",
+      "title": "100 embout mélangeur + 100 applicateur intraoral",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 125,
+      "description": "<p>100 embout mélangeur + 100 applicateur intraoral</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6567b736802f54681933fb83"
+      ],
+      "collectionsKeys": [
+        "embout-melangeur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6567b720802f54681933fb81",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 125,
+        "maxPrice": 125
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1701295904599,
+      "updated_at": 1765239767548,
+      "id": "6567b720802f54681933fb82",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "7910262_01_FRONT_600x600 (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701295926764__20973__7910262_01_front_600x600__1__jpg",
+          "size": 9419,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701295926912__92397__PREVIEW__7910262_01_FRONT_600x600 (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1701295926934,
+          "updated_at": 1701295926934,
+          "id": "6567b736802f54681933fb83",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "100 embout mélangeur + 100 applicateur intraoral",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 125,
+        "shipping": {},
+        "key": "",
+        "imageId": "6567b736802f54681933fb83",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1701295904598,
+        "updated_at": 1765239767545,
+        "id": "6567b720802f54681933fb81",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "7910262_01_FRONT_600x600 (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701295926764__20973__7910262_01_front_600x600__1__jpg",
+          "size": 9419,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1701295926912__92397__PREVIEW__7910262_01_FRONT_600x600 (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1701295926934,
+          "updated_at": 1701295926934,
+          "id": "6567b736802f54681933fb83",
+          "hidden": false
+        },
+        "formattedPrice": "125DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "embout-melangeur",
+          "name": "embout mélangeur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131435101,
+          "updated_at": 1747526718546,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2be94d9e8083258158",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:30:35"
+        }
+      ],
+      "price": "125DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6567b720802f54681933fb82-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:22:47",
+      "formatted_created_at": "2023-11-29 22:11:44"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Embouts mélangeurs pour silicone - LASCOD",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 135,
+      "description": "<p><span style=\"color: rgb(51, 51, 51)\">Embouts mélangeurs parfaitement compatibles avec nos silicones en cartouche.</span></p><p><strong>DETAILS TECHNIQUES</strong></p><table style=\"min-width: 100px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p><strong>Couleur</strong></p></th><th colspan=\"1\" rowspan=\"1\"><p><strong>Diamètre</strong></p></th><th colspan=\"1\" rowspan=\"1\"><p><strong>Longueur</strong></p></th><th colspan=\"1\" rowspan=\"1\"><p><strong>Compatibilité</strong></p></th></tr><tr><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(255, 102, 0)\">● </span>Orange</p></td><td colspan=\"1\" rowspan=\"1\"><p>ø 3,2 mm</p></td><td colspan=\"1\" rowspan=\"1\"><p>65 mm</p></td><td colspan=\"1\" rowspan=\"1\"><p>Xilgum</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(153, 153, 153)\">● </span>Gris</p></td><td colspan=\"1\" rowspan=\"1\"><p>ø 4,2 mm</p></td><td colspan=\"1\" rowspan=\"1\"><p>70 mm</p></td><td colspan=\"1\" rowspan=\"1\"><p>Light body, Superlight body</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(255, 0, 0)\">● </span>Rouge</p></td><td colspan=\"1\" rowspan=\"1\"><p>ø 5,4 mm</p></td><td colspan=\"1\" rowspan=\"1\"><p>81 mm</p></td><td colspan=\"1\" rowspan=\"1\"><p>Regular body, Mono, Xilgum soft</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(0, 0, 0)\">○ </span>Blanc</p></td><td colspan=\"1\" rowspan=\"1\"><p>ø 6,5 mm</p></td><td colspan=\"1\" rowspan=\"1\"><p>88 mm</p></td><td colspan=\"1\" rowspan=\"1\"><p>Heavy body, Bite registration</p></td></tr></tbody></table><p><strong>EMBALLAGE</strong></p><p>SIL001 – <span style=\"color: rgb(255, 102, 0)\">● </span>Orange&nbsp;– 1 pack de 48 embouts (compatibles avec les cartouches de 50ml Xilgum)<br>SIL002 – <span style=\"color: rgb(153, 153, 153)\">● </span>Gris&nbsp;– 1 pack de 48 embouts (compatibles avec les cartouches de 50ml Light et Superlight body)<br>SIL003 – <span style=\"color: rgb(255, 0, 0)\">● </span>Rouge&nbsp;– 1 pack de 48 embouts (compatibles avec la cartouche de 50ml Regular body, Mono et Xilgum soft)<br>SIL004 – <span style=\"color: rgb(0, 0, 0)\">○ </span>Blanc&nbsp;– 1 pack de 48 embouts (compatibles avec les cartouches de 50ml Heavy body et Bite)</p><p>GNS280 – <span style=\"color: rgb(232, 232, 14)\">◗</span> Blancs/jaunes – 1 pack de 24 grands embouts (compatibles avec les cartouches de 380ml Mono)</p><p><strong>EMBALLAGE DE PRODUITS CONNEXES</strong></p><p>GNS300 – <span style=\"color: rgb(232, 232, 14)\">● </span>Embouts intra-oraux jaunes – 1 pack de 60 pièces (compatibles avec les embouts gris)<br>GNS350 – ○ Embouts intra-oraux blancs- 1 pack de 60 pièces (compatibles avec les &nbsp;embouts blancs et rouges)</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "680021063ddc646455ec8f8c",
+        "680021233ddc646455ec8f8d",
+        "680020ef3ddc646455ec8f8b"
+      ],
+      "collectionsKeys": [
+        "embout-melangeur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68001fff3ddc646455ec8f88",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 135,
+        "maxPrice": 150
+      },
+      "sideAdditionalAttributes": {
+        "mark": "lascod"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1744838655900,
+      "updated_at": 1765241060523,
+      "id": "68001fff3ddc646455ec8f89",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "mixing-tips.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744838916167__1169__mixing_tips_jpg",
+          "size": 28180,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744838917687__4325__PREVIEW__mixing-tips.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744838918387,
+          "updated_at": 1744838918387,
+          "id": "680021063ddc646455ec8f8c"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "mixing-tip-380ml.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744838946600__60064__mixing_tip_380ml_jpg",
+          "size": 10183,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744838947446__66165__PREVIEW__mixing-tip-380ml.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744838947923,
+          "updated_at": 1744838947923,
+          "id": "680021233ddc646455ec8f8d"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "mixing-tips-380-box.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744838894127__8843__mixing_tips_380_box_jpg",
+          "size": 47153,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744838895150__92448__PREVIEW__mixing-tips-380-box.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744838895606,
+          "updated_at": 1744838895606,
+          "id": "680020ef3ddc646455ec8f8b"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Embouts mélangeurs pour silicone - LASCOD",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 135,
+        "shipping": {},
+        "key": "",
+        "imageId": "680021063ddc646455ec8f8c",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1744838655856,
+        "updated_at": 1765241060519,
+        "id": "68001fff3ddc646455ec8f88",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "mixing-tips.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744838916167__1169__mixing_tips_jpg",
+          "size": 28180,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744838917687__4325__PREVIEW__mixing-tips.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744838918387,
+          "updated_at": 1744838918387,
+          "id": "680021063ddc646455ec8f8c"
+        },
+        "formattedPrice": "135DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "embout-melangeur",
+          "name": "embout mélangeur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b9a11171505cf200630",
+          "created_at": 1683131435101,
+          "updated_at": 1747526718546,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c2be94d9e8083258158",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "protheses",
+            "name": "Prothèses",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131290500,
+            "updated_at": 1747526717129,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9a11171505cf200630",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:17",
+            "formatted_created_at": "2023-05-03 16:28:10"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:18",
+          "formatted_created_at": "2023-05-03 16:30:35"
+        }
+      ],
+      "price": "135DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68001fff3ddc646455ec8f89-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:44:20",
+      "formatted_created_at": "2025-04-16 21:24:15"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:36:55.822288"
+}

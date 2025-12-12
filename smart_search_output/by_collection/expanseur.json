@@ -1,0 +1,717 @@
+{
+  "collection": {
+    "key": "expanseur",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "expanseur",
+      "name": "expanseur",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 11,
+      "parentId": "64528b88e94d9e8083258036",
+      "created_at": 1683131313675,
+      "updated_at": 1747526830204,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bb111171505cf200662",
+      "parent": {
+        "name": "Implantologie",
+        "key": "implantologie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:07:10",
+      "formatted_created_at": "2023-05-03 16:28:33"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=expanseur&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Kit Bone Expander",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 550,
+      "description": "<p>Kit Bone Expander&nbsp;</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65ca71d302f2a9d15aec3087"
+      ],
+      "collectionsKeys": [
+        "expanseur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65ca715d02f2a9d15aec3085",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 550,
+        "maxPrice": 550
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1707766109087,
+      "updated_at": 1765239850381,
+      "id": "65ca715d02f2a9d15aec3086",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Kit de boe epxander.JPG",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707766226733__89184__kit_de_boe_epxander_jpg",
+          "size": 1331628,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707766227693__22112__PREVIEW__Kit de boe epxander.JPG",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1707766227739,
+          "updated_at": 1707766227739,
+          "id": "65ca71d302f2a9d15aec3087",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Kit Bone Expander",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 550,
+        "shipping": {},
+        "key": "",
+        "imageId": "65ca71d302f2a9d15aec3087",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1707766109085,
+        "updated_at": 1765239850378,
+        "id": "65ca715d02f2a9d15aec3085",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "Kit de boe epxander.JPG",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707766226733__89184__kit_de_boe_epxander_jpg",
+          "size": 1331628,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707766227693__22112__PREVIEW__Kit de boe epxander.JPG",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1707766227739,
+          "updated_at": 1707766227739,
+          "id": "65ca71d302f2a9d15aec3087",
+          "hidden": false
+        },
+        "formattedPrice": "550DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "expanseur",
+          "name": "expanseur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 11,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131313675,
+          "updated_at": 1747526830204,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb111171505cf200662",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:10",
+          "formatted_created_at": "2023-05-03 16:28:33"
+        }
+      ],
+      "price": "550DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65ca715d02f2a9d15aec3086-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:24:10",
+      "formatted_created_at": "2024-02-12 19:28:29"
+    },
+    {
+      "version": "1.0.0",
+      "title": "ELITE BONE EXPANDER KIT ED-IMK-051 - MEDIXDENT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 550,
+      "description": "<p><strong>BONE EXPANDER KIT OF 13-PCS</strong></p><p>Bone Expander Kit has been Designed as a Substitute to Sinus Osteotomes Convex &amp; Concave  </p><p>Used In Multiple ways to Manipulate Bones to aid Placement of Implants  </p><p>Expanders are driven into the bone with a ratchet wrench or low speed handpiece. This decreases the surgical trauma of osteotomes. </p><p>Bone expanders improve the clinical success by improving stability, maintaining bone density and increasing fixation.  </p><p>Technique for expanding the atrophic alveolar ridge  </p><p>Lateral bone condensation technique – lateral compacting of the trabeculae in poor quality bone, greatly improving primary stability </p><p>Technique is less traumatic for the patient than working with a hammer and chisel</p><p><strong>CONTENT:</strong></p><p>1 x Each Bone Expanders: 2.6, 3.0, 3.4, 3.8 and 4.3MM </p><p>1 x Extender </p><p>1 x Latch adaptor </p><p>1 x 2.0mm Pilot Drill </p><p>1 x Manual Knob </p><p>2 x Extra pin </p><p>1 x Ratchet Wrench </p><p>1 x Sterlization Case</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66468940fb36134d99b73beb"
+      ],
+      "collectionsKeys": [
+        "expanseur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66468788fb36134d99b73be9",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 550,
+        "maxPrice": 550
+      },
+      "sideAdditionalAttributes": {
+        "mark": "medixdent"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715898248170,
+      "updated_at": 1765240547242,
+      "id": "66468788fb36134d99b73bea",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1_ba8eb0e1-860e-49ff-aecd-cc2cd9d544d1_500x600_crop_center.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715898688211__85714__1_ba8eb0e1_860e_49ff_aecd_cc2cd9d544d1_500x600_crop_center_webp",
+          "size": 23728,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715898688356__21634__PREVIEW__1_ba8eb0e1-860e-49ff-aecd-cc2cd9d544d1_500x600_crop_center.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715898688417,
+          "updated_at": 1715898688417,
+          "id": "66468940fb36134d99b73beb",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ELITE BONE EXPANDER KIT ED-IMK-051 - MEDIXDENT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 550,
+        "shipping": {},
+        "key": "",
+        "imageId": "66468940fb36134d99b73beb",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715898248168,
+        "updated_at": 1765240547237,
+        "id": "66468788fb36134d99b73be9",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "1_ba8eb0e1-860e-49ff-aecd-cc2cd9d544d1_500x600_crop_center.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715898688211__85714__1_ba8eb0e1_860e_49ff_aecd_cc2cd9d544d1_500x600_crop_center_webp",
+          "size": 23728,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715898688356__21634__PREVIEW__1_ba8eb0e1-860e-49ff-aecd-cc2cd9d544d1_500x600_crop_center.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715898688417,
+          "updated_at": 1715898688417,
+          "id": "66468940fb36134d99b73beb",
+          "hidden": false
+        },
+        "formattedPrice": "550DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "expanseur",
+          "name": "expanseur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 11,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131313675,
+          "updated_at": 1747526830204,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb111171505cf200662",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:10",
+          "formatted_created_at": "2023-05-03 16:28:33"
+        }
+      ],
+      "price": "550DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66468788fb36134d99b73bea-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:35:47",
+      "formatted_created_at": "2024-05-16 22:24:08"
+    },
+    {
+      "version": "1.0.0",
+      "title": "BONE EXPANDER KIT (SBE-01) - MCTBIO",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 850,
+      "description": "<p><strong>MCTBIO Bone Expander Kit: Precision for implant excellence, widens and strengthens bones, providing confident and optimal results in dental procedures.</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "664661c8fb36134d99b73baa",
+        "664661e3fb36134d99b73bac",
+        "664661d6fb36134d99b73bab"
+      ],
+      "collectionsKeys": [
+        "expanseur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "664660b2fb36134d99b73ba8",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 850,
+        "maxPrice": 850
+      },
+      "sideAdditionalAttributes": {
+        "mark": "mct"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715888306620,
+      "updated_at": 1765240539861,
+      "id": "664660b2fb36134d99b73ba9",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "image_5_4.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715888584306__14034__image_5_4_webp",
+          "size": 33470,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715888584621__19661__PREVIEW__image_5_4.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715888584669,
+          "updated_at": 1715888584669,
+          "id": "664661c8fb36134d99b73baa",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "bone-expander-kit (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715888609835__55883__bone_expander_kit__1__jpg",
+          "size": 217930,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715888611509__79479__PREVIEW__bone-expander-kit (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715888611541,
+          "updated_at": 1715888611541,
+          "id": "664661e3fb36134d99b73bac",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "bone-expander-kit.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715888597831__9425__bone_expander_kit_jpg",
+          "size": 115849,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715888598637__44833__PREVIEW__bone-expander-kit.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715888598673,
+          "updated_at": 1715888598673,
+          "id": "664661d6fb36134d99b73bab",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "BONE EXPANDER KIT (SBE-01) - MCTBIO",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 850,
+        "shipping": {},
+        "key": "",
+        "imageId": "664661c8fb36134d99b73baa",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715888306618,
+        "updated_at": 1765240539857,
+        "id": "664660b2fb36134d99b73ba8",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "image_5_4.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715888584306__14034__image_5_4_webp",
+          "size": 33470,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715888584621__19661__PREVIEW__image_5_4.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715888584669,
+          "updated_at": 1715888584669,
+          "id": "664661c8fb36134d99b73baa",
+          "hidden": false
+        },
+        "formattedPrice": "850DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "expanseur",
+          "name": "expanseur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 11,
+          "parentId": "64528b88e94d9e8083258036",
+          "created_at": 1683131313675,
+          "updated_at": 1747526830204,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bb111171505cf200662",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "implantologie",
+            "name": "Implantologie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 12,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131272670,
+            "updated_at": 1747526828853,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b88e94d9e8083258036",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:07:08",
+            "formatted_created_at": "2023-05-03 16:27:52"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:07:10",
+          "formatted_created_at": "2023-05-03 16:28:33"
+        }
+      ],
+      "price": "850DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/664660b2fb36134d99b73ba9-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:35:39",
+      "formatted_created_at": "2024-05-16 19:38:26"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:41:36.588450"
+}

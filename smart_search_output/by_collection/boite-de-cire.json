@@ -1,0 +1,412 @@
+{
+  "collection": {
+    "key": "boite-de-cire",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "boite-de-cire",
+      "name": "boite de cire",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 10,
+      "parentId": "64528b8ae94d9e808325803b",
+      "created_at": 1683131363644,
+      "updated_at": 1747527061232,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be3e94d9e8083258107",
+      "parent": {
+        "name": "produits et consommables labo",
+        "key": "produits-et-consommables-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:01",
+      "formatted_created_at": "2023-05-03 16:29:23"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=boite-de-cire&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "CIRE A SCULPTER - MORSA DENTAL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 40.46,
+      "description": "<p>MOR-114HD813</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66230eda0ff19edc6bb10ce6"
+      ],
+      "collectionsKeys": [
+        "boite-de-cire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66230e720ff19edc6bb10ce4",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 40.46,
+        "maxPrice": 40.46
+      },
+      "sideAdditionalAttributes": {
+        "mark": "morsa"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713573490301,
+      "updated_at": 1765240098265,
+      "id": "66230e720ff19edc6bb10ce5",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "CIRE-SCULPTER.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713573594466__92176__cire_sculpter_jpg",
+          "size": 18886,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713573594579__24837__PREVIEW__CIRE-SCULPTER.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713573594638,
+          "updated_at": 1713573594638,
+          "id": "66230eda0ff19edc6bb10ce6",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CIRE A SCULPTER - MORSA DENTAL",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 40.46,
+        "shipping": {},
+        "key": "",
+        "imageId": "66230eda0ff19edc6bb10ce6",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713573490300,
+        "updated_at": 1765240098262,
+        "id": "66230e720ff19edc6bb10ce4",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "CIRE-SCULPTER.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713573594466__92176__cire_sculpter_jpg",
+          "size": 18886,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713573594579__24837__PREVIEW__CIRE-SCULPTER.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713573594638,
+          "updated_at": 1713573594638,
+          "id": "66230eda0ff19edc6bb10ce6",
+          "hidden": false
+        },
+        "formattedPrice": "40DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "boite-de-cire",
+          "name": "boite de cire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 10,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131363644,
+          "updated_at": 1747527061232,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be3e94d9e8083258107",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:01",
+          "formatted_created_at": "2023-05-03 16:29:23"
+        }
+      ],
+      "price": "40DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66230e720ff19edc6bb10ce5-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:28:18",
+      "formatted_created_at": "2024-04-20 00:38:10"
+    },
+    {
+      "version": "1.0.0",
+      "title": "CIRE CERVICALE - MORSA DENTAL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 40.5,
+      "description": "<p>MOR-119HD805</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66230f960ff19edc6bb10ce9"
+      ],
+      "collectionsKeys": [
+        "boite-de-cire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66230f6d0ff19edc6bb10ce7",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 40.5,
+        "maxPrice": 40.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "morsa"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713573741876,
+      "updated_at": 1765240098696,
+      "id": "66230f6d0ff19edc6bb10ce8",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "CERVICAL.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713573782091__12343__cervical_jpg",
+          "size": 15769,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713573782681__84103__PREVIEW__CERVICAL.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713573782719,
+          "updated_at": 1713573782719,
+          "id": "66230f960ff19edc6bb10ce9",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CIRE CERVICALE - MORSA DENTAL",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 40.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "66230f960ff19edc6bb10ce9",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713573741875,
+        "updated_at": 1765240098693,
+        "id": "66230f6d0ff19edc6bb10ce7",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "CERVICAL.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713573782091__12343__cervical_jpg",
+          "size": 15769,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713573782681__84103__PREVIEW__CERVICAL.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713573782719,
+          "updated_at": 1713573782719,
+          "id": "66230f960ff19edc6bb10ce9",
+          "hidden": false
+        },
+        "formattedPrice": "41DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "boite-de-cire",
+          "name": "boite de cire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 10,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131363644,
+          "updated_at": 1747527061232,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be3e94d9e8083258107",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:01",
+          "formatted_created_at": "2023-05-03 16:29:23"
+        }
+      ],
+      "price": "41DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66230f6d0ff19edc6bb10ce8-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:28:18",
+      "formatted_created_at": "2024-04-20 00:42:21"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:44:19.302763"
+}

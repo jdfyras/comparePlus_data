@@ -1,0 +1,556 @@
+{
+  "collection": {
+    "key": "cavit-photo",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "cavit-photo",
+      "name": "cavit photo",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 20,
+      "parentId": "64528b9811171505cf20062e",
+      "created_at": 1683131380787,
+      "updated_at": 1747526666386,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bf411171505cf200703",
+      "parent": {
+        "name": "Restauration",
+        "key": "restauration"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:04:26",
+      "formatted_created_at": "2023-05-03 16:29:40"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=cavit-photo&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Temp∙it CAVIT PHOTOPOLYMERISABLE JAUNE (3G) - SPIDENT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 17,
+      "description": "<p><strong>Description:</strong></p><p>Matériau d'obturation temporaire photopolymérisable</p><p>Temp∙it® est un matériau d'obturation provisoire, monocomposant, légèrement polymérisable, destiné aux restaurations provisoires.</p><p><strong>Fonctionalité:</strong></p><p>* Facile à placer</p><p>* Retrait facile en une seule pièce</p><p>* Joint marginal durable et étanche</p><p>* Faible retrait de polymérisation</p><p>* Non-collant</p><p>*Élastique: Durcit jusqu'à atteindre un état hautement élastique, ce qui le rend adapté aux préparations d'incrustations profondes avec des parois parallèles</p><p>* Convient pour un remplissage temporaire à long terme</p><p>* Fonctionnement pratique</p><p>*Teinte disponible: Jaune.</p><p><strong>Contenance:</strong></p><p><strong>Seringue de 3g.</strong></p><img src=\"https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754512445342__67570__capture_d___cran_2025_08_06_212847_png\" style=\"width: px; height: px;\">",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6893b99ef75387c43daac6b8",
+        "6893bbb7f75387c43daac6c2"
+      ],
+      "collectionsKeys": [
+        "cavit-photo"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6893b895f75387c43daac6b0",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 3,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 17,
+        "maxPrice": 21
+      },
+      "sideAdditionalAttributes": {
+        "mark": "spident"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1754511509714,
+      "updated_at": 1765241211352,
+      "id": "6893b895f75387c43daac6b1",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "captura-de-pantalla-2023-11-15-a-las-15-10-19-dabb0b2cadc6a6e36417000719941326-1024-1024.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754511774267__57440__captura_de_pantalla_2023_11_15_a_las_15_10_19_dabb0b2cadc6a6e36417000719941326_1024_1024_webp",
+          "size": 24084,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754511774430__3906__PREVIEW__captura-de-pantalla-2023-11-15-a-las-15-10-19-dabb0b2cadc6a6e36417000719941326-1024-1024.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754511774460,
+          "updated_at": 1754511774460,
+          "id": "6893b99ef75387c43daac6b8"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "cbfb9854d1ec2854f6d02f76709e6739_8aefe3c8-44af-4001-ae05-64e63587a4fb.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754512311193__19839__cbfb9854d1ec2854f6d02f76709e6739_8aefe3c8_44af_4001_ae05_64e63587a4fb_webp",
+          "size": 65308,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754512311479__33965__PREVIEW__cbfb9854d1ec2854f6d02f76709e6739_8aefe3c8-44af-4001-ae05-64e63587a4fb.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754512311507,
+          "updated_at": 1754512311507,
+          "id": "6893bbb7f75387c43daac6c2"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Temp∙it CAVIT PHOTOPOLYMERISABLE JAUNE (3G) - SPIDENT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 17,
+        "shipping": {},
+        "key": "",
+        "imageId": "6893b99ef75387c43daac6b8",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1754511509713,
+        "updated_at": 1765241211347,
+        "id": "6893b895f75387c43daac6b0",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "captura-de-pantalla-2023-11-15-a-las-15-10-19-dabb0b2cadc6a6e36417000719941326-1024-1024.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754511774267__57440__captura_de_pantalla_2023_11_15_a_las_15_10_19_dabb0b2cadc6a6e36417000719941326_1024_1024_webp",
+          "size": 24084,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1754511774430__3906__PREVIEW__captura-de-pantalla-2023-11-15-a-las-15-10-19-dabb0b2cadc6a6e36417000719941326-1024-1024.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1754511774460,
+          "updated_at": 1754511774460,
+          "id": "6893b99ef75387c43daac6b8"
+        },
+        "formattedPrice": "17DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "cavit-photo",
+          "name": "cavit photo",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 20,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131380787,
+          "updated_at": 1747526666386,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf411171505cf200703",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:40"
+        }
+      ],
+      "price": "17DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6893b895f75387c43daac6b1-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:46:51",
+      "formatted_created_at": "2025-08-06 20:18:29"
+    },
+    {
+      "version": "1.0.0",
+      "title": "i-PRO LC (cavit photo) i-dental",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 27,
+      "description": "<p><strong>i-PRO LC</strong></p><p><strong>Matériau de remplissage temporaire photopolymérisable</strong></p><p><strong>INDICATIONS</strong></p><ul><li><p>Pour les obturations temporaires.</p></li></ul><p><strong>AVANTAGES</strong></p><ul><li><p>Idéal pour les obturations temporaires de courte ou longue durée</p></li><li><p>Retrait rapide et facile en une seule pièce, laissant la cavité propre</p></li><li><p>Aucun dommage aux limites de la préparation</p></li><li><p>Économique et gain de temps</p></li><li><p>Durable et résistant à la salive</p></li><li><p>Haute résistance à l’usure</p></li><li><p>Excellente adhésion</p></li><li><p>Composition sans eugénol</p></li></ul><p><span style=\"color: #B71C1C\"><strong>Conditionnement : </strong></span></p><p><span style=\"color: #1A237E\"><strong>seringue de 8g</strong></span></p><p><span style=\"color: #1A237E\"><strong>Seringues de 2x4g</strong></span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67f9667aac200f2ce10acf6d",
+        "67f9668dac200f2ce10acf6f"
+      ],
+      "collectionsKeys": [
+        "cavit-photo"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67f963f0ac200f2ce10acf4d",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 27,
+        "maxPrice": 27
+      },
+      "sideAdditionalAttributes": {
+        "mark": "i-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1744397296522,
+      "updated_at": 1765241016752,
+      "id": "67f963f0ac200f2ce10acf4e",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "i-pro-lc-8g-ciment-temporaire-photopolymérisable.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744397945860__59107__i_pro_lc_8g_ciment_temporaire_photopolym__risable_webp",
+          "size": 22974,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744397946004__56570__PREVIEW__i-pro-lc-8g-ciment-temporaire-photopolymrisable.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744397946052,
+          "updated_at": 1744397946052,
+          "id": "67f9667aac200f2ce10acf6d"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "i-PRO-LC_IPLTP_packagesyringes-1536x1024.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744397964713__84864__i_pro_lc_ipltp_packagesyringes_1536x1024_jpg",
+          "size": 78439,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744397965251__74364__PREVIEW__i-PRO-LC_IPLTP_packagesyringes-1536x1024.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744397965305,
+          "updated_at": 1744397965305,
+          "id": "67f9668dac200f2ce10acf6f"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "i-PRO LC (cavit photo) i-dental",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 27,
+        "shipping": {},
+        "key": "",
+        "imageId": "67f9667aac200f2ce10acf6d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1744397296461,
+        "updated_at": 1765241016749,
+        "id": "67f963f0ac200f2ce10acf4d",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "i-pro-lc-8g-ciment-temporaire-photopolymérisable.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744397945860__59107__i_pro_lc_8g_ciment_temporaire_photopolym__risable_webp",
+          "size": 22974,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744397946004__56570__PREVIEW__i-pro-lc-8g-ciment-temporaire-photopolymrisable.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744397946052,
+          "updated_at": 1744397946052,
+          "id": "67f9667aac200f2ce10acf6d"
+        },
+        "formattedPrice": "27DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "cavit-photo",
+          "name": "cavit photo",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 20,
+          "parentId": "64528b9811171505cf20062e",
+          "created_at": 1683131380787,
+          "updated_at": 1747526666386,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf411171505cf200703",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "restauration",
+            "name": "Restauration",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131288941,
+            "updated_at": 1747526664625,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b9811171505cf20062e",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:24",
+            "formatted_created_at": "2023-05-03 16:28:08"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:04:26",
+          "formatted_created_at": "2023-05-03 16:29:40"
+        }
+      ],
+      "price": "27DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67f963f0ac200f2ce10acf4e-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:36",
+      "formatted_created_at": "2025-04-11 18:48:16"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:48:14.540438"
+}

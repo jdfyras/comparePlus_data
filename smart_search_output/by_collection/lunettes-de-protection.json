@@ -1,0 +1,1233 @@
+{
+  "collection": {
+    "key": "lunettes-de-protection",
+    "count": 5,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "lunettes-de-protection",
+      "name": "Lunettes de protection",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 13,
+      "parentId": "64528b8ae94d9e808325803a",
+      "created_at": 1683131353225,
+      "updated_at": 1747527008484,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bd911171505cf2006b3",
+      "parent": {
+        "name": "Divers",
+        "key": "divers"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:08",
+      "formatted_created_at": "2023-05-03 16:29:13"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=lunettes-de-protection&tags_filters="
+  },
+  "products_count": 5,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Lunette De Protection UV",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 14.5,
+      "description": "Les Lunettes De Protection Très légère et antibuée",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65d21b8202f2a9d15aec34b2"
+      ],
+      "collectionsKeys": [
+        "lunettes-de-protection"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65d21b6d02f2a9d15aec34b0",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 14.5,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708268397636,
+      "updated_at": 1765239934676,
+      "id": "65d21b6d02f2a9d15aec34b1",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-fd2fdfe2-0d73-4dc6-a801-de23ab8ae52f.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708268417120__68331__pimage_fd2fdfe2_0d73_4dc6_a801_de23ab8ae52f_png",
+          "size": 325923,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708268418718__71769__PREVIEW__pImage-fd2fdfe2-0d73-4dc6-a801-de23ab8ae52f.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708268418759,
+          "updated_at": 1708268418759,
+          "id": "65d21b8202f2a9d15aec34b2",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Lunette De Protection UV",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 14.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "65d21b8202f2a9d15aec34b2",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708268397632,
+        "updated_at": 1765239934672,
+        "id": "65d21b6d02f2a9d15aec34b0",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-fd2fdfe2-0d73-4dc6-a801-de23ab8ae52f.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708268417120__68331__pimage_fd2fdfe2_0d73_4dc6_a801_de23ab8ae52f_png",
+          "size": 325923,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708268418718__71769__PREVIEW__pImage-fd2fdfe2-0d73-4dc6-a801-de23ab8ae52f.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708268418759,
+          "updated_at": 1708268418759,
+          "id": "65d21b8202f2a9d15aec34b2",
+          "hidden": false
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lunettes-de-protection",
+          "name": "Lunettes de protection",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b8ae94d9e808325803a",
+          "created_at": 1683131353225,
+          "updated_at": 1747527008484,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bd911171505cf2006b3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers",
+            "name": "Divers",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 19,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131274123,
+            "updated_at": 1747527006438,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803a",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:06",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:08",
+          "formatted_created_at": "2023-05-03 16:29:13"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65d21b6d02f2a9d15aec34b1-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:34",
+      "formatted_created_at": "2024-02-18 14:59:57"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Lunette De Protection",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<p>Les Lunettes De Protection Très légère et antibuée</p><p><strong><u>COULEURS DISPONIBLES:</u> ROUGE, BLEU, JAUNE</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65d5138e0e96d2f28c5dc400"
+      ],
+      "collectionsKeys": [
+        "lunettes-de-protection"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65d513790e96d2f28c5dc3fe",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 15,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708462969206,
+      "updated_at": 1765239962944,
+      "id": "65d513790e96d2f28c5dc3ff",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-63b83ef0-29c4-4459-8470-1298fd17e250.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708462988928__4046__pimage_63b83ef0_29c4_4459_8470_1298fd17e250_png",
+          "size": 252571,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708462990141__34613__PREVIEW__pImage-63b83ef0-29c4-4459-8470-1298fd17e250.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708462990177,
+          "updated_at": 1708462990177,
+          "id": "65d5138e0e96d2f28c5dc400",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Lunette De Protection",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "65d5138e0e96d2f28c5dc400",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708462969205,
+        "updated_at": 1765239962941,
+        "id": "65d513790e96d2f28c5dc3fe",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-63b83ef0-29c4-4459-8470-1298fd17e250.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708462988928__4046__pimage_63b83ef0_29c4_4459_8470_1298fd17e250_png",
+          "size": 252571,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708462990141__34613__PREVIEW__pImage-63b83ef0-29c4-4459-8470-1298fd17e250.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708462990177,
+          "updated_at": 1708462990177,
+          "id": "65d5138e0e96d2f28c5dc400",
+          "hidden": false
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lunettes-de-protection",
+          "name": "Lunettes de protection",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b8ae94d9e808325803a",
+          "created_at": 1683131353225,
+          "updated_at": 1747527008484,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bd911171505cf2006b3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers",
+            "name": "Divers",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 19,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131274123,
+            "updated_at": 1747527006438,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803a",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:06",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:08",
+          "formatted_created_at": "2023-05-03 16:29:13"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65d513790e96d2f28c5dc3ff-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:26:02",
+      "formatted_created_at": "2024-02-20 21:02:49"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Lunettes de protection Orange Anti-LED - ZT Dental",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 18,
+      "description": "<p><strong><u>Brand:</u> ZT Dental</strong></p><p>ZT Dental Safety Eyewear Orange Glasses, 1/Pk. Anti-LED, Non Anti-fog lens</p><p><strong><u>Product Details:</u></strong></p><p><strong>Description:</strong></p><p>Safety Eyewear Orange Glasses, 1/Pk. Anti-LED, Non Anti-fog lens and Shatter-resistant with Black frame.</p><p><strong>Manufacturer Code:</strong></p><p>DAG0103</p><p><strong>Color:</strong></p><p>Orange lens/black arms</p><p><strong>Lens Coating:</strong></p><p>Anti-LED</p><p><strong>Packaging:</strong></p><p>Single pair of glasses</p><p><strong>Size:</strong></p><p>One size fits all</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "664a90cb734c06620f72328d",
+        "664a90da734c06620f72328e"
+      ],
+      "collectionsKeys": [
+        "lunettes-de-protection"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "664a9087734c06620f72328b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 18,
+        "maxPrice": 18
+      },
+      "sideAdditionalAttributes": {
+        "mark": "zt-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1716162695852,
+      "updated_at": 1765240592789,
+      "id": "664a9087734c06620f72328c",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "zt-dental-uv-protection-safety-eyeware.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716162763081__43078__zt_dental_uv_protection_safety_eyeware_jpg",
+          "size": 51098,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716162763321__4843__PREVIEW__zt-dental-uv-protection-safety-eyeware.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716162763360,
+          "updated_at": 1716162763360,
+          "id": "664a90cb734c06620f72328d",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "zt-dental-uv-protection-safety-eyeware (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716162778240__92053__zt_dental_uv_protection_safety_eyeware__1__jpg",
+          "size": 23261,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716162778461__41325__PREVIEW__zt-dental-uv-protection-safety-eyeware (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716162778514,
+          "updated_at": 1716162778514,
+          "id": "664a90da734c06620f72328e",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Lunettes de protection Orange Anti-LED - ZT Dental",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 18,
+        "shipping": {},
+        "key": "",
+        "imageId": "664a90cb734c06620f72328d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1716162695848,
+        "updated_at": 1765240592784,
+        "id": "664a9087734c06620f72328b",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "zt-dental-uv-protection-safety-eyeware.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716162763081__43078__zt_dental_uv_protection_safety_eyeware_jpg",
+          "size": 51098,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716162763321__4843__PREVIEW__zt-dental-uv-protection-safety-eyeware.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716162763360,
+          "updated_at": 1716162763360,
+          "id": "664a90cb734c06620f72328d",
+          "hidden": false
+        },
+        "formattedPrice": "18DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lunettes-de-protection",
+          "name": "Lunettes de protection",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b8ae94d9e808325803a",
+          "created_at": 1683131353225,
+          "updated_at": 1747527008484,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bd911171505cf2006b3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers",
+            "name": "Divers",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 19,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131274123,
+            "updated_at": 1747527006438,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803a",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:06",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:08",
+          "formatted_created_at": "2023-05-03 16:29:13"
+        }
+      ],
+      "price": "18DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/664a9087734c06620f72328c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:36:32",
+      "formatted_created_at": "2024-05-19 23:51:35"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Lunettes de protection - ZT Dental",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 18,
+      "description": "<p>Légers, ils protègent les yeux grâce à leurs différents styles et offrent une excellente visibilité. Résistants aux chocs</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67fd6a35ac200f2ce10ad32a"
+      ],
+      "collectionsKeys": [
+        "lunettes-de-protection"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67fd68cfac200f2ce10ad327",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 18,
+        "maxPrice": 18
+      },
+      "sideAdditionalAttributes": {
+        "mark": "zt-dental"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1744660687047,
+      "updated_at": 1765241051458,
+      "id": "67fd68cfac200f2ce10ad328",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "zt-dental-safety-eyeware1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744661045424__14132__zt_dental_safety_eyeware1_jpg",
+          "size": 56183,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744661045540__43245__PREVIEW__zt-dental-safety-eyeware1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744661045569,
+          "updated_at": 1744661045569,
+          "id": "67fd6a35ac200f2ce10ad32a"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Lunettes de protection - ZT Dental",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 18,
+        "shipping": {},
+        "key": "",
+        "imageId": "67fd6a35ac200f2ce10ad32a",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1744660687046,
+        "updated_at": 1765241051456,
+        "id": "67fd68cfac200f2ce10ad327",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "zt-dental-safety-eyeware1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744661045424__14132__zt_dental_safety_eyeware1_jpg",
+          "size": 56183,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744661045540__43245__PREVIEW__zt-dental-safety-eyeware1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744661045569,
+          "updated_at": 1744661045569,
+          "id": "67fd6a35ac200f2ce10ad32a"
+        },
+        "formattedPrice": "18DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lunettes-de-protection",
+          "name": "Lunettes de protection",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b8ae94d9e808325803a",
+          "created_at": 1683131353225,
+          "updated_at": 1747527008484,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bd911171505cf2006b3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers",
+            "name": "Divers",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 19,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131274123,
+            "updated_at": 1747527006438,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803a",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:06",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:08",
+          "formatted_created_at": "2023-05-03 16:29:13"
+        }
+      ],
+      "price": "18DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67fd68cfac200f2ce10ad328-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:44:11",
+      "formatted_created_at": "2025-04-14 19:58:07"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Lunettes Loupes Aidite 2.5x Magnifying Glasses",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 390,
+      "description": "<p><strong>Aperçu rapide :</strong><br>Sans vertiges grâce à une utilisation prolongée<br>Longue distance de travail de 30 cm.<br>Plaquette nasale large pour plus de confort<br>Grossissement 2,5x<br>Soulage la fatigue oculaire<br>Monture ultra-légère en alliage de titane.<br>Grande surface de lentille - Convient à différentes distances oculaires et à différents utilisateurs.</p><p>Les lunettes loupes Aidite sont dotées d'une grande surface de verre hautement transparente, conçues pour un ajustement flexible et une utilisation longue durée, évitant ainsi les vertiges. Leur monture en alliage de titane est très légère. La plaquette nasale, souple et confortable, peut être portée longtemps sans laisser de marque. Elles conviennent à de nombreuses situations en cabinet dentaire, avec une distance d'utilisation modérée et une grande portabilité.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "680eb153cc69aed45ed5bb89"
+      ],
+      "collectionsKeys": [
+        "loupe-binoculaire",
+        "lunettes-de-protection"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "680eaf73cc69aed45ed5bb80",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 390,
+        "maxPrice": 390
+      },
+      "sideAdditionalAttributes": {
+        "mark": "aidite"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745792883891,
+      "updated_at": 1765241121225,
+      "id": "680eaf73cc69aed45ed5bb81",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "am02a.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745793362891__61648__am02a_jpg",
+          "size": 41120,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745793363047__26514__PREVIEW__am02a.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745793363099,
+          "updated_at": 1745793363099,
+          "id": "680eb153cc69aed45ed5bb89"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Lunettes Loupes Aidite 2.5x Magnifying Glasses",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 390,
+        "shipping": {},
+        "key": "",
+        "imageId": "680eb153cc69aed45ed5bb89",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745792883886,
+        "updated_at": 1765241121222,
+        "id": "680eaf73cc69aed45ed5bb80",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "am02a.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745793362891__61648__am02a_jpg",
+          "size": 41120,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745793363047__26514__PREVIEW__am02a.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745793363099,
+          "updated_at": 1745793363099,
+          "id": "680eb153cc69aed45ed5bb89"
+        },
+        "formattedPrice": "390DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "loupe-binoculaire",
+          "name": "Loupe binoculaire et Casque",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 18,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1683131279159,
+          "updated_at": 1747526602587,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8fe94d9e8083258048",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:59"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lunettes-de-protection",
+          "name": "Lunettes de protection",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 13,
+          "parentId": "64528b8ae94d9e808325803a",
+          "created_at": 1683131353225,
+          "updated_at": 1747527008484,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bd911171505cf2006b3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers",
+            "name": "Divers",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 19,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131274123,
+            "updated_at": 1747527006438,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803a",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:06",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:08",
+          "formatted_created_at": "2023-05-03 16:29:13"
+        }
+      ],
+      "price": "390DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/680eaf73cc69aed45ed5bb81-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:21",
+      "formatted_created_at": "2025-04-27 22:28:03"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:42:51.940629"
+}

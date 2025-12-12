@@ -1,0 +1,227 @@
+{
+  "collection": {
+    "key": "generateur-de-vapeur",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "generateur-de-vapeur",
+      "name": "générateur de vapeur",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 30,
+      "parentId": "64528b8a11171505cf200605",
+      "created_at": 1683131359679,
+      "updated_at": 1747527056895,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bdf11171505cf2006c6",
+      "parent": {
+        "name": "équipement labo",
+        "key": "equipement-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:56",
+      "formatted_created_at": "2023-05-03 16:29:19"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=generateur-de-vapeur&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "GÉNÉRATEUR DE VAPEUR (4 BARS) EGV 14 - EUROCEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 2848.25,
+      "description": "<p>AVEC CHARGEMENT D’EAU MANUEL</p><ul><li><p>Tension d'entrée: 230 Vca 50/60 Hz.   </p></li><li><p>Puissance: 2200 W.   </p></li><li><p>Dimensions totales : 25L x 48P x 40H cm.   </p></li><li><p>Poids: 15 kg.</p></li></ul><p><strong>DESCRIPTION :</strong></p><p>Générateur de vapeur à chargement manuel. </p><p>Pression de service de 4 bars avec visualisation de la pression à l'intérieur la chaudière sur le manomètre. </p><p>Fonction vapeur via pistolet. </p><p>Commande de sortie de vapeur basse tension sur le pistolet. </p><p>Dispositifs de sécurité : double pressostat et soupape de sécurité. </p><p>Contrôlez le niveau d'eau minimum à l'intérieur de la chaudière avec désactivation du chauffage et voyant lumineux indiquant le niveau d'eau inférieur dans la chaudière. </p><p>Chaudière en acier inoxydable (capacité 4 l – réservoir vide contient environ 3,3 litres – recharge environ 2,2 litres).   </p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6639779b28927fea4e698066"
+      ],
+      "collectionsKeys": [
+        "generateur-de-vapeur"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663975cf28927fea4e69804e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 2848.25,
+        "maxPrice": 2848.25
+      },
+      "sideAdditionalAttributes": {
+        "mark": "eurocem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715041743559,
+      "updated_at": 1765240401332,
+      "id": "663975cf28927fea4e69804f",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "EUEGV14-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715042203061__15308__euegv14_1_jpg",
+          "size": 14058,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715042203171__9284__PREVIEW__EUEGV14-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715042203216,
+          "updated_at": 1715042203216,
+          "id": "6639779b28927fea4e698066",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "GÉNÉRATEUR DE VAPEUR (4 BARS) EGV 14 - EUROCEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 2848.25,
+        "shipping": {},
+        "key": "",
+        "imageId": "6639779b28927fea4e698066",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715041743554,
+        "updated_at": 1765240401329,
+        "id": "663975cf28927fea4e69804e",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "EUEGV14-1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715042203061__15308__euegv14_1_jpg",
+          "size": 14058,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715042203171__9284__PREVIEW__EUEGV14-1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715042203216,
+          "updated_at": 1715042203216,
+          "id": "6639779b28927fea4e698066",
+          "hidden": false
+        },
+        "formattedPrice": "2 848DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "generateur-de-vapeur",
+          "name": "générateur de vapeur",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 30,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131359679,
+          "updated_at": 1747527056895,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdf11171505cf2006c6",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:56",
+          "formatted_created_at": "2023-05-03 16:29:19"
+        }
+      ],
+      "price": "2 848DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663975cf28927fea4e69804f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:33:21",
+      "formatted_created_at": "2024-05-07 00:29:03"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:45:19.439797"
+}

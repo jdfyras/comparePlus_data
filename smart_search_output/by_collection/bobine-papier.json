@@ -1,0 +1,255 @@
+{
+  "collection": {
+    "key": "bobine-papier",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "bobine-papier",
+      "name": "bobine papier",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 3,
+      "parentId": "64528b89e94d9e8083258039",
+      "created_at": 1683131346284,
+      "updated_at": 1747526949076,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bd211171505cf20069f",
+      "parent": {
+        "name": "Usage unique",
+        "key": "usage-unique"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:09:09",
+      "formatted_created_at": "2023-05-03 16:29:06"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=bobine-papier&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "BOBINE BLANCHE 450F 2 PLIS COLLES COLIS DE 6",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 62,
+      "description": "Lot de 6 bobines blanches pure ouate de cellulose. 450 formats, 2 plis collés. Dimensions 196 x 300 mm",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65cfca9a02f2a9d15aec3382"
+      ],
+      "collectionsKeys": [
+        "bobine-papier"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65cfca8a02f2a9d15aec3380",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 62,
+        "maxPrice": 62
+      },
+      "sideAdditionalAttributes": {
+        "mark": "jofel"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708116618063,
+      "updated_at": 1765239910148,
+      "id": "65cfca8a02f2a9d15aec3381",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-3360f0fc-3061-4d0e-86fb-72b0b26e39f5.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708116633792__3491__pimage_3360f0fc_3061_4d0e_86fb_72b0b26e39f5_jpg",
+          "size": 6270,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708116634016__20892__PREVIEW__pImage-3360f0fc-3061-4d0e-86fb-72b0b26e39f5.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708116634040,
+          "updated_at": 1708116634040,
+          "id": "65cfca9a02f2a9d15aec3382",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "BOBINE BLANCHE 450F 2 PLIS COLLES COLIS DE 6",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 62,
+        "shipping": {},
+        "key": "",
+        "imageId": "65cfca9a02f2a9d15aec3382",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708116618062,
+        "updated_at": 1765239910145,
+        "id": "65cfca8a02f2a9d15aec3380",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-3360f0fc-3061-4d0e-86fb-72b0b26e39f5.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708116633792__3491__pimage_3360f0fc_3061_4d0e_86fb_72b0b26e39f5_jpg",
+          "size": 6270,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708116634016__20892__PREVIEW__pImage-3360f0fc-3061-4d0e-86fb-72b0b26e39f5.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708116634040,
+          "updated_at": 1708116634040,
+          "id": "65cfca9a02f2a9d15aec3382",
+          "hidden": false
+        },
+        "formattedPrice": "62DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "bobine-papier",
+          "name": "bobine papier",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 3,
+          "parentId": "64528b89e94d9e8083258039",
+          "created_at": 1683131346284,
+          "updated_at": 1747526949076,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bd211171505cf20069f",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "usage-unique",
+            "name": "Usage unique",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 18,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273765,
+            "updated_at": 1747526948258,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b89e94d9e8083258039",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:09:08",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:09:09",
+          "formatted_created_at": "2023-05-03 16:29:06"
+        }
+      ],
+      "price": "62DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65cfca8a02f2a9d15aec3381-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:10",
+      "formatted_created_at": "2024-02-16 20:50:18"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:42:11.893549"
+}

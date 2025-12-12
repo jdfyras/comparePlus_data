@@ -1,0 +1,2288 @@
+{
+  "collection": {
+    "key": "lime-manuelle-diverse",
+    "count": 8,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "lime-manuelle-diverse",
+      "name": "Lime Manuelle Diverse",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 1,
+      "parentId": "64528bf7e94d9e808325813f",
+      "created_at": 1700085906878,
+      "updated_at": 1747526708634,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "65554092e9f0004075aff185",
+      "parent": {
+        "name": "Lime",
+        "key": "lime"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:08",
+      "formatted_created_at": "2023-11-15 22:05:06"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=lime-manuelle-diverse&tags_filters="
+  },
+  "products_count": 8,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "C-FLEX FILES - FANTA DENTAL",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 13.6,
+      "description": "<p>Pour canaux fortement courbés ou calcifiés </p><p>Paquet de 6</p><p>Length : 21mm, 25mm &amp; 31mm</p><p>Size : 06, 08, 10, 12 &amp; 15</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6643edd3fb36134d99b739fc",
+        "6643ededfb36134d99b739fd"
+      ],
+      "collectionsKeys": [
+        "lime-manuelle-diverse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6643ec70fb36134d99b739fa",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 13.6,
+        "maxPrice": 13.6
+      },
+      "sideAdditionalAttributes": {
+        "mark": "fanta"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715727472988,
+      "updated_at": 1765240514065,
+      "id": "6643ec70fb36134d99b739fb",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "c-flex-fanta.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715727826396__52330__c_flex_fanta_jpg",
+          "size": 363752,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715727827065__44643__PREVIEW__c-flex-fanta.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715727827096,
+          "updated_at": 1715727827096,
+          "id": "6643edd3fb36134d99b739fc",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "c-flex-fanta (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715727852814__39575__c_flex_fanta__1__jpg",
+          "size": 254626,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715727853597__42319__PREVIEW__c-flex-fanta (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715727853645,
+          "updated_at": 1715727853645,
+          "id": "6643ededfb36134d99b739fd",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "C-FLEX FILES - FANTA DENTAL",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 13.6,
+        "shipping": {},
+        "key": "",
+        "imageId": "6643edd3fb36134d99b739fc",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715727472971,
+        "updated_at": 1765240514063,
+        "id": "6643ec70fb36134d99b739fa",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "c-flex-fanta.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715727826396__52330__c_flex_fanta_jpg",
+          "size": 363752,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715727827065__44643__PREVIEW__c-flex-fanta.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715727827096,
+          "updated_at": 1715727827096,
+          "id": "6643edd3fb36134d99b739fc",
+          "hidden": false
+        },
+        "formattedPrice": "14DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "lime-manuelle-diverse",
+          "name": "Lime Manuelle Diverse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bf7e94d9e808325813f",
+          "created_at": 1700085906878,
+          "updated_at": 1747526708634,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "65554092e9f0004075aff185",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "lime",
+            "name": "Lime",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131383043,
+            "updated_at": 1747526667368,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf7e94d9e808325813f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:27",
+            "formatted_created_at": "2023-05-03 16:29:43"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:08",
+          "formatted_created_at": "2023-11-15 22:05:06"
+        }
+      ],
+      "price": "14DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6643ec70fb36134d99b739fb-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:35:14",
+      "formatted_created_at": "2024-05-14 22:57:52"
+    },
+    {
+      "version": "1.0.0",
+      "title": "C FILES (Capsule Box - 6pcs/box) - FANTA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<h3 style=\"text-align: center\"><span>Stainless Steel C File</span></h3><p><strong>Product:</strong></p><ul><li><p><span>Unique Tiger-R Non-slip Handle Design</span></p></li><li><p><span>Excellent Cutting</span></p></li><li><p><span>Better Flexibility</span></p></li><li><p><span>High-Quality Stainless Steel</span></p></li><li><p><span>Suitable for Complex Anatomies</span></p></li><li><p><span>Color Coding: Convenient design to identify diametric size</span></p></li><li><p><span>Unique Specification</span></p></li></ul><p><span><strong>Slip Preventing Rubber Handle:</strong> Special material for slip preventing better and be more comfortable when holding the handle</span><br><span><strong>Endo Stop:</strong> Mark the place of working length and identify the direction of file bending <strong>Depth Marks:</strong> Clear marks for you to identify the place of 18, 19, 20 and 22mm</span><br><span><strong>Inactive Tip:</strong> Conducts safely along the canal</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67c7162ca949092942e496c5",
+        "67c715eea949092942e496c4",
+        "67c715e1a949092942e496c3"
+      ],
+      "collectionsKeys": [
+        "lime-manuelle-diverse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67c71265a949092942e496c0",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 15,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "fanta"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1741099621138,
+      "updated_at": 1765240836736,
+      "id": "67c71265a949092942e496c1",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "LIME C FANT-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741100588441__74479__lime_c_fant_min_jpg",
+          "size": 15588,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741100588524__61215__PREVIEW__LIME C FANT-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741100588560,
+          "updated_at": 1741100588560,
+          "id": "67c7162ca949092942e496c5"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "1635484746263631.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741100526206__71926__1635484746263631_png",
+          "size": 130886,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741100526777__81953__PREVIEW__1635484746263631.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741100526866,
+          "updated_at": 1741100526866,
+          "id": "67c715eea949092942e496c4"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "c-file-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741100512914__52292__c_file__jpg",
+          "size": 169376,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741100513488__86943__PREVIEW__c-file-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741100513528,
+          "updated_at": 1741100513528,
+          "id": "67c715e1a949092942e496c3"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "C FILES (Capsule Box - 6pcs/box) - FANTA",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "67c7162ca949092942e496c5",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1741099621137,
+        "updated_at": 1765240836733,
+        "id": "67c71265a949092942e496c0",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "LIME C FANT-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741100588441__74479__lime_c_fant_min_jpg",
+          "size": 15588,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741100588524__61215__PREVIEW__LIME C FANT-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741100588560,
+          "updated_at": 1741100588560,
+          "id": "67c7162ca949092942e496c5"
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "lime-manuelle-diverse",
+          "name": "Lime Manuelle Diverse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bf7e94d9e808325813f",
+          "created_at": 1700085906878,
+          "updated_at": 1747526708634,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "65554092e9f0004075aff185",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "lime",
+            "name": "Lime",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131383043,
+            "updated_at": 1747526667368,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf7e94d9e808325813f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:27",
+            "formatted_created_at": "2023-05-03 16:29:43"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:08",
+          "formatted_created_at": "2023-11-15 22:05:06"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67c71265a949092942e496c1-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:40:36",
+      "formatted_created_at": "2025-03-04 14:47:01"
+    },
+    {
+      "version": "1.0.0",
+      "title": "G-FILES ORODEKA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<p>PLUS FLEXIBLES ET PLUS DURABLES QUE LES LIMES MANUELLES ACTUELLES.<br><br>FORCE DE COUPE PLUS FORTE.<br><br>ADAPTÉES AUX CANAUX RADICULAIRES CALCIFIÉS.</p><table style=\"min-width: 207px\"><colgroup><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"><col style=\"width: 107px\"><col style=\"min-width: 25px\"><col style=\"min-width: 25px\"></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(94, 94, 94)\"><strong>Size</strong></span></p></th><th colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(94, 94, 94)\"><strong>21mm</strong></span></p></th><th colspan=\"1\" rowspan=\"1\" colwidth=\"107\"><p><span style=\"color: rgb(94, 94, 94)\"><strong>25mm</strong></span></p></th><th colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(94, 94, 94)\"><strong>28mm</strong></span></p></th><th colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(94, 94, 94)\"><strong>31mm</strong></span></p></th></tr><tr><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(255, 255, 255)\">06</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(255, 255, 255)\">G00621</span></p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"107\"><p><span style=\"color: rgb(255, 255, 255)\">G00625</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(255, 255, 255)\">G00628</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(255, 255, 255)\">G00631</span></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(94, 94, 94)\">08</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(94, 94, 94)\">G00821</span></p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"107\"><p><span style=\"color: rgb(94, 94, 94)\">G00825</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(94, 94, 94)\">G00828</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(94, 94, 94)\">G00831</span></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(255, 255, 255)\">010</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(255, 255, 255)\">G01021</span></p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"107\"><p><span style=\"color: rgb(255, 255, 255)\">G01025</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(255, 255, 255)\">G01028</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(255, 255, 255)\">G01031</span></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(94, 94, 94)\">012</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(94, 94, 94)\">G01221</span></p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"107\"><p><span style=\"color: rgb(94, 94, 94)\">G01225</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(94, 94, 94)\">G01228</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(94, 94, 94)\">G01231</span></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(255, 255, 255)\">015</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(255, 255, 255)\">G01521</span></p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"107\"><p><span style=\"color: rgb(255, 255, 255)\">G01525</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(255, 255, 255)\">G01528</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(255, 255, 255)\">G01531</span></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(94, 94, 94)\">06-010</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(94, 94, 94)\">GA21</span></p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"107\"><p><span style=\"color: rgb(94, 94, 94)\">GA25</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(94, 94, 94)\">GA28</span></p></td><td colspan=\"1\" rowspan=\"1\"><p><span style=\"color: rgb(94, 94, 94)\">GA31</span></p></td></tr></tbody></table>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67f97779ac200f2ce10ad01e",
+        "67f9778fac200f2ce10ad01f"
+      ],
+      "collectionsKeys": [
+        "lime-manuelle-diverse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67f974e0ac200f2ce10ad003",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 15,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "orodeka"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1744401632623,
+      "updated_at": 1765241018486,
+      "id": "67f974e0ac200f2ce10ad004",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Ace K-File Orodeka  1-800x800.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744402296789__7714__ace_k_file_orodeka__1_800x800_jpg",
+          "size": 59582,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744402297091__35749__PREVIEW__Ace K-File Orodeka  1-800x800.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744402297155,
+          "updated_at": 1744402297155,
+          "id": "67f97779ac200f2ce10ad01e"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "g-file-website.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744402319089__18184__g_file_website_png",
+          "size": 21577,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744402319201__62002__PREVIEW__g-file-website.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744402319249,
+          "updated_at": 1744402319249,
+          "id": "67f9778fac200f2ce10ad01f"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "G-FILES ORODEKA",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "67f97779ac200f2ce10ad01e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1744401632621,
+        "updated_at": 1765241018482,
+        "id": "67f974e0ac200f2ce10ad003",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Ace K-File Orodeka  1-800x800.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744402296789__7714__ace_k_file_orodeka__1_800x800_jpg",
+          "size": 59582,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744402297091__35749__PREVIEW__Ace K-File Orodeka  1-800x800.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744402297155,
+          "updated_at": 1744402297155,
+          "id": "67f97779ac200f2ce10ad01e"
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "lime-manuelle-diverse",
+          "name": "Lime Manuelle Diverse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bf7e94d9e808325813f",
+          "created_at": 1700085906878,
+          "updated_at": 1747526708634,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "65554092e9f0004075aff185",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "lime",
+            "name": "Lime",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131383043,
+            "updated_at": 1747526667368,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf7e94d9e808325813f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:27",
+            "formatted_created_at": "2023-05-03 16:29:43"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:08",
+          "formatted_created_at": "2023-11-15 22:05:06"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67f974e0ac200f2ce10ad004-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:38",
+      "formatted_created_at": "2025-04-11 20:00:32"
+    },
+    {
+      "version": "1.0.0",
+      "title": "LIME THOMAS",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 16.05,
+      "description": "<p>N°06 - 08 - 10 - 15 - 20 - 25 - 30 - 35 - 40 - 45 - 50</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6629744428927fea4e6970a8"
+      ],
+      "collectionsKeys": [
+        "lime-manuelle-diverse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6629730a28927fea4e6970a6",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 16.05,
+        "maxPrice": 16.05
+      },
+      "sideAdditionalAttributes": {
+        "mark": "thomas"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713992459004,
+      "updated_at": 1765240192753,
+      "id": "6629730b28927fea4e6970a7",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "LIME-THOMAS.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713992772680__80125__lime_thomas_png",
+          "size": 13160,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713992772783__16921__PREVIEW__LIME-THOMAS.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713992772816,
+          "updated_at": 1713992772816,
+          "id": "6629744428927fea4e6970a8",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "LIME THOMAS",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 16.05,
+        "shipping": {},
+        "key": "",
+        "imageId": "6629744428927fea4e6970a8",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713992458956,
+        "updated_at": 1765240192749,
+        "id": "6629730a28927fea4e6970a6",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "LIME-THOMAS.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713992772680__80125__lime_thomas_png",
+          "size": 13160,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713992772783__16921__PREVIEW__LIME-THOMAS.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713992772816,
+          "updated_at": 1713992772816,
+          "id": "6629744428927fea4e6970a8",
+          "hidden": false
+        },
+        "formattedPrice": "16DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "lime-manuelle-diverse",
+          "name": "Lime Manuelle Diverse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bf7e94d9e808325813f",
+          "created_at": 1700085906878,
+          "updated_at": 1747526708634,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "65554092e9f0004075aff185",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "lime",
+            "name": "Lime",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131383043,
+            "updated_at": 1747526667368,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf7e94d9e808325813f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:27",
+            "formatted_created_at": "2023-05-03 16:29:43"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:08",
+          "formatted_created_at": "2023-11-15 22:05:06"
+        }
+      ],
+      "price": "16DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6629730b28927fea4e6970a7-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:29:52",
+      "formatted_created_at": "2024-04-24 21:00:59"
+    },
+    {
+      "version": "1.0.0",
+      "title": "C Files (plaquette de 6) #8-15 D-perfect",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 18.9,
+      "description": "<p><span>La perfection en instruments manuels</span></p><p><strong>C Files</strong></p><p>Assure la sécurité du patient.<br>Réduit le risque de casse des instruments.<br>Lime torsadée pour une résistance accrue.</p><p><strong>Matériau : </strong>Acier inoxydable</p><p style=\"text-align: left\"><strong>Stérilisation : </strong>≤126°C</p><p style=\"text-align: left\"><strong>Longueur </strong><span style=\"color: rgb(128, 128, 128)\"><strong>(facultatif)</strong></span><strong> : </strong>18mm/21mm/25mm</p><p style=\"text-align: center\"><strong>Précautions d’emploi</strong></p><ol><li><p>Pour éviter toute infection, stérilisez le produit à l’aide d’un autoclave et assurez-vous que la stérilisation soit complète avant de l’utiliser.</p></li><li><p>Choisissez le type le plus approprié pour chaque situation et suivez la démarche générale.</p></li><li><p>Avant l’utilisation, assurez-vous qu’il n’y a pas de déformation, d’éraflure ou de fissure dans la cavité dentaire.</p></li><li><p>Si la tête du produit est fine, longue ou large, elle risque de se casser ou de se tordre.<br>Il faut donc éviter d’utiliser des angles déraisonnables et une pression excessive.</p></li><li><p>Portez des lunettes de sécurité pour protéger vos yeux des blessures. En outre, portez un masque anti-poussière pour éviter les risques d’inhalation.</p></li><li><p>Portez une protection en caoutchouc, etc. Évitez toute ingestion ou chute accidentelle.</p></li><li><p>N’utilisez pas cet instrument à des fins autres que celles énumérées ci-dessus.</p></li><li><p>L’emploi du produit est uniquement pour les dentistes.</p></li><li><p>Après utilisation, employez les mesures appropriées aux déchets médicaux.</p></li><li><p>Jetez le produit s’il est endommagé ou contaminé.</p></li><li><p>Après utilisation, lavez et brossez avec un détergent médical, puis éliminez les matières étrangères telles que les fluides et tissus corporels.</p></li><li><p>Lors du nettoyage avec un nettoyeur à ultrasons, placez le produit sur un support pour éviter la détérioration des pièces de travail.</p></li><li><p>Utilisez ce produit avec précaution afin d’éviter tout risque de blessure.</p></li></ol>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67f307b41d9ec91c4b07ab2c",
+        "67f307e71d9ec91c4b07ab2d"
+      ],
+      "collectionsKeys": [
+        "lime-manuelle-diverse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67f306111d9ec91c4b07ab29",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 18.9,
+        "maxPrice": 18.9
+      },
+      "sideAdditionalAttributes": {
+        "mark": "d-perfect"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743980049503,
+      "updated_at": 1765241009705,
+      "id": "67f306111d9ec91c4b07ab2a",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "FB_IMG_1725876095893.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743980466389__53952__fb_img_1725876095893_jpg",
+          "size": 40596,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743980468217__87420__PREVIEW__FB_IMG_1725876095893.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743980468717,
+          "updated_at": 1743980468717,
+          "id": "67f307b41d9ec91c4b07ab2c"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "bff55c26bd3f70fd5a4bf36a6d4d5c1c-980x523.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743980517226__59195__bff55c26bd3f70fd5a4bf36a6d4d5c1c_980x523_png",
+          "size": 185326,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743980518528__68532__PREVIEW__bff55c26bd3f70fd5a4bf36a6d4d5c1c-980x523.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743980519224,
+          "updated_at": 1743980519224,
+          "id": "67f307e71d9ec91c4b07ab2d"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "C Files (plaquette de 6) #8-15 D-perfect",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 18.9,
+        "shipping": {},
+        "key": "",
+        "imageId": "67f307b41d9ec91c4b07ab2c",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743980049422,
+        "updated_at": 1765241009701,
+        "id": "67f306111d9ec91c4b07ab29",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "FB_IMG_1725876095893.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743980466389__53952__fb_img_1725876095893_jpg",
+          "size": 40596,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743980468217__87420__PREVIEW__FB_IMG_1725876095893.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743980468717,
+          "updated_at": 1743980468717,
+          "id": "67f307b41d9ec91c4b07ab2c"
+        },
+        "formattedPrice": "19DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "lime-manuelle-diverse",
+          "name": "Lime Manuelle Diverse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bf7e94d9e808325813f",
+          "created_at": 1700085906878,
+          "updated_at": 1747526708634,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "65554092e9f0004075aff185",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "lime",
+            "name": "Lime",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131383043,
+            "updated_at": 1747526667368,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf7e94d9e808325813f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:27",
+            "formatted_created_at": "2023-05-03 16:29:43"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:08",
+          "formatted_created_at": "2023-11-15 22:05:06"
+        }
+      ],
+      "price": "19DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67f306111d9ec91c4b07ab2a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:29",
+      "formatted_created_at": "2025-04-06 22:54:09"
+    },
+    {
+      "version": "1.0.0",
+      "title": "LIMES C-FILES STAINLESS STEEL L25MM (PL DE 6) - PERFECT ",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 19.5,
+      "description": "<div class=\"woocommerce et-dynamic-content-woo et-dynamic-content-woo--product_description\"><p>DISPONIBLE EN :</p>\n<ul>\n<li>N°08</li>\n<li>N°10</li>\n<li>N°15</li>\n<li>ASSORTIMENT 8-15</li>\n</ul>\n</div></div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67a53ceebe5b132a0b3b15ed",
+        "67a53d10be5b132a0b3b15ef",
+        "67a53d01be5b132a0b3b15ee"
+      ],
+      "collectionsKeys": [
+        "lime-manuelle-diverse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67a53c6fbe5b132a0b3b15ea",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 19.5,
+        "maxPrice": 19.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "d-perfect"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738882159421,
+      "updated_at": 1765240786338,
+      "id": "67a53c6fbe5b132a0b3b15eb",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "C-FILES.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738882285835__65808__c_files_jpg",
+          "size": 81958,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738882286142__74051__PREVIEW__C-FILES.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738882286213,
+          "updated_at": 1738882286213,
+          "id": "67a53ceebe5b132a0b3b15ed"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "bff55c26bd3f70fd5a4bf36a6d4d5c1c.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738882320344__64619__bff55c26bd3f70fd5a4bf36a6d4d5c1c_png",
+          "size": 244338,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738882320746__46355__PREVIEW__bff55c26bd3f70fd5a4bf36a6d4d5c1c.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738882320868,
+          "updated_at": 1738882320868,
+          "id": "67a53d10be5b132a0b3b15ef"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Box-scaled.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738882305073__25063__box_scaled_jpg",
+          "size": 390896,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738882305695__53038__PREVIEW__Box-scaled.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738882305726,
+          "updated_at": 1738882305726,
+          "id": "67a53d01be5b132a0b3b15ee"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "LIMES C-FILES STAINLESS STEEL L25MM (PL DE 6) - PERFECT ",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 19.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "67a53ceebe5b132a0b3b15ed",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738882159418,
+        "updated_at": 1765240786334,
+        "id": "67a53c6fbe5b132a0b3b15ea",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "C-FILES.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738882285835__65808__c_files_jpg",
+          "size": 81958,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738882286142__74051__PREVIEW__C-FILES.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738882286213,
+          "updated_at": 1738882286213,
+          "id": "67a53ceebe5b132a0b3b15ed"
+        },
+        "formattedPrice": "20DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "lime-manuelle-diverse",
+          "name": "Lime Manuelle Diverse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bf7e94d9e808325813f",
+          "created_at": 1700085906878,
+          "updated_at": 1747526708634,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "65554092e9f0004075aff185",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "lime",
+            "name": "Lime",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131383043,
+            "updated_at": 1747526667368,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf7e94d9e808325813f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:27",
+            "formatted_created_at": "2023-05-03 16:29:43"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:08",
+          "formatted_created_at": "2023-11-15 22:05:06"
+        }
+      ],
+      "price": "20DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67a53c6fbe5b132a0b3b15eb-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:46",
+      "formatted_created_at": "2025-02-06 22:49:19"
+    },
+    {
+      "version": "1.0.0",
+      "title": "PROTAPER MANUEL NITI  PERFECT",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 42.1,
+      "description": " LIMES MANUELLES MTF NITI L25MM (V0,V1,V2,T1,T2,T3) PL DE 6",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655540e4e9f0004075aff186"
+      ],
+      "collectionsKeys": [
+        "lime-manuelle-diverse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65553c76e9f0004075aff183",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 42.1,
+        "maxPrice": 55.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "d-perfect"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700084854757,
+      "updated_at": 1765239490418,
+      "id": "65553c76e9f0004075aff184",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "images.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700085988714__41302__images_jpg",
+          "size": 6061,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700085988822__21404__PREVIEW__images.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700085988869,
+          "updated_at": 1700085988869,
+          "id": "655540e4e9f0004075aff186",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PROTAPER MANUEL NITI  PERFECT",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 42.1,
+        "shipping": {},
+        "key": "",
+        "imageId": "655540e4e9f0004075aff186",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700084854756,
+        "updated_at": 1765239490415,
+        "id": "65553c76e9f0004075aff183",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "images.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700085988714__41302__images_jpg",
+          "size": 6061,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700085988822__21404__PREVIEW__images.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700085988869,
+          "updated_at": 1700085988869,
+          "id": "655540e4e9f0004075aff186",
+          "hidden": false
+        },
+        "formattedPrice": "42DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "lime-manuelle-diverse",
+          "name": "Lime Manuelle Diverse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bf7e94d9e808325813f",
+          "created_at": 1700085906878,
+          "updated_at": 1747526708634,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "65554092e9f0004075aff185",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "lime",
+            "name": "Lime",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131383043,
+            "updated_at": 1747526667368,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf7e94d9e808325813f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:27",
+            "formatted_created_at": "2023-05-03 16:29:43"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:08",
+          "formatted_created_at": "2023-11-15 22:05:06"
+        }
+      ],
+      "price": "42DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65553c76e9f0004075aff184-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:10",
+      "formatted_created_at": "2023-11-15 21:47:34"
+    },
+    {
+      "version": "1.0.0",
+      "title": "PROTAPER MANUEL - DOCHEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 59.9,
+      "description": "<p>-Fabriqué en matériau Niti</p><p>-Flexibilité parfaite, longue durée de vie</p><p>-Grande efficacité de coupe</p><p>-Autoclavable à 134°C</p><p>Mélange de : # SX, # S1, # S2, # F1, # F2, # F3</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "662062c80ff19edc6bb10bc8"
+      ],
+      "collectionsKeys": [
+        "lime-manuelle-diverse"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6620622d0ff19edc6bb10bc6",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 59.9,
+        "maxPrice": 59.9
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dochem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1713398317606,
+      "updated_at": 1765240071760,
+      "id": "6620622d0ff19edc6bb10bc7",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "protaper.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713398472145__19283__protaper_jpg",
+          "size": 32403,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713398472308__93065__PREVIEW__protaper.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713398472349,
+          "updated_at": 1713398472349,
+          "id": "662062c80ff19edc6bb10bc8",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PROTAPER MANUEL - DOCHEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 59.9,
+        "shipping": {},
+        "key": "",
+        "imageId": "662062c80ff19edc6bb10bc8",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1713398317604,
+        "updated_at": 1765240071755,
+        "id": "6620622d0ff19edc6bb10bc6",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "protaper.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713398472145__19283__protaper_jpg",
+          "size": 32403,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1713398472308__93065__PREVIEW__protaper.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1713398472349,
+          "updated_at": 1713398472349,
+          "id": "662062c80ff19edc6bb10bc8",
+          "hidden": false
+        },
+        "formattedPrice": "60DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "lime-manuelle-diverse",
+          "name": "Lime Manuelle Diverse",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528bf7e94d9e808325813f",
+          "created_at": 1700085906878,
+          "updated_at": 1747526708634,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "65554092e9f0004075aff185",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "lime",
+            "name": "Lime",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131383043,
+            "updated_at": 1747526667368,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf7e94d9e808325813f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:27",
+            "formatted_created_at": "2023-05-03 16:29:43"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:08",
+          "formatted_created_at": "2023-11-15 22:05:06"
+        }
+      ],
+      "price": "60DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6620622d0ff19edc6bb10bc7-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:27:51",
+      "formatted_created_at": "2024-04-17 23:58:37"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:37:07.395942"
+}

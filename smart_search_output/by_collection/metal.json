@@ -1,0 +1,782 @@
+{
+  "collection": {
+    "key": "metal",
+    "count": 4,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "metal",
+      "name": "métal",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 21,
+      "parentId": "64528b8ae94d9e808325803b",
+      "created_at": 1683131365514,
+      "updated_at": 1747527063821,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be511171505cf2006d7",
+      "parent": {
+        "name": "produits et consommables labo",
+        "key": "produits-et-consommables-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:03",
+      "formatted_created_at": "2023-05-03 16:29:25"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=metal&tags_filters="
+  },
+  "products_count": 4,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "MÉTAL MG POUR STELLITE (1GR) - ADENTATEC",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 0.9,
+      "description": "<p>ADENTATEC 2005005</p><p>Alliage <strong>Co-Cr</strong> </p><p><strong>SYSTÈME MG: alliage sans nickel, à base de cobalt et de chrome</strong></p><p><strong>SYSTÈME MG:</strong> Un alliage pour moulage de modèle dentaire en métal non précieux à base de cobalt, type 5. Il convient à la fois au moulage de modèles amovibles et à tous les travaux combinés. Il se caractérise par une fusion simple, de bons résultats de brillance et une résistance mécanique élevée.</p><p><strong>Propriétés typiques des matériaux:</strong></p><ul><li><p>Limite d’élasticité 0,2%: 590 MPa</p></li><li><p>Allongement: 2,8%</p></li><li><p>Module électronique: 155 GPa</p></li><li><p>Résistance à la traction: 850 MPa</p></li><li><p>Densité: 8,25 Gr / cm³</p></li><li><p>Dureté HV 10/30: 460</p></li><li><p>Forme de livraison: Ø 9,5 x 11 mm</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663bfee0fb36134d99b7340b"
+      ],
+      "collectionsKeys": [
+        "metal"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663bfddafb36134d99b73409",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 0.9,
+        "maxPrice": 0.9
+      },
+      "sideAdditionalAttributes": {
+        "mark": "adentatec"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715207642494,
+      "updated_at": 1765240419492,
+      "id": "663bfddafb36134d99b7340a",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "aliaj-proteze-schele.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715207903996__92164__aliaj_proteze_schele_webp",
+          "size": 45516,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715207904117__75123__PREVIEW__aliaj-proteze-schele.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715207904185,
+          "updated_at": 1715207904185,
+          "id": "663bfee0fb36134d99b7340b",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "MÉTAL MG POUR STELLITE (1GR) - ADENTATEC",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 0.9,
+        "shipping": {},
+        "key": "",
+        "imageId": "663bfee0fb36134d99b7340b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715207642491,
+        "updated_at": 1765240419489,
+        "id": "663bfddafb36134d99b73409",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "aliaj-proteze-schele.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715207903996__92164__aliaj_proteze_schele_webp",
+          "size": 45516,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715207904117__75123__PREVIEW__aliaj-proteze-schele.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715207904185,
+          "updated_at": 1715207904185,
+          "id": "663bfee0fb36134d99b7340b",
+          "hidden": false
+        },
+        "formattedPrice": "1DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "metal",
+          "name": "métal",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 21,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131365514,
+          "updated_at": 1747527063821,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be511171505cf2006d7",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:03",
+          "formatted_created_at": "2023-05-03 16:29:25"
+        }
+      ],
+      "price": "1DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663bfddafb36134d99b7340a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:33:39",
+      "formatted_created_at": "2024-05-08 22:34:02"
+    },
+    {
+      "version": "1.0.0",
+      "title": "REALLOY N+ (1KG) METAL POUR CERAMIQUE NiCr",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 435,
+      "description": "<div class=\"woocommerce et-dynamic-content-woo et-dynamic-content-woo--product_description\"><p>Metal REALLOY N+<br>\nUn alliage de liaison NiCr universel compatible avec tous les matériaux céramiques conventionnels<br>\nHaute stabilité<br>\nConvient également au soudage au laser<br>\nFinition facile après coulée<br>\nExcellente liaison avec la céramique<br>\nQualité éprouvée dans le monde entier<br>\nBiocompatible</p>\n<p>Composition<br>\nNi 62,4 % | Cr 25,0 % | Mo 11,0 % | Si 1,6 % | Nb, Mn, Fe &lt; 1%<br>\nCet alliage est sans béryllium et est conforme à la norme EN ISO 22674, Typ3 Propriétés<br>\nDensité 8,2 g/cm³<br>\nDureté Vickers 200 (HV10)<br>\nCTE linéaire (25 – 500 °C) 13,9 (10-6·K-1)<br>\nCTE linéaire (25 – 600 °C) 14,1 (10-6·K-1)<br>\nIntervalle de fusion 1280 – 1350 (°C)<br>\nTempérature de coulée 1420 (°C)<br>\nTempérature de combustion recommandée 980 (°C)<br>\nForce d’épreuve (Rp 0,2) 375 (MPa)<br>\nModule d’élasticité 200 (GPa)<br>\nAllongement en traction (A5) 10,0 (%)<br>\nRésistance à la traction (Rm) 660 (MPa)</p>\n</div></div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67a54705be5b132a0b3b160b"
+      ],
+      "collectionsKeys": [
+        "metal"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67a54607be5b132a0b3b1608",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 435,
+        "maxPrice": 435
+      },
+      "sideAdditionalAttributes": {
+        "mark": "realloy"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738884615121,
+      "updated_at": 1765240789408,
+      "id": "67a54607be5b132a0b3b1609",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "photo-realloy-N-ims.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738884869235__45817__photo_realloy_n_ims_png",
+          "size": 13774,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738884869367__3989__PREVIEW__photo-realloy-N-ims.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738884869395,
+          "updated_at": 1738884869395,
+          "id": "67a54705be5b132a0b3b160b"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "REALLOY N+ (1KG) METAL POUR CERAMIQUE NiCr",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 435,
+        "shipping": {},
+        "key": "",
+        "imageId": "67a54705be5b132a0b3b160b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738884615119,
+        "updated_at": 1765240789405,
+        "id": "67a54607be5b132a0b3b1608",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "photo-realloy-N-ims.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738884869235__45817__photo_realloy_n_ims_png",
+          "size": 13774,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738884869367__3989__PREVIEW__photo-realloy-N-ims.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738884869395,
+          "updated_at": 1738884869395,
+          "id": "67a54705be5b132a0b3b160b"
+        },
+        "formattedPrice": "435DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "metal",
+          "name": "métal",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 21,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131365514,
+          "updated_at": 1747527063821,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be511171505cf2006d7",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:03",
+          "formatted_created_at": "2023-05-03 16:29:25"
+        }
+      ],
+      "price": "435DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67a54607be5b132a0b3b1609-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:49",
+      "formatted_created_at": "2025-02-06 23:30:15"
+    },
+    {
+      "version": "1.0.0",
+      "title": "MÉTAL KN POUR CÉRAMIQUE (1KG) - ADENTATEC",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 538.84,
+      "description": "<p>ADENTATEC 2005001</p><p>Alliage <strong>Cr-Ni</strong></p><p><strong>SYSTÈME KN: alliage non précieux pour couronnes et ponts dentaires à base de nickel et de chrome.</strong></p><p><strong>SYSTÈME KN:</strong> Un alliage pour moulage de modèle dentaire non précieux pour couronnes et bridges à base de Nickel. La fluidité élevée est une caractéristique principale de cet alliage souple et hautement résistant à la corrosion.</p><p><strong>Propriétés du Matériau:</strong></p><ul><li><p>Limite d’élasticité 0,2%: 340 MPa</p></li><li><p>Allongement: 26,5%</p></li><li><p>Module électronique: 125 GPa</p></li><li><p>Résistance à la traction: 550 MPa</p></li><li><p>Densité: 8,43 Gr / cm³</p></li><li><p>CTE (25 – 500 ° C)) (10⁻⁶ K⁻¹): ~ 14,1</p></li><li><p>Dureté HV 10/30: 185</p></li><li><p>Forme de livraison: Ø 9,5 x 11 mm</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663bffbcfb36134d99b7340c"
+      ],
+      "collectionsKeys": [
+        "metal"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663bfc65fb36134d99b73406",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 538.84,
+        "maxPrice": 538.84
+      },
+      "sideAdditionalAttributes": {
+        "mark": "adentatec"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715207269504,
+      "updated_at": 1765240419048,
+      "id": "663bfc65fb36134d99b73407",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "aliaj-cr-ni-system-k.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715208124339__94252__aliaj_cr_ni_system_k_webp",
+          "size": 49380,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715208124639__37545__PREVIEW__aliaj-cr-ni-system-k.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715208124696,
+          "updated_at": 1715208124696,
+          "id": "663bffbcfb36134d99b7340c",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "MÉTAL KN POUR CÉRAMIQUE (1KG) - ADENTATEC",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 538.84,
+        "shipping": {},
+        "key": "",
+        "imageId": "663bffbcfb36134d99b7340c",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715207269503,
+        "updated_at": 1765240419045,
+        "id": "663bfc65fb36134d99b73406",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "aliaj-cr-ni-system-k.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715208124339__94252__aliaj_cr_ni_system_k_webp",
+          "size": 49380,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715208124639__37545__PREVIEW__aliaj-cr-ni-system-k.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715208124696,
+          "updated_at": 1715208124696,
+          "id": "663bffbcfb36134d99b7340c",
+          "hidden": false
+        },
+        "formattedPrice": "539DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "metal",
+          "name": "métal",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 21,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131365514,
+          "updated_at": 1747527063821,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be511171505cf2006d7",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:03",
+          "formatted_created_at": "2023-05-03 16:29:25"
+        }
+      ],
+      "price": "539DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663bfc65fb36134d99b73407-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:33:39",
+      "formatted_created_at": "2024-05-08 22:27:49"
+    },
+    {
+      "version": "1.0.0",
+      "title": "STARLOY N : Alliage de Chrome-nickel (1 kg) - DENTSPLY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 625,
+      "description": "<p><strong>Starloy N</strong></p><p>Alliage céramique à base de NiCr, type 3.<br>StarLoy N est très facile à finir et à fraiser grâce à sa dureté réduite. En plus de ses excellentes propriétés mécaniques, cet alliage est caractérisé par sa polyvalence dans l'utilisation réelle. En tant qu'alliage à liaison céramique, ce matériau peut être plaqué facilement et en toute sécurité avec Duceram Kiss et la céramique Ceramco 3.</p><p><strong>STARLOY N : Alliage de Chrome-nickel (1 kg)</strong></p><p><strong>Caractéristiques Alliage pour Céramique :</strong></p><ul><li><p>Haute adhérence.</p></li><li><p>Corrosion minimale.</p></li><li><p>Faible coefficient de dilatation thermique</p></li><li><p>Contenu&nbsp;: 1 kg.</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67fc2f11ac200f2ce10ad22d"
+      ],
+      "collectionsKeys": [
+        "metal"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67fc2d61ac200f2ce10ad22a",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 625,
+        "maxPrice": 625
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dentsply-sirona"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1744579937656,
+      "updated_at": 1765241041071,
+      "id": "67fc2d61ac200f2ce10ad22b",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "starloy-n.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744580367941__80644__starloy_n_webp",
+          "size": 58388,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744580369207__3488__PREVIEW__starloy-n.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744580369291,
+          "updated_at": 1744580369291,
+          "id": "67fc2f11ac200f2ce10ad22d"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "STARLOY N : Alliage de Chrome-nickel (1 kg) - DENTSPLY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 625,
+        "shipping": {},
+        "key": "",
+        "imageId": "67fc2f11ac200f2ce10ad22d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1744579937651,
+        "updated_at": 1765241041069,
+        "id": "67fc2d61ac200f2ce10ad22a",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "starloy-n.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744580367941__80644__starloy_n_webp",
+          "size": 58388,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744580369207__3488__PREVIEW__starloy-n.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744580369291,
+          "updated_at": 1744580369291,
+          "id": "67fc2f11ac200f2ce10ad22d"
+        },
+        "formattedPrice": "625DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "metal",
+          "name": "métal",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 21,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131365514,
+          "updated_at": 1747527063821,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be511171505cf2006d7",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:03",
+          "formatted_created_at": "2023-05-03 16:29:25"
+        }
+      ],
+      "price": "625DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67fc2d61ac200f2ce10ad22b-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:44:01",
+      "formatted_created_at": "2025-04-13 21:32:17"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:45:27.081809"
+}

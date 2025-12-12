@@ -1,0 +1,201 @@
+{
+  "collection": {
+    "key": "balance-pse-personnes",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "balance-pse-personnes",
+      "name": "Balance pèse personnes",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 5,
+      "parentId": "64528b8911171505cf200604",
+      "created_at": 1708126082751,
+      "updated_at": 1747527117109,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "65cfef8202f2a9d15aec33bf",
+      "parent": {
+        "name": "Médical et Paramédical",
+        "key": "medical-et-paramedical"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:57",
+      "formatted_created_at": "2024-02-16 23:28:02"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=balance-pse-personnes&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Balance Pèse Personnes électrique",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 139,
+      "description": "<p>Pèse personnes léger et pratique</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65cfefcf02f2a9d15aec33c2"
+      ],
+      "collectionsKeys": [
+        "balance-pse-personnes"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65cfef8d02f2a9d15aec33c0",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 139,
+        "maxPrice": 139
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708126093379,
+      "updated_at": 1765239916673,
+      "id": "65cfef8d02f2a9d15aec33c1",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-e26051c0-3ea0-4f2e-ade6-97d49f474465.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708126159152__1007__pimage_e26051c0_3ea0_4f2e_ade6_97d49f474465_jpg",
+          "size": 38298,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708126159423__19855__PREVIEW__pImage-e26051c0-3ea0-4f2e-ade6-97d49f474465.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708126159471,
+          "updated_at": 1708126159471,
+          "id": "65cfefcf02f2a9d15aec33c2",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Balance Pèse Personnes électrique",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 139,
+        "shipping": {},
+        "key": "",
+        "imageId": "65cfefcf02f2a9d15aec33c2",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708126093343,
+        "updated_at": 1765239916670,
+        "id": "65cfef8d02f2a9d15aec33c0",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-e26051c0-3ea0-4f2e-ade6-97d49f474465.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708126159152__1007__pimage_e26051c0_3ea0_4f2e_ade6_97d49f474465_jpg",
+          "size": 38298,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708126159423__19855__PREVIEW__pImage-e26051c0-3ea0-4f2e-ade6-97d49f474465.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708126159471,
+          "updated_at": 1708126159471,
+          "id": "65cfefcf02f2a9d15aec33c2",
+          "hidden": false
+        },
+        "formattedPrice": "139DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "balance-pse-personnes",
+          "name": "Balance pèse personnes",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 5,
+          "parentId": "64528b8911171505cf200604",
+          "created_at": 1708126082751,
+          "updated_at": 1747527117109,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "65cfef8202f2a9d15aec33bf",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "medical-et-paramedical",
+            "name": "Médical et Paramédical",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": null,
+            "created_at": 1683131273949,
+            "updated_at": 1747527116022,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8911171505cf200604",
+            "parent": null,
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:11:56",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:57",
+          "formatted_created_at": "2024-02-16 23:28:02"
+        }
+      ],
+      "price": "139DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65cfef8d02f2a9d15aec33c1-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:16",
+      "formatted_created_at": "2024-02-16 23:28:13"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:42:30.343476"
+}

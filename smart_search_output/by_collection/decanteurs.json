@@ -1,0 +1,227 @@
+{
+  "collection": {
+    "key": "decanteurs",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "decanteurs",
+      "name": "Décanteurs",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 6,
+      "parentId": "64528b8a11171505cf200605",
+      "created_at": 1683131355628,
+      "updated_at": 1747527012648,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bdb11171505cf2006ba",
+      "parent": {
+        "name": "équipement labo",
+        "key": "equipement-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:12",
+      "formatted_created_at": "2023-05-03 16:29:15"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=decanteurs&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "WEK Light - SYSTEME DE DECONTAMINATION D’EAU – METASYS",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 5502,
+      "description": "<p>METASYS 05020026</p><p>FLOOR MODEL WATER CONN 6MM</p><p>POWER SUPPLY : 24V AC</p><p>* FREQUENCY : 50/60 HZ</p><p>* MAX CURRENT CONSUMPTION : 0.1 A</p><p>* PERMITTED WATER PRESSURE RANGE : 1 – 2.8 BAR</p><p>* PERMITTED AIR PRESSURE RANGE : 3 – 8 BAR</p><p>* OPERATING PRESSURE (WATER) : 2.5 BAR</p><p>* OPERATING PRESSURE (AIR) : 3 BAR</p><p>* MAX WATER FLOW RATE :6 L/MN</p><p>* MIXING RATIO : 1:85 STANDARD SETTING</p><p>* WORKING SOLUTION : 235 PPM</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663fd4a1fb36134d99b73761"
+      ],
+      "collectionsKeys": [
+        "decanteurs"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663fd333fb36134d99b7375f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 5502,
+        "maxPrice": 5502
+      },
+      "sideAdditionalAttributes": {
+        "mark": "metasys"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715458867709,
+      "updated_at": 1765240474140,
+      "id": "663fd333fb36134d99b73760",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "05020019_WEK_Light_w.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715459233368__86317__05020019_wek_light_w_jpg",
+          "size": 89679,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715459233735__95845__PREVIEW__05020019_WEK_Light_w.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715459233777,
+          "updated_at": 1715459233777,
+          "id": "663fd4a1fb36134d99b73761",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "WEK Light - SYSTEME DE DECONTAMINATION D’EAU – METASYS",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 5502,
+        "shipping": {},
+        "key": "",
+        "imageId": "663fd4a1fb36134d99b73761",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715458867707,
+        "updated_at": 1765240474136,
+        "id": "663fd333fb36134d99b7375f",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "05020019_WEK_Light_w.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715459233368__86317__05020019_wek_light_w_jpg",
+          "size": 89679,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715459233735__95845__PREVIEW__05020019_WEK_Light_w.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715459233777,
+          "updated_at": 1715459233777,
+          "id": "663fd4a1fb36134d99b73761",
+          "hidden": false
+        },
+        "formattedPrice": "5 502DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "decanteurs",
+          "name": "Décanteurs",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 6,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131355628,
+          "updated_at": 1747527012648,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bdb11171505cf2006ba",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:12",
+          "formatted_created_at": "2023-05-03 16:29:15"
+        }
+      ],
+      "price": "5 502DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663fd333fb36134d99b73760-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:34:34",
+      "formatted_created_at": "2024-05-11 20:21:07"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:45:50.299802"
+}

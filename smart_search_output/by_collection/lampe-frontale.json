@@ -1,0 +1,486 @@
+{
+  "collection": {
+    "key": "lampe-frontale",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "lampe-frontale",
+      "name": "Lampe frontale",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 19,
+      "parentId": "64528b87e94d9e8083258032",
+      "created_at": 1683131279346,
+      "updated_at": 1747526602588,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528b8f11171505cf200613",
+      "parent": {
+        "name": "Equipement",
+        "key": "equipement"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:03:22",
+      "formatted_created_at": "2023-05-03 16:27:59"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=lampe-frontale&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Lumière pour Loupe HL8200 - Zumax",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1500,
+      "description": "<p><span style=\"color: rgb(102, 102, 102)\">Phare HL8200</span><br><span style=\"color: rgb(102, 102, 102)\">Source de lumière: Notre lampe LED sans la chaleur des phares halogènes traditionnels. Avec une température de couleur de 5000 Kelvin, cette lumière fournit une lumière vive, blanche et sans ombre permettant au médecin de voir les caractéristiques des tissus sans distorsion.</span><br><span style=\"color: rgb(102, 102, 102)\">Éclairage homogène de tout le champ de vision.</span><br><span style=\"color: rgb(102, 102, 102)\">Profitez de la flexibilité de faire fonctionner le phare à l'aide de la batterie au lithium rechargeable, peut utiliser sans source d'alimentation directe. C'est l'un des phares légers les plus confortables et convient à tous les types de chirurgie.</span><br><span style=\"color: rgb(102, 102, 102)\">Le phare peut être utilisé lorsqu'il est en charge.</span><br><span style=\"color: rgb(102, 102, 102)\">A un voyant de batterie faible.</span><br><span style=\"color: rgb(102, 102, 102)\">En option, s'adapte à toutes les loupes binoculaires de Zumax.</span><br><span style=\"color: rgb(102, 102, 102)\">Le filtre jaune réduit la lumière bleue, empêche le durcissement prématuré du composite.</span><br><span style=\"color: rgb(102, 102, 102)\">Conception intelligente, pratique pour le diagnostic mobile.</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67ef1c2f9387e102e8b8c492"
+      ],
+      "collectionsKeys": [
+        "lampe-frontale"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67ef1b099387e102e8b8c48f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1500,
+        "maxPrice": 1500
+      },
+      "sideAdditionalAttributes": {
+        "mark": "zumax-medical"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743723273301,
+      "updated_at": 1765240989418,
+      "id": "67ef1b099387e102e8b8c490",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "loupe-lumiere-hl8200.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743723567141__48764__loupe_lumiere_hl8200_jpg",
+          "size": 29861,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743723567272__12274__PREVIEW__loupe-lumiere-hl8200.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743723567322,
+          "updated_at": 1743723567322,
+          "id": "67ef1c2f9387e102e8b8c492"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Lumière pour Loupe HL8200 - Zumax",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1500,
+        "shipping": {},
+        "key": "",
+        "imageId": "67ef1c2f9387e102e8b8c492",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743723273207,
+        "updated_at": 1765240989415,
+        "id": "67ef1b099387e102e8b8c48f",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "loupe-lumiere-hl8200.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743723567141__48764__loupe_lumiere_hl8200_jpg",
+          "size": 29861,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743723567272__12274__PREVIEW__loupe-lumiere-hl8200.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743723567322,
+          "updated_at": 1743723567322,
+          "id": "67ef1c2f9387e102e8b8c492"
+        },
+        "formattedPrice": "1 500DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lampe-frontale",
+          "name": "Lampe frontale",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 19,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1683131279346,
+          "updated_at": 1747526602588,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8f11171505cf200613",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:59"
+        }
+      ],
+      "price": "1 500DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67ef1b099387e102e8b8c490-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:09",
+      "formatted_created_at": "2025-04-03 23:34:33"
+    },
+    {
+      "version": "1.0.0",
+      "title": "LAMPE FRONTALE EOS WIRELESS - UNIVET",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 4000,
+      "description": "<p>Lampe frontale chirurgicale EOS 2.0</p><p>EOS Wireless c’est&nbsp;l’absence totale&nbsp;de câbles combinée à la puissance, la&nbsp;légèreté&nbsp;et&nbsp;l’autonomie&nbsp;des batteries. Le nouvel éclairage intègre la technologie Advanced&nbsp;Hand Gesture&nbsp;Recognition.</p><p>La technologie - Advanced Hand Gesture Recognition - permet la gestion des commandes&nbsp;mains libres&nbsp;pour des performances de plus en plus élevées.</p><p><strong>Caractéristiques:</strong></p><p>2 batteries&nbsp;incluses</p><p>Anti-lumière bleue</p><p>Température de couleur: 5700 K</p><p>Luminosité: 38000 lux</p><p>Forme de lumière à&nbsp;35 cm de distance de travail: 7,5 Ø (cm)</p><p>Autonomie de la batterie:&nbsp;140 min</p><p>Poids lampe frontale: 36 g</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "665f7745a174b1f51e782414",
+        "665f775ba174b1f51e782415"
+      ],
+      "collectionsKeys": [
+        "lampe-frontale"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "665f76a6a174b1f51e782412",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 4000,
+        "maxPrice": 4000
+      },
+      "sideAdditionalAttributes": {
+        "mark": "univet"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1717532326429,
+      "updated_at": 1765240664639,
+      "id": "665f76a6a174b1f51e782413",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "lampe-frontale-eos-univet.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717532485156__14408__lampe_frontale_eos_univet_jpg",
+          "size": 18151,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717532485286__83971__PREVIEW__lampe-frontale-eos-univet.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717532485330,
+          "updated_at": 1717532485330,
+          "id": "665f7745a174b1f51e782414"
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "lampe-frontale-eos-univet (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717532506765__37053__lampe_frontale_eos_univet__1__jpg",
+          "size": 112776,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717532507360__66872__PREVIEW__lampe-frontale-eos-univet (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717532507404,
+          "updated_at": 1717532507404,
+          "id": "665f775ba174b1f51e782415"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "LAMPE FRONTALE EOS WIRELESS - UNIVET",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 4000,
+        "shipping": {},
+        "key": "",
+        "imageId": "665f7745a174b1f51e782414",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1717532326423,
+        "updated_at": 1765240664635,
+        "id": "665f76a6a174b1f51e782412",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "lampe-frontale-eos-univet.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717532485156__14408__lampe_frontale_eos_univet_jpg",
+          "size": 18151,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717532485286__83971__PREVIEW__lampe-frontale-eos-univet.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717532485330,
+          "updated_at": 1717532485330,
+          "id": "665f7745a174b1f51e782414"
+        },
+        "formattedPrice": "4 000DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lampe-frontale",
+          "name": "Lampe frontale",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 19,
+          "parentId": "64528b87e94d9e8083258032",
+          "created_at": 1683131279346,
+          "updated_at": 1747526602588,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8f11171505cf200613",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement",
+            "name": "Equipement",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 4,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131271197,
+            "updated_at": 1747526602412,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b87e94d9e8083258032",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:51"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:59"
+        }
+      ],
+      "price": "4 000DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/665f76a6a174b1f51e782413-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:37:44",
+      "formatted_created_at": "2024-06-04 20:18:46"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:46:39.201891"
+}

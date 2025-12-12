@@ -1,0 +1,227 @@
+{
+  "collection": {
+    "key": "spray-occlusal",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "spray-occlusal",
+      "name": "Spray occlusal",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 39,
+      "parentId": "64528b8ae94d9e808325803b",
+      "created_at": 1683131368613,
+      "updated_at": 1747527110895,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be811171505cf2006e0",
+      "parent": {
+        "name": "produits et consommables labo",
+        "key": "produits-et-consommables-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:50",
+      "formatted_created_at": "2023-05-03 16:29:28"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=spray-occlusal&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "SPOT - Spray d'occlusion - DENTIFY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 55,
+      "description": "<p><strong>Spray d'occlusion</strong></p><ul><li><p>Spray occlusal micro-pulvérisé pour marquer les points et surfaces de contact dentaires</p></li><li><p>Assure un contrôle précis de la friction et de l'ajustement</p></li><li><p>Les pigments colorés fins sont faciles à éliminer avec del'eau</p><p><span style=\"color: rgb(17, 17, 17)\">- Sert à contrôler la friction et l'ajustement exact du travail en laboratoire dentaire ainsi que le contrôle occlusal au cabinet dentaire</span><br><span style=\"color: rgb(17, 17, 17)\">- Les pigments colorés fins ne laissent aucun résidu et peuvent être éliminés facilement par l'eau.</span><br><span style=\"color: rgb(17, 17, 17)\">- Pulvérisation précise et ciblée</span><br><span style=\"color: rgb(17, 17, 17)\">- Couche mince micro pulvérisée et homogène</span><br><span style=\"color: rgb(17, 17, 17)\">- Appareil de pulvérisation uniforme</span></p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e330e6578468c75f6b7db2"
+      ],
+      "collectionsKeys": [
+        "spray-occlusal"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e32fb0578468c75f6b7dae",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 55,
+        "maxPrice": 65
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dentify"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742942128433,
+      "updated_at": 1765240937305,
+      "id": "67e32fb0578468c75f6b7daf",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "890-5847_1200x1200.avif",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742942437983__2823__890_5847_1200x1200_avif",
+          "size": 36431,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742942438164__46312__PREVIEW__890-5847_1200x1200.avif",
+          "type": "image/avif",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742942438298,
+          "updated_at": 1742942438298,
+          "id": "67e330e6578468c75f6b7db2"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SPOT - Spray d'occlusion - DENTIFY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 55,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e330e6578468c75f6b7db2",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742942128431,
+        "updated_at": 1765240937302,
+        "id": "67e32fb0578468c75f6b7dae",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "890-5847_1200x1200.avif",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742942437983__2823__890_5847_1200x1200_avif",
+          "size": 36431,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742942438164__46312__PREVIEW__890-5847_1200x1200.avif",
+          "type": "image/avif",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742942438298,
+          "updated_at": 1742942438298,
+          "id": "67e330e6578468c75f6b7db2"
+        },
+        "formattedPrice": "55DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "spray-occlusal",
+          "name": "Spray occlusal",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 39,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131368613,
+          "updated_at": 1747527110895,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be811171505cf2006e0",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:50",
+          "formatted_created_at": "2023-05-03 16:29:28"
+        }
+      ],
+      "price": "55DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e32fb0578468c75f6b7daf-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:17",
+      "formatted_created_at": "2025-03-25 22:35:28"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:47:44.378872"
+}

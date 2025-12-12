@@ -1,0 +1,2427 @@
+{
+  "collection": {
+    "key": "type-iir",
+    "count": 9,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "type-iir",
+      "name": "Type IIR",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 0,
+      "parentId": "64528c38e94d9e808325817d",
+      "created_at": 1683131470485,
+      "updated_at": 1747527004612,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c4ee94d9e8083258199",
+      "parent": {
+        "name": "Masque chirurgical",
+        "key": "masque-chirurgical"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:04",
+      "formatted_created_at": "2023-05-03 16:31:10"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=type-iir&tags_filters="
+  },
+  "products_count": 9,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Bavettes de Protection 50 PCS",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 8,
+      "description": "<p>Quantité: 50 Pcs</p><p style=\"text-align: left\">Dimensions: 175mm x 95mm</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "692781ee35bc97cce77346fa"
+      ],
+      "collectionsKeys": [
+        "type-iir"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6927819e35bc97cce77346f2",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 8,
+        "maxPrice": 8
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1764196766889,
+      "updated_at": 1765241315316,
+      "id": "6927819e35bc97cce77346f3",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "800x800-2025-11-21T121235.323.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1764196845776__32795__800x800_2025_11_21t121235_323_png",
+          "size": 79665,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1764196846122__20983__PREVIEW__800x800-2025-11-21T121235.323.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1764196846150,
+          "updated_at": 1764196846150,
+          "id": "692781ee35bc97cce77346fa"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Bavettes de Protection 50 PCS",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 8,
+        "shipping": {},
+        "key": "",
+        "imageId": "692781ee35bc97cce77346fa",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1764196766888,
+        "updated_at": 1765241315314,
+        "id": "6927819e35bc97cce77346f2",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "800x800-2025-11-21T121235.323.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1764196845776__32795__800x800_2025_11_21t121235_323_png",
+          "size": 79665,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1764196846122__20983__PREVIEW__800x800-2025-11-21T121235.323.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1764196846150,
+          "updated_at": 1764196846150,
+          "id": "692781ee35bc97cce77346fa"
+        },
+        "formattedPrice": "8DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "type-iir",
+          "name": "Type IIR",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c38e94d9e808325817d",
+          "created_at": 1683131470485,
+          "updated_at": 1747527004612,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4ee94d9e8083258199",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "masque-chirurgical",
+            "name": "Masque chirurgical",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "64528bd7e94d9e80832580e2",
+            "created_at": 1683131448461,
+            "updated_at": 1747527004464,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c38e94d9e808325817d",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "masque",
+              "name": "Masque",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 30,
+              "parentId": "64528b89e94d9e8083258039",
+              "created_at": 1683131351036,
+              "updated_at": 1747527003657,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528bd7e94d9e80832580e2",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "usage-unique",
+                "name": "Usage unique",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 18,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131273765,
+                "updated_at": 1747526948258,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b89e94d9e8083258039",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:09:08",
+                "formatted_created_at": "2023-05-03 16:27:53"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:03",
+              "formatted_created_at": "2023-05-03 16:29:11"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:04",
+            "formatted_created_at": "2023-05-03 16:30:48"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:04",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "8DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6927819e35bc97cce77346f3-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:48:35",
+      "formatted_created_at": "2025-11-26 22:39:26"
+    },
+    {
+      "version": "1.0.0",
+      "title": "MASQUES CHIRURGICAUX 50PCS",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 8.6,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                <p> Masques de protection, haute filtration, à triple épaisseur sans fibres de verre.</p><p> Correctement appliqués, ces masques assurent une très bonne résistance aux fluides organiques.</p><p> Tenue pratique soit par élastiques derrière les oreilles, Equipés d’une barrette nasale antibuée.</p><p> Confortables et résistants, sans odeur, très haute efficacité de filtration bactériologique.</p>\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6455235b524c69f6f124f995"
+      ],
+      "collectionsKeys": [
+        "type-iir"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6455235b524c69f6f124f996",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 4,
+        "scrapeWebsitesCount": 4,
+        "minPrice": 8.6,
+        "maxPrice": 12.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683301211648,
+      "updated_at": 1765239054789,
+      "id": "6455235b524c69f6f124f997",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "masque-chirurgical.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301211472__28144__masque_chirurgical_jpg",
+          "size": 85973,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301211592__80969__PREVIEW__masque-chirurgical.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683301211624,
+          "updated_at": 1683301211624,
+          "id": "6455235b524c69f6f124f995",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "MASQUES CHIRURGICAUX 50PCS",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 8.6,
+        "shipping": {},
+        "key": "",
+        "imageId": "6455235b524c69f6f124f995",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683301211647,
+        "updated_at": 1765239054785,
+        "id": "6455235b524c69f6f124f996",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "masque-chirurgical.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301211472__28144__masque_chirurgical_jpg",
+          "size": 85973,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683301211592__80969__PREVIEW__masque-chirurgical.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683301211624,
+          "updated_at": 1683301211624,
+          "id": "6455235b524c69f6f124f995",
+          "hidden": false
+        },
+        "formattedPrice": "9DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "type-iir",
+          "name": "Type IIR",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c38e94d9e808325817d",
+          "created_at": 1683131470485,
+          "updated_at": 1747527004612,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4ee94d9e8083258199",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "masque-chirurgical",
+            "name": "Masque chirurgical",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "64528bd7e94d9e80832580e2",
+            "created_at": 1683131448461,
+            "updated_at": 1747527004464,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c38e94d9e808325817d",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "masque",
+              "name": "Masque",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 30,
+              "parentId": "64528b89e94d9e8083258039",
+              "created_at": 1683131351036,
+              "updated_at": 1747527003657,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528bd7e94d9e80832580e2",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "usage-unique",
+                "name": "Usage unique",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 18,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131273765,
+                "updated_at": 1747526948258,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b89e94d9e8083258039",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:09:08",
+                "formatted_created_at": "2023-05-03 16:27:53"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:03",
+              "formatted_created_at": "2023-05-03 16:29:11"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:04",
+            "formatted_created_at": "2023-05-03 16:30:48"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:04",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "9DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6455235b524c69f6f124f997-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:10:54",
+      "formatted_created_at": "2023-05-05 15:40:11"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Masque chirurgical 3 plis type IIR (boîte de 50) - ECAN",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 13,
+      "description": "<p><strong>Masques chirurgicaux 3 plis type IIR disponibles en boîte de 50 unités.</strong></p><p><strong>Le masque chirurgical type IIR offre une efficacité de filtration bactérienne &gt; 98% d'un aérosol de taille moyenne 3 µm et une résistance aux éclaboussures.</strong></p><p><strong>Le masque chirurgical doit être porté sur une durée maximale de 4 heures. Selon la directive du Conseil européen 94/62/CE, ce masque ne contient pas de substances toxiques.</strong></p><p><strong>Norme EN14683:2019+AC:2019.</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65614fcee9f0004075affa17"
+      ],
+      "collectionsKeys": [
+        "type-iir"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65614fbae9f0004075affa15",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 13,
+        "maxPrice": 13
+      },
+      "sideAdditionalAttributes": {
+        "mark": "ecan"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700876218746,
+      "updated_at": 1765239716519,
+      "id": "65614fbae9f0004075affa16",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "masque-3plis-emballage-indecan-medical.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700876237732__40091__masque_3plis_emballage_indecan_medical_jpg",
+          "size": 39504,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700876238004__48515__PREVIEW__masque-3plis-emballage-indecan-medical.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700876238038,
+          "updated_at": 1700876238038,
+          "id": "65614fcee9f0004075affa17",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Masque chirurgical 3 plis type IIR (boîte de 50) - ECAN",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 13,
+        "shipping": {},
+        "key": "",
+        "imageId": "65614fcee9f0004075affa17",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700876218745,
+        "updated_at": 1765239716516,
+        "id": "65614fbae9f0004075affa15",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "masque-3plis-emballage-indecan-medical.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700876237732__40091__masque_3plis_emballage_indecan_medical_jpg",
+          "size": 39504,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700876238004__48515__PREVIEW__masque-3plis-emballage-indecan-medical.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700876238038,
+          "updated_at": 1700876238038,
+          "id": "65614fcee9f0004075affa17",
+          "hidden": false
+        },
+        "formattedPrice": "13DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "type-iir",
+          "name": "Type IIR",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c38e94d9e808325817d",
+          "created_at": 1683131470485,
+          "updated_at": 1747527004612,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4ee94d9e8083258199",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "masque-chirurgical",
+            "name": "Masque chirurgical",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "64528bd7e94d9e80832580e2",
+            "created_at": 1683131448461,
+            "updated_at": 1747527004464,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c38e94d9e808325817d",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "masque",
+              "name": "Masque",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 30,
+              "parentId": "64528b89e94d9e8083258039",
+              "created_at": 1683131351036,
+              "updated_at": 1747527003657,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528bd7e94d9e80832580e2",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "usage-unique",
+                "name": "Usage unique",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 18,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131273765,
+                "updated_at": 1747526948258,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b89e94d9e8083258039",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:09:08",
+                "formatted_created_at": "2023-05-03 16:27:53"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:03",
+              "formatted_created_at": "2023-05-03 16:29:11"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:04",
+            "formatted_created_at": "2023-05-03 16:30:48"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:04",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "13DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65614fbae9f0004075affa16-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:21:56",
+      "formatted_created_at": "2023-11-25 01:36:58"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Masques emballage individuel (boîte 50)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 13,
+      "description": "<p style=\"text-align: left;\"><strong><em>Pack de 50 masques filtrant - 3 Plis avec élastiques - Bavette chirurgicale.</em></strong></p><ul><li><p>Protection et confort&nbsp;</p></li><li><p>Lot de 25 Masques médicales de protection respiratoire et d'hygiène</p></li><li><p>Modèle: masques filtrants, 3 couches</p></li><li><p>Pays de production: Tunisia</p></li><li><p>Un confort avec des bandes élastiques</p></li></ul><p style=\"text-align: left;\">Les masques de protection respiratoire et d'hygiène classiques , adaptés à tous les visages Grâce aux élastiques serre-tête intégrés à toutes les classes de protection , ces masques peuvent être placés facilement et portés sur une longue durée, sans occasionner de gêne. Le produit s'adapte parfaitement au fil nasal à l'intérieur.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68fabf0ba3856172d059cb8c"
+      ],
+      "collectionsKeys": [
+        "type-iir"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "68fabe32a3856172d059cb89",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 13,
+        "maxPrice": 13
+      },
+      "sideAdditionalAttributes": {
+        "mark": "tunisie"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1761263154110,
+      "updated_at": 1765241301507,
+      "id": "68fabe32a3856172d059cb8a",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Screenshot_2024-10-17-23-30-00-64_40deb401b9ffe8e1df2f1cc5ba480b12.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1761263370095__47778__screenshot_2024_10_17_23_30_00_64_40deb401b9ffe8e1df2f1cc5ba480b12_webp",
+          "size": 21364,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1761263371446__59140__PREVIEW__Screenshot_2024-10-17-23-30-00-64_40deb401b9ffe8e1df2f1cc5ba480b12.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1761263371495,
+          "updated_at": 1761263371495,
+          "id": "68fabf0ba3856172d059cb8c"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Masques emballage individuel (boîte 50)",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 13,
+        "shipping": {},
+        "key": "",
+        "imageId": "68fabf0ba3856172d059cb8c",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1761263154109,
+        "updated_at": 1765241301504,
+        "id": "68fabe32a3856172d059cb89",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Screenshot_2024-10-17-23-30-00-64_40deb401b9ffe8e1df2f1cc5ba480b12.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1761263370095__47778__screenshot_2024_10_17_23_30_00_64_40deb401b9ffe8e1df2f1cc5ba480b12_webp",
+          "size": 21364,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1761263371446__59140__PREVIEW__Screenshot_2024-10-17-23-30-00-64_40deb401b9ffe8e1df2f1cc5ba480b12.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1761263371495,
+          "updated_at": 1761263371495,
+          "id": "68fabf0ba3856172d059cb8c"
+        },
+        "formattedPrice": "13DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "type-iir",
+          "name": "Type IIR",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c38e94d9e808325817d",
+          "created_at": 1683131470485,
+          "updated_at": 1747527004612,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4ee94d9e8083258199",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "masque-chirurgical",
+            "name": "Masque chirurgical",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "64528bd7e94d9e80832580e2",
+            "created_at": 1683131448461,
+            "updated_at": 1747527004464,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c38e94d9e808325817d",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "masque",
+              "name": "Masque",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 30,
+              "parentId": "64528b89e94d9e8083258039",
+              "created_at": 1683131351036,
+              "updated_at": 1747527003657,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528bd7e94d9e80832580e2",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "usage-unique",
+                "name": "Usage unique",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 18,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131273765,
+                "updated_at": 1747526948258,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b89e94d9e8083258039",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:09:08",
+                "formatted_created_at": "2023-05-03 16:27:53"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:03",
+              "formatted_created_at": "2023-05-03 16:29:11"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:04",
+            "formatted_created_at": "2023-05-03 16:30:48"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:04",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "13DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/68fabe32a3856172d059cb8a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:48:21",
+      "formatted_created_at": "2025-10-23 23:45:54"
+    },
+    {
+      "version": "1.0.0",
+      "title": "masque chirurgical 3 couches coloré DISPOTECH",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<p>Les masques à usage unique présentent des élastiques pratiques et un pince-nez modulable. Le produit est réalisé en textile non tissé à trois couches: couche externe respirante, couche intermédiaire à haute capacité filtrante, couche interne résistante et hypoallergénique. Dispositif médical de class I</p><p><strong>COULEURS DISPONIBLES: ROSE, JAUNE, BLEU</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65b6d4befbf2733ab1cecabe"
+      ],
+      "collectionsKeys": [
+        "type-iir"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65b6d477fbf2733ab1cecabc",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 15,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dispotech"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1706480759303,
+      "updated_at": 1765239797596,
+      "id": "65b6d477fbf2733ab1cecabd",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-e6bd5f51-eead-4497-8ec0-767a94fabf8d.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1706480830681__7628__pimage_e6bd5f51_eead_4497_8ec0_767a94fabf8d_jpg",
+          "size": 29679,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1706480830905__50416__PREVIEW__pImage-e6bd5f51-eead-4497-8ec0-767a94fabf8d.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1706480830934,
+          "updated_at": 1706480830934,
+          "id": "65b6d4befbf2733ab1cecabe",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "masque chirurgical 3 couches coloré DISPOTECH",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "65b6d4befbf2733ab1cecabe",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1706480759301,
+        "updated_at": 1765239797592,
+        "id": "65b6d477fbf2733ab1cecabc",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-e6bd5f51-eead-4497-8ec0-767a94fabf8d.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1706480830681__7628__pimage_e6bd5f51_eead_4497_8ec0_767a94fabf8d_jpg",
+          "size": 29679,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1706480830905__50416__PREVIEW__pImage-e6bd5f51-eead-4497-8ec0-767a94fabf8d.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1706480830934,
+          "updated_at": 1706480830934,
+          "id": "65b6d4befbf2733ab1cecabe",
+          "hidden": false
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "type-iir",
+          "name": "Type IIR",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c38e94d9e808325817d",
+          "created_at": 1683131470485,
+          "updated_at": 1747527004612,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4ee94d9e8083258199",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "masque-chirurgical",
+            "name": "Masque chirurgical",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "64528bd7e94d9e80832580e2",
+            "created_at": 1683131448461,
+            "updated_at": 1747527004464,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c38e94d9e808325817d",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "masque",
+              "name": "Masque",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 30,
+              "parentId": "64528b89e94d9e8083258039",
+              "created_at": 1683131351036,
+              "updated_at": 1747527003657,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528bd7e94d9e80832580e2",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "usage-unique",
+                "name": "Usage unique",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 18,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131273765,
+                "updated_at": 1747526948258,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b89e94d9e8083258039",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:09:08",
+                "formatted_created_at": "2023-05-03 16:27:53"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:03",
+              "formatted_created_at": "2023-05-03 16:29:11"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:04",
+            "formatted_created_at": "2023-05-03 16:30:48"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:04",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65b6d477fbf2733ab1cecabd-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:23:17",
+      "formatted_created_at": "2024-01-28 22:25:59"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Masque chirurgical type IIR",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<p>Le masque chirurgical type IIR offre une efficacité de filtration bactérienne &gt; 98% d'un aérosol de taille moyenne 3 µm et une résistance aux éclaboussures. ce masque ne contient pas de substances toxiques. Norme EN14683:2019</p><p>Masques chirurgicaux 3 plis type IIR disponibles en boîte de 50 unités. Le masque chirurgical type IIR offre une efficacité de filtration bactérienne &gt; 98% d'un aérosol de taille moyenne 3 µm et une résistance aux éclaboussures. Le masque chirurgical doit être porté sur une durée maximale de 4 heures. Selon la directive du Conseil européen 94/62/CE, ce masque ne contient pas de substances toxiques. Norme EN14683:2019</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65cfb43202f2a9d15aec3331"
+      ],
+      "collectionsKeys": [
+        "type-iir"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65cfb3ed02f2a9d15aec332f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 15,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dispotech"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708110829595,
+      "updated_at": 1765239901397,
+      "id": "65cfb3ed02f2a9d15aec3330",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-91f6f6a3-ad38-436f-bc8d-d80a1bf6eabf.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708110898512__36728__pimage_91f6f6a3_ad38_436f_bc8d_d80a1bf6eabf_jpg",
+          "size": 37470,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708110898715__91196__PREVIEW__pImage-91f6f6a3-ad38-436f-bc8d-d80a1bf6eabf.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708110898759,
+          "updated_at": 1708110898759,
+          "id": "65cfb43202f2a9d15aec3331",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Masque chirurgical type IIR",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "65cfb43202f2a9d15aec3331",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708110829593,
+        "updated_at": 1765239901393,
+        "id": "65cfb3ed02f2a9d15aec332f",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-91f6f6a3-ad38-436f-bc8d-d80a1bf6eabf.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708110898512__36728__pimage_91f6f6a3_ad38_436f_bc8d_d80a1bf6eabf_jpg",
+          "size": 37470,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708110898715__91196__PREVIEW__pImage-91f6f6a3-ad38-436f-bc8d-d80a1bf6eabf.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708110898759,
+          "updated_at": 1708110898759,
+          "id": "65cfb43202f2a9d15aec3331",
+          "hidden": false
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "type-iir",
+          "name": "Type IIR",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c38e94d9e808325817d",
+          "created_at": 1683131470485,
+          "updated_at": 1747527004612,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4ee94d9e8083258199",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "masque-chirurgical",
+            "name": "Masque chirurgical",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "64528bd7e94d9e80832580e2",
+            "created_at": 1683131448461,
+            "updated_at": 1747527004464,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c38e94d9e808325817d",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "masque",
+              "name": "Masque",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 30,
+              "parentId": "64528b89e94d9e8083258039",
+              "created_at": 1683131351036,
+              "updated_at": 1747527003657,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528bd7e94d9e80832580e2",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "usage-unique",
+                "name": "Usage unique",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 18,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131273765,
+                "updated_at": 1747526948258,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b89e94d9e8083258039",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:09:08",
+                "formatted_created_at": "2023-05-03 16:27:53"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:03",
+              "formatted_created_at": "2023-05-03 16:29:11"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:04",
+            "formatted_created_at": "2023-05-03 16:30:48"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:04",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65cfb3ed02f2a9d15aec3330-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:01",
+      "formatted_created_at": "2024-02-16 19:13:49"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Masques chirurgicaux (50 pièces) - DENTAL MARKET",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 15,
+      "description": "<p><span style=\"color: rgb(102, 102, 102)\">Masques chirurgicaux superfiltratifs avec élastique</span><br><span style=\"color: rgb(102, 102, 102)\">- Couche externe: hydrofuge, pour empêcher les fluides externes d'entrer en contact avec l'opérateur</span><br><span style=\"color: rgb(102, 102, 102)\">- Couche intermédiaire: filtre de haut niveau pour empêcher l'entrée de bactéries et de microparticules</span><br><span style=\"color: rgb(102, 102, 102)\">- Couche intérieure: douce et confortable</span><br><span style=\"color: rgb(102, 102, 102)\">- Boîte de 50 pièces</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6800387636144ce201483d9e"
+      ],
+      "collectionsKeys": [
+        "type-iir"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6800374b36144ce201483d9b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 15,
+        "maxPrice": 15
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dental-market"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1744844619606,
+      "updated_at": 1765241063116,
+      "id": "6800374b36144ce201483d9c",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Masque-chirurgicale.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744844887824__56343__masque_chirurgicale_jpg",
+          "size": 29602,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744844917998__93846__PREVIEW__Masque-chirurgicale.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744844918370,
+          "updated_at": 1744844918370,
+          "id": "6800387636144ce201483d9e"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Masques chirurgicaux (50 pièces) - DENTAL MARKET",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 15,
+        "shipping": {},
+        "key": "",
+        "imageId": "6800387636144ce201483d9e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1744844619590,
+        "updated_at": 1765241063114,
+        "id": "6800374b36144ce201483d9b",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Masque-chirurgicale.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744844887824__56343__masque_chirurgicale_jpg",
+          "size": 29602,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1744844917998__93846__PREVIEW__Masque-chirurgicale.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1744844918370,
+          "updated_at": 1744844918370,
+          "id": "6800387636144ce201483d9e"
+        },
+        "formattedPrice": "15DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "type-iir",
+          "name": "Type IIR",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c38e94d9e808325817d",
+          "created_at": 1683131470485,
+          "updated_at": 1747527004612,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4ee94d9e8083258199",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "masque-chirurgical",
+            "name": "Masque chirurgical",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "64528bd7e94d9e80832580e2",
+            "created_at": 1683131448461,
+            "updated_at": 1747527004464,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c38e94d9e808325817d",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "masque",
+              "name": "Masque",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 30,
+              "parentId": "64528b89e94d9e8083258039",
+              "created_at": 1683131351036,
+              "updated_at": 1747527003657,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528bd7e94d9e80832580e2",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "usage-unique",
+                "name": "Usage unique",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 18,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131273765,
+                "updated_at": 1747526948258,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b89e94d9e8083258039",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:09:08",
+                "formatted_created_at": "2023-05-03 16:27:53"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:03",
+              "formatted_created_at": "2023-05-03 16:29:11"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:04",
+            "formatted_created_at": "2023-05-03 16:30:48"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:04",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "15DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6800374b36144ce201483d9c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:44:23",
+      "formatted_created_at": "2025-04-16 23:03:39"
+    },
+    {
+      "version": "1.0.0",
+      "title": "500 masque chirurgical 3 couches coloré",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 120,
+      "description": "Les masques à usage unique présentent des élastiques pratiques et un pince-nez modulable. Le produit est réalisé en textile non tissé à trois couches: couche externe respirante, couche intermédiaire à haute capacité filtrante, couche interne résistante et hypoallergénique. Dispositif médical de class I",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65cfb80802f2a9d15aec3348"
+      ],
+      "collectionsKeys": [
+        "type-iir"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65cfb7ed02f2a9d15aec3346",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 120,
+        "maxPrice": 120
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708111853530,
+      "updated_at": 1765239903136,
+      "id": "65cfb7ed02f2a9d15aec3347",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-2eda79b7-3ce2-4828-8db9-bc3ef5fa4dbb.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708111878722__7722__pimage_2eda79b7_3ce2_4828_8db9_bc3ef5fa4dbb_jpg",
+          "size": 29679,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708111880023__97783__PREVIEW__pImage-2eda79b7-3ce2-4828-8db9-bc3ef5fa4dbb.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708111880056,
+          "updated_at": 1708111880056,
+          "id": "65cfb80802f2a9d15aec3348",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "500 masque chirurgical 3 couches coloré",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 120,
+        "shipping": {},
+        "key": "",
+        "imageId": "65cfb80802f2a9d15aec3348",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708111853529,
+        "updated_at": 1765239903132,
+        "id": "65cfb7ed02f2a9d15aec3346",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-2eda79b7-3ce2-4828-8db9-bc3ef5fa4dbb.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708111878722__7722__pimage_2eda79b7_3ce2_4828_8db9_bc3ef5fa4dbb_jpg",
+          "size": 29679,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708111880023__97783__PREVIEW__pImage-2eda79b7-3ce2-4828-8db9-bc3ef5fa4dbb.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708111880056,
+          "updated_at": 1708111880056,
+          "id": "65cfb80802f2a9d15aec3348",
+          "hidden": false
+        },
+        "formattedPrice": "120DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "type-iir",
+          "name": "Type IIR",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c38e94d9e808325817d",
+          "created_at": 1683131470485,
+          "updated_at": 1747527004612,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4ee94d9e8083258199",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "masque-chirurgical",
+            "name": "Masque chirurgical",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "64528bd7e94d9e80832580e2",
+            "created_at": 1683131448461,
+            "updated_at": 1747527004464,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c38e94d9e808325817d",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "masque",
+              "name": "Masque",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 30,
+              "parentId": "64528b89e94d9e8083258039",
+              "created_at": 1683131351036,
+              "updated_at": 1747527003657,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528bd7e94d9e80832580e2",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "usage-unique",
+                "name": "Usage unique",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 18,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131273765,
+                "updated_at": 1747526948258,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b89e94d9e8083258039",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:09:08",
+                "formatted_created_at": "2023-05-03 16:27:53"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:03",
+              "formatted_created_at": "2023-05-03 16:29:11"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:04",
+            "formatted_created_at": "2023-05-03 16:30:48"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:04",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "120DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65cfb7ed02f2a9d15aec3347-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:03",
+      "formatted_created_at": "2024-02-16 19:30:53"
+    },
+    {
+      "version": "1.0.0",
+      "title": "250 Masques PCT4 Hypoallergéniques - EURONDA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 250,
+      "description": "<p>Boite de 50 Masques</p><p>Dispositif Médical&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p><p>EN 14683 : Type IIR</p><p>ASTM F2100 :&nbsp;Niveau&nbsp;3</p><p>Emballage : Boîte de&nbsp;50 masques&nbsp;avec système « Ouvert-Fermé »&nbsp;</p><p>Filtre&nbsp;antiparticules&nbsp;(PFE) ~Δ 0.1 micron ≥ 99% √&nbsp;</p><p>Filtre&nbsp;antibactérien&nbsp;(BFE) ~Δ 3.0 micron ≥ 99% √</p><p>Réalisés en cellulose&nbsp;hypoallergénique, les masques PTC4 sont dépourvus de latex, de fibres de verre, de polluants et de substances chimiques.</p><p>Barrette nasale allongée jusqu’à&nbsp;130 mm&nbsp;pour une stabilité maximale et Perfect Fit, le nouveau système à « pinces » qui améliore le confort de port et l’adhérence du masque au visage.</p><p>Hypoallergénique:&nbsp;Qui ont été conçus pour offrir une protection totale au travail ainsi que toute la sécurité des matières hypoallergéniques, sélectionnées pour respecter les&nbsp;peaux sensibles&nbsp;et éviter les&nbsp;irritations&nbsp;et les&nbsp;dermatites.</p><p>Dispositif&nbsp;Médical Classe I, CE0051 - IMQ -, pour soins dentaires, réservé aux professionnels de santé</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "665e378509d254be0783228d"
+      ],
+      "collectionsKeys": [
+        "type-iir"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "665e373b09d254be0783228b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 250,
+        "maxPrice": 250
+      },
+      "sideAdditionalAttributes": {
+        "mark": "euronda"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1717450555737,
+      "updated_at": 1765240649768,
+      "id": "665e373b09d254be0783228c",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "250-masques-euronda-pct4-hypoallergeniques-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717450628839__52809__250_masques_euronda_pct4_hypoallergeniques__jpg",
+          "size": 221411,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717450629407__57537__PREVIEW__250-masques-euronda-pct4-hypoallergeniques-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717450629437,
+          "updated_at": 1717450629437,
+          "id": "665e378509d254be0783228d"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "250 Masques PCT4 Hypoallergéniques - EURONDA",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 250,
+        "shipping": {},
+        "key": "",
+        "imageId": "665e378509d254be0783228d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1717450555735,
+        "updated_at": 1765240649765,
+        "id": "665e373b09d254be0783228b",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "250-masques-euronda-pct4-hypoallergeniques-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717450628839__52809__250_masques_euronda_pct4_hypoallergeniques__jpg",
+          "size": 221411,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1717450629407__57537__PREVIEW__250-masques-euronda-pct4-hypoallergeniques-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1717450629437,
+          "updated_at": 1717450629437,
+          "id": "665e378509d254be0783228d"
+        },
+        "formattedPrice": "250DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "type-iir",
+          "name": "Type IIR",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528c38e94d9e808325817d",
+          "created_at": 1683131470485,
+          "updated_at": 1747527004612,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c4ee94d9e8083258199",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "masque-chirurgical",
+            "name": "Masque chirurgical",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "64528bd7e94d9e80832580e2",
+            "created_at": 1683131448461,
+            "updated_at": 1747527004464,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c38e94d9e808325817d",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "masque",
+              "name": "Masque",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 30,
+              "parentId": "64528b89e94d9e8083258039",
+              "created_at": 1683131351036,
+              "updated_at": 1747527003657,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528bd7e94d9e80832580e2",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "usage-unique",
+                "name": "Usage unique",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 18,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131273765,
+                "updated_at": 1747526948258,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b89e94d9e8083258039",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:09:08",
+                "formatted_created_at": "2023-05-03 16:27:53"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:03",
+              "formatted_created_at": "2023-05-03 16:29:11"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:04",
+            "formatted_created_at": "2023-05-03 16:30:48"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:04",
+          "formatted_created_at": "2023-05-03 16:31:10"
+        }
+      ],
+      "price": "250DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/665e373b09d254be0783228c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:37:29",
+      "formatted_created_at": "2024-06-03 21:35:55"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:32:49.489092"
+}

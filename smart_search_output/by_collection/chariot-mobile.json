@@ -1,0 +1,1977 @@
+{
+  "collection": {
+    "key": "chariot-mobile",
+    "count": 9,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "chariot-mobile",
+      "name": "chariot mobile",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 0,
+      "parentId": "64528b86e94d9e8083258031",
+      "created_at": 1683131276632,
+      "updated_at": 1747526602403,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528b8ce94d9e8083258041",
+      "parent": {
+        "name": "Meuble",
+        "key": "meuble"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:03:22",
+      "formatted_created_at": "2023-05-03 16:27:56"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=chariot-mobile&tags_filters="
+  },
+  "products_count": 9,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "CHARIOT DE SOIN LAQUE A 2 ETAGES EN VERRE 60 x 40CM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 200,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                CHARIOT DE SOIN LAQUE A 2 ETAGES EN VERRE 60 x 40CM\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64553891524c69f6f12503e5"
+      ],
+      "collectionsKeys": [
+        "chariot-mobile"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64553891524c69f6f12503e6",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 200,
+        "maxPrice": 215
+      },
+      "sideAdditionalAttributes": {
+        "mark": "amel"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683306641384,
+      "updated_at": 1765239341651,
+      "id": "64553891524c69f6f12503e7",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "chariot verre.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306641263__24754__chariot_verre_jpg",
+          "size": 54129,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306641337__88353__PREVIEW__chariot verre.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306641355,
+          "updated_at": 1683306641355,
+          "id": "64553891524c69f6f12503e5",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CHARIOT DE SOIN LAQUE A 2 ETAGES EN VERRE 60 x 40CM",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 200,
+        "shipping": {},
+        "key": "",
+        "imageId": "64553891524c69f6f12503e5",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683306641383,
+        "updated_at": 1765239341647,
+        "id": "64553891524c69f6f12503e6",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "chariot verre.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306641263__24754__chariot_verre_jpg",
+          "size": 54129,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306641337__88353__PREVIEW__chariot verre.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306641355,
+          "updated_at": 1683306641355,
+          "id": "64553891524c69f6f12503e5",
+          "hidden": false
+        },
+        "formattedPrice": "200DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "chariot-mobile",
+          "name": "chariot mobile",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b86e94d9e8083258031",
+          "created_at": 1683131276632,
+          "updated_at": 1747526602403,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8ce94d9e8083258041",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "meuble",
+            "name": "Meuble",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131270811,
+            "updated_at": 1747526602397,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b86e94d9e8083258031",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:50"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:56"
+        }
+      ],
+      "price": "200DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64553891524c69f6f12503e7-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:15:41",
+      "formatted_created_at": "2023-05-05 17:10:41"
+    },
+    {
+      "version": "1.0.0",
+      "title": "CHARIOT 2 ETAGES 31X29CM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 300,
+      "description": "CHARIOT 2 ETAGES 31X29CM",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67996cf710f6f190a7eec78d"
+      ],
+      "collectionsKeys": [
+        "chariot-mobile"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67996c9710f6f190a7eec78a",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 300,
+        "maxPrice": 300
+      },
+      "sideAdditionalAttributes": {
+        "mark": "amel"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738108055423,
+      "updated_at": 1765240748411,
+      "id": "67996c9710f6f190a7eec78b",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "CHARIOT 2-600x600.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738108150944__71991__chariot_2_600x600_jpg",
+          "size": 31011,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738108151158__88850__PREVIEW__CHARIOT 2-600x600.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738108151236,
+          "updated_at": 1738108151236,
+          "id": "67996cf710f6f190a7eec78d"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CHARIOT 2 ETAGES 31X29CM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 300,
+        "shipping": {},
+        "key": "",
+        "imageId": "67996cf710f6f190a7eec78d",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738108055420,
+        "updated_at": 1765240748408,
+        "id": "67996c9710f6f190a7eec78a",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "CHARIOT 2-600x600.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738108150944__71991__chariot_2_600x600_jpg",
+          "size": 31011,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738108151158__88850__PREVIEW__CHARIOT 2-600x600.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738108151236,
+          "updated_at": 1738108151236,
+          "id": "67996cf710f6f190a7eec78d"
+        },
+        "formattedPrice": "300DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "chariot-mobile",
+          "name": "chariot mobile",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b86e94d9e8083258031",
+          "created_at": 1683131276632,
+          "updated_at": 1747526602403,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8ce94d9e8083258041",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "meuble",
+            "name": "Meuble",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131270811,
+            "updated_at": 1747526602397,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b86e94d9e8083258031",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:50"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:56"
+        }
+      ],
+      "price": "300DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67996c9710f6f190a7eec78b-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:08",
+      "formatted_created_at": "2025-01-28 23:47:35"
+    },
+    {
+      "version": "1.0.0",
+      "title": "CHARIOT 3 ETAGES 31X29CM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 350,
+      "description": "CHARIOT 3 ETAGES 31X29CM",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67997a8610f6f190a7eec79f"
+      ],
+      "collectionsKeys": [
+        "chariot-mobile"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "679979f810f6f190a7eec79c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 350,
+        "maxPrice": 350
+      },
+      "sideAdditionalAttributes": {
+        "mark": "amel"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1738111480201,
+      "updated_at": 1765240750281,
+      "id": "679979f810f6f190a7eec79d",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "CHARIOT 3-600x600.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738111621823__57070__chariot_3_600x600_jpg",
+          "size": 40620,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738111622017__27630__PREVIEW__CHARIOT 3-600x600.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738111622109,
+          "updated_at": 1738111622109,
+          "id": "67997a8610f6f190a7eec79f"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CHARIOT 3 ETAGES 31X29CM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 350,
+        "shipping": {},
+        "key": "",
+        "imageId": "67997a8610f6f190a7eec79f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1738111480199,
+        "updated_at": 1765240750276,
+        "id": "679979f810f6f190a7eec79c",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "CHARIOT 3-600x600.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738111621823__57070__chariot_3_600x600_jpg",
+          "size": 40620,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1738111622017__27630__PREVIEW__CHARIOT 3-600x600.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1738111622109,
+          "updated_at": 1738111622109,
+          "id": "67997a8610f6f190a7eec79f"
+        },
+        "formattedPrice": "350DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "chariot-mobile",
+          "name": "chariot mobile",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b86e94d9e8083258031",
+          "created_at": 1683131276632,
+          "updated_at": 1747526602403,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8ce94d9e8083258041",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "meuble",
+            "name": "Meuble",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131270811,
+            "updated_at": 1747526602397,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b86e94d9e8083258031",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:50"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:56"
+        }
+      ],
+      "price": "350DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/679979f810f6f190a7eec79d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:39:10",
+      "formatted_created_at": "2025-01-29 00:44:40"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Chariot M",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 410,
+      "description": "<p><strong>CHARIOTS MEDICAL TAILLE M</strong></p><p><strong>Dimension : 64cm/44cm et hauteur 84 Cm</strong></p><p><strong>Couleur: Bleu / Gris</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65580f1be9f0004075aff380"
+      ],
+      "collectionsKeys": [
+        "chariot-mobile"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655935fde9f0004075aff3c6",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 410,
+        "maxPrice": 410
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700345341126,
+      "updated_at": 1765239540983,
+      "id": "655935fde9f0004075aff3c7",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_380618833785616.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700269850870__10167__received_380618833785616_jpeg",
+          "size": 41484,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700269851094__10733__PREVIEW__received_380618833785616.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700269851144,
+          "updated_at": 1700269851144,
+          "id": "65580f1be9f0004075aff380",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Chariot M",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 410,
+        "shipping": {},
+        "key": "",
+        "imageId": "65580f1be9f0004075aff380",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700345341125,
+        "updated_at": 1765239540980,
+        "id": "655935fde9f0004075aff3c6",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_380618833785616.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700269850870__10167__received_380618833785616_jpeg",
+          "size": 41484,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700269851094__10733__PREVIEW__received_380618833785616.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700269851144,
+          "updated_at": 1700269851144,
+          "id": "65580f1be9f0004075aff380",
+          "hidden": false
+        },
+        "formattedPrice": "410DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "chariot-mobile",
+          "name": "chariot mobile",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b86e94d9e8083258031",
+          "created_at": 1683131276632,
+          "updated_at": 1747526602403,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8ce94d9e8083258041",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "meuble",
+            "name": "Meuble",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131270811,
+            "updated_at": 1747526602397,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b86e94d9e8083258031",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:50"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:56"
+        }
+      ],
+      "price": "410DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655935fde9f0004075aff3c7-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:00",
+      "formatted_created_at": "2023-11-18 22:09:01"
+    },
+    {
+      "version": "1.0.0",
+      "title": "CHARIOT DE SOIN EN INOX A 2 ETAGES  40x60CM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 450,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                CHARIOT DE SOIN EN INOX A 2 ETAGES  40x60CM \n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645536f0524c69f6f1250324"
+      ],
+      "collectionsKeys": [
+        "chariot-mobile"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645536f0524c69f6f1250325",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 450,
+        "maxPrice": 520
+      },
+      "sideAdditionalAttributes": {
+        "mark": "amel"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683306224361,
+      "updated_at": 1765239199980,
+      "id": "645536f0524c69f6f1250326",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "chariot-de-soin-gueridon-2-etages-vitre-de-securite.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306224236__10443__chariot_de_soin_gueridon_2_etages_vitre_de_securite_jpg",
+          "size": 47691,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306224298__9244__PREVIEW__chariot-de-soin-gueridon-2-etages-vitre-de-securite.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306224331,
+          "updated_at": 1683306224331,
+          "id": "645536f0524c69f6f1250324",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CHARIOT DE SOIN EN INOX A 2 ETAGES  40x60CM ",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 450,
+        "shipping": {},
+        "key": "",
+        "imageId": "645536f0524c69f6f1250324",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683306224360,
+        "updated_at": 1765239199977,
+        "id": "645536f0524c69f6f1250325",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "chariot-de-soin-gueridon-2-etages-vitre-de-securite.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306224236__10443__chariot_de_soin_gueridon_2_etages_vitre_de_securite_jpg",
+          "size": 47691,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306224298__9244__PREVIEW__chariot-de-soin-gueridon-2-etages-vitre-de-securite.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306224331,
+          "updated_at": 1683306224331,
+          "id": "645536f0524c69f6f1250324",
+          "hidden": false
+        },
+        "formattedPrice": "450DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "chariot-mobile",
+          "name": "chariot mobile",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b86e94d9e8083258031",
+          "created_at": 1683131276632,
+          "updated_at": 1747526602403,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8ce94d9e8083258041",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "meuble",
+            "name": "Meuble",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131270811,
+            "updated_at": 1747526602397,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b86e94d9e8083258031",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:50"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:56"
+        }
+      ],
+      "price": "450DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645536f0524c69f6f1250326-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:13:19",
+      "formatted_created_at": "2023-05-05 17:03:44"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Chariot L",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 450,
+      "description": "<p><strong>CHARIOTS MEDICAL TAILLE L</strong></p><p><strong>Dimension : 74cm/50 cm et hauteur 90cm</strong></p><p><strong>Couleur: Bleu / Gris</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65580f1be9f0004075aff380"
+      ],
+      "collectionsKeys": [
+        "chariot-mobile"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65580f02e9f0004075aff37e",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 450,
+        "maxPrice": 450
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700269826307,
+      "updated_at": 1765239535586,
+      "id": "65580f02e9f0004075aff37f",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_380618833785616.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700269850870__10167__received_380618833785616_jpeg",
+          "size": 41484,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700269851094__10733__PREVIEW__received_380618833785616.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700269851144,
+          "updated_at": 1700269851144,
+          "id": "65580f1be9f0004075aff380",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Chariot L",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 450,
+        "shipping": {},
+        "key": "",
+        "imageId": "65580f1be9f0004075aff380",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700269826306,
+        "updated_at": 1765239535583,
+        "id": "65580f02e9f0004075aff37e",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_380618833785616.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700269850870__10167__received_380618833785616_jpeg",
+          "size": 41484,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700269851094__10733__PREVIEW__received_380618833785616.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700269851144,
+          "updated_at": 1700269851144,
+          "id": "65580f1be9f0004075aff380",
+          "hidden": false
+        },
+        "formattedPrice": "450DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "chariot-mobile",
+          "name": "chariot mobile",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b86e94d9e8083258031",
+          "created_at": 1683131276632,
+          "updated_at": 1747526602403,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8ce94d9e8083258041",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "meuble",
+            "name": "Meuble",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131270811,
+            "updated_at": 1747526602397,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b86e94d9e8083258031",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:50"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:56"
+        }
+      ],
+      "price": "450DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65580f02e9f0004075aff37f-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:55",
+      "formatted_created_at": "2023-11-18 01:10:26"
+    },
+    {
+      "version": "1.0.0",
+      "title": "CHARIOT BLOC OPÉRATOIRE INOX (40×60 cm)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 550,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                Structure en inox alimentaire;\nSocle piétement en tube inox de 30mm;\nà plateau 60×40 cm a rebords réglable en hauteur de 90 à 130 cm;\nMobile sur 4 roues pivotantes Ø 65 mm\n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6792cf93945e7f6ecc85abc1",
+        "6792d3cc945e7f6ecc85abc8"
+      ],
+      "collectionsKeys": [
+        "chariot-mobile"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6455388b524c69f6f12503e3",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 550,
+        "maxPrice": 750
+      },
+      "sideAdditionalAttributes": {
+        "mark": "amel"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683306635369,
+      "updated_at": 1765239341197,
+      "id": "6455388b524c69f6f12503e4",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Sans-titre-1_Plan-de-travail-1-4.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737674643696__54436__sans_titre_1_plan_de_travail_1_4_jpg",
+          "size": 61226,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737674643906__48446__PREVIEW__Sans-titre-1_Plan-de-travail-1-4.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1737674643941,
+          "updated_at": 1737674643941,
+          "id": "6792cf93945e7f6ecc85abc1"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "pImage-fce286e1-dfbd-400d-ba2f-57306f5d7275.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737675723815__62782__pimage_fce286e1_dfbd_400d_ba2f_57306f5d7275_jpg",
+          "size": 251256,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737675724249__4405__PREVIEW__pImage-fce286e1-dfbd-400d-ba2f-57306f5d7275.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1737675724289,
+          "updated_at": 1737675724289,
+          "id": "6792d3cc945e7f6ecc85abc8"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CHARIOT BLOC OPÉRATOIRE INOX (40×60 cm)",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 550,
+        "shipping": {},
+        "key": "",
+        "imageId": "6792cf93945e7f6ecc85abc1",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683306635368,
+        "updated_at": 1765239341194,
+        "id": "6455388b524c69f6f12503e3",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "Sans-titre-1_Plan-de-travail-1-4.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737674643696__54436__sans_titre_1_plan_de_travail_1_4_jpg",
+          "size": 61226,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1737674643906__48446__PREVIEW__Sans-titre-1_Plan-de-travail-1-4.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1737674643941,
+          "updated_at": 1737674643941,
+          "id": "6792cf93945e7f6ecc85abc1"
+        },
+        "formattedPrice": "550DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "chariot-mobile",
+          "name": "chariot mobile",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b86e94d9e8083258031",
+          "created_at": 1683131276632,
+          "updated_at": 1747526602403,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8ce94d9e8083258041",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "meuble",
+            "name": "Meuble",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131270811,
+            "updated_at": 1747526602397,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b86e94d9e8083258031",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:50"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:56"
+        }
+      ],
+      "price": "550DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6455388b524c69f6f12503e4-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:15:41",
+      "formatted_created_at": "2023-05-05 17:10:35"
+    },
+    {
+      "version": "1.0.0",
+      "title": "CHARIOT DE SOIN EN INOX A 3 ETAGES  (40x60CM)",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 600,
+      "description": "<div style=\"user-select: none;\" class=\"mb-3\">\n                CHARIOT DE SOIN EN INOX A 3 ETAGES  40x60CM \n            </div>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "645538ab524c69f6f12503f1"
+      ],
+      "collectionsKeys": [
+        "chariot-mobile"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "645538ab524c69f6f12503f2",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 600,
+        "maxPrice": 780
+      },
+      "sideAdditionalAttributes": {
+        "mark": "amel"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683306667109,
+      "updated_at": 1765239343419,
+      "id": "645538ab524c69f6f12503f3",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "3 etages.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306666963__69065__3_etages_jpg",
+          "size": 36738,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306667033__4161__PREVIEW__3 etages.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306667052,
+          "updated_at": 1683306667052,
+          "id": "645538ab524c69f6f12503f1",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "CHARIOT DE SOIN EN INOX A 3 ETAGES  (40x60CM)",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 600,
+        "shipping": {},
+        "key": "",
+        "imageId": "645538ab524c69f6f12503f1",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683306667108,
+        "updated_at": 1765239343416,
+        "id": "645538ab524c69f6f12503f2",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "3 etages.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306666963__69065__3_etages_jpg",
+          "size": 36738,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683306667033__4161__PREVIEW__3 etages.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683306667052,
+          "updated_at": 1683306667052,
+          "id": "645538ab524c69f6f12503f1",
+          "hidden": false
+        },
+        "formattedPrice": "600DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "chariot-mobile",
+          "name": "chariot mobile",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b86e94d9e8083258031",
+          "created_at": 1683131276632,
+          "updated_at": 1747526602403,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8ce94d9e8083258041",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "meuble",
+            "name": "Meuble",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131270811,
+            "updated_at": 1747526602397,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b86e94d9e8083258031",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:50"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:56"
+        }
+      ],
+      "price": "600DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/645538ab524c69f6f12503f3-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:15:43",
+      "formatted_created_at": "2023-05-05 17:11:07"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Table de chirurgie en Inox",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 660,
+      "description": "Table de chirurgie en Inox",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65cffe1902f2a9d15aec33db"
+      ],
+      "collectionsKeys": [
+        "chariot-mobile"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65cffdfa02f2a9d15aec33d9",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 660,
+        "maxPrice": 660
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708129786056,
+      "updated_at": 1765239919294,
+      "id": "65cffdfa02f2a9d15aec33da",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-4c9a7a88-bf1b-49ce-bf8d-ec8dbfd9ce53.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708129815493__37956__pimage_4c9a7a88_bf1b_49ce_bf8d_ec8dbfd9ce53_jpg",
+          "size": 684806,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708129817717__78940__PREVIEW__pImage-4c9a7a88-bf1b-49ce-bf8d-ec8dbfd9ce53.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708129817765,
+          "updated_at": 1708129817765,
+          "id": "65cffe1902f2a9d15aec33db",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Table de chirurgie en Inox",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 660,
+        "shipping": {},
+        "key": "",
+        "imageId": "65cffe1902f2a9d15aec33db",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708129786054,
+        "updated_at": 1765239919290,
+        "id": "65cffdfa02f2a9d15aec33d9",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-4c9a7a88-bf1b-49ce-bf8d-ec8dbfd9ce53.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708129815493__37956__pimage_4c9a7a88_bf1b_49ce_bf8d_ec8dbfd9ce53_jpg",
+          "size": 684806,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708129817717__78940__PREVIEW__pImage-4c9a7a88-bf1b-49ce-bf8d-ec8dbfd9ce53.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708129817765,
+          "updated_at": 1708129817765,
+          "id": "65cffe1902f2a9d15aec33db",
+          "hidden": false
+        },
+        "formattedPrice": "660DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "chariot-mobile",
+          "name": "chariot mobile",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 0,
+          "parentId": "64528b86e94d9e8083258031",
+          "created_at": 1683131276632,
+          "updated_at": 1747526602403,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8ce94d9e8083258041",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "meuble",
+            "name": "Meuble",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131270811,
+            "updated_at": 1747526602397,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b86e94d9e8083258031",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:50"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:56"
+        }
+      ],
+      "price": "660DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65cffdfa02f2a9d15aec33da-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:19",
+      "formatted_created_at": "2024-02-17 00:29:46"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:34:57.247929"
+}

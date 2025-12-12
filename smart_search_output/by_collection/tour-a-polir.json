@@ -1,0 +1,227 @@
+{
+  "collection": {
+    "key": "tour-a-polir",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "tour-a-polir",
+      "name": "tour à polir",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 45,
+      "parentId": "64528b8a11171505cf200605",
+      "created_at": 1683131362359,
+      "updated_at": 1747527059295,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be2e94d9e8083258103",
+      "parent": {
+        "name": "équipement labo",
+        "key": "equipement-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:59",
+      "formatted_created_at": "2023-05-03 16:29:22"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=tour-a-polir&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "TOUR À POLIR EPM1 - EUROCEM",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 1648.8,
+      "description": "<p>EUROCEM EPM1</p><ul><li><p><strong>Input Voltage:</strong> 230V ac 50Hz</p></li><li><p><strong>Power:</strong> 500 W</p></li><li><p><strong>2 Speeds:</strong> 1400 rpm / 2800 rpm</p></li><li><p><strong>Overall dimensions (Cm):</strong> 34W x 20D x 25H</p></li><li><p><strong>Weight:</strong> 12 Kg</p></li></ul><p>&nbsp;– Bench model, compact and noiseless.</p><p>– Available with or without splash guards.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "663fd9c3fb36134d99b73771"
+      ],
+      "collectionsKeys": [
+        "tour-a-polir"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "663fd955fb36134d99b7376f",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 1648.8,
+        "maxPrice": 1648.8
+      },
+      "sideAdditionalAttributes": {
+        "mark": "eurocem"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715460437792,
+      "updated_at": 1765240476336,
+      "id": "663fd955fb36134d99b73770",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "72134-8249043.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715460546843__85697__72134_8249043_jpg",
+          "size": 30241,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715460547033__89692__PREVIEW__72134-8249043.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715460547062,
+          "updated_at": 1715460547062,
+          "id": "663fd9c3fb36134d99b73771",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "TOUR À POLIR EPM1 - EUROCEM",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 1648.8,
+        "shipping": {},
+        "key": "",
+        "imageId": "663fd9c3fb36134d99b73771",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715460437765,
+        "updated_at": 1765240476333,
+        "id": "663fd955fb36134d99b7376f",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "72134-8249043.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715460546843__85697__72134_8249043_jpg",
+          "size": 30241,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715460547033__89692__PREVIEW__72134-8249043.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715460547062,
+          "updated_at": 1715460547062,
+          "id": "663fd9c3fb36134d99b73771",
+          "hidden": false
+        },
+        "formattedPrice": "1 649DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "tour-a-polir",
+          "name": "tour à polir",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 45,
+          "parentId": "64528b8a11171505cf200605",
+          "created_at": 1683131362359,
+          "updated_at": 1747527059295,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be2e94d9e8083258103",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "equipement-labo",
+            "name": "équipement labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274323,
+            "updated_at": 1747527008941,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8a11171505cf200605",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:08",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:59",
+          "formatted_created_at": "2023-05-03 16:29:22"
+        }
+      ],
+      "price": "1 649DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/663fd955fb36134d99b73770-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:34:36",
+      "formatted_created_at": "2024-05-11 20:47:17"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:45:54.241035"
+}

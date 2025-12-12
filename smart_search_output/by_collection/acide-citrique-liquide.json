@@ -1,0 +1,815 @@
+{
+  "collection": {
+    "key": "acide-citrique-liquide",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "acide-citrique-liquide",
+      "name": "acide citrique liquide",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 8,
+      "parentId": "64528b8ae94d9e808325803a",
+      "created_at": 1683131354609,
+      "updated_at": 1747527007782,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bda11171505cf2006b7",
+      "parent": {
+        "name": "Divers",
+        "key": "divers"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:10:07",
+      "formatted_created_at": "2023-05-03 16:29:14"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=acide-citrique-liquide&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Citrogen gel - PREVEST DenPro",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 17,
+      "description": "<p><span style=\"color: rgb(119, 119, 119)\">Citrogen est un gel d’acide citrique à 20 %. Utilisé comme agent chélatant pour l’élimination des frottis et le conditionnement des surfaces dentinaires. Il irrigue, nettoie et conditionne les parois du canal radiculaire.</span></p><h5>Les indications</h5><ul><li><p>Conditionnement des systèmes canalaires préparés</p></li><li><p>Élimine les couches minérales et frottis</p></li><li><p>Lubrification pendant la préparation du canal radiculaire</p></li><li><p>Conditionnement des surfaces dentinaires</p></li></ul><h5>Avantages du produit</h5><ul><li><p>Favorise la réparation des lésions parodontales</p></li><li><p>Empêche l’apparition de longues attaches épithéliales jonctionnelles</p></li><li><p>Détoxification de la surface de l’implant affectée par la péri-implantite</p></li><li><p>Seringue pour application directe</p></li></ul><h5>L’emballage du produit</h5><ul><li><p>1 seringue de 10 ml</p></li><li><p>1 manuel d’instructions</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67ce12233bdbb3b034c97d47"
+      ],
+      "collectionsKeys": [
+        "acide-citrique-liquide",
+        "irrigation-canalaire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67ce11c63bdbb3b034c97d44",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 17,
+        "maxPrice": 17
+      },
+      "sideAdditionalAttributes": {
+        "mark": "prevest-denpro"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1741558214516,
+      "updated_at": 1765240860343,
+      "id": "67ce11c63bdbb3b034c97d45",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "prevest-13.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741558307026__83875__prevest_13_png",
+          "size": 66095,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741558307287__1371__PREVIEW__prevest-13.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741558307359,
+          "updated_at": 1741558307359,
+          "id": "67ce12233bdbb3b034c97d47"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Citrogen gel - PREVEST DenPro",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 17,
+        "shipping": {},
+        "key": "",
+        "imageId": "67ce12233bdbb3b034c97d47",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1741558214515,
+        "updated_at": 1765240860340,
+        "id": "67ce11c63bdbb3b034c97d44",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "prevest-13.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741558307026__83875__prevest_13_png",
+          "size": 66095,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741558307287__1371__PREVIEW__prevest-13.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741558307359,
+          "updated_at": 1741558307359,
+          "id": "67ce12233bdbb3b034c97d47"
+        },
+        "formattedPrice": "17DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "acide-citrique-liquide",
+          "name": "acide citrique liquide",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 8,
+          "parentId": "64528b8ae94d9e808325803a",
+          "created_at": 1683131354609,
+          "updated_at": 1747527007782,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bda11171505cf2006b7",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers",
+            "name": "Divers",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 19,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131274123,
+            "updated_at": 1747527006438,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803a",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:06",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:07",
+          "formatted_created_at": "2023-05-03 16:29:14"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "irrigation-canalaire",
+          "name": "irrigation canalaire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 7,
+          "parentId": "64528b99e94d9e8083258064",
+          "created_at": 1683131384819,
+          "updated_at": 1747526711605,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bf8e94d9e8083258141",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "endodontie",
+            "name": "Endodontie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "64528b87e94d9e8083258034",
+            "created_at": 1683131289602,
+            "updated_at": 1747526666866,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b99e94d9e8083258064",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "produits-et-consommables",
+              "name": "Produits et consommables ",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 8,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271974,
+              "updated_at": 1747526664551,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258034",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:24",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:26",
+            "formatted_created_at": "2023-05-03 16:28:09"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:11",
+          "formatted_created_at": "2023-05-03 16:29:44"
+        }
+      ],
+      "price": "17DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67ce11c63bdbb3b034c97d45-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:41:00",
+      "formatted_created_at": "2025-03-09 22:10:14"
+    },
+    {
+      "version": "1.0.0",
+      "title": "ACIDE CITRIQUE 40% 200G - CERKAMED",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 55,
+      "description": "<p>L'ACIDE CITRIQUE 40% est utilisé lors du traitement endodontique pour rincer les canaux radiculaires. Prend en charge le nettoyage mécanique du canal dentaire.</p><p>PROPRIÉTÉS:</p><ul><li><p>Élimine la couche de frottis des parois du canal, exposant les tubules dentinaires,</p></li><li><p>Il permet un nettoyage en profondeur des canaux et une pénétration complète du mastic</p></li><li><p>C'est une substance non toxique pour le corps humain,</p></li><li><p>C'est une substance que l'on trouve couramment dans la nature et qui ne présente aucun danger pour l'environnement.</p></li></ul><p>Conditionnement : 200g</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6654d6b209d254be07831c33"
+      ],
+      "collectionsKeys": [
+        "acide-citrique-liquide"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6654d62709d254be07831c31",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 55,
+        "maxPrice": 55
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cerkamed"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1716835879570,
+      "updated_at": 1765240615404,
+      "id": "6654d62709d254be07831c32",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "acide-citrique-40-200g.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716836017998__13561__acide_citrique_40_200g_webp",
+          "size": 37966,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716836018204__57999__PREVIEW__acide-citrique-40-200g.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716836018238,
+          "updated_at": 1716836018238,
+          "id": "6654d6b209d254be07831c33"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ACIDE CITRIQUE 40% 200G - CERKAMED",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 55,
+        "shipping": {},
+        "key": "",
+        "imageId": "6654d6b209d254be07831c33",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1716835879568,
+        "updated_at": 1765240615400,
+        "id": "6654d62709d254be07831c31",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "acide-citrique-40-200g.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716836017998__13561__acide_citrique_40_200g_webp",
+          "size": 37966,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716836018204__57999__PREVIEW__acide-citrique-40-200g.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716836018238,
+          "updated_at": 1716836018238,
+          "id": "6654d6b209d254be07831c33"
+        },
+        "formattedPrice": "55DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "acide-citrique-liquide",
+          "name": "acide citrique liquide",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 8,
+          "parentId": "64528b8ae94d9e808325803a",
+          "created_at": 1683131354609,
+          "updated_at": 1747527007782,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bda11171505cf2006b7",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers",
+            "name": "Divers",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 19,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131274123,
+            "updated_at": 1747527006438,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803a",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:06",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:07",
+          "formatted_created_at": "2023-05-03 16:29:14"
+        }
+      ],
+      "price": "55DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6654d62709d254be07831c32-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:36:55",
+      "formatted_created_at": "2024-05-27 18:51:19"
+    },
+    {
+      "version": "1.0.0",
+      "title": "ACIDE CITRIQUE 40% 400 G - CERKAMED",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 90,
+      "description": "<p>L'ACIDE CITRIQUE 40% élimine la couche de truelle formée lors de la préparation mécanique du canal. Cela permet aux tubes de dentine d'être exposés, nettoie en profondeur l'intérieur du résidu de pulpe et pénètre mieux le mastic.</p><p>L'acide citrique est une substance couramment trouvée dans la nature, totalement sans danger pour la santé humaine et l'environnement. Il est entièrement biodégradable.</p><p>À des fins thérapeutiques en dentisterie, il est recommandé d'utiliser une solution à une concentration de 30% à 40%.</p><p>Substance active: acide citrique 40%</p><p>Conditionnement disponible: flacon 400 g, adaptateur, distributeur 5 ml marqué.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6654d7e209d254be07831c36"
+      ],
+      "collectionsKeys": [
+        "acide-citrique-liquide"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6654d6de09d254be07831c34",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 90,
+        "maxPrice": 90
+      },
+      "sideAdditionalAttributes": {
+        "mark": "cerkamed"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1716836062337,
+      "updated_at": 1765240615834,
+      "id": "6654d6de09d254be07831c35",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "acide-citrique-40-400-g.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716836321594__9687__acide_citrique_40_400_g_webp",
+          "size": 64122,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716836322096__33892__PREVIEW__acide-citrique-40-400-g.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716836322139,
+          "updated_at": 1716836322139,
+          "id": "6654d7e209d254be07831c36"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ACIDE CITRIQUE 40% 400 G - CERKAMED",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 90,
+        "shipping": {},
+        "key": "",
+        "imageId": "6654d7e209d254be07831c36",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1716836062336,
+        "updated_at": 1765240615831,
+        "id": "6654d6de09d254be07831c34",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "acide-citrique-40-400-g.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716836321594__9687__acide_citrique_40_400_g_webp",
+          "size": 64122,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1716836322096__33892__PREVIEW__acide-citrique-40-400-g.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1716836322139,
+          "updated_at": 1716836322139,
+          "id": "6654d7e209d254be07831c36"
+        },
+        "formattedPrice": "90DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "acide-citrique-liquide",
+          "name": "acide citrique liquide",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 8,
+          "parentId": "64528b8ae94d9e808325803a",
+          "created_at": 1683131354609,
+          "updated_at": 1747527007782,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bda11171505cf2006b7",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "divers",
+            "name": "Divers",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 19,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131274123,
+            "updated_at": 1747527006438,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803a",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:06",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:10:07",
+          "formatted_created_at": "2023-05-03 16:29:14"
+        }
+      ],
+      "price": "90DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6654d6de09d254be07831c35-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:36:55",
+      "formatted_created_at": "2024-05-27 18:54:22"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:46:27.195255"
+}

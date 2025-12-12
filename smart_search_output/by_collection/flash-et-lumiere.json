@@ -1,0 +1,753 @@
+{
+  "collection": {
+    "key": "flash-et-lumiere",
+    "count": 3,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "flash-et-lumiere",
+      "name": "flash et lumière",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 5,
+      "parentId": "64528b8911171505cf200602",
+      "created_at": 1683131340375,
+      "updated_at": 1747526942147,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bcce94d9e80832580c4",
+      "parent": {
+        "name": "Photographie",
+        "key": "photographie"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:09:02",
+      "formatted_created_at": "2023-05-03 16:29:00"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=flash-et-lumiere&tags_filters="
+  },
+  "products_count": 3,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Lampe LED 64 Watt lumière du jour",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 120,
+      "description": "<p>LED LIGHT pour Appareil photo et Smartphone ( 64 Watt lumière du jour )</p><ul><li><p>Pour un éclairage parfait aussi bien dans le smartphone que dans la photographie et la vidéo classiques</p></li><li><p>Éclairage ultra léger et esthétique avec 64 LED haut de gamme pour un éclairage sans ombre lors de prises de vue vidéo et de photos avec smartphone ou appareil photo, ainsi que pour la photographie de proximité et macro</p></li><li><p>Éclairage optimal pour une absorption uniforme et sans ombre</p></li><li><p>Pour appareils photo numériques et vidéo avec sabot de flash standard</p></li><li><p>Contenu de la livraison : 1 lampe LED</p></li></ul>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65d2246b02f2a9d15aec34cb",
+        "65d2245c02f2a9d15aec34ca"
+      ],
+      "collectionsKeys": [
+        "flash-et-lumiere"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65d223fd02f2a9d15aec34c8",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 120,
+        "maxPrice": 120
+      },
+      "sideAdditionalAttributes": {
+        "mark": "divers"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708270589169,
+      "updated_at": 1765239937302,
+      "id": "65d223fd02f2a9d15aec34c9",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-92ab5450-34e5-4ad7-9bef-3e56b499827e.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708270699452__64583__pimage_92ab5450_34e5_4ad7_9bef_3e56b499827e_webp",
+          "size": 24042,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708270699693__59228__PREVIEW__pImage-92ab5450-34e5-4ad7-9bef-3e56b499827e.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708270699746,
+          "updated_at": 1708270699746,
+          "id": "65d2246b02f2a9d15aec34cb",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-42df145b-5792-407a-ad9a-20edd6d431b3.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708270684467__94128__pimage_42df145b_5792_407a_ad9a_20edd6d431b3_webp",
+          "size": 14566,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708270684581__65237__PREVIEW__pImage-42df145b-5792-407a-ad9a-20edd6d431b3.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708270684616,
+          "updated_at": 1708270684616,
+          "id": "65d2245c02f2a9d15aec34ca",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Lampe LED 64 Watt lumière du jour",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 120,
+        "shipping": {},
+        "key": "",
+        "imageId": "65d2246b02f2a9d15aec34cb",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708270589166,
+        "updated_at": 1765239937299,
+        "id": "65d223fd02f2a9d15aec34c8",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "pImage-92ab5450-34e5-4ad7-9bef-3e56b499827e.webp",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708270699452__64583__pimage_92ab5450_34e5_4ad7_9bef_3e56b499827e_webp",
+          "size": 24042,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708270699693__59228__PREVIEW__pImage-92ab5450-34e5-4ad7-9bef-3e56b499827e.webp",
+          "type": "image/webp",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708270699746,
+          "updated_at": 1708270699746,
+          "id": "65d2246b02f2a9d15aec34cb",
+          "hidden": false
+        },
+        "formattedPrice": "120DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "flash-et-lumiere",
+          "name": "flash et lumière",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 5,
+          "parentId": "64528b8911171505cf200602",
+          "created_at": 1683131340375,
+          "updated_at": 1747526942147,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bcce94d9e80832580c4",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "photographie",
+            "name": "Photographie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 15,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273214,
+            "updated_at": 1747526894754,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8911171505cf200602",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:14",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:09:02",
+          "formatted_created_at": "2023-05-03 16:29:00"
+        }
+      ],
+      "price": "120DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65d223fd02f2a9d15aec34c9-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:25:37",
+      "formatted_created_at": "2024-02-18 15:36:29"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Smile lite - Smile Line",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 750,
+      "description": "<p><strong>SMILE LITE</strong></p><p><strong>La prise de teinte plus facile et plus fiable que vous ne l’avez jamais imaginée !</strong></p><p>Sans outil adéquat, la prise de teinte peut s’avérer très aléatoire et source de malentendus et échecs dans la réalisation de restaurations esthétiques. Plusieurs éléments peuvent fausser la perception de la couleur (true color) telle la lumière ambiante (intensité, qualité) et l’environnement de travail ou d’autres facteurs humains comme par exemple le degré de stress ou de fatigue.</p><p>Smile Lite est un outil révolutionnaire qui vous apporte&nbsp;<strong>FIABILITÉ, SIMPLICITÉ</strong>&nbsp;et&nbsp;<strong>EFFICACITÉ</strong>&nbsp;et vous permet de réduire de manière drastique le risque d’erreur lors de la prise de teinte.</p><p><strong>Détails techniques :</strong></p><p>Longueur : 180mm</p><p>Fenêtre de visualisation : 48x28mm</p><p>Filtre polarisant : Style Lense 72x52mm (filtre de remplacement - 1pce, No. Art. 6510)</p><p>Poids : 105g</p><p>LEDs : (6) LEDS type SMD</p><p>Durée de vie : 30-50'000 heures</p><p>Temp. Couleur LEDS : 5500°K (lumière du jour)</p><p>Batterie : Lithium-Ion 3.6V rechargeable</p><p>Recharge : Chargeur-câble mini-USB (fourni dans l’emballage original)</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "680fe1173bf4c87c26ed8663",
+        "680fe1043bf4c87c26ed8662",
+        "680fe1283bf4c87c26ed8664"
+      ],
+      "collectionsKeys": [
+        "flash-et-lumiere"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "680fde483bf4c87c26ed864b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 750,
+        "maxPrice": 750
+      },
+      "sideAdditionalAttributes": {
+        "mark": "smile-line"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1745870408299,
+      "updated_at": 1765241124831,
+      "id": "680fde483bf4c87c26ed864c",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "smilelite1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745871126590__7220__smilelite1_jpg",
+          "size": 47558,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745871127027__92019__PREVIEW__smilelite1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745871127213,
+          "updated_at": 1745871127213,
+          "id": "680fe1173bf4c87c26ed8663"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "smilelite.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745871108483__50715__smilelite_jpg",
+          "size": 8622,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745871108650__20533__PREVIEW__smilelite.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745871108721,
+          "updated_at": 1745871108721,
+          "id": "680fe1043bf4c87c26ed8662"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "1920x845-smilelite-remplacexenia2_3.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745871144572__14956__1920x845_smilelite_remplacexenia2_3_jpg",
+          "size": 35106,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745871144661__43846__PREVIEW__1920x845-smilelite-remplacexenia2_3.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745871144710,
+          "updated_at": 1745871144710,
+          "id": "680fe1283bf4c87c26ed8664"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Smile lite - Smile Line",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 750,
+        "shipping": {},
+        "key": "",
+        "imageId": "680fe1173bf4c87c26ed8663",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1745870408292,
+        "updated_at": 1765241124827,
+        "id": "680fde483bf4c87c26ed864b",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "smilelite1.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745871126590__7220__smilelite1_jpg",
+          "size": 47558,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1745871127027__92019__PREVIEW__smilelite1.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1745871127213,
+          "updated_at": 1745871127213,
+          "id": "680fe1173bf4c87c26ed8663"
+        },
+        "formattedPrice": "750DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "flash-et-lumiere",
+          "name": "flash et lumière",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 5,
+          "parentId": "64528b8911171505cf200602",
+          "created_at": 1683131340375,
+          "updated_at": 1747526942147,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bcce94d9e80832580c4",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "photographie",
+            "name": "Photographie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 15,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273214,
+            "updated_at": 1747526894754,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8911171505cf200602",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:14",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:09:02",
+          "formatted_created_at": "2023-05-03 16:29:00"
+        }
+      ],
+      "price": "750DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/680fde483bf4c87c26ed864c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:45:24",
+      "formatted_created_at": "2025-04-28 20:00:08"
+    },
+    {
+      "version": "1.0.0",
+      "title": "SMILE LITE MDP2 - Smile Line",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 2000,
+      "description": "<p>Smile Lite MDP2 est un appareil très facile d’emploi qui ne nécessite ni app spéciale, ni calibration ou éducation spécifique. Elle vous permet d’améliorer de manière spectaculaire la qualité de vos images prises avec votre smartphone.</p><p>Elle va devenir un accessoire indispensable pour vous :</p><p>- Photos pour prises de teintes</p><p>- Communication quotidienne avec le laboratoire</p><p>- Communication avec les patients</p><p>- Petits clips vidéo</p><p>- Documentation</p><p>- Images artistiques</p><p>La Smile Lite MDP2 peut être comparée à un mini studio photo. Elle est équipée de trois groupes de LEDs (Light Emitting Diodes) : chaque groupe peut être allumé individuellement. Quatre niveaux d’illumination sont possible. Le dos de la Smile Lite MDP2 est équipé d’un adaptateur universel qui convient à la grande majorité des smartphones dont la largeur est entre 55-85mm.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67edccc7bd04e257532ee94e",
+        "67edcd03bd04e257532ee94f"
+      ],
+      "collectionsKeys": [
+        "flash-et-lumiere"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67edcc6fbd04e257532ee94b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 2000,
+        "maxPrice": 2000
+      },
+      "sideAdditionalAttributes": {
+        "mark": "smile-line"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1743637615396,
+      "updated_at": 1765240986807,
+      "id": "67edcc6fbd04e257532ee94c",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "smile-lite-mdp2.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743637702503__71788__smile_lite_mdp2_jpg",
+          "size": 164463,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743637703323__58837__PREVIEW__smile-lite-mdp2.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743637703385,
+          "updated_at": 1743637703385,
+          "id": "67edccc7bd04e257532ee94e"
+        },
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "smile-lite-mdp2 (1).jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743637762929__65891__smile_lite_mdp2__1__jpg",
+          "size": 34730,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743637763085__73310__PREVIEW__smile-lite-mdp2 (1).jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743637763236,
+          "updated_at": 1743637763236,
+          "id": "67edcd03bd04e257532ee94f"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "SMILE LITE MDP2 - Smile Line",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 2000,
+        "shipping": {},
+        "key": "",
+        "imageId": "67edccc7bd04e257532ee94e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1743637615394,
+        "updated_at": 1765240986804,
+        "id": "67edcc6fbd04e257532ee94b",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "smile-lite-mdp2.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743637702503__71788__smile_lite_mdp2_jpg",
+          "size": 164463,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1743637703323__58837__PREVIEW__smile-lite-mdp2.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1743637703385,
+          "updated_at": 1743637703385,
+          "id": "67edccc7bd04e257532ee94e"
+        },
+        "formattedPrice": "2 000DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "flash-et-lumiere",
+          "name": "flash et lumière",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 5,
+          "parentId": "64528b8911171505cf200602",
+          "created_at": 1683131340375,
+          "updated_at": 1747526942147,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bcce94d9e80832580c4",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "photographie",
+            "name": "Photographie",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 15,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131273214,
+            "updated_at": 1747526894754,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8911171505cf200602",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:08:14",
+            "formatted_created_at": "2023-05-03 16:27:53"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:09:02",
+          "formatted_created_at": "2023-05-03 16:29:00"
+        }
+      ],
+      "price": "2 000DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67edcc6fbd04e257532ee94c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:43:06",
+      "formatted_created_at": "2025-04-02 23:46:55"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:42:53.746393"
+}

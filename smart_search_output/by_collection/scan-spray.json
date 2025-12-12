@@ -1,0 +1,227 @@
+{
+  "collection": {
+    "key": "scan-spray",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "scan-spray",
+      "name": "scan spray",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 36,
+      "parentId": "64528b8ae94d9e808325803b",
+      "created_at": 1683131368105,
+      "updated_at": 1747527110169,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528be8e94d9e8083258114",
+      "parent": {
+        "name": "produits et consommables labo",
+        "key": "produits-et-consommables-labo"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:11:50",
+      "formatted_created_at": "2023-05-03 16:29:28"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=scan-spray&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "D-SCAN DENTIFY",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 135,
+      "description": "<p>D-SCAN</p><p>-Résultats de scannage améliorés</p><p>-Compatible avec utilisation extra orale pendant l'enregistrement du modèle au laboratoire</p><p>-Pulvérisation ultra fine</p><p>-Extrêmement précis</p><p>-Dimensions des particules homogènes</p><p>-Séchage rapide</p><p>-Elimination toute réflexion sur les surfaces, empêchant ainsi toute interférance</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67e34cdd578468c75f6b901f"
+      ],
+      "collectionsKeys": [
+        "scan-spray"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67e34c93578468c75f6b901c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 135,
+        "maxPrice": 135
+      },
+      "sideAdditionalAttributes": {
+        "mark": "dentify"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1742949523750,
+      "updated_at": 1765240939915,
+      "id": "67e34c93578468c75f6b901d",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "d-scan-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742949597572__55447__d_scan__jpg",
+          "size": 32779,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742949597791__74019__PREVIEW__d-scan-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742949597866,
+          "updated_at": 1742949597866,
+          "id": "67e34cdd578468c75f6b901f"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "D-SCAN DENTIFY",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 135,
+        "shipping": {},
+        "key": "",
+        "imageId": "67e34cdd578468c75f6b901f",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1742949523746,
+        "updated_at": 1765240939911,
+        "id": "67e34c93578468c75f6b901c",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "d-scan-.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742949597572__55447__d_scan__jpg",
+          "size": 32779,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1742949597791__74019__PREVIEW__d-scan-.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1742949597866,
+          "updated_at": 1742949597866,
+          "id": "67e34cdd578468c75f6b901f"
+        },
+        "formattedPrice": "135DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "scan-spray",
+          "name": "scan spray",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 36,
+          "parentId": "64528b8ae94d9e808325803b",
+          "created_at": 1683131368105,
+          "updated_at": 1747527110169,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528be8e94d9e8083258114",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "produits-et-consommables-labo",
+            "name": "produits et consommables labo",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 1,
+            "parentId": "65d7a86d0e96d2f28c5dc575",
+            "created_at": 1683131274498,
+            "updated_at": 1747527059590,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8ae94d9e808325803b",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "laboratoire-de-prothese",
+              "name": "Laboratoire de Prothèse",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "created_at": 1708632173843,
+              "updated_at": 1747527008706,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a86d0e96d2f28c5dc575",
+              "parent": null,
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:10:08",
+              "formatted_created_at": "2024-02-22 20:02:53"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:10:59",
+            "formatted_created_at": "2023-05-03 16:27:54"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:11:50",
+          "formatted_created_at": "2023-05-03 16:29:28"
+        }
+      ],
+      "price": "135DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67e34c93578468c75f6b901d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:42:19",
+      "formatted_created_at": "2025-03-26 00:38:43"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:47:46.421327"
+}

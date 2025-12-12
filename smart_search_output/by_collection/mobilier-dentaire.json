@@ -1,0 +1,1143 @@
+{
+  "collection": {
+    "key": "mobilier-dentaire",
+    "count": 5,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "mobilier-dentaire",
+      "name": "mobilier dentaire",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 1,
+      "parentId": "64528b86e94d9e8083258031",
+      "created_at": 1683131276810,
+      "updated_at": 1747526602405,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528b8c11171505cf20060c",
+      "parent": {
+        "name": "Meuble",
+        "key": "meuble"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:03:22",
+      "formatted_created_at": "2023-05-03 16:27:56"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=mobilier-dentaire&tags_filters="
+  },
+  "products_count": 5,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Lampe de bureau implant 1 grande taille",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 95,
+      "description": "<p>dimension : 20 cm X 30 cm</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655a7ca0e9f0004075aff484"
+      ],
+      "collectionsKeys": [
+        "mobilier-dentaire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655a7c73e9f0004075aff482",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 95,
+        "maxPrice": 95
+      },
+      "sideAdditionalAttributes": {
+        "mark": "ysas"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700428915110,
+      "updated_at": 1765239563354,
+      "id": "655a7c73e9f0004075aff483",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "87385160_2441016656209885_7761982785593540608_n.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700428959210__14151__87385160_2441016656209885_7761982785593540608_n_png",
+          "size": 362461,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700428960814__48265__PREVIEW__87385160_2441016656209885_7761982785593540608_n.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700428960839,
+          "updated_at": 1700428960839,
+          "id": "655a7ca0e9f0004075aff484",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Lampe de bureau implant 1 grande taille",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 95,
+        "shipping": {},
+        "key": "",
+        "imageId": "655a7ca0e9f0004075aff484",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700428915108,
+        "updated_at": 1765239563350,
+        "id": "655a7c73e9f0004075aff482",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "87385160_2441016656209885_7761982785593540608_n.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700428959210__14151__87385160_2441016656209885_7761982785593540608_n_png",
+          "size": 362461,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700428960814__48265__PREVIEW__87385160_2441016656209885_7761982785593540608_n.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700428960839,
+          "updated_at": 1700428960839,
+          "id": "655a7ca0e9f0004075aff484",
+          "hidden": false
+        },
+        "formattedPrice": "95DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "mobilier-dentaire",
+          "name": "mobilier dentaire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b86e94d9e8083258031",
+          "created_at": 1683131276810,
+          "updated_at": 1747526602405,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8c11171505cf20060c",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "meuble",
+            "name": "Meuble",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131270811,
+            "updated_at": 1747526602397,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b86e94d9e8083258031",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:50"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:56"
+        }
+      ],
+      "price": "95DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655a7c73e9f0004075aff483-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:23",
+      "formatted_created_at": "2023-11-19 21:21:55"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Lampe de bureau personnalisée grande taille",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 95,
+      "description": "<p>dimension : 20 cm X 30 cm</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655bd3ade9f0004075aff62b"
+      ],
+      "collectionsKeys": [
+        "mobilier-dentaire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655bd389e9f0004075aff629",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 95,
+        "maxPrice": 95
+      },
+      "sideAdditionalAttributes": {
+        "mark": "ysas"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700516745141,
+      "updated_at": 1765239595498,
+      "id": "655bd389e9f0004075aff62a",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "lampe_1-500x500.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516781145__92600__lampe_1_500x500_jpg",
+          "size": 42690,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516781339__53357__PREVIEW__lampe_1-500x500.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700516781364,
+          "updated_at": 1700516781364,
+          "id": "655bd3ade9f0004075aff62b",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Lampe de bureau personnalisée grande taille",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 95,
+        "shipping": {},
+        "key": "",
+        "imageId": "655bd3ade9f0004075aff62b",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700516745141,
+        "updated_at": 1765239595493,
+        "id": "655bd389e9f0004075aff629",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "lampe_1-500x500.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516781145__92600__lampe_1_500x500_jpg",
+          "size": 42690,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516781339__53357__PREVIEW__lampe_1-500x500.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700516781364,
+          "updated_at": 1700516781364,
+          "id": "655bd3ade9f0004075aff62b",
+          "hidden": false
+        },
+        "formattedPrice": "95DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "mobilier-dentaire",
+          "name": "mobilier dentaire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b86e94d9e8083258031",
+          "created_at": 1683131276810,
+          "updated_at": 1747526602405,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8c11171505cf20060c",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "meuble",
+            "name": "Meuble",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131270811,
+            "updated_at": 1747526602397,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b86e94d9e8083258031",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:50"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:56"
+        }
+      ],
+      "price": "95DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655bd389e9f0004075aff62a-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:55",
+      "formatted_created_at": "2023-11-20 21:45:45"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Lampe de bureau Serment des médecins",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 95,
+      "description": "<p>Lampe de bureau Serment des médecins</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655bd401e9f0004075aff62e"
+      ],
+      "collectionsKeys": [
+        "mobilier-dentaire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655bd3f1e9f0004075aff62c",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 95,
+        "maxPrice": 95
+      },
+      "sideAdditionalAttributes": {
+        "mark": "ysas"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700516849473,
+      "updated_at": 1765239595940,
+      "id": "655bd3f1e9f0004075aff62d",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_406708089698242.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516865311__66120__received_406708089698242_jpeg",
+          "size": 58655,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516865593__28151__PREVIEW__received_406708089698242.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700516865618,
+          "updated_at": 1700516865618,
+          "id": "655bd401e9f0004075aff62e",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Lampe de bureau Serment des médecins",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 95,
+        "shipping": {},
+        "key": "",
+        "imageId": "655bd401e9f0004075aff62e",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700516849472,
+        "updated_at": 1765239595937,
+        "id": "655bd3f1e9f0004075aff62c",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_406708089698242.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516865311__66120__received_406708089698242_jpeg",
+          "size": 58655,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516865593__28151__PREVIEW__received_406708089698242.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700516865618,
+          "updated_at": 1700516865618,
+          "id": "655bd401e9f0004075aff62e",
+          "hidden": false
+        },
+        "formattedPrice": "95DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "mobilier-dentaire",
+          "name": "mobilier dentaire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b86e94d9e8083258031",
+          "created_at": 1683131276810,
+          "updated_at": 1747526602405,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8c11171505cf20060c",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "meuble",
+            "name": "Meuble",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131270811,
+            "updated_at": 1747526602397,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b86e94d9e8083258031",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:50"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:56"
+        }
+      ],
+      "price": "95DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655bd3f1e9f0004075aff62d-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:55",
+      "formatted_created_at": "2023-11-20 21:47:29"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Lampe de bureau personnalisée deux couleurs",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 115,
+      "description": "<p>Lampe de bureau personnalisée deux couleurs</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "655bd2dce9f0004075aff625"
+      ],
+      "collectionsKeys": [
+        "mobilier-dentaire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655bd2c1e9f0004075aff623",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 115,
+        "maxPrice": 115
+      },
+      "sideAdditionalAttributes": {
+        "mark": "ysas"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700516545248,
+      "updated_at": 1765239594629,
+      "id": "655bd2c1e9f0004075aff624",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "lampe.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516570786__54961__lampe_jpg",
+          "size": 291716,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516572236__7914__PREVIEW__lampe.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700516572268,
+          "updated_at": 1700516572268,
+          "id": "655bd2dce9f0004075aff625",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Lampe de bureau personnalisée deux couleurs",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 115,
+        "shipping": {},
+        "key": "",
+        "imageId": "655bd2dce9f0004075aff625",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700516545247,
+        "updated_at": 1765239594626,
+        "id": "655bd2c1e9f0004075aff623",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "lampe.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516570786__54961__lampe_jpg",
+          "size": 291716,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700516572236__7914__PREVIEW__lampe.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700516572268,
+          "updated_at": 1700516572268,
+          "id": "655bd2dce9f0004075aff625",
+          "hidden": false
+        },
+        "formattedPrice": "115DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "mobilier-dentaire",
+          "name": "mobilier dentaire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b86e94d9e8083258031",
+          "created_at": 1683131276810,
+          "updated_at": 1747526602405,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8c11171505cf20060c",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "meuble",
+            "name": "Meuble",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131270811,
+            "updated_at": 1747526602397,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b86e94d9e8083258031",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:50"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:56"
+        }
+      ],
+      "price": "115DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655bd2c1e9f0004075aff624-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:54",
+      "formatted_created_at": "2023-11-20 21:42:25"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Organisateur de bureau personnalisé",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 160,
+      "description": "<p>&nbsp;40 cm * 28 cm</p><p>2 ports u.s.b</p><p>Porte ordonnances&nbsp;</p><p>3 Portes stylo&nbsp;</p><p>Porte carte visite&nbsp;</p><p>Lampe effet 3d personnalisé&nbsp;</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65594951e9f0004075aff409",
+        "6559493de9f0004075aff407",
+        "65594947e9f0004075aff408"
+      ],
+      "collectionsKeys": [
+        "mobilier-dentaire"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65594915e9f0004075aff405",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 160,
+        "maxPrice": 160
+      },
+      "sideAdditionalAttributes": {
+        "mark": "ysas"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700350229166,
+      "updated_at": 1765239549665,
+      "id": "65594915e9f0004075aff406",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_699946364722812.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700350289309__7012__received_699946364722812_jpeg",
+          "size": 116563,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700350289695__38542__PREVIEW__received_699946364722812.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700350289734,
+          "updated_at": 1700350289734,
+          "id": "65594951e9f0004075aff409",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_581962923273796.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700350268705__68656__received_581962923273796_jpeg",
+          "size": 136879,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700350269180__82661__PREVIEW__received_581962923273796.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700350269206,
+          "updated_at": 1700350269206,
+          "id": "6559493de9f0004075aff407",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_1110871189714213.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700350278814__47131__received_1110871189714213_jpeg",
+          "size": 84364,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700350279207__93409__PREVIEW__received_1110871189714213.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700350279238,
+          "updated_at": 1700350279238,
+          "id": "65594947e9f0004075aff408",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Organisateur de bureau personnalisé",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 160,
+        "shipping": {},
+        "key": "",
+        "imageId": "65594951e9f0004075aff409",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700350229163,
+        "updated_at": 1765239549661,
+        "id": "65594915e9f0004075aff405",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "received_699946364722812.jpeg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700350289309__7012__received_699946364722812_jpeg",
+          "size": 116563,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700350289695__38542__PREVIEW__received_699946364722812.jpeg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700350289734,
+          "updated_at": 1700350289734,
+          "id": "65594951e9f0004075aff409",
+          "hidden": false
+        },
+        "formattedPrice": "160DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "mobilier-dentaire",
+          "name": "mobilier dentaire",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 1,
+          "parentId": "64528b86e94d9e8083258031",
+          "created_at": 1683131276810,
+          "updated_at": 1747526602405,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528b8c11171505cf20060c",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "meuble",
+            "name": "Meuble",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 2,
+            "parentId": "65d7a80f0e96d2f28c5dc574",
+            "created_at": 1683131270811,
+            "updated_at": 1747526602397,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b86e94d9e8083258031",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": "",
+              "key": "cabinet-dentaire",
+              "name": "Cabinet Dentaire",
+              "imageId": "68769e800a55019045987752",
+              "coverId": "68769e800a55019045987752",
+              "desc": "",
+              "order": 0,
+              "created_at": 1708632079987,
+              "updated_at": 1752604319243,
+              "parentId": null,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "65d7a80f0e96d2f28c5dc574",
+              "parent": null,
+              "image": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "cover": {
+                "ownerId": "64a553d60670ff1064abcfe0",
+                "name": "placeholder.png",
+                "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                "size": 8148,
+                "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                "type": "image/png",
+                "tag": "picture",
+                "version": "1.0.0",
+                "hidden": false,
+                "remote": false,
+                "used": false,
+                "usedIn": [],
+                "created_at": 1752604288139,
+                "updated_at": 1752604288139,
+                "id": "68769e800a55019045987752"
+              },
+              "formatted_updated_at": "2025-07-15 18:31:59",
+              "formatted_created_at": "2024-02-22 20:01:19"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:50"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:27:56"
+        }
+      ],
+      "price": "160DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65594915e9f0004075aff406-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:19:09",
+      "formatted_created_at": "2023-11-18 23:30:29"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:37:57.552220"
+}

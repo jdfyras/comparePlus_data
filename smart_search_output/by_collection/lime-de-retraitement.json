@@ -1,0 +1,1828 @@
+{
+  "collection": {
+    "key": "lime-de-retraitement",
+    "count": 6,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": "",
+      "key": "lime-de-retraitement",
+      "name": "lime de retraitement",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 2,
+      "parentId": "64528bf7e94d9e808325813f",
+      "created_at": 1700095220744,
+      "updated_at": 1747526709147,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "655564f4e9f0004075aff1e3",
+      "parent": {
+        "name": "Lime",
+        "key": "lime"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:09",
+      "formatted_created_at": "2023-11-16 00:40:20"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=lime-de-retraitement&tags_filters="
+  },
+  "products_count": 6,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "PERFECT RETRAITEMENT RT Files",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 26,
+      "description": "<p><strong>Gold&nbsp;&nbsp;&nbsp;&nbsp;</strong>Heat-treated, increased cyclic fatigue resistance, enhanced flexibility</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65c572a1d76811aad7e7cbae"
+      ],
+      "collectionsKeys": [
+        "lime-de-retraitement"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65c57278d76811aad7e7cbac",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 26,
+        "maxPrice": 38.5
+      },
+      "sideAdditionalAttributes": {
+        "mark": "d-perfect"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1707438712981,
+      "updated_at": 1765239816952,
+      "id": "65c57278d76811aad7e7cbad",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "e748ffa367e0715e5b7437ec1be9ba32.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707438750695__71390__e748ffa367e0715e5b7437ec1be9ba32_jpg",
+          "size": 315370,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707438753307__5639__PREVIEW__e748ffa367e0715e5b7437ec1be9ba32.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1707438753343,
+          "updated_at": 1707438753343,
+          "id": "65c572a1d76811aad7e7cbae",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "PERFECT RETRAITEMENT RT Files",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 26,
+        "shipping": {},
+        "key": "",
+        "imageId": "65c572a1d76811aad7e7cbae",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1707438712979,
+        "updated_at": 1765239816949,
+        "id": "65c57278d76811aad7e7cbac",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "e748ffa367e0715e5b7437ec1be9ba32.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707438750695__71390__e748ffa367e0715e5b7437ec1be9ba32_jpg",
+          "size": 315370,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1707438753307__5639__PREVIEW__e748ffa367e0715e5b7437ec1be9ba32.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1707438753343,
+          "updated_at": 1707438753343,
+          "id": "65c572a1d76811aad7e7cbae",
+          "hidden": false
+        },
+        "formattedPrice": "26DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "lime-de-retraitement",
+          "name": "lime de retraitement",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528bf7e94d9e808325813f",
+          "created_at": 1700095220744,
+          "updated_at": 1747526709147,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "655564f4e9f0004075aff1e3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "lime",
+            "name": "Lime",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131383043,
+            "updated_at": 1747526667368,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf7e94d9e808325813f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:27",
+            "formatted_created_at": "2023-05-03 16:29:43"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:09",
+          "formatted_created_at": "2023-11-16 00:40:20"
+        }
+      ],
+      "price": "26DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65c57278d76811aad7e7cbad-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:23:36",
+      "formatted_created_at": "2024-02-09 00:31:52"
+    },
+    {
+      "version": "1.0.0",
+      "title": "ASSORTIMENT DE 3 LIMES DE RETRAITEMENT AF RETREATMENT ROTARY - FANTA",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 46,
+      "description": "<p>- 3 Files Per Kit</p><p>- Sizes : Assorted / Box</p><p>- #30/09 16mm Yellow</p><p>- #25/08 , 18mm Red</p><p>- #20/07 22mm Blue</p><p>- Recommended Speed : 300-350 Rpm.</p><p>- Recommended Torque : 2 Ncm </p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "6643f0a3fb36134d99b73a01",
+        "6643effbfb36134d99b73a00"
+      ],
+      "collectionsKeys": [
+        "lime-de-retraitement"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "6643eeb1fb36134d99b739fe",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 46,
+        "maxPrice": 65
+      },
+      "sideAdditionalAttributes": {
+        "mark": "fanta"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1715728049254,
+      "updated_at": 1765240514498,
+      "id": "6643eeb1fb36134d99b739ff",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "RETRTMT FILE-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715728547243__12437__retrtmt_file_min_jpg",
+          "size": 34264,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715728547373__13198__PREVIEW__RETRTMT FILE-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715728547404,
+          "updated_at": 1715728547404,
+          "id": "6643f0a3fb36134d99b73a01",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "bd4a225f6fe122334da7d67f8948cc28___optimized_468_468.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715728379658__51522__bd4a225f6fe122334da7d67f8948cc28___optimized_468_468_jpg",
+          "size": 18863,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715728379773__86052__PREVIEW__bd4a225f6fe122334da7d67f8948cc28___optimized_468_468.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715728379819,
+          "updated_at": 1715728379819,
+          "id": "6643effbfb36134d99b73a00",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ASSORTIMENT DE 3 LIMES DE RETRAITEMENT AF RETREATMENT ROTARY - FANTA",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 46,
+        "shipping": {},
+        "key": "",
+        "imageId": "6643f0a3fb36134d99b73a01",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1715728049249,
+        "updated_at": 1765240514495,
+        "id": "6643eeb1fb36134d99b739fe",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "RETRTMT FILE-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715728547243__12437__retrtmt_file_min_jpg",
+          "size": 34264,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1715728547373__13198__PREVIEW__RETRTMT FILE-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1715728547404,
+          "updated_at": 1715728547404,
+          "id": "6643f0a3fb36134d99b73a01",
+          "hidden": false
+        },
+        "formattedPrice": "46DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "lime-de-retraitement",
+          "name": "lime de retraitement",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528bf7e94d9e808325813f",
+          "created_at": 1700095220744,
+          "updated_at": 1747526709147,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "655564f4e9f0004075aff1e3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "lime",
+            "name": "Lime",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131383043,
+            "updated_at": 1747526667368,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf7e94d9e808325813f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:27",
+            "formatted_created_at": "2023-05-03 16:29:43"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:09",
+          "formatted_created_at": "2023-11-16 00:40:20"
+        }
+      ],
+      "price": "46DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/6643eeb1fb36134d99b739ff-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:35:14",
+      "formatted_created_at": "2024-05-14 23:07:29"
+    },
+    {
+      "version": "1.0.0",
+      "title": "limes de retraitement D1 D2 D3 - SANI",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 50,
+      "description": "<p><strong>imes de retraitement</strong></p><p><strong>d1 16 mm 30</strong></p><p><strong>d2 19 mm 25</strong></p><p><strong>d3 21 mm 20</strong></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65556555e9f0004075aff1e4"
+      ],
+      "collectionsKeys": [
+        "lime-de-retraitement",
+        "lime-mecanisee"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "655563aae9f0004075aff1e1",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 50,
+        "maxPrice": 50
+      },
+      "sideAdditionalAttributes": {
+        "mark": "sani"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700094890228,
+      "updated_at": 1765239504475,
+      "id": "655563aae9f0004075aff1e2",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20230613121646.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700095317691__52209__20230613121646_jpg",
+          "size": 15994,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700095317793__72734__PREVIEW__20230613121646.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700095317886,
+          "updated_at": 1700095317886,
+          "id": "65556555e9f0004075aff1e4",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "limes de retraitement D1 D2 D3 - SANI",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 50,
+        "shipping": {},
+        "key": "",
+        "imageId": "65556555e9f0004075aff1e4",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700094890226,
+        "updated_at": 1765239504471,
+        "id": "655563aae9f0004075aff1e1",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "20230613121646.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700095317691__52209__20230613121646_jpg",
+          "size": 15994,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700095317793__72734__PREVIEW__20230613121646.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700095317886,
+          "updated_at": 1700095317886,
+          "id": "65556555e9f0004075aff1e4",
+          "hidden": false
+        },
+        "formattedPrice": "50DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "lime-de-retraitement",
+          "name": "lime de retraitement",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528bf7e94d9e808325813f",
+          "created_at": 1700095220744,
+          "updated_at": 1747526709147,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "655564f4e9f0004075aff1e3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "lime",
+            "name": "Lime",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131383043,
+            "updated_at": 1747526667368,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf7e94d9e808325813f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:27",
+            "formatted_created_at": "2023-05-03 16:29:43"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:09",
+          "formatted_created_at": "2023-11-16 00:40:20"
+        },
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "lime-mecanisee",
+          "name": "lime mécanisée",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 4,
+          "parentId": "64528bf7e94d9e808325813f",
+          "created_at": 1683131458726,
+          "updated_at": 1747526710185,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c42e94d9e8083258186",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "lime",
+            "name": "Lime",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131383043,
+            "updated_at": 1747526667368,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf7e94d9e808325813f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:27",
+            "formatted_created_at": "2023-05-03 16:29:43"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:10",
+          "formatted_created_at": "2023-05-03 16:30:58"
+        }
+      ],
+      "price": "50DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/655563aae9f0004075aff1e2-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:18:24",
+      "formatted_created_at": "2023-11-16 00:34:50"
+    },
+    {
+      "version": "1.0.0",
+      "title": "ASSORTIMENT DE 4 LIMES DE RETRAITTEMENT RE ENDO - ENDOSTAR",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 63,
+      "description": "<p><strong>Description:</strong></p><p><strong>Nombre d'utilisations recommandé :</strong></p><p>Maximum de 5 à 10 fois, selon la taille (voir tableau), à condition que l'inspection visuelle effectuée par le praticien avant utilisation montre que l'instrument reste intact, n'est pas plié, déformé, ne présente pas de signes d'usure de la lame et peut être solidement fixé à la pièce à main.&nbsp;Si la lime a été soumise à une force de torsion élevée, notamment dans des canaux très courbés, l'instrument ne doit être utilisé qu'une seule fois.</p><p>Les limes doivent être utilisées avec une vitesse du moteur comprise entre 150 et 300 tr/min.</p><p>Les réglages de couple indiqués dans le tableau ci-dessus ne sont donnés qu'à titre d'exemple et peuvent varier en fonction des préférences de chaque utilisateur et des capacités du moteur.&nbsp;Ne dépassez pas la limite supérieure de couple qui est différente pour chaque instrument.&nbsp;Si des réglages de couple précis ne peuvent pas être définis et que seuls les niveaux de couple spécifiques au fabricant sont disponibles, veillez à en sélectionner un qui ne dépasse pas la limite recommandée.</p><p><strong>Instructions cliniques d'utilisation</strong></p><p>Rincer le canal à chaque fois après utilisation de la lime.&nbsp;Nettoyez les fichiers de tout débris à plusieurs reprises.</p><p>1. Assurez-vous d'avoir un accès approprié au canal rempli de gutta-percha.</p><p>2. Ajoutez quelques gouttes de dissolvant gutta-percha.</p><p>3. Utilisez le système rotatif Endostar RE Re Endo – numéros 1 à 4 combinés avec la technique couronne vers le bas. En commençant par le fichier n°1, puis descendez jusqu'au fichier n°4.</p><p>4. Assurez-vous que l’ancien obturation est entièrement retiré du canal. Nous recommandons de prendre une radiographie.</p><p>5. Effectuer le nettoyage final du canal. Rincer avec des solutions normalement utilisées pour le rinçage des canaux pendant le traitement endodontique.</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "68f6b1ff7e15de2ea78c2f33",
+        "65ce204202f2a9d15aec3242"
+      ],
+      "collectionsKeys": [
+        "lime-de-retraitement"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65ce1fee02f2a9d15aec3240",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 63,
+        "maxPrice": 63
+      },
+      "sideAdditionalAttributes": {
+        "mark": "endostar"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1708007406070,
+      "updated_at": 1765239879877,
+      "id": "65ce1fee02f2a9d15aec3241",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "endostar-re-re-endo-rotary-system.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1760997887756__23227__endostar_re_re_endo_rotary_system_jpg",
+          "size": 46686,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1760997887887__76675__PREVIEW__endostar-re-re-endo-rotary-system.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1760997887917,
+          "updated_at": 1760997887917,
+          "id": "68f6b1ff7e15de2ea78c2f33"
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "re endo-min.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708007490613__92801__re_endo_min_jpg",
+          "size": 18709,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1708007490880__84155__PREVIEW__re endo-min.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1708007490933,
+          "updated_at": 1708007490933,
+          "id": "65ce204202f2a9d15aec3242",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "ASSORTIMENT DE 4 LIMES DE RETRAITTEMENT RE ENDO - ENDOSTAR",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 63,
+        "shipping": {},
+        "key": "",
+        "imageId": "68f6b1ff7e15de2ea78c2f33",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1708007406068,
+        "updated_at": 1765239879874,
+        "id": "65ce1fee02f2a9d15aec3240",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "endostar-re-re-endo-rotary-system.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1760997887756__23227__endostar_re_re_endo_rotary_system_jpg",
+          "size": 46686,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1760997887887__76675__PREVIEW__endostar-re-re-endo-rotary-system.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1760997887917,
+          "updated_at": 1760997887917,
+          "id": "68f6b1ff7e15de2ea78c2f33"
+        },
+        "formattedPrice": "63DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "lime-de-retraitement",
+          "name": "lime de retraitement",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528bf7e94d9e808325813f",
+          "created_at": 1700095220744,
+          "updated_at": 1747526709147,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "655564f4e9f0004075aff1e3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "lime",
+            "name": "Lime",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131383043,
+            "updated_at": 1747526667368,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf7e94d9e808325813f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:27",
+            "formatted_created_at": "2023-05-03 16:29:43"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:09",
+          "formatted_created_at": "2023-11-16 00:40:20"
+        }
+      ],
+      "price": "63DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65ce1fee02f2a9d15aec3241-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:24:39",
+      "formatted_created_at": "2024-02-15 14:30:06"
+    },
+    {
+      "version": "1.0.0",
+      "title": "D-race ( Séquence 2 Limes DR1;DR2) x 2 - FKG",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 100,
+      "description": "Les instruments D-Race servent à désobturer les canaux de la plupart des produits d’obturation (Gutta Percha, tuteurs, matériaux à base de résine).\nD-Race enlève la plus grande partie de l’ancien matériel d’obturation.\nD-Race (DR1;DR2)\nLe set D-Race se compose de deux limes en NiTi – DR1 et DR2. Le premier instrument, DR1, a une pointe active pour faciliter l’attaque du matériel d’obturation et est utilisé dans les premiers millimètres de la partie coronaire et droite du canal.\nUne fois l’accès dégagé avec le DR1, le deuxième instrument, DR2, est utilisé jusqu’à la LT.\nComme cet instrument est fortement sollicité, il est à usage unique.\nLa mise en forme se fera à l’aide des instruments FKG dédiés.\n2 instruments: DR1 30/.10, DR2 25/.04\nLongueurs: DR1 15 mm, DR2 25 mm\nVitesse optimale DR1: 1’000 tr/min (minimum 800 tr/min)\nVitesse optimale DR2: 600 tr/min (minimum 400 tr/min)\nCouple: 1.5 Ncm\nDR2: usage unique",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67aa6ecabe5b132a0b3b3a97"
+      ],
+      "collectionsKeys": [
+        "lime-de-retraitement"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67aa6de9be5b132a0b3b3a94",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 100,
+        "maxPrice": 100
+      },
+      "sideAdditionalAttributes": {
+        "mark": "fkg"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1739222505070,
+      "updated_at": 1765240805925,
+      "id": "67aa6de9be5b132a0b3b3a95",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "X4-3.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739222730337__18501__x4_3_png",
+          "size": 35793,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739222730498__23957__PREVIEW__X4-3.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1739222730535,
+          "updated_at": 1739222730535,
+          "id": "67aa6ecabe5b132a0b3b3a97"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "D-race ( Séquence 2 Limes DR1;DR2) x 2 - FKG",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 100,
+        "shipping": {},
+        "key": "",
+        "imageId": "67aa6ecabe5b132a0b3b3a97",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1739222505069,
+        "updated_at": 1765240805922,
+        "id": "67aa6de9be5b132a0b3b3a94",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "X4-3.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739222730337__18501__x4_3_png",
+          "size": 35793,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1739222730498__23957__PREVIEW__X4-3.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1739222730535,
+          "updated_at": 1739222730535,
+          "id": "67aa6ecabe5b132a0b3b3a97"
+        },
+        "formattedPrice": "100DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "lime-de-retraitement",
+          "name": "lime de retraitement",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528bf7e94d9e808325813f",
+          "created_at": 1700095220744,
+          "updated_at": 1747526709147,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "655564f4e9f0004075aff1e3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "lime",
+            "name": "Lime",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131383043,
+            "updated_at": 1747526667368,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf7e94d9e808325813f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:27",
+            "formatted_created_at": "2023-05-03 16:29:43"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:09",
+          "formatted_created_at": "2023-11-16 00:40:20"
+        }
+      ],
+      "price": "100DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67aa6de9be5b132a0b3b3a95-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:40:05",
+      "formatted_created_at": "2025-02-10 21:21:45"
+    },
+    {
+      "version": "1.0.0",
+      "title": "XP Endo Rise Retreatment (Séquence de 3 Limes) - FKG",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 160,
+      "description": "<p><span style=\"color: rgb(119, 119, 119)\">Séquence de 3 Limes XP Endo Rise Retreatment</span></p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "67ccb8c23bdbb3b034c96b01"
+      ],
+      "collectionsKeys": [
+        "lime-de-retraitement"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "67ccb8423bdbb3b034c96afe",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 160,
+        "maxPrice": 160
+      },
+      "sideAdditionalAttributes": {
+        "mark": "fkg"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1741469762718,
+      "updated_at": 1765240845019,
+      "id": "67ccb8423bdbb3b034c96aff",
+      "images": [
+        {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "X4-8.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741469890018__44908__x4_8_png",
+          "size": 34646,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741469890302__4446__PREVIEW__X4-8.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741469890395,
+          "updated_at": 1741469890395,
+          "id": "67ccb8c23bdbb3b034c96b01"
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "XP Endo Rise Retreatment (Séquence de 3 Limes) - FKG",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 160,
+        "shipping": {},
+        "key": "",
+        "imageId": "67ccb8c23bdbb3b034c96b01",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1741469762717,
+        "updated_at": 1765240845016,
+        "id": "67ccb8423bdbb3b034c96afe",
+        "option": null,
+        "image": {
+          "ownerId": "64a553d60670ff1064abcfe2",
+          "name": "X4-8.png",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741469890018__44908__x4_8_png",
+          "size": 34646,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1741469890302__4446__PREVIEW__X4-8.png",
+          "type": "image/png",
+          "tag": "picture",
+          "version": "1.0.0",
+          "hidden": false,
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1741469890395,
+          "updated_at": 1741469890395,
+          "id": "67ccb8c23bdbb3b034c96b01"
+        },
+        "formattedPrice": "160DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": "",
+          "key": "lime-de-retraitement",
+          "name": "lime de retraitement",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528bf7e94d9e808325813f",
+          "created_at": 1700095220744,
+          "updated_at": 1747526709147,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "655564f4e9f0004075aff1e3",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "lime",
+            "name": "Lime",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 3,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131383043,
+            "updated_at": 1747526667368,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528bf7e94d9e808325813f",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:04:27",
+            "formatted_created_at": "2023-05-03 16:29:43"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:09",
+          "formatted_created_at": "2023-11-16 00:40:20"
+        }
+      ],
+      "price": "160DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/67ccb8423bdbb3b034c96aff-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:40:45",
+      "formatted_created_at": "2025-03-08 21:36:02"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:37:11.476096"
+}

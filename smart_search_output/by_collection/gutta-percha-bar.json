@@ -1,0 +1,574 @@
+{
+  "collection": {
+    "key": "gutta-percha-bar",
+    "count": 2,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "gutta-percha-bar",
+      "name": "gutta percha bar",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 2,
+      "parentId": "64528c1e11171505cf200710",
+      "created_at": 1683131460156,
+      "updated_at": 1747526714547,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528c44e94d9e808325818a",
+      "parent": {
+        "name": "obturation canalaire",
+        "key": "obturation-canalaire"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:05:14",
+      "formatted_created_at": "2023-05-03 16:31:00"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=gutta-percha-bar&tags_filters="
+  },
+  "products_count": 2,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "100 GUTTA PERCHA BAR - METABIOMED",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 83.4,
+      "description": "<p>Boite: 100 Pièces</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "66301c1728927fea4e6975e9"
+      ],
+      "collectionsKeys": [
+        "gutta-percha-bar"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "66301bc228927fea4e6975e7",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 83.4,
+        "maxPrice": 83.4
+      },
+      "sideAdditionalAttributes": {
+        "mark": "metabiomed"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1714428866555,
+      "updated_at": 1765240290536,
+      "id": "66301bc228927fea4e6975e8",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "MBEQBARMETA.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714428951311__90848__mbeqbarmeta_jpg",
+          "size": 12160,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714428951420__79898__PREVIEW__MBEQBARMETA.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714428951471,
+          "updated_at": 1714428951471,
+          "id": "66301c1728927fea4e6975e9",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "100 GUTTA PERCHA BAR - METABIOMED",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 83.4,
+        "shipping": {},
+        "key": "",
+        "imageId": "66301c1728927fea4e6975e9",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1714428866553,
+        "updated_at": 1765240290532,
+        "id": "66301bc228927fea4e6975e7",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "MBEQBARMETA.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714428951311__90848__mbeqbarmeta_jpg",
+          "size": 12160,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1714428951420__79898__PREVIEW__MBEQBARMETA.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1714428951471,
+          "updated_at": 1714428951471,
+          "id": "66301c1728927fea4e6975e9",
+          "hidden": false
+        },
+        "formattedPrice": "83DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "gutta-percha-bar",
+          "name": "gutta percha bar",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528c1e11171505cf200710",
+          "created_at": 1683131460156,
+          "updated_at": 1747526714547,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c44e94d9e808325818a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "obturation-canalaire",
+            "name": "obturation canalaire",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 16,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131422988,
+            "updated_at": 1747526714020,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c1e11171505cf200710",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:14",
+            "formatted_created_at": "2023-05-03 16:30:22"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:14",
+          "formatted_created_at": "2023-05-03 16:31:00"
+        }
+      ],
+      "price": "83DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/66301bc228927fea4e6975e8-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:31:30",
+      "formatted_created_at": "2024-04-29 22:14:26"
+    },
+    {
+      "version": "1.0.0",
+      "title": "100 GUTTA PERCHA BAR PLUS - METABIOMED",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 83.5,
+      "description": "<p>Accessoires pour <strong>EQ-V</strong></p>",
+      "tags": [
+        "gutta-percha-bar"
+      ],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "64553a17524c69f6f125049a"
+      ],
+      "collectionsKeys": [
+        "gutta-percha-bar"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "64553a17524c69f6f125049b",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 2,
+        "scrapeWebsitesCount": 2,
+        "minPrice": 83.5,
+        "maxPrice": 89.3
+      },
+      "sideAdditionalAttributes": {
+        "mark": "metabiomed"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1683307031309,
+      "updated_at": 1765239366861,
+      "id": "64553a17524c69f6f125049c",
+      "images": [
+        {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "gutta-percha-bar-plus.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683307031181__52081__gutta_percha_bar_plus_jpg",
+          "size": 84927,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683307031265__70388__PREVIEW__gutta-percha-bar-plus.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683307031286,
+          "updated_at": 1683307031286,
+          "id": "64553a17524c69f6f125049a",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "100 GUTTA PERCHA BAR PLUS - METABIOMED",
+        "barcode": "",
+        "compare_at_price": 0,
+        "continueOutOfStock": false,
+        "price": 83.5,
+        "shipping": {},
+        "key": "",
+        "imageId": "64553a17524c69f6f125049a",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 100,
+        "created_at": 1683307031308,
+        "updated_at": 1765239366858,
+        "id": "64553a17524c69f6f125049b",
+        "option": null,
+        "image": {
+          "ownerId": "640b153dec1aba781e126718",
+          "name": "gutta-percha-bar-plus.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683307031181__52081__gutta_percha_bar_plus_jpg",
+          "size": 84927,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1683307031265__70388__PREVIEW__gutta-percha-bar-plus.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1683307031286,
+          "updated_at": 1683307031286,
+          "id": "64553a17524c69f6f125049a",
+          "hidden": false
+        },
+        "formattedPrice": "84DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "gutta-percha-bar",
+          "name": "gutta percha bar",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 2,
+          "parentId": "64528c1e11171505cf200710",
+          "created_at": 1683131460156,
+          "updated_at": 1747526714547,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528c44e94d9e808325818a",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "obturation-canalaire",
+            "name": "obturation canalaire",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 16,
+            "parentId": "64528b99e94d9e8083258064",
+            "created_at": 1683131422988,
+            "updated_at": 1747526714020,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528c1e11171505cf200710",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "endodontie",
+              "name": "Endodontie",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 1,
+              "parentId": "64528b87e94d9e8083258034",
+              "created_at": 1683131289602,
+              "updated_at": 1747526666866,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b99e94d9e8083258064",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": false,
+                "key": "produits-et-consommables",
+                "name": "Produits et consommables ",
+                "imageId": "",
+                "coverId": "",
+                "desc": "",
+                "order": 8,
+                "parentId": "65d7a80f0e96d2f28c5dc574",
+                "created_at": 1683131271974,
+                "updated_at": 1747526664551,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "64528b87e94d9e8083258034",
+                "parent": {
+                  "display": true,
+                  "version": "1.0.0",
+                  "starred": "",
+                  "key": "cabinet-dentaire",
+                  "name": "Cabinet Dentaire",
+                  "imageId": "68769e800a55019045987752",
+                  "coverId": "68769e800a55019045987752",
+                  "desc": "",
+                  "order": 0,
+                  "created_at": 1708632079987,
+                  "updated_at": 1752604319243,
+                  "parentId": null,
+                  "featured": null,
+                  "icon": null,
+                  "color": null,
+                  "id": "65d7a80f0e96d2f28c5dc574",
+                  "parent": null,
+                  "image": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "cover": {
+                    "ownerId": "64a553d60670ff1064abcfe0",
+                    "name": "placeholder.png",
+                    "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                    "size": 8148,
+                    "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                    "type": "image/png",
+                    "tag": "picture",
+                    "version": "1.0.0",
+                    "hidden": false,
+                    "remote": false,
+                    "used": false,
+                    "usedIn": [],
+                    "created_at": 1752604288139,
+                    "updated_at": 1752604288139,
+                    "id": "68769e800a55019045987752"
+                  },
+                  "formatted_updated_at": "2025-07-15 18:31:59",
+                  "formatted_created_at": "2024-02-22 20:01:19"
+                },
+                "image": {
+                  "path": "/images/placeholder.png"
+                },
+                "cover": {
+                  "path": "/images/placeholder.png"
+                },
+                "formatted_updated_at": "2025-05-18 00:04:24",
+                "formatted_created_at": "2023-05-03 16:27:51"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:04:26",
+              "formatted_created_at": "2023-05-03 16:28:09"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:05:14",
+            "formatted_created_at": "2023-05-03 16:30:22"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:05:14",
+          "formatted_created_at": "2023-05-03 16:31:00"
+        }
+      ],
+      "price": "84DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/64553a17524c69f6f125049c-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:16:06",
+      "formatted_created_at": "2023-05-05 17:17:11"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:36:17.609275"
+}

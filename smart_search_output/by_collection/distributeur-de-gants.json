@@ -1,0 +1,299 @@
+{
+  "collection": {
+    "key": "distributeur-de-gants",
+    "count": 1,
+    "selected": false,
+    "data": {
+      "display": true,
+      "version": "1.0.0",
+      "starred": false,
+      "key": "distributeur-de-gants",
+      "name": "Distributeur de gants",
+      "imageId": "",
+      "coverId": "",
+      "desc": "",
+      "order": 14,
+      "parentId": "64528b8de94d9e8083258042",
+      "created_at": 1683131374495,
+      "updated_at": 1747526602472,
+      "featured": null,
+      "icon": null,
+      "color": null,
+      "id": "64528bee11171505cf2006f1",
+      "parent": {
+        "name": "Distributeurs",
+        "key": "distributeurs"
+      },
+      "image": {
+        "path": "/images/placeholder.png"
+      },
+      "cover": {
+        "path": "/images/placeholder.png"
+      },
+      "formatted_updated_at": "2025-05-18 00:03:22",
+      "formatted_created_at": "2023-05-03 16:29:34"
+    },
+    "url": "/search?keyword=&sort_by=price-ascending&page=1&page_size=1&min_price=0&max_price=1000000&collections_filters=distributeur-de-gants&tags_filters="
+  },
+  "products_count": 1,
+  "products": [
+    {
+      "version": "1.0.0",
+      "title": "Distributeur de gants",
+      "type": "SIMPLE_PRODUCT",
+      "available": true,
+      "_price": 80,
+      "description": "<p>Description produit : - En plexglas de 3mm transparent et blanc - Décoration en hpl gris - fixation murale - Dimensions extérieures : 256x90x190mm - Capacité 1 paquet de gant de 100pcs</p>",
+      "tags": [],
+      "defaultShipping": {
+        "PickUpInStore": false,
+        "homeDelivery": false,
+        "physicalProduct": false,
+        "weight": null
+      },
+      "imagesIds": [
+        "65612f4be9f0004075aff9a7",
+        "65612f54e9f0004075aff9a8"
+      ],
+      "collectionsKeys": [
+        "distributeur-de-gants"
+      ],
+      "variantsData": [],
+      "optionsData": [],
+      "variantId": "65612f18e9f0004075aff9a5",
+      "vendorId": null,
+      "additionalAttributes": {
+        "scrapedProductsCount": 1,
+        "scrapeWebsitesCount": 1,
+        "minPrice": 80,
+        "maxPrice": 80
+      },
+      "sideAdditionalAttributes": {
+        "mark": "ysas"
+      },
+      "youtubeVideo": null,
+      "specificationsData": [],
+      "created_at": 1700867864852,
+      "updated_at": 1765239700647,
+      "id": "65612f18e9f0004075aff9a6",
+      "images": [
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "103073731_1351818655001908_8837770882337210368_n.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700867915181__45434__103073731_1351818655001908_8837770882337210368_n_jpg",
+          "size": 78461,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700867915500__15865__PREVIEW__103073731_1351818655001908_8837770882337210368_n.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700867915530,
+          "updated_at": 1700867915530,
+          "id": "65612f4be9f0004075aff9a7",
+          "hidden": false
+        },
+        {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "102742698_876803449489806_2150839108379869184_n.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700867924235__80586__102742698_876803449489806_2150839108379869184_n_jpg",
+          "size": 148457,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700867924770__53514__PREVIEW__102742698_876803449489806_2150839108379869184_n.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700867924806,
+          "updated_at": 1700867924806,
+          "id": "65612f54e9f0004075aff9a8",
+          "hidden": false
+        }
+      ],
+      "vendor": null,
+      "variant": {
+        "version": "1.0.0",
+        "title": "Distributeur de gants",
+        "barcode": "",
+        "compare_at_price": "",
+        "continueOutOfStock": false,
+        "price": 80,
+        "shipping": {},
+        "key": "",
+        "imageId": "65612f4be9f0004075aff9a7",
+        "sku": "",
+        "trackQuantity": false,
+        "quantity": 0,
+        "created_at": 1700867864851,
+        "updated_at": 1765239700644,
+        "id": "65612f18e9f0004075aff9a5",
+        "option": null,
+        "image": {
+          "ownerId": "64b125f454deb93ea70fa2f4",
+          "name": "103073731_1351818655001908_8837770882337210368_n.jpg",
+          "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700867915181__45434__103073731_1351818655001908_8837770882337210368_n_jpg",
+          "size": 78461,
+          "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1700867915500__15865__PREVIEW__103073731_1351818655001908_8837770882337210368_n.jpg",
+          "type": "image/jpeg",
+          "tag": "picture",
+          "version": "1.0.0",
+          "remote": false,
+          "used": false,
+          "usedIn": [],
+          "created_at": 1700867915530,
+          "updated_at": 1700867915530,
+          "id": "65612f4be9f0004075aff9a7",
+          "hidden": false
+        },
+        "formattedPrice": "80DT",
+        "formattedCompareAtPrice": "",
+        "available": true
+      },
+      "collections": [
+        {
+          "display": true,
+          "version": "1.0.0",
+          "starred": false,
+          "key": "distributeur-de-gants",
+          "name": "Distributeur de gants",
+          "imageId": "",
+          "coverId": "",
+          "desc": "",
+          "order": 14,
+          "parentId": "64528b8de94d9e8083258042",
+          "created_at": 1683131374495,
+          "updated_at": 1747526602472,
+          "featured": null,
+          "icon": null,
+          "color": null,
+          "id": "64528bee11171505cf2006f1",
+          "parent": {
+            "display": true,
+            "version": "1.0.0",
+            "starred": false,
+            "key": "distributeurs",
+            "name": "Distributeurs",
+            "imageId": "",
+            "coverId": "",
+            "desc": "",
+            "order": 0,
+            "parentId": "64528b87e94d9e8083258032",
+            "created_at": 1683131277006,
+            "updated_at": 1747526602419,
+            "featured": null,
+            "icon": null,
+            "color": null,
+            "id": "64528b8de94d9e8083258042",
+            "parent": {
+              "display": true,
+              "version": "1.0.0",
+              "starred": false,
+              "key": "equipement",
+              "name": "Equipement",
+              "imageId": "",
+              "coverId": "",
+              "desc": "",
+              "order": 4,
+              "parentId": "65d7a80f0e96d2f28c5dc574",
+              "created_at": 1683131271197,
+              "updated_at": 1747526602412,
+              "featured": null,
+              "icon": null,
+              "color": null,
+              "id": "64528b87e94d9e8083258032",
+              "parent": {
+                "display": true,
+                "version": "1.0.0",
+                "starred": "",
+                "key": "cabinet-dentaire",
+                "name": "Cabinet Dentaire",
+                "imageId": "68769e800a55019045987752",
+                "coverId": "68769e800a55019045987752",
+                "desc": "",
+                "order": 0,
+                "created_at": 1708632079987,
+                "updated_at": 1752604319243,
+                "parentId": null,
+                "featured": null,
+                "icon": null,
+                "color": null,
+                "id": "65d7a80f0e96d2f28c5dc574",
+                "parent": null,
+                "image": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "cover": {
+                  "ownerId": "64a553d60670ff1064abcfe0",
+                  "name": "placeholder.png",
+                  "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287413__28260__placeholder_png",
+                  "size": 8148,
+                  "thumbnail": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/uploads/1752604287959__40650__PREVIEW__placeholder.png",
+                  "type": "image/png",
+                  "tag": "picture",
+                  "version": "1.0.0",
+                  "hidden": false,
+                  "remote": false,
+                  "used": false,
+                  "usedIn": [],
+                  "created_at": 1752604288139,
+                  "updated_at": 1752604288139,
+                  "id": "68769e800a55019045987752"
+                },
+                "formatted_updated_at": "2025-07-15 18:31:59",
+                "formatted_created_at": "2024-02-22 20:01:19"
+              },
+              "image": {
+                "path": "/images/placeholder.png"
+              },
+              "cover": {
+                "path": "/images/placeholder.png"
+              },
+              "formatted_updated_at": "2025-05-18 00:03:22",
+              "formatted_created_at": "2023-05-03 16:27:51"
+            },
+            "image": {
+              "path": "/images/placeholder.png"
+            },
+            "cover": {
+              "path": "/images/placeholder.png"
+            },
+            "formatted_updated_at": "2025-05-18 00:03:22",
+            "formatted_created_at": "2023-05-03 16:27:57"
+          },
+          "image": {
+            "path": "/images/placeholder.png"
+          },
+          "cover": {
+            "path": "/images/placeholder.png"
+          },
+          "formatted_updated_at": "2025-05-18 00:03:22",
+          "formatted_created_at": "2023-05-03 16:29:34"
+        }
+      ],
+      "price": "80DT",
+      "compare_at_price": "",
+      "image": {
+        "path": "https://cyberocean.eu-central-1.linodeobjects.com/dpcompare/cache/65612f18e9f0004075aff9a6-thumbnail.png"
+      },
+      "formatted_updated_at": "2025-12-09 00:21:40",
+      "formatted_created_at": "2023-11-24 23:17:44"
+    }
+  ],
+  "scraped_at": "2025-12-09T14:39:28.248827"
+}
